@@ -77,7 +77,7 @@ def main():
         if title_pt:
             v = get("videos", part="snippet,localizations", id=vid)["items"][0]
             loc = v.get("localizations", {})
-            if "pt-BR" in loc:
+            if loc.get("pt-BR", {}).get("title") == title_pt[:100]:
                 print("   pt-BR title already set")
                 return
             sn = v["snippet"]
