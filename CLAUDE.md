@@ -51,6 +51,8 @@ Same renderer; jobs live in `jobs/setup/<slug>.json` following `jobs/setup/melho
   no game/character IP. Block bad items with `deny` tags or `deny_ids` and re-render.
 - Description: Amazon links `https://www.amazon.com.br/s?k=<produto>&tag=setuprank-20` for every product, the disclosure
   "Como Associado Amazon, ganho com compras qualificadas.", sources, "imagens ilustrativas", "narração com voz de IA".
-- Publish via Metricool: type video, public, madeForKids false, category SCIENCE_TECHNOLOGY, thumbnail, first comment question.
+- Publish via Metricool: type video, public, madeForKids false, category SCIENCE_TECHNOLOGY, thumbnail, first comment =
+  "🏆 O #1 do ranking: <produto> → <link Amazon com tag> | Todos os links na descrição. Como Associado Amazon, ganho com compras qualificadas." + a question.
+  (Pinning is not possible via Metricool/API; the owner's browser is needed. Mention in the report that it can be pinned.)
   Shorts: type short, Amazon link of that product + disclosure in the text.
 - Pushes that change only render.py don't trigger renders; dispatch render.yml with input job=<path> if needed.
