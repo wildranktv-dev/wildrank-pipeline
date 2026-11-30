@@ -228,11 +228,17 @@ def get_commons(seg, workdir, need_seconds):
                         raw.write_bytes(rr.content)
                         try:
                             run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-t", "20", "-an",
+                                 "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2",
                                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(clip)])
                         except Exception as e:
                             print(f"commons video convert failed: {e}")
+                            clip.unlink(missing_ok=True)
                             continue
-                    d = min(duration(clip) - 0.6, 6.0)
+                    try:
+                        d = min(duration(clip) - 0.6, 6.0)
+                    except Exception:
+                        clip.unlink(missing_ok=True)
+                        continue
                     if d < 2:
                         continue
                     out.append((clip, d))
