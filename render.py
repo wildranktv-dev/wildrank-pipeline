@@ -305,10 +305,26 @@ def get_clips(seg, workdir, need_seconds):
         print(f"commons gave {len(items)} items for {seg.get('name')}, trying Pixabay photos")
         seg = {**seg, "footage": "photos"}
     if seg.get("footage") == "photos":
-        # Exact-subject photos only (Ken Burns), for subjects with no matching video on Pixabay.
-        photos = get_photos(seg, workdir, int(need_seconds / 4.5) + 1)
-        if len(photos) >= 2:
-            return photos, False
+        # Real video of the exact animal first (owner's preference), photos only to fill the gap.
+        vids, vt = [], 0.0
+        try:
+            vids, _ = _get_video_clips({**seg, "fallback": []}, workdir, need_seconds)
+            vt = sum(d for _, d in vids)
+        except RuntimeError:
+            pass
+        if vids and vt >= need_seconds * 0.9:
+            return vids, False
+        # Exact-subject photos (whole animal visible, gentle zoom), for subjects with little video on Pixabay.
+        photos = get_photos(seg, workdir, int(max(need_seconds - vt, 0) / 4.5) + 1)
+        if vids or len(photos) >= 2:
+            mixed = []
+            for i in range(max(len(vids), len(photos))):
+                if i < len(vids):
+                    mixed.append(vids[i])
+                if i < len(photos):
+                    mixed.append(photos[i])
+            if len(mixed) >= 2:
+                return mixed, False
         print(f"only {len(photos)} photos for {seg.get('name')}, falling back to video search")
     if not JOB.get("photos"):
         return _get_video_clips(seg, workdir, need_seconds)
@@ -346,9 +362,14 @@ def build_segment(seg, idx, voice, work):
         if src.suffix == ".jpg":
             frames = int(d * FPS) + 1
             zin = k % 2 == 0
-            z = "min(1.0+0.0009*on,1.15)" if zin else "max(1.15-0.0009*on,1.0)"
+            # whole animal always visible: fit the photo (no crop) over a blurred copy of itself,
+            # with a very gentle zoom (max 4%) so nothing of the animal is cut off
+            z = "min(1.0+0.0003*on,1.04)" if zin else "max(1.04-0.0003*on,1.0)"
             run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(src), "-t", f"{d:.3f}",
-                 "-vf", f"scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,"
+                 "-vf", "split[a][b];[a]scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,"
+                        "boxblur=40:4,eq=brightness=-0.18[bg];"
+                        "[b]scale=3600:2040:force_original_aspect_ratio=decrease[fg];"
+                        "[bg][fg]overlay=(W-w)/2:(H-h)/2,"
                         f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS},setsar=1",
                  "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(out)])
             parts.append(out)
@@ -523,7 +544,10 @@ def make_short(seg_file, raw_file, seg, out, illustrative=False):
     label = f"#{seg['rank']} {seg['name'].upper()}"
     fs = 78 if len(label) <= 16 else max(44, int(78 * 16 / len(label)))
     top = esc(label)
-    vf = (f"crop=ih*9/16:ih,scale=1080:1920,setsar=1,"
+    # whole frame visible in the vertical Short (no 9:16 centre crop that cuts the animal):
+    # full 16:9 frame across the width, blurred copy fills the rest
+    vf = ("split[sa][sb];[sa]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+          "boxblur=30:4,eq=brightness=-0.2[sbg];[sb]scale=1080:-2[sfg];[sbg][sfg]overlay=(W-w)/2:(H-h)/2,setsar=1,"
           f"drawtext=fontfile={FONT}:text='{top}':fontsize={fs}:fontcolor=white:box=1:boxcolor=black@0.6:"
           f"boxborderw=26:x=(w-tw)/2:y=220,"
           f"drawtext=fontfile={FONT}:text='{esc(JOB.get('short_footer', 'Full ranking on Wild Rank'))}'"
