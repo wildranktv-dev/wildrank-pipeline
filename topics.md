@@ -3,7 +3,7 @@
 Format mix: mostly Top 10 rankings, with a "versus" or "myths vs facts" episode every 4th video.
 
 - [x] strongest-animals — 10 Strongest Animals on Earth (Pound for Pound) — long 2026-11-27 20:15; shorts: gorilla 2026-11-28 18:00, dung beetle 2026-11-29 18:00, mite 2026-11-30 12:00
-- [ ] strongest-bites — 10 Strongest Bites in the Animal Kingdom (bite force studies)
+- [x] strongest-bites — 10 Strongest Bites in the Animal Kingdom (bite force studies) — long 2026-11-30 19:30; shorts: trap-jaw ant 12-01 18:00, piranha 12-02 18:00, saltwater croc 12-03 18:00, great white 12-04 18:00, Tasmanian devil 12-05 18:00, jaguar 12-06 12:00, hippo 12-06 18:00, bull shark 12-07 18:00; hyena + alligator in shorts-queue.md
 - [ ] animal-superpowers — 10 Animals With Real Superpowers (regeneration, immortal jellyfish...)
 - [ ] best-jumpers — 10 Best Jumpers in the Animal Kingdom
 - [ ] smartest-animals — 10 Smartest Animals on Earth
