@@ -217,6 +217,9 @@ def get_commons(seg, workdir, need_seconds):
             for h in commons_search(q, kind):
                 if t >= need_seconds:
                     return out
+                words = [w.lower() for w in seg.get("commons_title_words", [])]
+                if words and not all(w in h["title"].lower() for w in words):
+                    continue
                 key = hashlib.md5(h["url"].encode()).hexdigest()[:12]
                 if kind == "video":
                     raw = workdir / f"cm_{key}.src"
