@@ -160,10 +160,16 @@
         "black ant"
       ],
       "text_pt": "Número seis: a formiga-cortadeira. Essas formigas cortam pedaços de folhas e os carregam de volta ao ninho, muitas vezes por longas distâncias, em colunas de milhares. Cada operária carrega um fragmento várias vezes mais pesado que o próprio corpo, e faz isso o dia inteiro. As folhas não são o alimento direto das formigas. Elas as usam para cultivar uma horta de fungos, que é o que a colônia realmente come. Resistência e força combinadas.",
-      "footage": "photos",
+      "footage": "commons",
       "photo_queries": [
         "leafcutter ant",
         "leaf cutter ant"
+      ],
+      "commons_queries": [
+        "leafcutter ant",
+        "Atta cephalotes",
+        "Atta sexdens",
+        "Acromyrmex"
       ]
     },
     {
@@ -194,10 +200,15 @@
         "black ant"
       ],
       "text_pt": "Número cinco: a formiga-tecelã asiática. As formigas-tecelãs constroem ninhos puxando folhas umas contra as outras e colando-as com seda, formando correntes vivas com o próprio corpo. A pegada delas é extraordinária. Uma foto famosa mostra uma formiga-tecelã pendurada de cabeça para baixo numa superfície lisa, segurando um objeto cerca de cem vezes mais pesado que ela. Imagine uma pessoa pendurada no teto pelas mãos segurando um caminhão pequeno.",
-      "footage": "photos",
+      "footage": "commons",
       "photo_queries": [
         "weaver ant",
         "weaver ants"
+      ],
+      "commons_queries": [
+        "Oecophylla smaragdina",
+        "weaver ant",
+        "Oecophylla"
       ]
     },
     {
@@ -312,7 +323,17 @@
         "macro",
         "forest floor"
       ],
-      "text_pt": "E o número um: o ácaro oribatídeo. Essa criatura minúscula, menor que um milímetro, vive no solo e no musgo do mundo inteiro, tão pequena que você quase certamente já passou por milhões delas. Em 2007, pesquisadores colaram pesinhos minúsculos em uma espécie e descobriram que ela conseguia segurar cerca de mil cento e oitenta vezes o próprio peso. Em relação ao tamanho, é um dos animais mais fortes já medidos. A prova de que, na natureza, tamanho não é tudo."
+      "text_pt": "E o número um: o ácaro oribatídeo. Essa criatura minúscula, menor que um milímetro, vive no solo e no musgo do mundo inteiro, tão pequena que você quase certamente já passou por milhões delas. Em 2007, pesquisadores colaram pesinhos minúsculos em uma espécie e descobriram que ela conseguia segurar cerca de mil cento e oitenta vezes o próprio peso. Em relação ao tamanho, é um dos animais mais fortes já medidos. A prova de que, na natureza, tamanho não é tudo.",
+      "footage": "commons",
+      "commons_queries": [
+        "oribatid mite",
+        "Oribatida",
+        "Oribatei"
+      ],
+      "photo_queries": [
+        "oribatid mite",
+        "Oribatida"
+      ]
     },
     {
       "overlay": "SUBSCRIBE FOR MORE RANKINGS",

@@ -9,6 +9,7 @@ Reads a job JSON (jobs/<slug>.json) and produces in out/<slug>/:
 
 Needs env: ELEVENLABS_API_KEY, PIXABAY_API_KEY. Needs ffmpeg/ffprobe on PATH.
 """
+import hashlib
 import json
 import os
 import random
@@ -167,6 +168,89 @@ def get_photos(seg, workdir, count):
     return out
 
 
+# ---------- Wikimedia Commons (free licences that allow commercial use; credited in the description) ----------
+COMMONS_OK = ("cc0", "public domain", "pd", "cc by 1.0", "cc by 2.0", "cc by 2.5", "cc by 3.0", "cc by 4.0", "cc-by-")
+COMMONS_UA = {"User-Agent": "WildRankPipeline/1.0 (https://github.com/wildranktv-dev/wildrank-pipeline)"}
+
+
+def _licence_ok(lic):
+    l = (lic or "").lower()
+    if any(x in l for x in ("nc", "nd", "sa", "gfdl", "fair use")):
+        return False
+    return any(l.startswith(x) or x in l for x in COMMONS_OK)
+
+
+def commons_search(query, kind, n=15):
+    """kind: 'video' or 'bitmap'. Returns dicts with url, title, licence, artist, page."""
+    r = request_retry("GET", "https://commons.wikimedia.org/w/api.php", headers=COMMONS_UA, params={
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 40,
+        "gsrsearch": f'filetype:{kind} "{query}"', "prop": "imageinfo",
+        "iiprop": "url|mime|size|extmetadata", "iiextmetadatafilter": "LicenseShortName|Artist",
+        "iiurlwidth": 1920})
+    if not r.ok:
+        print(f"commons search failed {r.status_code}")
+        return []
+    out = []
+    for pg in (r.json().get("query", {}).get("pages", {}) or {}).values():
+        ii = (pg.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata", {})
+        lic = meta.get("LicenseShortName", {}).get("value", "")
+        if not _licence_ok(lic):
+            continue
+        if kind == "bitmap" and min(ii.get("width", 0), ii.get("height", 0)) < 700:
+            continue
+        import re
+        artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:80] or "unknown"
+        url = ii.get("thumburl") if kind == "bitmap" else ii.get("url")
+        out.append({"url": url, "title": pg.get("title"), "licence": lic, "artist": artist,
+                    "page": ii.get("descriptionurl"), "duration": ii.get("duration")})
+    print(f"commons {kind} '{query}': {len(out)} usable")
+    return out[:n]
+
+
+def get_commons(seg, workdir, need_seconds):
+    """Exact-subject videos, then photos, from Wikimedia Commons."""
+    out, t = [], 0.0
+    names = seg.get("commons_queries") or seg.get("photo_queries") or seg["queries"]
+    for kind in ("video", "bitmap"):
+        for q in names:
+            for h in commons_search(q, kind):
+                if t >= need_seconds:
+                    return out
+                key = hashlib.md5(h["url"].encode()).hexdigest()[:12]
+                if kind == "video":
+                    raw = workdir / f"cm_{key}.src"
+                    clip = workdir / f"cm_{key}.mp4"
+                    if not clip.exists():
+                        rr = request_retry("GET", h["url"], headers=COMMONS_UA)
+                        if not rr.ok or len(rr.content) < 10000:
+                            continue
+                        raw.write_bytes(rr.content)
+                        try:
+                            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-t", "20", "-an",
+                                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(clip)])
+                        except Exception as e:
+                            print(f"commons video convert failed: {e}")
+                            continue
+                    d = min(duration(clip) - 0.6, 6.0)
+                    if d < 2:
+                        continue
+                    out.append((clip, d))
+                    t += d
+                else:
+                    p = workdir / f"cm_{key}.jpg"
+                    if not p.exists():
+                        rr = request_retry("GET", h["url"], headers=COMMONS_UA)
+                        if not rr.ok:
+                            continue
+                        p.write_bytes(rr.content)
+                    out.append((p, 4.5))
+                    t += 4.5
+                credits.append({"id": h["title"], "type": f"commons-{kind}", "user": h["artist"],
+                                "licence": h["licence"], "page": h["page"], "query": q, "tags": h["title"]})
+    return out
+
+
 def _get_video_clips(seg, workdir, need_seconds):
     """Return (clips, illustrative). Specific queries must match `must` tags; otherwise use fallback queries."""
     plans = [(q, seg.get("must")) for q in seg["queries"]]
@@ -196,6 +280,12 @@ def _get_video_clips(seg, workdir, need_seconds):
 
 
 def get_clips(seg, workdir, need_seconds):
+    if seg.get("footage") == "commons":
+        items = get_commons(seg, workdir, need_seconds)
+        if len(items) >= 2 or (items and items[0][1] >= need_seconds):
+            return items, False
+        print(f"commons gave {len(items)} items for {seg.get('name')}, trying Pixabay photos")
+        seg = {**seg, "footage": "photos"}
     if seg.get("footage") == "photos":
         # Exact-subject photos only (Ken Burns), for subjects with no matching video on Pixabay.
         photos = get_photos(seg, workdir, int(need_seconds / 4.5) + 1)
@@ -513,6 +603,17 @@ def main(job_path):
 
     for f in work.glob("tts_*.mp3"):
         (out_dir / f.name).write_bytes(f.read_bytes())
+    cm = [c for c in credits if str(c.get("type", "")).startswith("commons")]
+    if cm:
+        seen, lines = set(), []
+        for c in cm:
+            if c["id"] in seen:
+                continue
+            seen.add(c["id"])
+            lines.append(f'{c["id"].replace("File:", "")} — {c["user"]} — {c["licence"]} — {c["page"]}')
+        cp = out_dir / f"{slug}_credits.txt"
+        cp.write_text("Wikimedia Commons footage (licence allows commercial use):\n" + "\n".join(lines) + "\n", encoding="utf-8")
+        files.append(cp.name)
     manifest = {"slug": slug, "duration": duration(final), "files": files, "credits": credits,
                 "chars": sum(len(s["text"]) for s in segments)}
     (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2))
