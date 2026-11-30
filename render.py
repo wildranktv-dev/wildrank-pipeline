@@ -144,7 +144,7 @@ def search_photos(query, must=None, n=12, allow_used=False):
 
 def get_photos(seg, workdir, count):
     out = []
-    queries = seg.get("photo_queries", seg["queries"]) + JOB.get("photo_queries", [])
+    queries = seg.get("photo_queries", seg["queries"]) + ([] if seg.get("footage") == "photos" else JOB.get("photo_queries", []))
     seen = set()
     for allow_used in (False, True):
       for q in queries:
@@ -196,6 +196,12 @@ def _get_video_clips(seg, workdir, need_seconds):
 
 
 def get_clips(seg, workdir, need_seconds):
+    if seg.get("footage") == "photos":
+        # Exact-subject photos only (Ken Burns), for subjects with no matching video on Pixabay.
+        photos = get_photos(seg, workdir, int(need_seconds / 4.5) + 1)
+        if len(photos) >= 2:
+            return photos, False
+        print(f"only {len(photos)} photos for {seg.get('name')}, falling back to video search")
     if not JOB.get("photos"):
         return _get_video_clips(seg, workdir, need_seconds)
     vids, illus = _get_video_clips(seg, workdir, need_seconds * 0.45)

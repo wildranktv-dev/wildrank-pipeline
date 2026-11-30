@@ -48,7 +48,8 @@
         "tiger",
         "tigers",
         "bengal tiger",
-        "siberian tiger"
+        "siberian tiger",
+        "amur tiger"
       ],
       "fallback": [
         "big cat"
@@ -59,7 +60,13 @@
         "leopard",
         "jaguar"
       ],
-      "text_pt": "Número dez: o tigre. O maior felino do planeta é construído como uma mola. As patas dianteiras e os ombros são cheios de músculos, o que permite derrubar presas como cervos e bois selvagens. Depois de abater a presa, o tigre muitas vezes arrasta a carcaça para um esconderijo, e essa presa pode pesar mais do que o próprio tigre. Em força bruta, poucos predadores terrestres chegam perto. Mas, proporcionalmente ao peso, o tigre está só começando nesta lista."
+      "text_pt": "Número dez: o tigre. O maior felino do planeta é construído como uma mola. As patas dianteiras e os ombros são cheios de músculos, o que permite derrubar presas como cervos e bois selvagens. Depois de abater a presa, o tigre muitas vezes arrasta a carcaça para um esconderijo, e essa presa pode pesar mais do que o próprio tigre. Em força bruta, poucos predadores terrestres chegam perto. Mas, proporcionalmente ao peso, o tigre está só começando nesta lista.",
+      "footage": "photos",
+      "photo_queries": [
+        "tiger",
+        "bengal tiger",
+        "siberian tiger"
+      ]
     },
     {
       "rank": 9,
@@ -115,7 +122,12 @@
         "sea eagle",
         "eagles"
       ],
-      "text_pt": "Número sete: a harpia. Vivendo nas florestas tropicais da América Central e do Sul, ela caça macacos e preguiças que arranca direto da copa das árvores. Suas garras traseiras podem ser mais longas que as garras de um urso-pardo, e sua pegada está entre as mais fortes de todas as aves. Levantar uma presa pesada que se debate e sair voando com ela exige uma força enorme para um animal que pesa menos que um gato doméstico."
+      "text_pt": "Número sete: a harpia. Vivendo nas florestas tropicais da América Central e do Sul, ela caça macacos e preguiças que arranca direto da copa das árvores. Suas garras traseiras podem ser mais longas que as garras de um urso-pardo, e sua pegada está entre as mais fortes de todas as aves. Levantar uma presa pesada que se debate e sair voando com ela exige uma força enorme para um animal que pesa menos que um gato doméstico.",
+      "footage": "photos",
+      "photo_queries": [
+        "harpy eagle",
+        "harpy"
+      ]
     },
     {
       "rank": 6,
@@ -128,10 +140,11 @@
       ],
       "must": [
         "leafcutter ant",
-        "leaf cutter ant",
         "leafcutter ants",
+        "leaf cutter ant",
         "leaf-cutter ant",
-        "leafcutter"
+        "leaf cutter ants",
+        "atta"
       ],
       "fallback": [
         "ants",
@@ -146,7 +159,12 @@
         "red ants",
         "black ant"
       ],
-      "text_pt": "Número seis: a formiga-cortadeira. Essas formigas cortam pedaços de folhas e os carregam de volta ao ninho, muitas vezes por longas distâncias, em colunas de milhares. Cada operária carrega um fragmento várias vezes mais pesado que o próprio corpo, e faz isso o dia inteiro. As folhas não são o alimento direto das formigas. Elas as usam para cultivar uma horta de fungos, que é o que a colônia realmente come. Resistência e força combinadas."
+      "text_pt": "Número seis: a formiga-cortadeira. Essas formigas cortam pedaços de folhas e os carregam de volta ao ninho, muitas vezes por longas distâncias, em colunas de milhares. Cada operária carrega um fragmento várias vezes mais pesado que o próprio corpo, e faz isso o dia inteiro. As folhas não são o alimento direto das formigas. Elas as usam para cultivar uma horta de fungos, que é o que a colônia realmente come. Resistência e força combinadas.",
+      "footage": "photos",
+      "photo_queries": [
+        "leafcutter ant",
+        "leaf cutter ant"
+      ]
     },
     {
       "rank": 5,
@@ -158,7 +176,9 @@
       ],
       "must": [
         "weaver ant",
-        "weaver ants"
+        "weaver ants",
+        "oecophylla",
+        "red weaver ant"
       ],
       "fallback": [
         "ant macro",
@@ -173,7 +193,12 @@
         "red ants",
         "black ant"
       ],
-      "text_pt": "Número cinco: a formiga-tecelã asiática. As formigas-tecelãs constroem ninhos puxando folhas umas contra as outras e colando-as com seda, formando correntes vivas com o próprio corpo. A pegada delas é extraordinária. Uma foto famosa mostra uma formiga-tecelã pendurada de cabeça para baixo numa superfície lisa, segurando um objeto cerca de cem vezes mais pesado que ela. Imagine uma pessoa pendurada no teto pelas mãos segurando um caminhão pequeno."
+      "text_pt": "Número cinco: a formiga-tecelã asiática. As formigas-tecelãs constroem ninhos puxando folhas umas contra as outras e colando-as com seda, formando correntes vivas com o próprio corpo. A pegada delas é extraordinária. Uma foto famosa mostra uma formiga-tecelã pendurada de cabeça para baixo numa superfície lisa, segurando um objeto cerca de cem vezes mais pesado que ela. Imagine uma pessoa pendurada no teto pelas mãos segurando um caminhão pequeno.",
+      "footage": "photos",
+      "photo_queries": [
+        "weaver ant",
+        "weaver ants"
+      ]
     },
     {
       "rank": 4,
@@ -184,7 +209,9 @@
         "coconut crab"
       ],
       "must": [
-        "coconut crab"
+        "coconut crab",
+        "birgus latro",
+        "robber crab"
       ],
       "fallback": [
         "crab",
@@ -197,7 +224,12 @@
         "ghost crab",
         "sand crab"
       ],
-      "text_pt": "Número quatro: o caranguejo-dos-coqueiros, o maior invertebrado terrestre do mundo. Como o nome sugere, ele consegue abrir cocos. Em 2016, pesquisadores japoneses mediram suas pinças e encontraram uma força de pinçamento de mais de três mil newtons. Isso é mais forte que a pegada de quase todos os outros animais que eles compararam, e rivaliza com a mordida de alguns grandes predadores. Todo esse poder vem de um animal que pesa só alguns quilos."
+      "text_pt": "Número quatro: o caranguejo-dos-coqueiros, o maior invertebrado terrestre do mundo. Como o nome sugere, ele consegue abrir cocos. Em 2016, pesquisadores japoneses mediram suas pinças e encontraram uma força de pinçamento de mais de três mil newtons. Isso é mais forte que a pegada de quase todos os outros animais que eles compararam, e rivaliza com a mordida de alguns grandes predadores. Todo esse poder vem de um animal que pesa só alguns quilos.",
+      "footage": "photos",
+      "photo_queries": [
+        "coconut crab",
+        "robber crab"
+      ]
     },
     {
       "rank": 3,
@@ -210,8 +242,10 @@
       ],
       "must": [
         "rhinoceros beetle",
+        "rhino beetle",
         "hercules beetle",
-        "rhino beetle"
+        "dynastes",
+        "atlas beetle"
       ],
       "fallback": [
         "beetle"
@@ -223,7 +257,13 @@
         "scarab",
         "scarab beetle"
       ],
-      "text_pt": "Número três: o besouro-rinoceronte. Seu nome vem do chifre na cabeça dos machos, que eles usam para lutar com rivais. A força deles já foi testada em laboratório. Em um estudo, besouros-rinocerontes andaram carregando até trinta vezes o próprio peso e conseguiram sustentar cargas de cerca de cem vezes o seu peso. Para um ser humano, isso seria como segurar o peso de vários carros."
+      "text_pt": "Número três: o besouro-rinoceronte. Seu nome vem do chifre na cabeça dos machos, que eles usam para lutar com rivais. A força deles já foi testada em laboratório. Em um estudo, besouros-rinocerontes andaram carregando até trinta vezes o próprio peso e conseguiram sustentar cargas de cerca de cem vezes o seu peso. Para um ser humano, isso seria como segurar o peso de vários carros.",
+      "footage": "photos",
+      "photo_queries": [
+        "rhinoceros beetle",
+        "rhino beetle",
+        "hercules beetle"
+      ]
     },
     {
       "rank": 2,
