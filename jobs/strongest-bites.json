@@ -112,6 +112,12 @@
       "photo_queries": [
         "trap jaw ant",
         "odontomachus"
+      ],
+      "commons_require_any": [
+        "odontomachus",
+        "trap-jaw",
+        "trap jaw",
+        "trapijaw"
       ]
     },
     {
@@ -156,6 +162,11 @@
       "photo_queries": [
         "black piranha",
         "serrasalmus rhombeus"
+      ],
+      "commons_require_any": [
+        "serrasalmus rhombeus",
+        "black piranha",
+        "redeye piranha"
       ]
     },
     {
@@ -180,6 +191,20 @@
       "commons_queries": [
         "Carcharhinus leucas",
         "bull shark"
+      ],
+      "commons_require_any": [
+        "carcharhinus leucas",
+        "bull shark",
+        "bulfeed"
+      ],
+      "commons_deny": [
+        "academics",
+        "coast guard",
+        "alliances",
+        "army",
+        "air force",
+        "social media",
+        "exercise"
       ]
     },
     {
@@ -236,13 +261,18 @@
       "text": "Number three: the American alligator. In 2012, a team led by biologist Gregory Erickson measured the bite of every living species of crocodilian, by having them bite down on a padded force sensor. Large American alligators reached around two thousand one hundred and twenty-five pounds of force, roughly nine thousand four hundred newtons. That is enough to crush the shells of turtles, one of their regular prey. Strangely, the muscles that close an alligator's jaws are incredibly strong, but the muscles that open them are weak, which is why a few rounds of tape can hold its mouth shut. The study also found something surprising: across crocodilians, bite force depends mostly on body size, not on the shape of the snout. And the biggest crocodilian of all is still to come.",
       "text_pt": "Número três: o jacaré-americano. Em 2012, uma equipe liderada pelo biólogo Gregory Erickson mediu a mordida de todas as espécies vivas de crocodilianos, fazendo com que mordessem um sensor de força acolchoado. Jacarés-americanos grandes chegaram a cerca de novecentos e sessenta quilos de força, aproximadamente nove mil e quatrocentos newtons. Isso basta para esmagar o casco de tartarugas, uma de suas presas comuns. Curiosamente, os músculos que fecham a mandíbula do jacaré são incrivelmente fortes, mas os que abrem são fracos, por isso algumas voltas de fita conseguem manter a boca dele fechada. O estudo também descobriu algo surpreendente: entre os crocodilianos, a força da mordida depende principalmente do tamanho do corpo, não do formato do focinho. E o maior crocodiliano de todos ainda está por vir.",
       "queries": [
-        "alligator",
-        "american alligator"
+        "american alligator",
+        "alligator"
       ],
       "must": [
-        "alligator",
-        "alligators",
-        "american alligator"
+        "american alligator",
+        "american alligators",
+        "alligator mississippiensis"
+      ],
+      "footage": "photos",
+      "photo_queries": [
+        "american alligator",
+        "alligator mississippiensis"
       ]
     },
     {
@@ -294,6 +324,18 @@
         "Crocodylus porosus",
         "saltwater crocodile",
         "estuarine crocodile"
+      ],
+      "commons_require_any": [
+        "crocodylus porosus",
+        "saltwater crocodile",
+        "estuarine crocodile",
+        "salt-water crocodile",
+        "saltie"
+      ],
+      "commons_deny": [
+        "nile",
+        "surf",
+        "maconacon"
       ]
     },
     {
@@ -312,5 +354,41 @@
         "wild animal"
       ]
     }
+  ],
+  "deny": [
+    "car",
+    "antique car",
+    "old car",
+    "automobile",
+    "vehicle",
+    "xj",
+    "leopard",
+    "fantasy",
+    "composing",
+    "photoshop",
+    "digital art",
+    "surreal",
+    "manipulation",
+    "isolated",
+    "360 °",
+    "rotation",
+    "persecution",
+    "pygmy hippo",
+    "pygmy hippopotamus",
+    "caiman",
+    "iguana",
+    "lizard"
+  ],
+  "deny_ids": [
+    180698,
+    13596,
+    13598,
+    314878,
+    109830,
+    4454518,
+    39078,
+    109357,
+    379243,
+    217510
   ]
 }

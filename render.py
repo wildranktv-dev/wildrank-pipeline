@@ -171,7 +171,10 @@ def get_photos(seg, workdir, count):
 # ---------- Wikimedia Commons (free licences that allow commercial use; credited in the description) ----------
 COMMONS_OK = ("cc0", "public domain", "pd", "cc by 1.0", "cc by 2.0", "cc by 2.5", "cc by 3.0", "cc by 4.0", "cc-by-")
 COMMONS_DENY = ("drawing", "engraving", "illustration", "label", "dead", "prey", "preying", "carcass", "pone.", "journal",
-                "diagram", "map", "plate ", "chart", "logo", "screenshot", "museum", "pinned", "casent")
+                "diagram", "map", "plate ", "chart", "logo", "screenshot", "museum", "pinned", "casent",
+                "figure", "zookeys", "print", "radiograph", "iconographia", "sculpture", "statue", "specimen", "skull",
+                "skeleton", "fossil", "irwin", "wiz science", "fmib", "naturgeschichte", "poissons", "fishing", "(am ",
+                "exercise", "taxiderm", "stuffed", "-youtube", "youtube")
 COMMONS_UA = {"User-Agent": "WildRankPipeline/1.0 (https://github.com/wildranktv-dev/wildrank-pipeline)"}
 
 
@@ -224,6 +227,12 @@ def get_commons(seg, workdir, need_seconds):
                     return out
                 words = [w.lower() for w in seg.get("commons_title_words", [])]
                 if words and not all(w in h["title"].lower() for w in words):
+                    continue
+                # exact subject: the file title must name the animal (Commons search also matches descriptions)
+                req = [w.lower() for w in seg.get("commons_require_any", [])]
+                if req and not any(w in h["title"].lower() for w in req):
+                    continue
+                if any(w.lower() in h["title"].lower() for w in seg.get("commons_deny", [])):
                     continue
                 key = hashlib.md5(h["url"].encode()).hexdigest()[:12]
                 if kind == "video":
