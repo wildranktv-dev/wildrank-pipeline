@@ -117,7 +117,7 @@
     {
       "rank": 9,
       "name": "Tasmanian Devil",
-      "stat": "Top bite for its size among mammals",
+      "stat": "Top bite for size: mammal carnivores",
       "text": "Number nine: the Tasmanian devil. It is only about the size of a small dog, yet in 2005 a team of scientists compared bite strength across dozens of meat-eating mammals using a measure called the bite force quotient, which adjusts bite force for body size. The devil came out on top among the living mammals they studied, ahead of lions, tigers and hyenas. That is why it can do something few animals its size can: eat almost an entire carcass, including fur and bones. Its huge head, wide jaws and heavy neck muscles are built for crushing. Its name is said to come from the eerie screeches and growls that early European settlers heard at night. Found today only on the Australian island of Tasmania, the devil is a scavenger that shows that a bite does not need a big body behind it to be fearsome.",
       "text_pt": "Número nove: o diabo-da-tasmânia. Ele tem mais ou menos o tamanho de um cachorro pequeno, mas, em 2005, uma equipe de cientistas comparou a força da mordida de dezenas de mamíferos carnívoros usando uma medida chamada quociente de força de mordida, que ajusta a força ao tamanho do corpo. O diabo ficou em primeiro lugar entre os mamíferos vivos estudados, à frente de leões, tigres e hienas. É por isso que ele consegue fazer algo que poucos animais do seu tamanho conseguem: comer quase uma carcaça inteira, incluindo pelos e ossos. A cabeça enorme, as mandíbulas largas e os músculos pesados do pescoço são feitos para esmagar. O nome viria dos guinchos e rosnados assustadores que os primeiros colonos europeus ouviam à noite. Encontrado hoje apenas na ilha australiana da Tasmânia, o diabo é um carniceiro que mostra que uma mordida não precisa de um corpo grande para ser temível.",
       "queries": [
@@ -172,10 +172,14 @@
         "bull sharks",
         "carcharhinus leucas"
       ],
-      "footage": "photos",
+      "footage": "commons",
       "photo_queries": [
         "bull shark",
         "carcharhinus leucas"
+      ],
+      "commons_queries": [
+        "Carcharhinus leucas",
+        "bull shark"
       ]
     },
     {
@@ -280,10 +284,15 @@
         "estuarine crocodile",
         "salt water crocodile"
       ],
-      "footage": "photos",
+      "footage": "commons",
       "photo_queries": [
         "saltwater crocodile",
         "crocodylus porosus",
+        "estuarine crocodile"
+      ],
+      "commons_queries": [
+        "Crocodylus porosus",
+        "saltwater crocodile",
         "estuarine crocodile"
       ]
     },
