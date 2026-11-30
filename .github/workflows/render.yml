@@ -14,7 +14,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: render
+  # manual re-renders of one job get their own lane, so a later push can't cancel them while they wait
+  group: ${{ github.event_name == 'workflow_dispatch' && format('render-dispatch-{0}', github.event.inputs.job) || 'render' }}
   cancel-in-progress: false
 
 jobs:
