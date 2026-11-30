@@ -1,0 +1,61 @@
+# Engagement playbook — honest growth (Wild Rank + Setup Rank)
+
+Owner's standing instruction (30 Nov 2026): use the internet to make every video better, apply patterns that really
+drive engagement, analyse the market every time, and NEVER lie or use false positives. Interesting content that
+earns engagement through its titles, scripts and explanations.
+
+Refine this file with evidence: when our own analytics confirm or refute a pattern, update it (and note the date).
+
+## Core principle
+Curiosity yes, deception never. The title and thumbnail make a promise; the video keeps it.
+This is also what the algorithm rewards: YouTube's A/B test picks winners by watch time share, not clicks, so a
+misleading package gets the click and loses the viewer (and the test). A 3,357-video study found curiosity-gap titles
+do not raise the median, they only widen the spread (more hits AND more flops): use them sparingly and only when true.
+
+## Never (false positives)
+- A promise in title/thumbnail the video doesn't deliver (an animal or product that isn't there, "shocking" with nothing shocking).
+- Numbers, records or specs without a reliable source. When sources disagree, give a range and say measurements vary.
+- Popular myths stated as fact. A popular myth becomes content: a "myth vs truth" moment.
+- A thumbnail showing a different animal/product, or a composite suggesting a scene that doesn't exist.
+- False urgency, "nobody knows this", "science can't explain" when it can.
+- Setup Rank: "best ever" / "the only one you need" without stated criteria and who it's for; fake deals; hiding that links are affiliate links.
+
+## Packaging (title + thumbnail)
+- Title ≤ ~60 characters (mobile cut-off); avoid 90+. Niche/search keyword + ONE true hook.
+- Hooks that work in these niches: concrete superlative ("The Strongest Bite on Earth"); true surprise ("The #1 isn't the
+  lion"); a question the video answers; "A vs B"; tier list (YouTube: 1B+ views on "tier list" titles in H1 2025).
+  Setup Rank: "do barato ao topo", budget ranges, "vale a pena?", year in the title for search.
+- Thumbnail: ≤ 3 elements, the subject clearly visible and named, 2–4 words, high contrast, readable when small.
+- When YouTube A/B testing is available: up to 3 variants, each with a genuinely different reason to click.
+
+## First 30 seconds
+- Confirm the title's promise within the first 5–8 s by showing the subject. No greeting, logo sting or subscribe ask.
+- One-sentence hook + truthful teaser of #1.
+- Target: 70%+ retention at 30 s. Below 50% = change the hook template next time (log it in insights.md).
+
+## Middle
+- Promise → deliver → next promise (short open loops between ranks).
+- Visual change every 8–12 s.
+- Give each item's best fact early; don't save everything for the end.
+- Justify close calls ("why X ranks below Y") and, on Setup Rank, who each product is NOT for — honest debate in comments.
+
+## End + comments
+- Specific question ("Which animal would you put in the top 3?"), first comment with a source or an extra fact.
+
+## Shorts
+- The hook is the first second (image + one sentence). Swipe-away rate is the key metric.
+- 20–40 s, no dead seconds, ending that loops into the start, 2–3 hashtags max.
+
+## Monetization guardrail
+YouTube's July 2026 clarification of "inauthentic content" demonetizes generic/repetitive/template content,
+unsatisfying or off-putting content, and AI personas on sensitive topics. Vary formats (ranking, vs, myth vs truth,
+tier list, records / budget tiers), real analysis in every video, no artificial drama.
+
+## Market scan (every production run)
+Before the script: search the topic on YouTube and the web; study the 5–10 best-performing videos on it (title,
+thumbnail, hook, length) and what commenters ask for or correct. Log it in `market-notes.md` (date, channel, topic,
+patterns, adopt, avoid) and apply it. Copy formats and structures, never content, footage or wording.
+
+Sources: YouTube Help "A/B test titles & thumbnails" (support.google.com/youtube/answer/16391400); YouTube Blog "The
+tier list phenomenon"; vidIQ retention/title guides; OverseerOS curiosity-gap study (3,357 videos); AIR Media-Tech
+title study (11 niches); Tubefilter/TechCrunch on the July 2026 inauthentic-content update.

@@ -8,6 +8,9 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 ## How a video is made
 0. Read `insights.md` (what performed best so far) and apply it to topic choice, titles, hooks and Shorts.
    After checking analytics, add new learnings there.
+0b. Read `engagement-playbook.md` and follow it (both channels): honest engagement, never a false promise or unsourced
+   claim. Before the script, run the market scan it describes and log it in `market-notes.md`. QA also checks that title,
+   thumbnail text and hook match what the video delivers.
 1. Pick the next unchecked topic in `topics.md` (vary formats: ranking, "A vs B", myths vs facts, records).
 2. Research every claim with web search. Only use facts you can source; hedge estimates ("estimates vary", "often cited").
    Put the studies or sources in the description. Never invent numbers.
