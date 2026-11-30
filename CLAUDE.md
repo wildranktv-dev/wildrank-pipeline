@@ -17,8 +17,9 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
      `fallback` + `fallback_must` for generic footage (shown with an "Illustrative footage" label).
    - `text_pt` = natural Brazilian Portuguese translation of `text` in every segment (used for the PT subtitle file).
    - Top level `title_pt` (max 100 chars) and `description_pt` = Brazilian Portuguese title/description.
-   - `stat` = one short on-screen fact. `shorts` = 3 ranks with the most visual/viral appeal. `thumb_rank` = most iconic animal.
-   - `short_titles` = the 3 exact YouTube titles you will use for the Shorts in Metricool (same order as `shorts`),
+   - `stat` = one short on-screen fact. `shorts` = ALL 10 ranks, ordered from most to least viral appeal (see insights.md).
+     `thumb_rank` = most iconic animal.
+   - `short_titles` = the 10 exact YouTube titles you will use for the Shorts in Metricool (same order as `shorts`),
      `short_titles_pt` / `short_descriptions_pt` = their Brazilian Portuguese versions (titles max 100 chars).
 4. Commit and push to `main`. GitHub Actions renders and publishes the release `<slug>` with the MP4, 3 Shorts, thumbnail,
    `<slug>_en.srt`, `<slug>_pt.srt`, `<slug>_short_<n>_en.srt` / `_pt.srt` and manifest.
@@ -29,7 +30,10 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
    Never publish a video showing the wrong animal.
 6. Schedule with Metricool `createScheduledPost`: long video `type: video`, `privacy: public`, `madeForKids: false`,
    `category: PETS_ANIMALS`, `videoThumbnailUrl` = the thumbnail, first comment with a question. Shorts `type: short`.
-   Schedule each Short on a different day at 12:00 or 18:00 local, never two Shorts in the same slot.
+   Shorts: each channel has two daily Short slots, 12:00 and 18:00 local. Fill every free slot of the next 7 days
+   (check getScheduledPosts), best Shorts first, never two Shorts in the same slot and never a Short at the same time as a
+   long video. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
+   slots in later runs, oldest first. Remove a Short from the queue once scheduled.
 7. Subtitles and pt-BR title: automatic. The `localize` workflow (every 30 min) finds the published video by its exact
    title, uploads `<slug>_pt.srt` / `<slug>_en.srt` and sets the pt-BR title/description via the YouTube API. Keep the
    Metricool title identical to the job `title`. Shorts get the same treatment, matched by `short_titles`, so the
@@ -45,7 +49,8 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 Channel ID UC0yBf_m6h0EnOBoijVSM2Lg. Metricool brand/blogId 8422245, timezone America/Sao_Paulo.
 Same renderer; jobs live in `jobs/setup/<slug>.json` following `jobs/setup/melhores-mouses-gamer-2026.json`
 (lang "pt", voice_id 7lu3ze7orhWaNeSPowWx, brand "SETUP RANK", always_illustrative, photos, deny/pool lists).
-- Topic queue: `topics-setup.md`. Video Tue and Thu 18:00; its 3 Shorts on the following days at 12:00/18:00 (check getScheduledPosts of 8422245).
+- Topic queue: `topics-setup.md`. Video Tue and Thu 18:00. `shorts` = all 10 ranks; Shorts fill the free 12:00/18:00 slots
+  of the next 7 days (getScheduledPosts of 8422245), the rest go to `shorts-queue.md` like Wild Rank.
 - Each product segment has a spec card: `specs` (4 short lines), `tier`, `for`. Specs only from manufacturer pages or
   reputable reviews (Tom's Hardware, PC Gamer, RTINGS…); no prices in the script (they change), say "em promoção" at most.
 - Footage is generic (Pixabay video + photos) with "Imagem ilustrativa". QA the frame grid: no off-topic images (pianos, cartoons,
