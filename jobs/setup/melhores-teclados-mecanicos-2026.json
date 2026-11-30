@@ -144,7 +144,15 @@
     "synthesizer",
     "dj",
     "mixer",
-    "midi"
+    "midi",
+    "controller",
+    "control",
+    "video games",
+    "gamepad",
+    "business card",
+    "mockup",
+    "pencils",
+    "colored pencils"
   ],
   "title": "Os 10 Melhores Teclados Mecânicos de 2026: do Barato ao Topo | Setup Rank",
   "thumbnail_text": [
@@ -672,6 +680,10 @@
   ],
   "deny_ids": [
     5981265,
-    6816638
+    6816638,
+    89894,
+    3923644,
+    4664733,
+    1207834
   ]
 }
