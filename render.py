@@ -170,6 +170,8 @@ def get_photos(seg, workdir, count):
 
 # ---------- Wikimedia Commons (free licences that allow commercial use; credited in the description) ----------
 COMMONS_OK = ("cc0", "public domain", "pd", "cc by 1.0", "cc by 2.0", "cc by 2.5", "cc by 3.0", "cc by 4.0", "cc-by-")
+COMMONS_DENY = ("drawing", "engraving", "illustration", "label", "dead", "prey", "preying", "carcass", "pone.", "journal",
+                "diagram", "map", "plate ", "chart", "logo", "screenshot", "museum", "pinned", "casent")
 COMMONS_UA = {"User-Agent": "WildRankPipeline/1.0 (https://github.com/wildranktv-dev/wildrank-pipeline)"}
 
 
@@ -196,6 +198,9 @@ def commons_search(query, kind, n=15):
         meta = ii.get("extmetadata", {})
         lic = meta.get("LicenseShortName", {}).get("value", "")
         if not _licence_ok(lic):
+            continue
+        tl = (pg.get("title") or "").lower() + " " + meta.get("Artist", {}).get("value", "").lower()
+        if any(w in tl for w in COMMONS_DENY):
             continue
         if kind == "bitmap" and min(ii.get("width", 0), ii.get("height", 0)) < 700:
             continue
@@ -230,7 +235,11 @@ def get_commons(seg, workdir, need_seconds):
                             continue
                         raw.write_bytes(rr.content)
                         try:
-                            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-t", "20", "-an",
+                            try:
+                                skip = max(0.0, duration(raw) * 0.25)
+                            except Exception:
+                                skip = 0.0
+                            run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{skip:.2f}", "-i", str(raw), "-t", "20", "-an",
                                  "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2",
                                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(clip)])
                         except Exception as e:
