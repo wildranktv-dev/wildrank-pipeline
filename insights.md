@@ -32,3 +32,14 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   Rule: shorten the intro to ~20 s, start with the #1 teaser and the price-range promise; keep segments tight.
 - Short Attack Shark X11: ~52 views, 36% average viewed. A viewer disputed the X11 vs G305 placement →
   rankings must justify close calls explicitly (weight, sensor, build) and invite debate in the first comment.
+
+## Setup Rank — 2026-11-30 evening check (Metricool, lags 2–3 days)
+- Metricool: mouse ranking 34 views, 78 watch minutes, 2:17 average (Studio earlier showed ~141 views). Subscribers: 2.
+  Shorts not in Metricool yet → re-check next run. Too little data for a new pattern; keep testing.
+- Applied in the keyboard ranking (2026-11-30): intro cut to ~25 s and opens with the #1's most concrete feature (0.1 mm
+  adjustable actuation) as a teaser; every close call justified out loud (Origins Core over Aula F75, Pro X TKL behind the
+  magnetic boards, Huntsman over Wooting = availability/warranty in Brazil) and the outro asks "Wooting merecia o #1?" to
+  spark debate. Short titles all carry a number (0,1 mm, 8.000 Hz, 4.000 mAh, 50 h) — test whether that rule from Wild Rank
+  also lifts Setup Rank Shorts.
+- Scheduling: Tue/Thu 18:00 are reserved for long videos, so Setup Rank Shorts go to 18:00 on the other days while 12:00
+  slots are full.
