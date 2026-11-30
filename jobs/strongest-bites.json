@@ -204,7 +204,9 @@
         "army",
         "air force",
         "social media",
-        "exercise"
+        "exercise",
+        "tooth",
+        "fda"
       ]
     },
     {
@@ -219,6 +221,25 @@
       "must": [
         "jaguar",
         "jaguars",
+        "panthera onca"
+      ],
+      "footage": "commons",
+      "commons_queries": [
+        "Panthera onca",
+        "jaguar Panthera onca",
+        "Panthera onca Pantanal"
+      ],
+      "commons_require_any": [
+        "panthera onca"
+      ],
+      "commons_deny": [
+        "melanistic",
+        "black jaguar",
+        "cub",
+        "zoo"
+      ],
+      "photo_queries": [
+        "jaguar animal",
         "panthera onca"
       ]
     },
@@ -291,10 +312,30 @@
         "white shark",
         "carcharodon"
       ],
-      "footage": "photos",
+      "footage": "commons",
       "photo_queries": [
         "great white shark",
         "white shark"
+      ],
+      "commons_queries": [
+        "Carcharodon carcharias",
+        "great white shark",
+        "white shark Guadalupe"
+      ],
+      "commons_require_any": [
+        "carcharodon carcharias",
+        "great white",
+        "white shark"
+      ],
+      "commons_deny": [
+        "tooth",
+        "teeth",
+        "jaw",
+        "fossil",
+        "megalodon",
+        "model",
+        "drawing",
+        "stamp"
       ]
     },
     {
@@ -323,7 +364,10 @@
       "commons_queries": [
         "Crocodylus porosus",
         "saltwater crocodile",
-        "estuarine crocodile"
+        "estuarine crocodile",
+        "Crocodylus porosus Australia",
+        "saltwater crocodile Australia",
+        "Crocodylus porosus Kakadu"
       ],
       "commons_require_any": [
         "crocodylus porosus",
@@ -389,6 +433,8 @@
     39078,
     109357,
     379243,
-    217510
+    217510,
+    85693,
+    48713
   ]
 }
