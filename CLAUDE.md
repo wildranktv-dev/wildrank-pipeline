@@ -30,8 +30,12 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
    A Short is about one animal, so its frames must show that exact animal (no "Illustrative footage" Shorts, e.g. a bald
    eagle for a harpy eagle or lions in a tiger Short). The owner wants Shorts every day, so don't drop a failing Short: fix
    it. For an animal without good video on Pixabay set `"footage": "photos"` on that segment (exact-animal photos with a
-   slow zoom; `must` = exact animal tags, `photo_queries` = the animal's names) and re-render. Only if Pixabay has no photo
-   of that animal either, skip that one Short and say so in the report.
+   slow zoom; `must` = exact animal tags, `photo_queries` = the animal's names) and re-render. If Pixabay has no good
+   photos either (tiny or rare species), set `"footage": "commons"` with `commons_queries` = common and scientific names:
+   Wikimedia Commons videos/photos with CC0, public-domain or CC BY licences only. The render writes `<slug>_credits.txt`;
+   put the authors and licences of the files used in that Short's description ("Images: <author> (CC BY 2.0)… via
+   Wikimedia Commons") and in the long video's description. Never use clips from other YouTube channels, even credited
+   (copyright strikes and "reused content" block monetization).
    Setup Rank Shorts with another brand's logo in a frame (e.g. a Corsair cooler in a Logitech Short): add the item to
    `deny_ids` and re-render.
    Never publish a video showing the wrong animal.
@@ -50,7 +54,8 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 ## Content rules (monetization)
 - No sexual content or nudity, no children, no reuploaded third-party clips, no graphic violence or animal suffering.
 - Original script with analysis in every video. Avoid copy-paste structure between videos.
-- Footage only from Pixabay (licence allows commercial use). Narration is an AI voice (disclosed in the description).
+- Footage only from Pixabay, or Wikimedia Commons with CC0/public-domain/CC BY licences (credited). Narration is an AI voice
+  (disclosed in the description).
 
 # Setup Rank (@SetupRank) — second channel, Portuguese (Brazil)
 Channel ID UC0yBf_m6h0EnOBoijVSM2Lg. Metricool brand/blogId 8422245, timezone America/Sao_Paulo.
