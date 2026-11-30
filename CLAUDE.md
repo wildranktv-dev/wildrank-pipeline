@@ -27,6 +27,9 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 5. QA before publishing (mandatory): download the MP4, extract one frame per segment into a grid and look at it.
    Every frame must show the labelled animal (or carry the "Illustrative footage" label). Check the manifest tags too.
    Check the thumbnail and each Short frame. If anything is wrong, fix the job (tighten `must`, change queries) and re-render.
+   A Short is about one animal, so it is scheduled only if its frames show that exact animal (no "Illustrative footage"
+   Shorts, e.g. a bald eagle for a harpy eagle or lions in a tiger Short): skip those Shorts instead of publishing them.
+   Setup Rank Shorts are skipped if a frame shows another brand's logo (e.g. a Corsair cooler in a Logitech Short).
    Never publish a video showing the wrong animal.
 6. Schedule with Metricool `createScheduledPost`: long video `type: video`, `privacy: public`, `madeForKids: false`,
    `category: PETS_ANIMALS`, `videoThumbnailUrl` = the thumbnail, first comment with a question. Shorts `type: short`.
