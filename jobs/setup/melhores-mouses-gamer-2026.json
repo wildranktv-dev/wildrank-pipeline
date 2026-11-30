@@ -221,13 +221,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Logitech G203"
-      ],
-      "commons_title_words": [
-        "g203"
       ]
     },
     {
@@ -262,14 +255,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Redragon Cobra M711",
-        "Redragon M711"
-      ],
-      "commons_title_words": [
-        "m711"
       ]
     },
     {
@@ -304,14 +289,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Attack Shark X11"
-      ],
-      "commons_title_words": [
-        "shark",
-        "x11"
       ]
     },
     {
@@ -346,13 +323,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Logitech G305"
-      ],
-      "commons_title_words": [
-        "g305"
       ]
     },
     {
@@ -387,14 +357,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Razer Basilisk V3"
-      ],
-      "commons_title_words": [
-        "basilisk",
-        "v3"
       ]
     },
     {
@@ -429,14 +391,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Logitech G502 X"
-      ],
-      "commons_title_words": [
-        "g502",
-        "x"
       ]
     },
     {
@@ -471,15 +425,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "HyperX Pulsefire Haste 2",
-        "Pulsefire Haste 2"
-      ],
-      "commons_title_words": [
-        "haste",
-        "2"
       ]
     },
     {
@@ -514,14 +459,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Razer DeathAdder V3"
-      ],
-      "commons_title_words": [
-        "deathadder",
-        "v3"
       ]
     },
     {
@@ -556,15 +493,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Razer Viper V3 Pro",
-        "Razer Viper V3"
-      ],
-      "commons_title_words": [
-        "viper",
-        "v3"
       ]
     },
     {
@@ -599,14 +527,6 @@
         "esports",
         "setup",
         "pc"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Logitech G Pro X Superlight 2",
-        "Logitech Superlight"
-      ],
-      "commons_title_words": [
-        "superlight"
       ]
     },
     {
