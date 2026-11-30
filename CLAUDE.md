@@ -6,6 +6,8 @@ Channel: Wild Rank (@WildRank_TV), YouTube ID UCE6icOTx09L4cguDtRUgyTg. English 
 Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paulo, network "youtube".
 
 ## How a video is made
+0. Read `insights.md` (what performed best so far) and apply it to topic choice, titles, hooks and Shorts.
+   After checking analytics, add new learnings there.
 1. Pick the next unchecked topic in `topics.md` (vary formats: ranking, "A vs B", myths vs facts, records).
 2. Research every claim with web search. Only use facts you can source; hedge estimates ("estimates vary", "often cited").
    Put the studies or sources in the description. Never invent numbers.
