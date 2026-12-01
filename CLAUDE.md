@@ -46,9 +46,12 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
    Never publish a video showing the wrong animal.
 6. Schedule with Metricool `createScheduledPost`: long video `type: video`, `privacy: public`, `madeForKids: false`,
    `category: PETS_ANIMALS`, `videoThumbnailUrl` = the thumbnail, first comment with a question. Shorts `type: short`.
-   Shorts: each channel has two daily Short slots, 12:00 and 18:00 local. Fill every free slot of the next 7 days
-   (check getScheduledPosts), best Shorts first, never two Shorts in the same slot and never a Short at the same time as a
-   long video. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
+   Shorts (owner, 01/12/2026): Wild Rank = 2 Shorts EVERY day: 12:00 and 18:00, but on long-video days (Mon/Wed/Fri
+   18:00) the second Short moves to 21:00. Setup Rank = 3 Shorts every day: 12:00, 18:00 and 21:00 (on its long-video
+   days, Tue/Thu 18:00, only 12:00 and 21:00). Fill every free slot of the next 7 days (check getScheduledPosts), queue
+   first (oldest first), best Shorts first, mix products/categories within a day when possible, never two Shorts in the
+   same slot and never a Short at the same time as a long video. The 3rd Setup Rank slot is a 2-week test from 01/12:
+   compare views per Short before/after in insights.md and drop back to 2/day if they fall clearly. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
    slots in later runs, oldest first. Remove a Short from the queue once scheduled.
 7. Subtitles and pt-BR title: automatic. The `localize` workflow (every 30 min) finds the published video by its exact
    title, uploads `<slug>_pt.srt` / `<slug>_en.srt` and sets the pt-BR title/description via the YouTube API. Keep the
@@ -66,7 +69,7 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 Channel ID UC0yBf_m6h0EnOBoijVSM2Lg. Metricool brand/blogId 8422245, timezone America/Sao_Paulo.
 Same renderer; jobs live in `jobs/setup/<slug>.json` following `jobs/setup/melhores-mouses-gamer-2026.json`
 (lang "pt", voice_id 7lu3ze7orhWaNeSPowWx, brand "SETUP RANK", always_illustrative, photos, deny/pool lists).
-- Topic queue: `topics-setup.md`. Video Tue and Thu 18:00. `shorts` = all 10 ranks; Shorts fill the free 12:00/18:00 slots
+- Topic queue: `topics-setup.md`. Video Tue and Thu 18:00. `shorts` = all 10 ranks; Shorts fill the free 12:00/18:00/21:00 slots
   of the next 7 days (getScheduledPosts of 8422245), the rest go to `shorts-queue.md` like Wild Rank.
 - Each product segment has a spec card: `specs` (4 short lines), `tier`, `for`. Specs only from manufacturer pages or
   reputable reviews (Tom's Hardware, PC Gamer, RTINGS…); no prices in the script (they change), say "em promoção" at most.
