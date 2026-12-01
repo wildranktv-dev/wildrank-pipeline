@@ -56,4 +56,5 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   grows by ~7 per video. If the backlog keeps growing, consider 3 Short slots/day only if analytics show Shorts drive subs.
 - 01/12/2026 owner decision: more Shorts per day. Setup Rank gets a 3rd daily slot (21:00) as a 2-week test (baseline:
   Short Attack Shark X11 ~52 views at 36% viewed; compare average views per Short for Shorts published 02–15/12 vs before).
-  Wild Rank keeps 2/day every day; on long-video days the 2nd Short moves to 21:00 (fixed 02/12, 04/12, 07/12 clashes).
+  Same for Wild Rank (owner, later on 01/12): 3/day on normal days, 2/day (12:00 + 21:00) on long-video days; fixed the
+  02/12, 04/12, 07/12 clashes. Wild Rank baseline: beetle Short ~1.1k views, gorilla Short ~14.

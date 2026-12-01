@@ -46,11 +46,10 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
    Never publish a video showing the wrong animal.
 6. Schedule with Metricool `createScheduledPost`: long video `type: video`, `privacy: public`, `madeForKids: false`,
    `category: PETS_ANIMALS`, `videoThumbnailUrl` = the thumbnail, first comment with a question. Shorts `type: short`.
-   Shorts (owner, 01/12/2026): Wild Rank = 2 Shorts EVERY day: 12:00 and 18:00, but on long-video days (Mon/Wed/Fri
-   18:00) the second Short moves to 21:00. Setup Rank = 3 Shorts every day: 12:00, 18:00 and 21:00 (on its long-video
-   days, Tue/Thu 18:00, only 12:00 and 21:00). Fill every free slot of the next 7 days (check getScheduledPosts), queue
+   Shorts (owner, 01/12/2026): BOTH channels = 3 Shorts per day at 12:00, 18:00 and 21:00; on long-video days (Wild Rank
+   Mon/Wed/Fri, Setup Rank Tue/Thu, long video at 18:00) only 2 Shorts, at 12:00 and 21:00. Fill every free slot of the next 7 days (check getScheduledPosts), queue
    first (oldest first), best Shorts first, mix products/categories within a day when possible, never two Shorts in the
-   same slot and never a Short at the same time as a long video. The 3rd Setup Rank slot is a 2-week test from 01/12:
+   same slot and never a Short at the same time as a long video. The 21:00 slot is a 2-week test from 01/12 on both channels:
    compare views per Short before/after in insights.md and drop back to 2/day if they fall clearly. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
    slots in later runs, oldest first. Remove a Short from the queue once scheduled.
 7. Subtitles and pt-BR title: automatic. The `localize` workflow (every 30 min) finds the published video by its exact
