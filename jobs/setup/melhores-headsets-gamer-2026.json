@@ -574,7 +574,7 @@
     },
     {
       "rank": 3,
-      "name": "Razer BlackShark V2 Pro (2023)",
+      "name": "Razer BlackShark V2 Pro",
       "tier": "PRO",
       "specs": [
         "HyperSpeed 2.4 GHz e Bluetooth",
@@ -616,7 +616,7 @@
     },
     {
       "rank": 2,
-      "name": "Logitech G Pro X 2 Lightspeed",
+      "name": "Logitech G Pro X 2",
       "tier": "PRO",
       "specs": [
         "Lightspeed, Bluetooth e 3,5 mm",
@@ -658,7 +658,7 @@
     },
     {
       "rank": 1,
-      "name": "SteelSeries Arctis Nova Pro Wireless",
+      "name": "SteelSeries Arctis Nova Pro",
       "tier": "TOPO",
       "specs": [
         "2.4 GHz + Bluetooth ao mesmo tempo",
@@ -797,6 +797,9 @@
     158275,
     1504466,
     4085626,
-    6981830
+    6981830,
+    3683983,
+    28900,
+    84583
   ]
 }
