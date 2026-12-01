@@ -10,6 +10,26 @@ One entry per production run (newest first). Format:
 - Adopt:
 - Avoid:
 
+## 2026-12-01 — Setup Rank — melhores headsets gamer
+- Top competitor content studied (YouTube pages blocked from this run, so no view counts; titles via web search):
+  "TOP 10 MELHORES Headset Gamer BOM e BARATO Custo-Benefício 2026 (Áudio e Microfone INCRÍVEL)" (A2gXfRvHn_M);
+  "10 Melhores Headsets Gamers Custo Benefício de 2026" (7IQK8QRMxeY); Best! Tech "Os MELHORES headsets gamer de 2025 –
+  Independente de preço!!" (~29 min, 5 picks: Cloud III Wireless, Pulse Elite, Nova 7, G PRO X 2, A50 X); Fifine H9
+  "Encontrei o MELHOR Headset Gamer BARATO"; international "Best Wireless Headsets at EVERY Price – 2026", budget tier lists.
+- Title / thumbnail patterns: CAPS "MELHORES", "BOM e BARATO", "Custo-Benefício", year, mic promise in parentheses;
+  price tiers / tier lists internationally. Thumbnails not visible from here.
+- Hook and length: 5–15 items; some up to 30 min (too long for us).
+- What commenters ask/correct (Reddit summaries, Tecnoblog thread, PC Gamer): cheap mics sound muffled; flip-to-mute is
+  loved; comfort/clamp matters more than driver size; "buy real headphones + a separate mic"; cheap plastic hinges break;
+  7.1/RGB is marketing; wired for esports, Bluetooth too laggy for competitive; expected models Cloud III/Stinger 2,
+  Arctis Nova, G435/G PRO X 2, Audeze Maxwell, Fifine H6/H9.
+- Adopt: cheap → top with honest "pra quem NÃO é" per item; spec card always covers connection, weight/battery and mic;
+  outro line "7.1 virtual e RGB não deveriam decidir" + "fone + microfone separado" alternative; Bluetooth latency called
+  out on G Pro X 2; title hook = a true feature of the #1 (hot-swap batteries) instead of "do barato ao topo" again.
+- Avoid: "microfone INCRÍVEL" claims; driver size as a quality proxy; specs without a fetched source (Redragon weight left
+  out, its 7.1 called virtual); Fifine/Audeze left out this time because specs could not be verified in this run —
+  candidates for a future "headset vs fone + microfone" video.
+
 ## 2026-11-30 — Wild Rank — strongest-bites
 - Top competitor content studied: WatchMojo-style "Top 10 most powerful animal bites" lists, Dailymotion re-uploads,
   web listicles (Science Focus, WorldAtlas, A-Z Animals, Field & Stream, IFAW). YouTube view counts not reachable from
