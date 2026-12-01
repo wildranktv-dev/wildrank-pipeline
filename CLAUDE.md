@@ -46,8 +46,10 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
    Never publish a video showing the wrong animal.
 6. Schedule with Metricool `createScheduledPost`: long video `type: video`, `privacy: public`, `madeForKids: false`,
    `category: PETS_ANIMALS`, `videoThumbnailUrl` = the thumbnail, first comment with a question. Shorts `type: short`.
-   Shorts (owner, 01/12/2026): BOTH channels = 3 Shorts per day at 12:00, 18:00 and 21:00; on long-video days (Wild Rank
-   Mon/Wed/Fri, Setup Rank Tue/Thu, long video at 18:00) only 2 Shorts, at 12:00 and 21:00. Fill every free slot of the next 7 days (check getScheduledPosts), queue
+   Times (updated 01/12/2026 after the timing analysis in insights.md): long videos go public at 16:00 local (Wild Rank
+   Mon/Wed/Fri, Setup Rank Tue/Thu; production runs start ~10:45 so render + QA fit), i.e. before the evening peak.
+   Shorts: BOTH channels = 3 Shorts per day at 12:00, 18:00 and 21:00, every day (no clash with the 16:00 long video).
+   The weekly growth review may move these times only with evidence from our own analytics. Fill every free slot of the next 7 days (check getScheduledPosts), queue
    first (oldest first), best Shorts first, mix products/categories within a day when possible, never two Shorts in the
    same slot and never a Short at the same time as a long video. The 21:00 slot is a 2-week test from 01/12 on both channels:
    compare views per Short before/after in insights.md and drop back to 2/day if they fall clearly. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
@@ -57,6 +59,17 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
    Metricool title identical to the job `title`. Shorts get the same treatment, matched by `short_titles`, so the
    Metricool Short titles must be exactly those strings. After publishing, check the localize run log; report failures.
 8. Tick the topic in `topics.md`, add the publish dates, commit, push.
+
+## Continuous improvement (owner, 01/12/2026: never let the channels go stale, always improve)
+- Every production run: list every video/Short of the last 14 days with its views; flag any Short under 100 views after
+  48 h and any long video under 100 views after 72 h; write one line per flagged item in insights.md with the likely cause
+  (title without a concrete number, famous-animal/rank-label title, weak first second, topic demand, time slot) and apply
+  the fix to the job being produced.
+- Weekly growth review (separate scheduled task, Sundays): fresh numbers for both channels, market scan of what is
+  working right now on comparable channels (Shorts and long videos, titles, thumbnails, hooks, lengths, formats, times),
+  then update insights.md, engagement-playbook.md, market-notes.md, the topic queues (reorder and add topics with proven
+  demand) and, with evidence, the posting times above. Log every change it makes in `growth-log.md`.
+- Honesty rules in engagement-playbook.md always win over "what works elsewhere".
 
 ## Content rules (monetization)
 - No sexual content or nudity, no children, no reuploaded third-party clips, no graphic violence or animal suffering.
@@ -68,7 +81,7 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 Channel ID UC0yBf_m6h0EnOBoijVSM2Lg. Metricool brand/blogId 8422245, timezone America/Sao_Paulo.
 Same renderer; jobs live in `jobs/setup/<slug>.json` following `jobs/setup/melhores-mouses-gamer-2026.json`
 (lang "pt", voice_id 7lu3ze7orhWaNeSPowWx, brand "SETUP RANK", always_illustrative, photos, deny/pool lists).
-- Topic queue: `topics-setup.md`. Video Tue and Thu 18:00. `shorts` = all 10 ranks; Shorts fill the free 12:00/18:00/21:00 slots
+- Topic queue: `topics-setup.md`. `shorts` = all 10 ranks; Video Tue and Thu 16:00 (see step 6). Shorts fill the free 12:00/18:00/21:00 slots
   of the next 7 days (getScheduledPosts of 8422245), the rest go to `shorts-queue.md` like Wild Rank.
 - Each product segment has a spec card: `specs` (4 short lines), `tier`, `for`. Specs only from manufacturer pages or
   reputable reviews (Tom's Hardware, PC Gamer, RTINGS…); no prices in the script (they change), say "em promoção" at most.

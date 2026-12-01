@@ -58,3 +58,17 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   Short Attack Shark X11 ~52 views at 36% viewed; compare average views per Short for Shorts published 02–15/12 vs before).
   Same for Wild Rank (owner, later on 01/12): 3/day on normal days, 2/day (12:00 + 21:00) on long-video days; fixed the
   02/12, 04/12, 07/12 clashes. Wild Rank baseline: beetle Short ~1.1k views, gorilla Short ~14.
+
+## Both channels — 2026-12-01 17:40 analysis (YouTube Studio, fresh numbers)
+- Wild Rank: long "Strongest Animals" 153 views (4 days), long "Strongest Bites" 16 views (1 day). Shorts: beetle 1,208,
+  mite (close-up) 30, gorilla 16, elephant 3 (hours old). 1 of 4 Shorts got past YouTube's first test batch.
+- Setup Rank: long "Mouses" 172 views, long "Teclados" 51 (1 day). Shorts: Attack Shark X11 122, Superlight 2 90, G203 18 (hours old).
+- Diagnosis: (1) the beetle pattern (tiny animal + concrete shocking number) is still the only breakout → keep it as the
+  default Short packaging and measure each new Short against it; (2) Wild Rank long videos depend on suggested traffic and
+  the bites video started slowly → its thumbnail/title get an A/B test as soon as Test & Compare is available;
+  (3) new channels sit in calibration for the first ~10 videos, so judge patterns per Short, not per day.
+- Timing: Metricool's YouTube heatmap (same for both brands, so it is generic audience data, not ours yet) peaks
+  Tue–Fri 15:00–16:00 BRT (index ~11–12k), 18:00 ~9.6k, 21:00 ~4.8k, weekends roughly half. Studies (Buffer 2026,
+  1.8M videos; eClincher 2026 summary) say long videos do best uploaded mid-afternoon before the evening peak and Shorts
+  midday and early evening. Applied: long videos 18:00 → 16:00 on both channels; Shorts stay 12:00/18:00/21:00 every
+  day. 21:00 is the weakest slot in the heatmap → it is the first slot to drop if the 2-week test shows lower views.
