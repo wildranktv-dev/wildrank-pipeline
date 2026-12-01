@@ -3,7 +3,7 @@ Variar formatos: top 10 por categoria, "X vs Y", guia de compra, faixa de preço
 
 - [x] Os 10 Melhores Mouses Gamer de 2026: do Barato ao Topo — publicado 28/11/2026 12h20 (Shorts 29/11 18h, 30/11 12h, 01/12 18h)
 - [x] Os 10 Melhores Teclados Mecânicos de 2026: do Barato ao Topo — publicado 30/11/2026 19h (Shorts 02/12, 04/12, 05/12, 06/12, 07/12 às 18h; 5 na fila)
-- [ ] Os 10 melhores headsets gamer
+- [x] 10 Melhores Headsets Gamer 2026 (o #1 nunca fica sem bateria) — publicado 01/12/2026 18h (Shorts 09/12 12h e 18h, 10/12 12h; 7 na fila)
 - [ ] Guia: como escolher um mouse gamer (peso, sensor, formato, pegada) — sem erro
 - [ ] Os melhores monitores gamer por faixa de preço
 - [ ] Mouse com fio vs sem fio: qual vale mais a pena?

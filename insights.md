@@ -43,3 +43,14 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   also lifts Setup Rank Shorts.
 - Scheduling: Tue/Thu 18:00 are reserved for long videos, so Setup Rank Shorts go to 18:00 on the other days while 12:00
   slots are full.
+
+## Setup Rank — 2026-12-01 check (Metricool, lags 2–3 days)
+- Metricool still only has the mouse ranking: 34 views, 78 watch minutes, 2:17 average (unchanged since 30/11 → data lag).
+  Subscribers: 2 (+2 on 30/11 and 01/12 daily rows). Shorts and the keyboard video not in Metricool yet → no new pattern;
+  keep the rules above and re-check next run (YouTube Studio would be fresher, not reachable from here).
+- Applied in the headset ranking (2026-12-01): title hook moved from "do barato ao topo" (used twice) to a true feature of
+  the #1 ("o #1 nunca fica sem bateria" = hot-swap batteries), to vary packaging and test a curiosity hook that the video
+  pays off in the first sentence and again at #1. Every item now says who it is NOT for. Shorts start with the hook number
+  ("Cento e sessenta e cinco gramas.", "Cento e vinte horas de bateria") right after the rank.
+- Shorts backlog: 12:00 and non-long 18:00 slots are full until 08/12, so Setup Rank Shorts now land 09/12+; the queue
+  grows by ~7 per video. If the backlog keeps growing, consider 3 Short slots/day only if analytics show Shorts drive subs.
