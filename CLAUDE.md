@@ -70,6 +70,14 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
   then update insights.md, engagement-playbook.md, market-notes.md, the topic queues (reorder and add topics with proven
   demand) and, with evidence, the posting times above. Log every change it makes in `growth-log.md`.
 - Honesty rules in engagement-playbook.md always win over "what works elsewhere".
+- Permanent history (owner, 01/12/2026: this is the proof that the model works and the step-by-step to repeat it).
+  APPEND only, never edit or delete past rows/entries:
+  - Every run (production and weekly review): one row per channel in `metrics/channel_snapshots.csv` and one row per
+    video/Short published in the last 30 days in `metrics/video_snapshots.csv` (date, time, source = metricool or studio,
+    views, average view when known). Quote titles that contain commas.
+  - Every run: one short dated entry in `JOURNEY.md` > "Linha do tempo" (in Portuguese): what was published or changed,
+    the numbers, and the learning. Fill a milestone date in "Marcos" the first time it is reached.
+  - Weekly review: also refresh "Passo a passo" in `JOURNEY.md` when a pattern is proven by our own numbers.
 
 ## Content rules (monetization)
 - No sexual content or nudity, no children, no reuploaded third-party clips, no graphic violence or animal suffering.
