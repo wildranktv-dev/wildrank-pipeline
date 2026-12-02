@@ -9,7 +9,6 @@
   "shorts": [
     2,
     6,
-    1,
     5,
     4,
     7,
@@ -37,7 +36,6 @@
   "short_titles": [
     "This 1mm Animal Survived 10 Days in Open Space #shorts",
     "This Shrimp Punches at 23 Meters per Second Underwater #shorts",
-    "This 4.5mm Jellyfish Can Turn Young Again #shorts",
     "This Frog Survived Up to 218 Days Frozen #shorts",
     "This Rodent Survived 18 Minutes With Zero Oxygen #shorts",
     "This Fish Fires Up to 860 Volts (It's Not an Eel) #shorts",
@@ -49,7 +47,6 @@
   "short_titles_pt": [
     "Este animal de 1 mm sobreviveu 10 dias no espaço #shorts",
     "Este camarão golpeia a 23 metros por segundo debaixo d'água #shorts",
-    "Esta água-viva de 4,5 mm consegue voltar a ser jovem #shorts",
     "Esta rã sobreviveu até 218 dias congelada #shorts",
     "Este roedor sobreviveu 18 minutos sem nenhum oxigênio #shorts",
     "Este peixe dispara até 860 volts (e não é enguia) #shorts",
@@ -61,7 +58,6 @@
   "short_descriptions_pt": [
     "Em 2007, tardígrados secos passaram 10 dias expostos ao vácuo do espaço na missão FOTON-M3, e a maioria sobreviveu. Mas eles não são indestrutíveis: ativos, são frágeis. É o #2 do nosso ranking de superpoderes reais. Top 10 completo no canal. #shorts #tardigrado #animais",
     "Num estudo de 2004 na Nature, o golpe do tamarutaca chegou a 23 m/s debaixo d'água, rápido o bastante para criar bolhas de cavitação que atingem a presa uma segunda vez. É o #6 do nosso ranking de superpoderes reais. Top 10 completo no canal. #shorts #tamarutaca #animais",
-    "Quando está estressada ou envelhecendo, a Turritopsis dohrnii adulta pode se transformar de volta em pólipo, a fase jovem, e recomeçar a vida. Ela não é imortal de verdade: ainda pode ser comida ou morrer de doença. É o #1 do nosso ranking de superpoderes reais. Top 10 completo no canal. #shorts #aguaviva #animais",
     "Num estudo de 2014, rãs-da-floresta do Alasca sobreviveram congeladas por até 218 dias, a cerca de -18 °C, com o coração parado. A glicose funciona como anticongelante. É o #5 do nosso ranking de superpoderes reais. Top 10 completo no canal. #shorts #ra #animais",
     "Num estudo de 2017 na Science, ratos-toupeira-pelados sobreviveram até 18 minutos sem oxigênio, trocando glicose por frutose como combustível. Camundongos morreram em cerca de um minuto. É o #4 do nosso ranking de superpoderes reais. Top 10 completo no canal. #shorts #animais",
     "Em 2019, pesquisadores liderados pelo brasileiro Carlos David de Santana descreveram o Electrophorus voltai, um poraquê da Amazônia com descargas de até cerca de 860 volts, a maior já medida em um animal. É o #7 do nosso ranking de superpoderes reais. Top 10 completo no canal. #shorts #poraque #animais",
@@ -102,10 +98,11 @@
       "must": [
         "gecko",
         "geckos",
-        "tokay",
         "tokay gecko",
         "leopard gecko",
-        "day gecko"
+        "day gecko",
+        "phelsuma",
+        "gekko"
       ],
       "footage": "photos",
       "photo_queries": [
@@ -190,7 +187,11 @@
         "diagram",
         "lithograph",
         "plate",
-        "skeleton"
+        "skeleton",
+        "funktioniert",
+        "batterie",
+        "zdf",
+        "terra x"
       ],
       "photo_queries": [
         "electric eel"
@@ -256,7 +257,10 @@
         "tadpole",
         "larva",
         "map",
-        "range"
+        "range",
+        "hatch",
+        "psm",
+        "mosquito"
       ],
       "photo_queries": [
         "wood frog",
@@ -299,7 +303,13 @@
         "brain",
         "cell",
         "toy",
-        "plush"
+        "plush",
+        "spermatid",
+        "microtubules",
+        "museo",
+        "museum",
+        "(a)",
+        "manchette"
       ],
       "photo_queries": [
         "naked mole rat"
@@ -348,7 +358,11 @@
         "water bear tardigrade",
         "Milnesium tardigradum",
         "Hypsibius",
-        "Paramacrobiotus"
+        "Paramacrobiotus",
+        "Hypsibius exemplaris",
+        "Ramazzottius varieornatus",
+        "Echiniscus",
+        "waterbear"
       ],
       "commons_require_any": [
         "tardigrad",
@@ -378,7 +392,15 @@
         "art",
         "sculpture",
         "tattoo",
-        "crochet"
+        "crochet",
+        "movement behaviour",
+        "first recorded",
+        "growth chamber",
+        "tavola",
+        "zenuw",
+        "nerve",
+        "goeze",
+        "chamber"
       ],
       "photo_queries": [
         "tardigrade"
@@ -419,11 +441,28 @@
         "plate",
         "lithograph",
         "life cycle",
-        "cycle"
+        "cycle",
+        "psm",
+        "nutting",
+        "keferstein",
+        "polycirrha",
+        "minor",
+        "rubra",
+        "1906",
+        "1862"
       ],
       "photo_queries": [
         "turritopsis",
         "immortal jellyfish"
+      ],
+      "fallback": [
+        "jellyfish",
+        "jellyfish underwater"
+      ],
+      "fallback_must": [
+        "jellyfish",
+        "jellyfishes",
+        "medusa"
       ]
     },
     {
@@ -489,7 +528,31 @@
     "lego",
     "squid",
     "cuttlefish",
-    "salamander toy"
+    "salamander toy",
+    "carousel",
+    "fairground",
+    "fair",
+    "kite",
+    "cooked",
+    "gastronomy",
+    "animated",
+    "kraken",
+    "iguana",
+    "agama",
+    "chameleon",
+    "anole"
   ],
-  "deny_ids": []
+  "deny_ids": [
+    173219,
+    119818,
+    263302,
+    263301,
+    215015,
+    205808,
+    7602108,
+    5083925,
+    3397766,
+    1633525,
+    1350932
+  ]
 }
