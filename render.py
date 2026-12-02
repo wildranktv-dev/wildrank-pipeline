@@ -561,6 +561,14 @@ def make_short(seg_file, raw_file, seg, out, illustrative=False):
           f"boxborderw=26:x=(w-tw)/2:y=220,"
           f"drawtext=fontfile={FONT}:text='{esc(JOB.get('short_footer', 'Full ranking on Wild Rank'))}'"
           f":fontsize=46:fontcolor=#FFD23F:box=1:boxcolor=black@0.6:boxborderw=18:x=(w-tw)/2:y=h-360")
+    hook = (seg.get("hook") or "").strip()
+    card_at = 2.0
+    if hook:
+        # big hook text in the first seconds (stops the scroll), the spec card only comes in after it
+        hs = 120 if len(hook) <= 12 else max(64, int(120 * 12 / len(hook)))
+        vf += (f",drawtext=fontfile={FONT}:text='{esc(hook)}':fontsize={hs}:fontcolor=#FFD23F:"
+               f"borderw=8:bordercolor=black:x=(w-tw)/2:y=1330:enable='lt(t,3.2)'")
+        card_at = 3.2
     if illustrative or JOB.get("always_illustrative"):
         vf += (f",drawtext=fontfile={FONT}:text='{esc(JOB.get('illustrative_label', 'Illustrative footage'))}'"
                f":fontsize=30:fontcolor=white@0.85:"
@@ -569,10 +577,11 @@ def make_short(seg_file, raw_file, seg, out, illustrative=False):
     if seg.get("specs") and card.exists():
         im = Image.open(card)
         im = im.crop(im.getbbox())
-        im = im.resize((1000, int(im.height * 1000 / im.width)))
+        cw = 860 if hook else 1000
+        im = im.resize((cw, int(im.height * cw / im.width)))
         cs = card.with_name(card.stem + "_short.png")
         im.save(cs)
-        fc = f"[0:v]{vf}[b];[2:v]format=rgba[c];[b][c]overlay=(W-w)/2:H-h-470:enable='gte(t,2.0)'[v]"
+        fc = f"[0:v]{vf}[b];[2:v]format=rgba[c];[b][c]overlay=(W-w)/2:H-h-430:enable='gte(t,{card_at})'[v]"
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw_file), "-i", str(seg_file), "-loop", "1",
              "-i", str(cs), "-t", f"{d:.3f}", "-filter_complex", fc, "-map", "[v]", "-map", "1:a",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",

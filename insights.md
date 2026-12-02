@@ -93,3 +93,11 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   Defaults for future jobs: deny tags food/cooked/kite/carousel/falconry/hybrid; commons_deny drawing words ("psm", years
   like "1773", "pl 12", "anatomy", "sections") and lab words ("microtubules", "spermatid", "lights on"). Tiny marine species
   (Turritopsis) may have no usable footage → plan an illustrative segment and skip its Short at topic-selection time.
+
+## Setup Rank — 02/12/2026 diagnosis (owner approved the plan)
+- 28-day views ~370 vs Wild Rank ~1,500 (Studio, 01/12). Best Setup Shorts: X11 122, Superlight 90, G203 18 vs Wild Rank
+  beetle 1,209 / alligator 347. Likely causes: no scroll-stopping image (generic photo + spec card covering the frame),
+  three back-to-back "10 melhores" videos, smaller PT-only audience.
+- Applied: `hook` field (big true spec in the first 3 s of each Short; card after); trend tie-ins with honest scope
+  (GTA 6 console setup, Natal gift guide with approximate price ranges, myths video); format variety; myth Shorts.
+- Measure: average views per Setup Rank Short before (~60, Shorts published up to 02/12) vs Shorts with `hook`.

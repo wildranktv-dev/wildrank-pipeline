@@ -102,6 +102,16 @@ Same renderer; jobs live in `jobs/setup/<slug>.json` following `jobs/setup/melho
   of the next 7 days (getScheduledPosts of 8422245), the rest go to `shorts-queue.md` like Wild Rank.
 - Each product segment has a spec card: `specs` (4 short lines), `tier`, `for`. Specs only from manufacturer pages or
   reputable reviews (Tom's Hardware, PC Gamer, RTINGS…); no prices in the script (they change), say "em promoção" at most.
+  Exception (owner, 02/12/2026): gift guides and budget-tier videos may use APPROXIMATE price ranges ("até ~R$ 150",
+  "R$ 150–300"), checked on Amazon Brasil/big stores on the day of the run, always with "preços aproximados na data do
+  vídeo; confira no link" in the narration and description. Never a single exact price, never "menor preço"/fake deals.
+- Packaging (owner, 02/12/2026, Setup Rank views far below Wild Rank): (1) every product segment has `hook` = the most
+  striking TRUE spec in ≤ 18 characters (e.g. "Só 165 g sem fio", "120 h de bateria"); the Short shows it big in the
+  first 3 s and the spec card only after that; (2) ride real moments honestly: tie topics to what people are searching
+  now (big game launches, Natal/Black Friday, big events) when the products genuinely fit; name the game/event only in
+  title/script, never its images, logos or footage, and never imply a platform/feature the game doesn't have (e.g. GTA 6
+  is console-only); (3) vary formats (vs, "vale a pena?", tier list, myths) instead of back-to-back "10 melhores";
+  (4) myth-vs-truth Shorts (DPI, polling rate, 7.1, RGB) are a good fit because they don't depend on product footage.
 - Footage is generic (Pixabay video + photos) with "Imagem ilustrativa". QA the frame grid: no off-topic images (pianos, cartoons,
   people-only office scenes, fire), no visible brand logos that contradict the product (e.g. Corsair on a Logitech segment),
   no game/character IP. Block bad items with `deny` tags or `deny_ids` and re-render.

@@ -61,6 +61,15 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   e nítido no primeiro segundo. QA desta vez barrou iguana/agama como "gecko", desenhos antigos, micrografias, comida e
   pipa de polvo (3 renders de correção).
 
+### 02/12/2026 (noite) — Setup Rank: plano para views baixas
+- Diagnóstico: Setup Rank com ~370 views em 28 dias contra ~1.500 do Wild Rank. Melhores Shorts: X11 122 e Superlight 90
+  (Wild Rank: besouro 1.209, jacaré 347). Causas prováveis: Short sem imagem que pare o dedo (foto genérica + card cobrindo
+  a tela), três "10 melhores" seguidos e público menor (só português).
+- Mudanças aprovadas pelo dono: campo `hook` (spec mais forte em letra grande nos 3 primeiros segundos do Short, card só
+  depois); temas do momento com honestidade (setup para GTA 6 em 03/12, presentes de Natal em 08/12 com faixas de preço
+  aproximadas, mitos de periféricos em 10/12); variar formatos; Shorts de mito x verdade.
+- Medir: views por Short do Setup Rank antes (média ~60) e depois do `hook`.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
