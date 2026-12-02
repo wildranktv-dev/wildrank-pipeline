@@ -433,7 +433,9 @@
       "queries": [
         "axolotl",
         "octopus",
-        "gecko"
+        "gecko",
+        "peregrine falcon",
+        "mantis shrimp"
       ],
       "must": [
         "axolotl",
@@ -441,7 +443,24 @@
         "octopus",
         "octopuses",
         "gecko",
-        "geckos"
+        "geckos",
+        "peregrine falcon",
+        "mantis shrimp"
+      ],
+      "footage": "photos",
+      "photo_queries": [
+        "axolotl",
+        "octopus",
+        "gecko",
+        "mantis shrimp"
+      ],
+      "fallback": [
+        "jellyfish"
+      ],
+      "fallback_must": [
+        "jellyfish",
+        "jellyfishes",
+        "medusa"
       ]
     }
   ],
