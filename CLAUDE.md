@@ -4,7 +4,9 @@ Git: before committing, run `git config user.name "daathos-diogenes"` and `git c
 
 Owner communication: ALWAYS write every message, report and answer to the owner in Brazilian Portuguese (scripts/titles of Wild Rank stay in English).
 
-Channel: Wild Rank (@WildRank_TV), YouTube ID UCE6icOTx09L4cguDtRUgyTg. English narration; Portuguese subtitles + pt-BR title (auto-dubbing not yet eligible for this channel).
+Channel: Wild Rank (@WildRank_TV), YouTube ID UCE6icOTx09L4cguDtRUgyTg. English narration (original language); Portuguese subtitles + pt-BR title. Owner, 02/12/2026: EVERY long video must
+also have a Portuguese AUDIO track (videos 1 and 2 had one, from YouTube's automatic dubbing). After publishing, check in
+YouTube Studio > Languages that the pt dub exists/is published (needs the owner's Chrome); if it is missing after 48 h, report it.
 Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paulo, network "youtube".
 
 ## How a video is made
