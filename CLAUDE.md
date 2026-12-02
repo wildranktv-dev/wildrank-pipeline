@@ -80,6 +80,13 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
   - Every run: one short dated entry in `JOURNEY.md` > "Linha do tempo" (in Portuguese): what was published or changed,
     the numbers, and the learning. Fill a milestone date in "Marcos" the first time it is reached.
   - Weekly review: also refresh "Passo a passo" in `JOURNEY.md` when a pattern is proven by our own numbers.
+  - Every decision or milestone also gets one row in `metrics/events.csv` (next `n`, date, channel, change in Portuguese):
+    these become the numbered markers on the dashboard timeline.
+  - Dashboard (https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg, artifact slug bca54124-f2d0-4cc0-905f-9323eb5f8cbd): its daily
+    charts read Metricool live. The "Medições registradas" table and the change markers are files: when the Artifact tools
+    are available in the session, run `python3 metrics/export_dashboard.py`, upload `metrics/dashboard/studio.json` and
+    `events.json` with upload_asset, and point datasets `studio` and `events` to the new urls (db_write update of
+    source.url and updated {at, by: "Claude"}). If the tools are not available, say so in the report.
 
 ## Content rules (monetization)
 - No sexual content or nudity, no children, no reuploaded third-party clips, no graphic violence or animal suffering.
