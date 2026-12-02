@@ -72,3 +72,19 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   1.8M videos; eClincher 2026 summary) say long videos do best uploaded mid-afternoon before the evening peak and Shorts
   midday and early evening. Applied: long videos 18:00 → 16:00 on both channels; Shorts stay 12:00/18:00/21:00 every
   day. 21:00 is the weakest slot in the heatmap → it is the first slot to drop if the 2-week test shows lower views.
+
+## Wild Rank — 2026-12-02 11:00 check (YouTube API audit, fresh; Metricool still lags at 3 videos)
+- Channel: 4 subscribers, 1,437 views total, 8 uploads. Long videos: Strongest Animals 162 (5 days), Strongest Bites 19
+  (~36 h). Shorts: beetle 1,209; alligator "Alligator Bite Measured: 2,125 lbs of Force" 347 in ~11 h (21:00 slot, 2nd
+  breakout); mite close-up 32 (~41 h); gorilla 16 (3.5 days); elephant 12 (~20 h); trap-jaw ant 10 (~14 h).
+- Low-views flags: gorilla Short 16 views after 3.5 days → famous-animal + rank-label title with no number (already fixed
+  in all later Short titles). Mite close-up 32 at ~41 h (about to cross 48 h) → number is abstract ("smaller than 1 mm")
+  and the subject is hard to see in the first second; fix applied: the tiny-animal Short of this run (tardigrade) states
+  a concrete event + number ("survived 10 days in open space") instead of a size. Strongest Bites long at 19 views in
+  ~36 h is below the first video's pace (not yet 72 h) → watch; its title had no true hook beyond the superlative, so
+  today's long title adds one ("#1 Can Turn Young Again").
+- Pattern update: both breakouts (beetle 1,141x, alligator 2,125 lbs "measured") pair a big concrete number with a
+  verifiable claim; the trap-jaw ant (145 mph) flopped so far, so the number alone is not enough — the first frame must
+  show the animal clearly (the ant Short used small Commons photos). Keep preferring Shorts whose first second shows the
+  animal big and sharp; in QA reject Short first frames where the animal is tiny.
+- 21:00 test, first data point: alligator (21:00) 347 in 11 h vs ant (18:00) 10 in 14 h — one sample only, keep testing.

@@ -10,6 +10,26 @@ One entry per production run (newest first). Format:
 - Adopt:
 - Avoid:
 
+## 2026-12-02 — Wild Rank — animal-superpowers
+- Top competitor content studied (YouTube watch pages rate-limited from this run, so no view counts; titles via web search):
+  WatchMojo "Top 10 Most Incredible Animals with Legit Superpowers" (#1 gecko; mimic octopus, pit viper, mantis shrimp,
+  hairy frog, bombardier beetle, lyrebird, sea cucumber, electric eel, swift); "Animals and Their Real Superpowers (Top 100)";
+  "Every Animal With Superpowers Explained in 11 Minutes"; "5 Animals With REAL Superpowers: Nature's Avengers!" (Short);
+  web lists (Smithsonian "top 10 animal superpowers", AOL "sound completely fake but 100% real", Discover Wildlife "immortal
+  animals", "10 animals that (almost) can't be killed").
+- Title / thumbnail patterns: "REAL / Legit superpowers", "sound fake but are real", "can't be killed", "immortal";
+  "Every X Explained" long-list format (Top 100, 11 minutes) is a rising pattern.
+- Hook and length: 8–12 min lists; most open with the immortal jellyfish or tardigrade; many repeat myths as fact
+  (tardigrades "indestructible", jellyfish "immortal", mantis shrimp "sees colours we can't imagine").
+- What readers/commenters correct: "immortal" jellyfish still dies (predators, disease); tardigrades die easily when active;
+  mantis shrimp colour vision is worse than ours (Thoen 2014); electric eel is not an eel.
+- Adopt: "real superpowers" keyword + one true hook about #1 in the title ("#1 Can Turn Young Again" = medusa → polyp);
+  three myth-vs-truth moments (mantis shrimp, tardigrade, jellyfish); a stated ranking rule in the intro; close call
+  #1 vs #2 justified in the outro; Shorts lead with tiny/unexpected animals + a number (tardigrade 10 days in space).
+- Avoid: "immortal" / "indestructible" / "unkillable" as literal claims; unsourced numbers (gecko 130 kg kept as "in
+  theory, over 100 kg"; falcon 389 km/h presented as disputed); "science can't explain" (octopus colour matching = "active
+  research question"). Future idea from the scan: an "Every animal superpower explained" long-list or a tier list format.
+
 ## 2026-12-01 — Setup Rank — melhores headsets gamer
 - Top competitor content studied (YouTube pages blocked from this run, so no view counts; titles via web search):
   "TOP 10 MELHORES Headset Gamer BOM e BARATO Custo-Benefício 2026 (Áudio e Microfone INCRÍVEL)" (A2gXfRvHn_M);
