@@ -88,3 +88,8 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   show the animal clearly (the ant Short used small Commons photos). Keep preferring Shorts whose first second shows the
   animal big and sharp; in QA reject Short first frames where the animal is tiny.
 - 21:00 test, first data point: alligator (21:00) 347 in 11 h vs ant (18:00) 10 in 14 h — one sample only, keep testing.
+- Footage lessons (animal-superpowers, 02/12): Pixabay "gecko"/"octopus" tags include iguanas, agamas, cuttlefish,
+  cooked octopus, a fairground ride and a kite; Commons species searches return 1800s drawings, micrographs and diagrams.
+  Defaults for future jobs: deny tags food/cooked/kite/carousel/falconry/hybrid; commons_deny drawing words ("psm", years
+  like "1773", "pl 12", "anatomy", "sections") and lab words ("microtubules", "spermatid", "lights on"). Tiny marine species
+  (Turritopsis) may have no usable footage → plan an illustrative segment and skip its Short at topic-selection time.

@@ -51,6 +51,16 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Criado o ciclo de melhoria: diagnóstico de vídeos fracos em toda produção + revisão semanal de crescimento aos domingos.
 - Criado este registro da jornada.
 
+### 02/12/2026 — 3º vídeo do Wild Rank: superpoderes reais
+- Publicado (agendado 16h): "10 Animals With Real Superpowers (#1 Can Turn Young Again)", 10:51, com 3 momentos de
+  "mito x verdade" (tamarutaca, tardígrado, água-viva "imortal"). 7 Shorts agendados até 08/12 (grade de 21 vagas cheia);
+  falcão e polvo na fila. Água-viva sem filmagem licenciável da espécie → #1 com imagem ilustrativa rotulada e sem Short.
+- Números (API do YouTube, 11h): 4 inscritos, 1.437 views no canal. Segundo Short acima de 300 views: jacaré "2,125 lbs
+  measured" (347 em ~11 h, horário das 21h). Besouro segue em 1.209. Gorila (16) e formiga (10) fracos.
+- Aprendizado: número grande + afirmação verificável funciona, mas só número não basta — o animal precisa aparecer grande
+  e nítido no primeiro segundo. QA desta vez barrou iguana/agama como "gecko", desenhos antigos, micrografias, comida e
+  pipa de polvo (3 renders de correção).
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
