@@ -400,7 +400,11 @@
         "zenuw",
         "nerve",
         "goeze",
-        "chamber"
+        "chamber",
+        "1773",
+        "doyere",
+        "lights on",
+        "pl 12"
       ],
       "photo_queries": [
         "tardigrade"
@@ -413,51 +417,15 @@
       "text": "Number one: Turritopsis dohrnii, the so-called immortal jellyfish. The adult is tiny, at most about four and a half millimetres across. Most jellyfish start life as a polyp attached to the seabed, grow into a free-swimming medusa, reproduce, and die. But when this one is stressed, injured, starving or ageing, the adult medusa can sink, absorb its tentacles and transform back into a polyp, the young stage of its life. Its specialised cells turn into other types of cells, a process called transdifferentiation, and the new polyp grows a colony that buds off fresh jellyfish. A 2022 genome study in PNAS found that it carries extra copies of genes linked to DNA repair and protection. Now the honest part: it is not truly immortal. It can still be eaten or killed by disease, and in the wild most probably are. But no other animal on this list can rewind its own life cycle, and that is why it takes number one.",
       "text_pt": "Número um: Turritopsis dohrnii, a chamada água-viva imortal. O adulto é minúsculo, com no máximo cerca de quatro milímetros e meio. A maioria das águas-vivas começa a vida como pólipo preso ao fundo do mar, vira uma medusa que nada livremente, se reproduz e morre. Mas quando esta aqui está estressada, ferida, passando fome ou envelhecendo, a medusa adulta pode afundar, absorver os tentáculos e se transformar de volta num pólipo, a fase jovem da vida dela. As células especializadas viram outros tipos de células, um processo chamado transdiferenciação, e o novo pólipo forma uma colônia que gera novas águas-vivas. Um estudo do genoma de 2022 na revista PNAS mostrou que ela tem cópias extras de genes ligados ao reparo e à proteção do DNA. Agora a parte honesta: ela não é imortal de verdade. Ainda pode ser comida ou morrer de doenças, e na natureza a maioria provavelmente morre assim. Mas nenhum outro animal desta lista consegue rebobinar o próprio ciclo de vida, e é por isso que ela fica com o número um.",
       "queries": [
-        "turritopsis",
-        "immortal jellyfish"
+        "turritopsis dohrnii"
       ],
       "must": [
-        "turritopsis",
-        "turritopsis dohrnii",
-        "immortal jellyfish",
-        "turritopsis nutricula"
-      ],
-      "footage": "commons",
-      "commons_queries": [
-        "Turritopsis dohrnii",
-        "Turritopsis nutricula",
-        "Turritopsis",
-        "immortal jellyfish"
-      ],
-      "commons_require_any": [
-        "turritopsis",
-        "immortal jellyfish"
-      ],
-      "commons_deny": [
-        "drawing",
-        "illustration",
-        "stamp",
-        "diagram",
-        "plate",
-        "lithograph",
-        "life cycle",
-        "cycle",
-        "psm",
-        "nutting",
-        "keferstein",
-        "polycirrha",
-        "minor",
-        "rubra",
-        "1906",
-        "1862"
-      ],
-      "photo_queries": [
-        "turritopsis",
-        "immortal jellyfish"
+        "turritopsis dohrnii"
       ],
       "fallback": [
         "jellyfish",
-        "jellyfish underwater"
+        "jellyfish underwater",
+        "jellyfish ocean"
       ],
       "fallback_must": [
         "jellyfish",
@@ -540,7 +508,21 @@
     "iguana",
     "agama",
     "chameleon",
-    "anole"
+    "anole",
+    "falconry",
+    "hybrid",
+    "gyrfalcon",
+    "saker",
+    "lanner",
+    "food",
+    "snack",
+    "market",
+    "gourmet",
+    "cook",
+    "calamari",
+    "takoyaki",
+    "supper",
+    "restaurant"
   ],
   "deny_ids": [
     173219,
@@ -553,6 +535,7 @@
     5083925,
     3397766,
     1633525,
-    1350932
+    1350932,
+    72382
   ]
 }
