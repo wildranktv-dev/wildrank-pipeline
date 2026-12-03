@@ -302,6 +302,32 @@
     "playstation controller",
     "playstation",
     "sony playstation"
+   ],
+   "footage": "commons",
+   "commons_queries": [
+    "DualSense",
+    "DualSense controller",
+    "PlayStation 5 controller",
+    "DualSense Edge"
+   ],
+   "commons_require_any": [
+    "dualsense",
+    "ps5 controller",
+    "playstation 5 controller",
+    "dual sense"
+   ],
+   "commons_deny": [
+    "ps4",
+    "dualshock",
+    "box",
+    "game",
+    "screenshot",
+    "unboxing",
+    "teardown",
+    "disassembled",
+    "pcb",
+    "store",
+    "shop"
    ]
   },
   {
@@ -647,7 +673,32 @@
     "playstation",
     "sony playstation"
    ],
-   "footage": "photos"
+   "footage": "commons",
+   "commons_queries": [
+    "DualSense",
+    "DualSense controller",
+    "PlayStation 5 controller",
+    "DualSense Edge"
+   ],
+   "commons_require_any": [
+    "dualsense",
+    "ps5 controller",
+    "playstation 5 controller",
+    "dual sense"
+   ],
+   "commons_deny": [
+    "ps4",
+    "dualshock",
+    "box",
+    "game",
+    "screenshot",
+    "unboxing",
+    "teardown",
+    "disassembled",
+    "pcb",
+    "store",
+    "shop"
+   ]
   },
   {
    "rank": 1,
@@ -688,7 +739,32 @@
     "playstation",
     "sony playstation"
    ],
-   "footage": "photos"
+   "footage": "commons",
+   "commons_queries": [
+    "DualSense",
+    "DualSense controller",
+    "PlayStation 5 controller",
+    "DualSense Edge"
+   ],
+   "commons_require_any": [
+    "dualsense",
+    "ps5 controller",
+    "playstation 5 controller",
+    "dual sense"
+   ],
+   "commons_deny": [
+    "ps4",
+    "dualshock",
+    "box",
+    "game",
+    "screenshot",
+    "unboxing",
+    "teardown",
+    "disassembled",
+    "pcb",
+    "store",
+    "shop"
+   ]
   },
   {
    "overlay": "PS5 OU XBOX?",
@@ -727,7 +803,6 @@
   "gaming headset",
   "headphones",
   "gaming setup",
-  "headset microphone",
   "playstation controller",
   "xbox controller"
  ],
@@ -804,6 +879,13 @@
   28900,
   84583,
   925929,
-  925407
+  925407,
+  1845880,
+  6689793,
+  156076,
+  156605,
+  27465,
+  265236,
+  5596990
  ]
 }

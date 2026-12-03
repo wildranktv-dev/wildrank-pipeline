@@ -61,3 +61,21 @@ One entry per production run (newest first). Format:
 - Adopt: concrete superlative title ("Strongest Bites"), measured-vs-estimated labels, the 2012 Erickson sensor study as
   the payoff, small animals with per-weight numbers (trap-jaw ant, piranha) as the surprise.
 - Avoid: unsourced psi figures as fact (hippo/hyena are hedged as "often cited"), extinct animals, fight footage.
+
+## 2026-12-03 — Setup Rank — setup-gta-6-controles-headsets
+- Moment: GTA 6 launched 19/11/2026 on PS5 and Xbox Series X|S only (PC undated); record sales reported; Sony released
+  two limited-edition GTA 6 DualSense controllers on launch day. Biggest gaming search topic in Brazil right now.
+- Top content found (web search; YouTube view counts not reachable from this run): many "GTA 6 DualSense limited edition
+  unboxing" videos (BR and international); "GTA 6: Xbox vs PS5 DualSense (The Difference Is HUGE)"; "Which Headset Should
+  You Buy for GTA 6? Every Budget (PS5 & Xbox)"; BR "JOGUEI GTA 6 COM UM CONTROLE DE PS4 NO PS5! VALE A PENA?"; web lists
+  "best controllers for GTA 6 (PS5 & Xbox)". PC Gamer (19/11): "GTA 6 has the best use of the PS5 controller I've ever seen"
+  (right trigger two-stage throttle with a hard stop at ~50–60%, haptics on rumble strips).
+- Patterns: game name first in the title, platform in parentheses, "every budget", "vale a pena?", PS5-vs-Xbox controller
+  angle; unboxings ride the limited edition. Comment themes: does the Xbox version have trigger effects?, battery of the
+  Edge, stick drift, PS4 controller on PS5, limited edition = same controller?
+- Adopt: title "Setup pra GTA 6: 10 Controles e Headsets (PS5 e Xbox)" (53 chars); hook = the verified trigger behaviour
+  (first 8 s) + true #1 teaser ("o número um talvez já esteja na sua mão" = stock DualSense); per-item platform tag on the
+  spec card (PS5 / XBOX / PS5 E XBOX); answer the comment themes honestly (Edge ~5 h battery and trigger-stop caveat from
+  Tom's Hardware; no confirmed GTA 6 features on the Xbox pad; limited edition = same DualSense per Sony's announcement).
+- Avoid: any GTA image/logo/footage (deny tags gta/rockstar/gun/police), "PC pra GTA 6", claims about Xbox trigger
+  effects in GTA 6 (not confirmed), durability claims without a source, prices (not a budget/gift video).

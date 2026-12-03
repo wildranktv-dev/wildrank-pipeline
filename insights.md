@@ -101,3 +101,17 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - Applied: `hook` field (big true spec in the first 3 s of each Short; card after); trend tie-ins with honest scope
   (GTA 6 console setup, Natal gift guide with approximate price ranges, myths video); format variety; myth Shorts.
 - Measure: average views per Setup Rank Short before (~60, Shorts published up to 02/12) vs Shorts with `hook`.
+
+## Setup Rank — 2026-12-03 check (Metricool, lags 2–3 days)
+- Metricool (7 days): long "Mouses" 183 views / 125 watch min / 0:41 avg; long "Teclados" 68 / 37 min; long "Headsets" 9
+  (~41 h, lag). Shorts: Attack Shark X11 130, Superlight 2 115, G203 31, G Pro X TKL 16. Subscribers: 2. Long-form watch
+  time so far ~2.9 h. Average per published Short (all pre-`hook`): ~73 → this is the baseline for the `hook` Shorts,
+  which start with the GTA 6 video (first one goes out 10/12; the headset backlog has no `hook`).
+- Low-views flags: (1) G203 Short 31 views after ~48 h → title without a concrete number ("o mais seguro pra começar")
+  and a famous entry product; already fixed by the number-in-every-title rule. (2) Teclados long 68 views at ~72 h →
+  third "10 melhores ... do barato ao topo" package in a row (plain template, no trend, no true hook). Fix applied today:
+  different format and a real moment (GTA 6 console setup), platform-split ranking, true #1 surprise (stock DualSense) and
+  a verified hook in the first 8 s (two-stage trigger in GTA 6, PC Gamer). G Pro X TKL Short (16) not yet at 48 h.
+- Footage lesson (GTA 6 job): Pixabay "playstation controller" returns PS4 DualShock + Wii remote (925929) and Xbox 360
+  pads (925407); the old Setup deny list blocked "sony"/"microsoft", which hides PS5/Xbox controller photos. For console
+  jobs: unblock sony/microsoft, deny ps4/dualshock/xbox 360/wii, and QA the thumbnail (its frame came from that PS4 photo).
