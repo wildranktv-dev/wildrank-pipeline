@@ -70,6 +70,19 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   aproximadas, mitos de periféricos em 10/12); variar formatos; Shorts de mito x verdade.
 - Medir: views por Short do Setup Rank antes (média ~60) e depois do `hook`.
 
+### 03/12/2026 — Setup Rank: 1º vídeo pegando um momento real (GTA 6 no console)
+- Publicado (agendado 16h): "Setup pra GTA 6: 10 Controles e Headsets (PS5 e Xbox)", 8:59. Formato novo: ranking misto de
+  controles e headsets com etiqueta de plataforma em cada card; gancho verificado nos primeiros 8 s (gatilho de 2 estágios
+  do DualSense no GTA 6, PC Gamer); #1 surpresa e verdadeira: o DualSense que já vem na caixa do PS5. Primeiro vídeo com
+  `hook` nos Shorts (texto grande nos 3 primeiros segundos).
+- QA levou 4 renders: o Pixabay trazia controle de PS4 + Wii (que tinha virado a miniatura), controle de Xbox 360, TV com
+  jogo na tela, mesa de som, PC gamer (o vídeo diz que não existe GTA 6 no PC) e logo da Marshall. Solução: fotos CC0 do
+  DualSense/PS5 no Wikimedia Commons e miniatura própria só com o produto #1.
+- Números (Metricool, atraso de 2–3 dias): 2 inscritos; longos Mouses 183, Teclados 68, Headsets 9; Shorts X11 130,
+  Superlight 115, G203 31, G Pro X TKL 16 (média ~73 por Short antes do `hook`).
+- Aprendizado: o pacote "10 melhores … do barato ao topo" repetido três vezes estagnou (Teclados 68 em ~72 h); a aposta
+  agora é tema do momento + formato diferente + gancho verificável.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
