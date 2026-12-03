@@ -98,7 +98,6 @@
   "icon",
   "car",
   "car wallpapers",
-  "microsoft",
   "smartwatch",
   "basic colors",
   "colors",
@@ -162,7 +161,6 @@
   "support",
   "earbuds",
   "airpods",
-  "sony",
   "bose",
   "jbl",
   "beats",
@@ -210,7 +208,15 @@
   "sega",
   "atari",
   "retro gaming",
-  "handheld"
+  "handheld",
+  "xbox 360",
+  "wii",
+  "wii remote",
+  "wiimote",
+  "nintendo wii",
+  "playstation 3",
+  "dualshock 4",
+  "ps vita"
  ],
  "title": "Setup pra GTA 6: 10 Controles e Headsets (PS5 e Xbox)",
  "thumbnail_text": [
@@ -272,10 +278,12 @@
    "overlay": "SETUP PRA GTA 6",
    "text": "O GTA 6 no PS5 usa o gatilho do controle de um jeito diferente: segundo o PC Gamer, no carro o gatilho direito tem uma resistência forte mais ou menos na metade do curso. Até ali, você anda devagar; passou, é aceleração total. Isso pesa bastante neste ranking. São dez controles e headsets pra jogar GTA 6 no PS5 ou no Xbox, do mais simples ao mais completo. O critério é sessão longa: conforto, bateria, recursos que o jogo usa de verdade e custo-benefício. Pra cada um eu digo pra quem é e pra quem não é. E o número um talvez já esteja na sua mão. Bora.",
    "queries": [
-    "playstation controller",
     "ps5 controller",
     "playstation 5",
-    "dualsense"
+    "dualsense",
+    "ps5",
+    "playstation controller",
+    "playstation"
    ],
    "must": [
     "playstation",
@@ -287,10 +295,13 @@
     "playstation controller"
    ],
    "photo_queries": [
-    "playstation controller",
     "ps5 controller",
+    "dualsense",
     "playstation 5",
-    "dualsense"
+    "ps5",
+    "playstation controller",
+    "playstation",
+    "sony playstation"
    ]
   },
   {
@@ -611,10 +622,12 @@
    "for": "quem joga muito no PS5 e quer botões traseiros",
    "text": "Número dois: DualSense Edge. Ele tem o que o DualSense tem, incluindo os gatilhos adaptativos que o GTA 6 usa, e mais: dois botões traseiros, perfis que você troca no meio do jogo, ajuste de curso dos gatilhos e o detalhe mais importante: os módulos dos analógicos saem sem ferramenta. Se der drift, você troca o módulo, não o controle inteiro. Então por que não é o número um? Dois motivos. Primeiro, a bateria: a própria Sony diz que dura menos que a do DualSense comum, e no teste do Tom's Hardware ficou em torno de cinco horas. Num jogo de sessão longa, isso pesa. Segundo, um aviso honesto: no review do Tom's Hardware, em outro jogo, o efeito adaptativo sumiu quando o ajuste dos gatilhos saiu do padrão. Então, pra sentir o acelerador do GTA 6 como foi pensado, deixe os gatilhos no padrão. Pra quem é: quem joga muito no PS5 e quer botões traseiros. Pra quem não é: quem joga no sofá e não quer ficar perto da tomada.",
    "queries": [
-    "playstation controller",
     "ps5 controller",
     "playstation 5",
-    "dualsense"
+    "dualsense",
+    "ps5",
+    "playstation controller",
+    "playstation"
    ],
    "must": [
     "playstation",
@@ -626,11 +639,15 @@
     "playstation controller"
    ],
    "photo_queries": [
-    "playstation controller",
     "ps5 controller",
+    "dualsense",
     "playstation 5",
-    "dualsense"
-   ]
+    "ps5",
+    "playstation controller",
+    "playstation",
+    "sony playstation"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 1,
@@ -646,10 +663,12 @@
    "for": "todo mundo que joga GTA 6 no PS5",
    "text": "E o número um é o DualSense, o controle que já vem na caixa do PS5. Parece anticlimático, mas é o que o jogo mostra. A Sony confirmou que o GTA 6 usa a resposta tátil, os gatilhos adaptativos e o alto-falante do controle. E, segundo o PC Gamer, no carro o gatilho direito tem aquela resistência forte por volta da metade do curso: até ali, você anda devagar; passou, é aceleração total. Dá até pra sentir a faixa sonorizadora do acostamento na mão. Ele pesa cerca de duzentos e oitenta gramas e, nos testes do TechRadar, a bateria fica entre seis e oito horas. A dica prática é ter um segundo DualSense, ou uma base que carrega dois controles, e alternar. E as edições limitadas do GTA 6? Pelo que a Sony anunciou, mudam o visual; por dentro é o mesmo DualSense. Pra quem é: todo mundo que joga GTA 6 no PS5. Pra quem não é: quem quer botões traseiros; aí é o Edge.",
    "queries": [
-    "playstation controller",
     "ps5 controller",
     "playstation 5",
-    "dualsense"
+    "dualsense",
+    "ps5",
+    "playstation controller",
+    "playstation"
    ],
    "must": [
     "playstation",
@@ -661,11 +680,15 @@
     "playstation controller"
    ],
    "photo_queries": [
-    "playstation controller",
     "ps5 controller",
+    "dualsense",
     "playstation 5",
-    "dualsense"
-   ]
+    "ps5",
+    "playstation controller",
+    "playstation",
+    "sony playstation"
+   ],
+   "footage": "photos"
   },
   {
    "overlay": "PS5 OU XBOX?",
@@ -779,6 +802,8 @@
   6981830,
   3683983,
   28900,
-  84583
+  84583,
+  925929,
+  925407
  ]
 }
