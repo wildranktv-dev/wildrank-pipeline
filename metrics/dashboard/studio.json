@@ -78,5 +78,25 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "Metricool lags; only mouse video (141 views) and X11 Short (43) in Metricool"
+ },
+ {
+  "date": "2026-12-03",
+  "time": "11:40",
+  "channel": "Setup Rank",
+  "source": "metricool",
+  "subscribers": 2,
+  "views_28d": null,
+  "watch_hours_28d": 2.9,
+  "notes": "Metricool lags 2-3 days; 4 Shorts with data (X11 130, Superlight 115, G203 31, G Pro X TKL 16); GTA 6 video in production"
+ },
+ {
+  "date": "2026-12-03",
+  "time": "11:40",
+  "channel": "Wild Rank",
+  "source": "metricool",
+  "subscribers": 8,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Metricool YTEV01 = 8 on 03/12; beetle 1222, alligator 282"
  }
 ]
