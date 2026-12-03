@@ -286,48 +286,73 @@
     "playstation"
    ],
    "must": [
-    "playstation",
-    "ps5",
-    "playstation 5",
-    "dualsense",
-    "sony playstation",
-    "ps5 controller",
-    "playstation controller"
+    "headset",
+    "headsets",
+    "gaming headset",
+    "headphones",
+    "headphone",
+    "gaming headphones",
+    "wireless headphones",
+    "earphones",
+    "headphone stand",
+    "gaming setup",
+    "gaming",
+    "gamer",
+    "setup",
+    "rgb",
+    "rgb lighting",
+    "desk setup",
+    "microphone",
+    "esports",
+    "e-sports",
+    "streaming",
+    "streamer",
+    "tv",
+    "television",
+    "living room",
+    "gaming room"
    ],
    "photo_queries": [
-    "ps5 controller",
-    "dualsense",
-    "playstation 5",
-    "ps5",
-    "playstation controller",
-    "playstation",
-    "sony playstation"
+    "headphones",
+    "gaming headset",
+    "wireless headphones"
    ],
    "footage": "commons",
    "commons_queries": [
     "DualSense",
     "DualSense controller",
+    "DualSense Edge",
     "PlayStation 5 controller",
-    "DualSense Edge"
+    "PlayStation 5",
+    "PS5 controller"
    ],
    "commons_require_any": [
     "dualsense",
-    "ps5 controller",
-    "playstation 5 controller",
-    "dual sense"
+    "dual sense",
+    "ps5",
+    "playstation 5",
+    "playstation_5"
    ],
    "commons_deny": [
     "ps4",
     "dualshock",
     "box",
-    "game",
     "screenshot",
     "unboxing",
     "teardown",
     "disassembled",
     "pcb",
     "store",
-    "shop"
+    "shop",
+    "logo",
+    "gameplay",
+    "disc",
+    "spider",
+    "astro",
+    "event",
+    "expo",
+    "booth",
+    "stand"
    ]
   },
   {
@@ -656,48 +681,73 @@
     "playstation"
    ],
    "must": [
-    "playstation",
-    "ps5",
-    "playstation 5",
-    "dualsense",
-    "sony playstation",
-    "ps5 controller",
-    "playstation controller"
+    "headset",
+    "headsets",
+    "gaming headset",
+    "headphones",
+    "headphone",
+    "gaming headphones",
+    "wireless headphones",
+    "earphones",
+    "headphone stand",
+    "gaming setup",
+    "gaming",
+    "gamer",
+    "setup",
+    "rgb",
+    "rgb lighting",
+    "desk setup",
+    "microphone",
+    "esports",
+    "e-sports",
+    "streaming",
+    "streamer",
+    "tv",
+    "television",
+    "living room",
+    "gaming room"
    ],
    "photo_queries": [
-    "ps5 controller",
-    "dualsense",
-    "playstation 5",
-    "ps5",
-    "playstation controller",
-    "playstation",
-    "sony playstation"
+    "headphones",
+    "gaming headset",
+    "wireless headphones"
    ],
    "footage": "commons",
    "commons_queries": [
     "DualSense",
     "DualSense controller",
+    "DualSense Edge",
     "PlayStation 5 controller",
-    "DualSense Edge"
+    "PlayStation 5",
+    "PS5 controller"
    ],
    "commons_require_any": [
     "dualsense",
-    "ps5 controller",
-    "playstation 5 controller",
-    "dual sense"
+    "dual sense",
+    "ps5",
+    "playstation 5",
+    "playstation_5"
    ],
    "commons_deny": [
     "ps4",
     "dualshock",
     "box",
-    "game",
     "screenshot",
     "unboxing",
     "teardown",
     "disassembled",
     "pcb",
     "store",
-    "shop"
+    "shop",
+    "logo",
+    "gameplay",
+    "disc",
+    "spider",
+    "astro",
+    "event",
+    "expo",
+    "booth",
+    "stand"
    ]
   },
   {
@@ -722,48 +772,73 @@
     "playstation"
    ],
    "must": [
-    "playstation",
-    "ps5",
-    "playstation 5",
-    "dualsense",
-    "sony playstation",
-    "ps5 controller",
-    "playstation controller"
+    "headset",
+    "headsets",
+    "gaming headset",
+    "headphones",
+    "headphone",
+    "gaming headphones",
+    "wireless headphones",
+    "earphones",
+    "headphone stand",
+    "gaming setup",
+    "gaming",
+    "gamer",
+    "setup",
+    "rgb",
+    "rgb lighting",
+    "desk setup",
+    "microphone",
+    "esports",
+    "e-sports",
+    "streaming",
+    "streamer",
+    "tv",
+    "television",
+    "living room",
+    "gaming room"
    ],
    "photo_queries": [
-    "ps5 controller",
-    "dualsense",
-    "playstation 5",
-    "ps5",
-    "playstation controller",
-    "playstation",
-    "sony playstation"
+    "headphones",
+    "gaming headset",
+    "wireless headphones"
    ],
    "footage": "commons",
    "commons_queries": [
     "DualSense",
     "DualSense controller",
+    "DualSense Edge",
     "PlayStation 5 controller",
-    "DualSense Edge"
+    "PlayStation 5",
+    "PS5 controller"
    ],
    "commons_require_any": [
     "dualsense",
-    "ps5 controller",
-    "playstation 5 controller",
-    "dual sense"
+    "dual sense",
+    "ps5",
+    "playstation 5",
+    "playstation_5"
    ],
    "commons_deny": [
     "ps4",
     "dualshock",
     "box",
-    "game",
     "screenshot",
     "unboxing",
     "teardown",
     "disassembled",
     "pcb",
     "store",
-    "shop"
+    "shop",
+    "logo",
+    "gameplay",
+    "disc",
+    "spider",
+    "astro",
+    "event",
+    "expo",
+    "booth",
+    "stand"
    ]
   },
   {
@@ -802,9 +877,8 @@
  "pool_queries": [
   "gaming headset",
   "headphones",
-  "gaming setup",
-  "playstation controller",
-  "xbox controller"
+  "headset",
+  "wireless headphones"
  ],
  "pool_must": [
   "headset",
@@ -831,21 +905,7 @@
   "tv",
   "television",
   "living room",
-  "gaming room",
-  "playstation",
-  "ps5",
-  "playstation 5",
-  "dualsense",
-  "sony playstation",
-  "ps5 controller",
-  "playstation controller",
-  "xbox",
-  "xbox controller",
-  "xbox one",
-  "xbox series x",
-  "xbox series",
-  "xbox one controller",
-  "microsoft xbox"
+  "gaming room"
  ],
  "allow_reuse": true,
  "photos": true,
