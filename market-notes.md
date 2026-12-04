@@ -79,3 +79,20 @@ One entry per production run (newest first). Format:
   Tom's Hardware; no confirmed GTA 6 features on the Xbox pad; limited edition = same DualSense per Sony's announcement).
 - Avoid: any GTA image/logo/footage (deny tags gta/rockstar/gun/police), "PC pra GTA 6", claims about Xbox trigger
   effects in GTA 6 (not confirmed), durability claims without a source, prices (not a budget/gift video).
+
+## 2026-12-04 — Wild Rank — animal-myths
+- Top content found (web search; YouTube view counts not reachable from this run): Mental Floss "64 animal misconceptions"
+  (long list format, one misconception per animal, very fast pace), WatchMojo "Top 5 Myths About Animals Debunked", web
+  listicles (Bored Panda "false animal facts", IFLScience "16 facts you should stop repeating", Discover Wildlife, Live
+  Science, National Geographic Kids, Sierra Club "9 myths you probably think are true").
+- Title / thumbnail patterns: "Myths You Still Believe", "Misconceptions", "Everyone Believes", "Debunked/Busted"; famous
+  animals (goldfish, ostrich, camel, bat, bull); thumbnails = the animal + the myth phrase with a red X.
+- Hook patterns: rapid-fire list of the most famous myths in the first seconds ("goldfish 3 seconds, ostrich head in sand").
+- What readers/commenters correct: half-truths sold as fully false (bees: honeybees do die; sharks: some really must swim),
+  lemming "suicide" (staged 1958 film), bull/red (movement not colour), daddy longlegs venom; they ask for sources.
+- Adopt: myth → truth → source structure per item; ranking criterion stated openly (from half true #10 to completely false
+  #1) so close calls are debatable; title with a concrete true surprise ("Goldfish Remember for Months", 53 chars); the 3 most
+  famous myths in the first 8 s; Short titles with a number (8 of 21,000 bees, 3 L/s, 270°, 145 L, 70 km/h).
+- Avoid: "you still believe"/"everyone is wrong" framing, unsourced memory spans ("goldfish remember 5 months" is a viral
+  claim without a clear study → we say "weeks to months" per Culum Brown), bullfighting footage (bull myth skipped), lemmings
+  (no licensed footage).
