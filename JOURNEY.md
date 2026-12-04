@@ -17,7 +17,7 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 | Marco | Wild Rank | Setup Rank |
 |---|---|---|
 | 1º vídeo publicado | 27/11/2026 | 28/11/2026 |
-| 1º Short com 1.000 views | 29/11/2026 (besouro, 1.208 em 01/12) | — |
+| 1º Short com 1.000 views | 29/11/2026 (besouro, 1.208 em 01/12); 6 Shorts acima de 1.000 em 04/12 | — |
 | 100 inscritos | — | — |
 | 1.000 inscritos | — | — |
 | 1.000 h de longos | — | — |
@@ -82,6 +82,19 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   Superlight 115, G203 31, G Pro X TKL 16 (média ~73 por Short antes do `hook`).
 - Aprendizado: o pacote "10 melhores … do barato ao topo" repetido três vezes estagnou (Teclados 68 em ~72 h); a aposta
   agora é tema do momento + formato diferente + gancho verificável.
+
+### 04/12/2026 — Wild Rank: 4º vídeo, mitos x verdade, e a virada dos Shorts
+- Publicado (agendado 16h): "10 Animal Myths Busted (Goldfish Remember for Months)", 10:58. Formato novo no canal (mito →
+  verdade → fonte), ranking do "meia verdade" (#10 tubarões) ao "totalmente falso" (#1 peixinho-dourado). Miniatura própria
+  com peixinho-dourado real; variante B (coruja, "270°, NOT 360°") pronta para teste A/B no YouTube Studio.
+- QA levou 3 renders: tubarão e avestruz em tela verde, camaleão com cara de arte digital, elefante de argila, ema/nandu
+  marcados como avestruz, carpas koi, lobo no lugar de cachorro, tulipas, camelo de focinheira e uma coruja recortada sobre
+  floresta falsa. Dois renders caíram por download quebrado no Pixabay → o render agora tenta de novo.
+- Números (Metricool, atraso de 2–3 dias): 11 inscritos (8 em 03/12). 6 Shorts passaram de 1.000 views (formiga 1.360,
+  elefante 1.356, piranha 1.346, ácaro 1.228, besouro 1.215, jacaré 1.091). Longos fracos: Strongest Animals 168,
+  Bites 30, Superpowers 61. Watch time de longos ~7,4 h.
+- Aprendizado: Shorts que pareciam fracassos em 14–41 h (formiga 10, elefante 12, ácaro 32) passaram de 1.200 depois.
+  Short só é julgado com 72 h. O gargalo agora são os vídeos longos: os Shorts ainda não levam público para eles.
 
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).

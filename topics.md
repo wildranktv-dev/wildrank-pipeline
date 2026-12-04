@@ -4,8 +4,8 @@ Format mix: mostly Top 10 rankings, with a "versus" or "myths vs facts" episode 
 
 - [x] strongest-animals — 10 Strongest Animals on Earth (Pound for Pound) — long 2026-11-27 20:15; shorts: gorilla 2026-11-28 18:00, dung beetle 2026-11-29 18:00, mite 2026-11-30 12:00
 - [x] strongest-bites — 10 Strongest Bites in the Animal Kingdom (bite force studies) — long 2026-11-30 19:30; shorts: trap-jaw ant 12-01 18:00, piranha 12-02 18:00, saltwater croc 12-03 18:00, great white 12-04 18:00, Tasmanian devil 12-05 18:00, jaguar 12-06 12:00, hippo 12-06 18:00, bull shark 12-07 18:00; hyena + alligator in shorts-queue.md
-- [x] animal-superpowers — 10 Animals With Real Superpowers (#1 Can Turn Young Again) — long 2026-12-02 16:00; shorts: mantis shrimp 12-02 18:00, wood frog 12-03 21:00, tardigrade 12-04 18:00, naked mole-rat 12-05 21:00, electric eel 12-06 21:00, axolotl 12-07 18:00, gecko 12-08 21:00; falcon + octopus in shorts-queue.md; jellyfish Short not made (no exact-animal footage)
-- [ ] animal-myths — 10 Animal Myths Everyone Believes
+- [x] animal-superpowers — 10 Animals With Real Superpowers (#1 Can Turn Young Again) — long 2026-12-02 16:00; shorts: mantis shrimp 12-02 18:00, wood frog 12-03 21:00, tardigrade 12-04 18:00, naked mole-rat 12-05 21:00, electric eel 12-06 21:00, axolotl 12-07 18:00, gecko 12-08 21:00; falcon 12-09 12:00, octopus 12-09 18:00; jellyfish Short not made (no exact-animal footage)
+- [x] animal-myths — 10 Animal Myths Busted (Goldfish Remember for Months) — long 2026-12-04 16:00; shorts: bees 12-09 21:00, goldfish 12-10 12:00, elephant 12-10 18:00, owl 12-10 21:00; camel, ostrich, dogs, chameleon, bats, sharks in shorts-queue.md
 - [ ] best-jumpers — 10 Best Jumpers in the Animal Kingdom
 - [ ] smartest-animals — 10 Smartest Animals on Earth
 - [ ] fastest-animals — 10 Fastest Animals on Land, Sea and Air
