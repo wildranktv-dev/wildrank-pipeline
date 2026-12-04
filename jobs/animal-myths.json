@@ -2,8 +2,8 @@
   "slug": "animal-myths",
   "title": "10 Animal Myths Busted (Goldfish Remember for Months)",
   "thumbnail_text": [
-    "3-SECOND MEMORY?",
-    "GOLDFISH MYTH"
+    "3 SECONDS?",
+    "GOLDFISH MEMORY"
   ],
   "thumb_rank": 1,
   "shorts": [
@@ -76,19 +76,22 @@
       "text": "A goldfish forgets everything in three seconds. A camel's hump is full of water. An ostrich hides by burying its head in the sand. You have probably heard all three, and all three are wrong. Today we fact-check ten animal myths that almost everyone has heard, using scientific studies, zoos and science agencies. Our ranking runs from the myths that are half true, at number ten, to the ones that are completely false, at number one. For each one you get the myth, the truth, and where the truth comes from. And number one is a myth so famous that people use it to joke about their own memory, even though fish researchers have been disproving it for decades. Let's start with a myth about the ocean's most feared predator.",
       "text_pt": "Um peixinho-dourado esquece tudo em três segundos. A corcova do camelo é cheia de água. O avestruz se esconde enterrando a cabeça na areia. Você provavelmente já ouviu as três coisas, e as três estão erradas. Hoje vamos checar dez mitos sobre animais que quase todo mundo já ouviu, usando estudos científicos, zoológicos e agências de ciência. O ranking vai dos mitos que são meia verdade, no número dez, até os completamente falsos, no número um. Para cada um, você vê o mito, a verdade e de onde vem a verdade. E o número um é um mito tão famoso que as pessoas usam para brincar com a própria memória, mesmo que pesquisadores de peixes o desmintam há décadas. Vamos começar com um mito sobre o predador mais temido do oceano.",
       "queries": [
-        "goldfish",
         "camel",
         "ostrich"
       ],
       "must": [
-        "goldfish",
-        "goldfishes",
-        "carassius auratus",
         "camel",
         "camels",
         "dromedary",
         "ostrich",
-        "ostriches"
+        "ostriches",
+        "goldfish"
+      ],
+      "footage": "photos",
+      "photo_queries": [
+        "goldfish",
+        "camel",
+        "ostrich"
       ]
     },
     {
@@ -227,8 +230,9 @@
       "text": "Number five: dogs only see in black and white. Wrong, although their vision is still different from ours. Like most mammals, dogs have two types of colour-detecting cone cells in their eyes, while humans have three. In 1989, Jay Neitz and colleagues at the University of California, Santa Barbara tested dogs' colour vision and found that they see blues and yellows, but can't tell red from green. The world probably looks to a dog somewhat like it looks to a person with red-green colour blindness. That's why a red ball on green grass can be hard for a dog to pick out, while a blue or yellow toy stands out. Dogs also see fine detail less sharply than we do, but their eyes are well suited to dim light and to spotting movement. So dogs do see colour, just with a smaller palette than ours. Number four is the animal behind the phrase 'blind as a bat'.",
       "text_pt": "Número cinco: cachorros só enxergam em preto e branco. Errado, embora a visão deles ainda seja diferente da nossa. Como a maioria dos mamíferos, cães têm dois tipos de cones, as células que detectam cor, enquanto humanos têm três. Em 1989, Jay Neitz e colegas da Universidade da Califórnia em Santa Bárbara testaram a visão de cores dos cães e descobriram que eles enxergam azuis e amarelos, mas não distinguem vermelho de verde. O mundo provavelmente parece para um cachorro mais ou menos como parece para uma pessoa com daltonismo vermelho-verde. Por isso uma bola vermelha na grama verde pode ser difícil de achar, enquanto um brinquedo azul ou amarelo se destaca. Cães também veem detalhes com menos nitidez que nós, mas os olhos deles funcionam bem na penumbra e para perceber movimento. Então cães enxergam cores, só que com uma paleta menor que a nossa. O número quatro é o animal por trás da expressão 'cego como um morcego'.",
       "queries": [
-        "dog running",
-        "dog playing ball",
+        "dog close up",
+        "golden retriever",
+        "dog playing",
         "dog"
       ],
       "must": [
@@ -240,7 +244,8 @@
       "photo_queries": [
         "dog",
         "dog ball"
-      ]
+      ],
+      "footage": "photos"
     },
     {
       "rank": 4,
@@ -268,7 +273,8 @@
       "photo_queries": [
         "fruit bat",
         "flying fox bat"
-      ]
+      ],
+      "footage": "photos"
     },
     {
       "rank": 3,
@@ -315,7 +321,8 @@
       ],
       "photo_queries": [
         "ostrich"
-      ]
+      ],
+      "footage": "photos"
     },
     {
       "rank": 1,
@@ -336,8 +343,11 @@
         "gold fish"
       ],
       "photo_queries": [
-        "goldfish"
-      ]
+        "goldfish",
+        "goldfish aquarium",
+        "fancy goldfish"
+      ],
+      "footage": "photos"
     },
     {
       "overlay": "SUBSCRIBE FOR MORE RANKINGS",
@@ -429,7 +439,37 @@
     "cigarette",
     "mask",
     "superhero",
-    "batman"
+    "batman",
+    "green screen",
+    "greenscreen",
+    "chroma key",
+    "emu",
+    "nandu",
+    "rhea",
+    "clay figure",
+    "koi",
+    "koi fish",
+    "carps",
+    "carp"
   ],
-  "deny_ids": []
+  "deny_ids": [
+    105377,
+    235763,
+    3613,
+    27254,
+    345471,
+    125062,
+    236692,
+    216019,
+    216020,
+    301932,
+    2296,
+    241694,
+    137798,
+    243731,
+    44411,
+    54265,
+    130207,
+    146033
+  ]
 }

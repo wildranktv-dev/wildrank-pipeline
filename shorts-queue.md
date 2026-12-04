@@ -3,8 +3,6 @@ Format: - [channel] <release file URL> | <YouTube title> | <pt-BR title, Wild Ra
 Schedule the oldest ones into free Short slots (see CLAUDE.md step 6) (next 7 days), then delete their lines.
 
 ## Wild Rank
-- [wild] https://github.com/wildranktv-dev/wildrank-pipeline/releases/download/animal-superpowers/animal-superpowers_short_8.mp4 | This Bird Dives at About 320 km/h (200 mph) #shorts | Esta ave mergulha a cerca de 320 km/h #shorts
-- [wild] https://github.com/wildranktv-dev/wildrank-pipeline/releases/download/animal-superpowers/animal-superpowers_short_9.mp4 | This Colorblind Animal Changes Color in 0.2 Seconds #shorts | Este animal daltônico muda de cor em 0,2 segundo #shorts
 
 ## Setup Rank
 - [setuprank] https://github.com/wildranktv-dev/wildrank-pipeline/releases/download/setup-gta-6-controles-headsets/setup-gta-6-controles-headsets_short_2.mp4 | 80 horas de bateria: Turtle Beach Stealth 600 Gen 3 #shorts
