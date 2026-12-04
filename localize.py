@@ -92,12 +92,20 @@ def main():
                              json=body, timeout=60)
             print(f"   pt-BR title/description: {r.status_code} {r.text[:200] if not r.ok else ''}")
 
+    def safe(*args):
+        # One video failing (e.g. a transient 403 right after publishing) must not stop the others;
+        # the workflow runs every 30 min, so it is retried on the next run.
+        try:
+            localize(*args)
+        except requests.exceptions.RequestException as e:
+            print(f"   WARN {args[2]}: {e} (will retry on the next run)")
+
     for jp in sorted(Path("jobs").glob("*.json")):
         job = json.loads(jp.read_text())
         slug = job["slug"]
         vid = videos.get(job["title"].strip())
         if vid:
-            localize(vid, f"{RELEASES}/{slug}/{slug}", slug, job.get("title_pt"), job.get("description_pt"))
+            safe(vid, f"{RELEASES}/{slug}/{slug}", slug, job.get("title_pt"), job.get("description_pt"))
         # Shorts: matched by the exact titles used when scheduling them (job["short_titles"]).
         titles_pt = job.get("short_titles_pt", [])
         descs_pt = job.get("short_descriptions_pt", [])
@@ -105,7 +113,7 @@ def main():
             svid = videos.get(title.strip())
             if not svid:
                 continue
-            localize(svid, f"{RELEASES}/{slug}/{slug}_short_{n}", f"{slug}_short_{n}",
+            safe(svid, f"{RELEASES}/{slug}/{slug}_short_{n}", f"{slug}_short_{n}",
                      titles_pt[n - 1] if n <= len(titles_pt) else None,
                      descs_pt[n - 1] if n <= len(descs_pt) else None)
 
