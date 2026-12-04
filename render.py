@@ -44,8 +44,17 @@ def duration(path):
 
 
 def request_retry(method, url, tries=4, **kw):
+    r = None
     for i in range(tries):
-        r = requests.request(method, url, timeout=120, **kw)
+        try:
+            r = requests.request(method, url, timeout=120, **kw)
+        except requests.exceptions.RequestException as e:
+            # broken downloads (ChunkedEncodingError, resets) are transient: retry instead of failing the render
+            if i == tries - 1:
+                raise
+            print(f"retry {i + 1} after {type(e).__name__}: {url[:80]}")
+            time.sleep(2 ** i * 3)
+            continue
         if r.status_code < 500 and r.status_code != 429:
             return r
         time.sleep(2 ** i * 3)

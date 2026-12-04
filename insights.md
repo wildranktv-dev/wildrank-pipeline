@@ -115,3 +115,21 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - Footage lesson (GTA 6 job): Pixabay "playstation controller" returns PS4 DualShock + Wii remote (925929) and Xbox 360
   pads (925407); the old Setup deny list blocked "sony"/"microsoft", which hides PS5/Xbox controller photos. For console
   jobs: unblock sony/microsoft, deny ps4/dualshock/xbox 360/wii, and QA the thumbnail (its frame came from that PS4 photo).
+
+## Wild Rank — 2026-12-04 check (Metricool, lags 2–3 days)
+- Breakthrough in Shorts: 6 Shorts over 1,000 views — trap-jaw ant 1,360, elephant trunk 1,356, piranha 1,346, mite
+  close-up 1,228, beetle 1,215, alligator 1,091; mantis shrimp 287 (~2 days). Subscribers 11 (8 on 03/12).
+  Long videos stay weak: Strongest Animals 168 (1:36 avg), Strongest Bites 30 in 4 days (2:41 avg), Superpowers 61 in
+  ~2 days (1:33 avg). Long-form watch time ~7.4 h total.
+- Correction of an earlier conclusion: the trap-jaw ant (10 views at 14 h), elephant (12 at 20 h) and mite (32 at 41 h)
+  looked like flops and all passed 1,200. New Shorts often sit in a test batch for 1–3 days before taking off, so a Short
+  is only judged at ≥ 72 h (the 48 h flag stays as an early warning, not a verdict).
+- What the winners share: number + verifiable claim in the title (145 mph, 0 bones, 30x, 1,141x, 2,125 lbs, smaller than
+  1 mm) and the animal big in frame. Losers: gorilla 28 (rank-label title, no number) and coconut crab 18 with 0:07 average
+  (vague comparison "rivals a big predator's bite", partly generic crab footage) → both causes already banned; today's
+  Shorts all carry a concrete number except the shark test ("Not Every Shark Dies If It Stops Swimming", scheduled last).
+- Long-video diagnosis: Shorts views do not flow into long videos yet (11 subs from ~9k Shorts views). Applied in
+  animal-myths: evergreen search topic ("animal myths" is a classic search query), title with a concrete true surprise
+  ("Goldfish Remember for Months"), the 3 most famous myths stated in the first 8 s, myth → truth → source per item, and
+  each Short description points to the full ranking. Next lever to test if long views stay < 100: a Short that is a
+  direct trailer of the long video (same thumbnail promise) scheduled on the long video's day.
