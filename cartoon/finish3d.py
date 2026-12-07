@@ -10,9 +10,43 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ep, tl, wav, frames, fps, out = sys.argv[1:7]
+import wave as _w
+import numpy as np
+
+
+def add_sfx(wav_in, timeline, wav_out):
+    """Fridge hum + door click/whoosh/thump + boing on exclamations, mixed under the voices."""
+    with _w.open(wav_in) as w:
+        sr = w.getframerate(); v = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    rng = np.random.default_rng(3); n = len(v); t = np.arange(n) / sr
+    hum = 0.012 * (np.sin(2 * np.pi * 58 * t) + 0.5 * np.sin(2 * np.pi * 116 * t)) + 0.004 * np.convolve(rng.normal(0, 1, n), np.ones(30) / 30, "same")
+    mix = v + hum.astype(np.float32)
+    def put(at, sig, g):
+        s = int(at * sr); e = min(n, s + len(sig))
+        if 0 <= s < n: mix[s:e] += (sig[:e - s] * g).astype(np.float32)
+    def click():
+        tt = np.arange(int(sr * 0.05)) / sr; return np.sin(2 * np.pi * 1800 * tt) * np.exp(-tt * 120)
+    def whoosh(d=0.6):
+        m = int(sr * d); x = np.convolve(rng.normal(0, 1, m), np.ones(12) / 12, "same"); return x * np.sin(np.pi * np.arange(m) / m)
+    def thump():
+        tt = np.arange(int(sr * 0.3)) / sr; return np.sin(2 * np.pi * (60 + 50 * np.exp(-tt * 25)) * tt) * np.exp(-tt * 12)
+    def boing():
+        tt = np.arange(int(sr * 0.45)) / sr; f = 170 + 200 * np.sin(np.pi * tt / 0.45) + 22 * np.sin(2 * np.pi * 17 * tt)
+        return np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 5)
+    for s in timeline:
+        if s.get("event") == "door":
+            put(s["start"] - 0.05, click(), 0.5); put(s["start"], whoosh(), 0.35)
+            if not s.get("stay_open"):
+                put(s["end"] - 0.1, thump(), 0.8)
+        elif s.get("text", "").strip().endswith("!") and s.get("who") != "vo":
+            put(s["start"] + 0.05, boing(), 0.12)
+    with _w.open(wav_out, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
 fps = int(fps)
 ep = json.loads(Path(ep).read_text())
 timeline = json.loads(Path(tl).read_text())
+add_sfx(wav, timeline, wav + ".sfx.wav"); wav = wav + ".sfx.wav"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 f_cap, f_tag, f_ban = ImageFont.truetype(FONT, 70), ImageFont.truetype(FONT, 40), ImageFont.truetype(FONT, 50)
 files = sorted(Path(frames).glob("f*.png"))
@@ -45,7 +79,7 @@ for i, f in enumerate(files):
     bw = d.textlength(ban, font=fb)
     d.rounded_rectangle([(W - bw) / 2 - 28, 150, (W + bw) / 2 + 28, 236], radius=26, fill=(15, 14, 28, 200))
     d.text((W / 2, 193), ban, font=fb, fill=(255, 210, 63), anchor="mm")
-    cur = next((s for s in timeline if s["start"] - 0.05 <= t <= s["end"] + 0.12), None)
+    cur = next((s for s in timeline if "who" in s and s["start"] - 0.05 <= t <= s["end"] + 0.12), None)
     if cur:
         c = ep["characters"][cur["who"]]
         lines = wrap(d, cur["text"], f_cap, 920)

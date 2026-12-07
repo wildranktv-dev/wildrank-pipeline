@@ -1,0 +1,101 @@
+name: episode3d
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        default: "cartoon/episodes/ep4-geladeira-da-vo.json"
+      release:
+        default: "piloto-3d-v2"
+      res:
+        default: "720x1280"
+      samples:
+        default: "20"
+      reuse_audio:
+        description: "true = reuse timeline/mix already in the release (no new TTS)"
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    outputs:
+      slug: ${{ steps.v.outputs.slug }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q requests numpy
+          slug=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}'))['slug'])")
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          tag="${{ github.event.inputs.release }}"
+          mkdir -p aud
+          if [ "${{ github.event.inputs.reuse_audio }}" = "true" ]; then
+            gh release download "$tag" -p "${slug}_timeline.json" -p "${slug}_mix.wav" -p "${slug}_voices.txt" -D aud
+          else
+            python cartoon/voices.py "${{ github.event.inputs.episode }}" aud
+          fi
+          cat aud/${slug}_voices.txt
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "3D episode"
+          gh release upload "$tag" aud/${slug}_timeline.json aud/${slug}_mix.wav aud/${slug}_voices.txt --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio
+          path: aud/${{ steps.v.outputs.slug }}_*
+  render:
+    needs: voices
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio
+          path: aud
+      - name: Render part
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6
+          pip install -q bpy numpy
+          slug=${{ needs.voices.outputs.slug }}
+          n=$(python -c "import wave;w=wave.open('aud/${slug}_mix.wav');print(int(w.getnframes()/w.getframerate()*24))")
+          per=$(( (n + 7) / 8 ))
+          a=$(( ${{ matrix.part }} * per + 1 )); b=$(( a + per - 1 )); [ $b -gt $n ] && b=$n
+          echo "frames $a..$b of $n"
+          python cartoon/fridge3d.py aud/${slug}_timeline.json aud/${slug}_mix.wav out3d --res ${{ github.event.inputs.res }} --samples ${{ github.event.inputs.samples }} --fps 24 --frames $a:$b 2>&1 | grep -E "frame |done|Error|Traceback|line [0-9]" || true
+          ls out3d/frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.part }}
+          path: out3d/frames
+  finish:
+    needs: [voices, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Finish and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q pillow numpy
+          slug=${{ needs.voices.outputs.slug }}
+          mkdir frames && cp parts/frames-*/*.png frames/
+          ls frames | wc -l
+          python cartoon/finish3d.py ${{ github.event.inputs.episode }} parts/audio/${slug}_timeline.json parts/audio/${slug}_mix.wav frames 24 ${slug}_3d.mp4
+          ffmpeg -loglevel error -y -ss 1.0 -i ${slug}_3d.mp4 -frames:v 1 ${slug}_cover.jpg || true
+          gh release upload "${{ github.event.inputs.release }}" ${slug}_3d.mp4 --clobber

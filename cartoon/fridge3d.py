@@ -1,0 +1,540 @@
+#!/usr/bin/env python3
+"""'A geladeira da vó' — 3D episode inside a fridge, built with Blender's Python module (pip install bpy).
+
+Realistic materials (glass shelves, egg shell, lemon peel, PET bottle with soda) + cartoon faces (glossy eyes,
+brows, mouths synced to the voice), rubber-hose arms, reactions (look at the speaker, freeze when the door opens,
+everyone turns to the guilty one), camera cuts / push-ins / shake, door light that floods the fridge.
+
+Usage: python cartoon/fridge3d.py <timeline.json> <mix.wav> <out_dir> [--res 540x960] [--fps 24] [--samples 24]
+       [--frames a:b]
+"""
+import json
+import math
+import random
+import sys
+import wave
+from pathlib import Path
+
+import bpy
+import numpy as np
+from mathutils import Vector
+
+args = sys.argv[1:]
+TL, WAV, OUT = Path(args[0]), Path(args[1]), Path(args[2])
+opt = {args[i][2:]: args[i + 1] for i in range(3, len(args) - 1, 2) if args[i].startswith("--")}
+RW, RH = (int(v) for v in opt.get("res", "540x960").split("x"))
+FPS = int(opt.get("fps", 24))
+SAMPLES = int(opt.get("samples", 24))
+
+timeline = json.loads(TL.read_text())
+with wave.open(str(WAV)) as w:
+    SR = w.getframerate()
+    audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+TOTAL = len(audio) / SR
+NF = int(TOTAL * FPS)
+hop = SR // FPS
+rms = np.array([np.sqrt(np.mean(audio[i * hop:(i + 1) * hop] ** 2) + 1e-9) for i in range(NF)])
+rms = np.convolve(rms, np.ones(2) / 2, mode="same")
+PEAK = float(np.percentile(rms, 96)) or 0.1
+rnd = random.Random(11)
+
+# ---------------- scene ----------------
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene
+sc.render.engine = "CYCLES"
+cy = sc.cycles
+cy.samples = SAMPLES; cy.use_denoising = True; cy.device = "CPU"
+cy.max_bounces = 6; cy.diffuse_bounces = 2; cy.glossy_bounces = 3; cy.transmission_bounces = 8
+cy.caustics_reflective = False; cy.caustics_refractive = False
+cy.blur_glossy = 1.0
+sc.render.resolution_x, sc.render.resolution_y = RW, RH
+sc.render.fps = FPS
+sc.view_settings.view_transform = "AgX"
+sc.view_settings.look = "AgX - Medium High Contrast"
+world = bpy.data.worlds.new("w"); sc.world = world
+world.use_nodes = True
+bgn = world.node_tree.nodes["Background"]
+bgn.inputs[0].default_value = (0.03, 0.045, 0.09, 1); bgn.inputs[1].default_value = 1.0
+
+
+def srgb(h):
+    c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    return tuple(((x + 0.055) / 1.055) ** 2.4 if x > 0.04045 else x / 12.92 for x in c)
+
+
+def mat(name, color, rough=0.4, metal=0.0, coat=0.0, trans=0.0, ior=1.45, sss=0.0, emit=None, bump=None, speck=None):
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Metallic"].default_value = metal
+    b.inputs["IOR"].default_value = ior
+    if coat: b.inputs["Coat Weight"].default_value = coat
+    if trans: b.inputs["Transmission Weight"].default_value = trans
+    if sss:
+        b.inputs["Subsurface Weight"].default_value = sss
+        b.inputs["Subsurface Radius"].default_value = (0.3, 0.2, 0.1)
+    if emit:
+        b.inputs["Emission Color"].default_value = (*emit[0], 1); b.inputs["Emission Strength"].default_value = emit[1]
+    if bump or speck:
+        tc = nt.nodes.new("ShaderNodeTexCoord")
+        nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = (bump or speck)[0]
+        nz.inputs["Detail"].default_value = 8
+        nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+        if bump:
+            bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = bump[1]
+            nt.links.new(nz.outputs["Fac"], bp.inputs["Height"]); nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+        if speck:
+            ramp = nt.nodes.new("ShaderNodeValToRGB")
+            ramp.color_ramp.elements[0].position = 0.62; ramp.color_ramp.elements[0].color = (*color, 1)
+            ramp.color_ramp.elements[1].position = 0.7; ramp.color_ramp.elements[1].color = (*speck[1], 1)
+            nt.links.new(nz.outputs["Fac"], ramp.inputs["Fac"]); nt.links.new(ramp.outputs["Color"], b.inputs["Base Color"])
+    return m
+
+
+M = dict(
+    plastic=mat("plastic", srgb("#eef3f7"), 0.32, coat=0.3),
+    ridge=mat("ridge", srgb("#dfe7ee"), 0.4),
+    glass=mat("glass", srgb("#e6fff5"), 0.03, trans=1.0, ior=1.45),
+    trim=mat("trim", srgb("#f7f9fb"), 0.25, coat=0.5),
+    egg=mat("egg", srgb("#e9cfa6"), 0.55, sss=0.15, speck=(55, srgb("#c9a57a"))),
+    lemon=mat("lemon", srgb("#4f9a1e"), 0.42, sss=0.08, bump=(55, 0.35)),
+    tub=mat("tub", srgb("#f4f1ea"), 0.28, coat=0.5, sss=0.05),
+    lid=mat("lid", srgb("#d63a33"), 0.3, coat=0.6),
+    label=mat("label", srgb("#f3cf8e"), 0.5),
+    labeltxt=mat("labeltxt", srgb("#9e1b32"), 0.4),
+    pet=mat("pet", srgb("#eafff0"), 0.04, trans=1.0, ior=1.5),
+    soda=mat("soda", srgb("#c8641a"), 0.05, trans=0.92, ior=1.33),
+    cap=mat("cap", srgb("#1f8f3a"), 0.35, coat=0.4),
+    sodalabel=mat("sodalabel", srgb("#ff8a1c"), 0.45),
+    sodatxt=mat("sodatxt", srgb("#ffffff"), 0.4),
+    sclera=mat("sclera", srgb("#ffffff"), 0.12, coat=1.0),
+    pupil=mat("pupil", srgb("#121016"), 0.15, coat=1.0),
+    shine=mat("shine", (1, 1, 1), 0.1, emit=((1, 1, 1), 6.0)),
+    brow=mat("brow", srgb("#3b2a20"), 0.6),
+    mouth=mat("mouth", srgb("#4a1018"), 0.5),
+    tongue=mat("tongue", srgb("#e46a7f"), 0.45),
+    glove=mat("glove", srgb("#ffffff"), 0.45, sss=0.1),
+    hose=mat("hose", srgb("#202024"), 0.5),
+    plate=mat("plate", srgb("#ffffff"), 0.2, coat=0.6),
+    caramel=mat("caramel", srgb("#8a4a12"), 0.15, coat=0.8),
+    butter=mat("butter", srgb("#f2e08a"), 0.4),
+    jar=mat("jar", srgb("#ffffff"), 0.05, trans=1.0, ior=1.5),
+    jam=mat("jam", srgb("#8c1028"), 0.3, trans=0.4),
+    blush=mat("blush", srgb("#ff7a8a"), 0.6),
+)
+
+
+def add(op, name, material=None, **kw):
+    op(**kw); o = bpy.context.active_object; o.name = name
+    if material: o.data.materials.append(material)
+    return o
+
+
+def smooth(o, bevel=None, sub=2):
+    if bevel:
+        m = o.modifiers.new("bev", "BEVEL"); m.width = bevel; m.segments = 5
+    if sub:
+        m = o.modifiers.new("sub", "SUBSURF"); m.levels = 1; m.render_levels = sub
+    for p in o.data.polygons: p.use_smooth = True
+    return o
+
+
+def parent(c, p):
+    c.parent = p; c.matrix_parent_inverse = p.matrix_world.inverted()
+
+
+def box(name, material, loc, size, bevel=0.03):
+    o = add(bpy.ops.mesh.primitive_cube_add, name, material, size=1, location=loc)
+    o.scale = size; bpy.ops.object.transform_apply(scale=True)
+    return smooth(o, bevel=bevel, sub=0) if bevel else o
+
+
+# ---- fridge interior: walls, ridges, glass shelves, background food ----
+box("back", M["plastic"], (0, 2.4, 2.0), (8.4, 0.2, 16.0), 0)
+box("left", M["plastic"], (-4.1, -1.5, 2.0), (0.2, 9, 16.0), 0)
+box("right", M["plastic"], (4.1, -1.5, 2.0), (0.2, 9, 16.0), 0)
+box("ceiling", M["plastic"], (0, -1.5, 8.0), (8.4, 9, 0.2), 0)
+box("bottom", M["plastic"], (0, -1.5, -4.2), (8.4, 9, 0.2), 0)
+box("shelf3", M["glass"], (0, 0.2, 6.65), (8.0, 4.4, 0.1), 0.01)
+box("shelf3trim", M["trim"], (0, -2.02, 6.65), (8.0, 0.12, 0.2), 0.03)
+for z in (1.0, 2.0, 3.0, 5.2, 6.2):
+    box(f"ridge{z}", M["ridge"], (0, 2.28, z), (8.0, 0.06, 0.08), 0.01)
+for z, nm in ((0.0, "shelf0"), (4.4, "shelf1"), (-2.6, "shelf2")):
+    box(nm, M["glass"], (0, 0.2, z - 0.05), (8.0, 4.4, 0.1), 0.01)
+    box(nm + "trim", M["trim"], (0, -2.02, z - 0.05), (8.0, 0.12, 0.2), 0.03)
+# drawer below
+box("drawer", M["glass"], (0, 0.2, -1.3), (7.4, 4.0, 2.2), 0.08)
+for i, x in enumerate((-2.4, -1.2, 0.3, 1.8)):  # blurry veggies in the drawer
+    s = add(bpy.ops.mesh.primitive_uv_sphere_add, f"veg{i}", mat(f"veg{i}", srgb(["#3f8f2a", "#d9471f", "#e0a020", "#5aa83a"][i]), 0.45),
+            radius=0.55, location=(x, 0.6, -1.5))
+    smooth(s, sub=1)
+# top shelf: jam jar + butter + egg carton (out of focus)
+jar = add(bpy.ops.mesh.primitive_cylinder_add, "jar", M["jar"], radius=0.55, depth=1.2, location=(-2.2, 1.0, 5.0)); smooth(jar, bevel=0.05, sub=1)
+jam = add(bpy.ops.mesh.primitive_cylinder_add, "jam", M["jam"], radius=0.5, depth=0.9, location=(-2.2, 1.0, 4.9))
+jl = add(bpy.ops.mesh.primitive_cylinder_add, "jarlid", M["cap"], radius=0.57, depth=0.18, location=(-2.2, 1.0, 5.65)); smooth(jl, bevel=0.03, sub=1)
+bt = box("butter", M["butter"], (0.6, 1.0, 4.75), (1.6, 1.0, 0.6), 0.08)
+bl = box("butterlid", M["lid"], (0.6, 1.0, 5.1), (1.7, 1.1, 0.12), 0.05)
+for i in range(3):
+    e = add(bpy.ops.mesh.primitive_uv_sphere_add, f"bgegg{i}", M["egg"], radius=0.3, location=(2.4 + i * 0.55, 1.2, 4.75))
+    e.scale = (1, 1, 1.3); smooth(e, sub=1)
+
+# pudim plate (empty, caramel smear) — the evidence
+pl = add(bpy.ops.mesh.primitive_cylinder_add, "plate", M["plate"], vertices=48, radius=0.75, depth=0.06, location=(1.55, -1.1, 0.03))
+smooth(pl, bevel=0.03, sub=1)
+cm = add(bpy.ops.mesh.primitive_cylinder_add, "caramel", M["caramel"], vertices=32, radius=0.32, depth=0.02, location=(1.62, -1.12, 0.07))
+cm.scale = (1.3, 0.8, 1); smooth(cm, sub=1)
+for i in range(4):
+    cr = add(bpy.ops.mesh.primitive_ico_sphere_add, f"crumb{i}", M["caramel"], radius=0.05, location=(1.3 + i * 0.18, -1.3 + (i % 2) * 0.2, 0.08))
+
+
+# ---------------- characters ----------------
+def face(root, cx, cy_, cz, eye_r, gap, brow_w=None, iris=None, lids=False, blush=True, mouth_dz=-0.35, mouth_w=0.22):
+    """Glossy cartoon eyes with highlight, brows, mouth + tongue, optional blush."""
+    eyes = []
+    for sx in (-1, 1):
+        x = cx + sx * gap
+        e = add(bpy.ops.mesh.primitive_uv_sphere_add, "eye", M["sclera"], radius=eye_r, location=(x, cy_, cz))
+        smooth(e, sub=1)
+        pu = add(bpy.ops.mesh.primitive_uv_sphere_add, "pupil", M["pupil"], radius=eye_r * 0.52, location=(x, cy_ - eye_r * 0.86, cz))
+        pu.scale = (1, 0.35, 1); smooth(pu, sub=1)
+        sh = add(bpy.ops.mesh.primitive_uv_sphere_add, "shine", M["shine"], radius=eye_r * 0.14,
+                 location=(x - eye_r * 0.2, cy_ - eye_r * 1.0, cz + eye_r * 0.25))
+        parent(sh, pu); parent(pu, e)
+        br = add(bpy.ops.mesh.primitive_cylinder_add, "brow", M["brow"], radius=eye_r * 0.16, depth=(brow_w or eye_r * 1.5),
+                 location=(x, cy_ - eye_r * 0.55, cz + eye_r * 1.35), rotation=(0, math.radians(90), 0))
+        smooth(br, sub=1)
+        parent(e, root); parent(br, root)
+        eyes.append(dict(eye=e, pupil=pu, brow=br, side=sx, phome=pu.location.copy(), bhome=br.location.copy(),
+                         brot=br.rotation_euler.copy(), r=eye_r))
+    mo = add(bpy.ops.mesh.primitive_uv_sphere_add, "mouth", M["mouth"], radius=mouth_w, location=(cx, cy_ - eye_r * 0.4, cz + mouth_dz))
+    mo.scale = (1.0, 0.35, 0.15); smooth(mo, sub=1); parent(mo, root)
+    tg = add(bpy.ops.mesh.primitive_uv_sphere_add, "tongue", M["tongue"], radius=mouth_w * 0.42,
+             location=(cx, cy_ - eye_r * 0.42, cz + mouth_dz - mouth_w * 0.06))
+    tg.scale = (1, 0.3, 0.35); parent(tg, mo)
+    if blush:
+        for sx in (-1, 1):
+            b = add(bpy.ops.mesh.primitive_uv_sphere_add, "blush", M["blush"], radius=eye_r * 0.35,
+                    location=(cx + sx * (gap + eye_r * 0.6), cy_ - eye_r * 0.2, cz + mouth_dz * 0.45))
+            b.scale = (1, 0.15, 0.6); parent(b, root)
+    return eyes, mo
+
+
+def arms(root, pts, y):
+    out = []
+    for (x, z, side) in pts:
+        piv = bpy.data.objects.new("armpivot", None); sc.collection.objects.link(piv)
+        piv.location = (x, y, z)
+        hose = add(bpy.ops.mesh.primitive_cylinder_add, "hose", M["hose"], radius=0.04, depth=0.55,
+                   location=(x + side * 0.27, y, z), rotation=(0, math.radians(90), 0))
+        glove = add(bpy.ops.mesh.primitive_uv_sphere_add, "glove", M["glove"], radius=0.12, location=(x + side * 0.58, y, z))
+        glove.scale = (1, 0.8, 1.1); smooth(glove, sub=1)
+        parent(hose, piv); parent(glove, piv); parent(piv, root)
+        out.append(dict(p=piv, side=side))
+    return out
+
+
+def new_root(name, loc):
+    r = bpy.data.objects.new(name, None); sc.collection.objects.link(r); r.location = loc; return r
+
+
+def build_egg(loc):
+    r = new_root("ovo", loc)
+    b = add(bpy.ops.mesh.primitive_uv_sphere_add, "egg", M["egg"], segments=48, ring_count=32, radius=0.55, location=(loc[0], loc[1], 0.72))
+    b.scale = (1, 1, 1.32)
+    t = b.modifiers.new("taper", "SIMPLE_DEFORM"); t.deform_method = "TAPER"; t.factor = -0.32; t.deform_axis = "Z"
+    smooth(b, sub=1); parent(b, r)
+    eyes, mo = face(r, loc[0], loc[1] - 0.56, 0.95, 0.16, 0.19, mouth_dz=-0.33, mouth_w=0.14)
+    a = arms(r, [(loc[0] - 0.5, 0.65, -1), (loc[0] + 0.5, 0.65, 1)], loc[1])
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.45)
+
+
+def build_lemon(loc):
+    r = new_root("limao", loc)
+    b = add(bpy.ops.mesh.primitive_uv_sphere_add, "lemon", M["lemon"], segments=48, ring_count=32, radius=0.62, location=(loc[0], loc[1], 0.6))
+    b.scale = (1.0, 0.95, 0.92); smooth(b, sub=1); parent(b, r)
+    tip = add(bpy.ops.mesh.primitive_cone_add, "tip", M["lemon"], radius1=0.12, radius2=0.03, depth=0.16, location=(loc[0], loc[1], 1.18))
+    parent(tip, r)
+    eyes, mo = face(r, loc[0], loc[1] - 0.5, 0.75, 0.15, 0.19, brow_w=0.34, mouth_dz=-0.33, mouth_w=0.15, blush=False)
+    # grumpy old man: bushy brows tilted, a small white moustache
+    for e in eyes:
+        e["brot"] = (e["brot"][0], e["brot"][1], e["brot"][2])
+    ms = add(bpy.ops.mesh.primitive_uv_sphere_add, "moustache", M["glove"], radius=0.14, location=(loc[0], loc[1] - 0.63, 0.5))
+    ms.scale = (1.6, 0.45, 0.45); smooth(ms, sub=1); parent(ms, r)
+    a = arms(r, [(loc[0] - 0.58, 0.55, -1), (loc[0] + 0.58, 0.55, 1)], loc[1])
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.25, grumpy=True)
+
+
+def build_tub(loc):
+    r = new_root("pote", loc)
+    b = add(bpy.ops.mesh.primitive_cone_add, "tub", M["tub"], vertices=64, radius1=0.78, radius2=0.92, depth=1.5, location=(loc[0], loc[1], 0.75))
+    smooth(b, bevel=0.04, sub=1); parent(b, r)
+    lid = add(bpy.ops.mesh.primitive_cylinder_add, "lid", M["lid"], vertices=64, radius=0.97, depth=0.2, location=(loc[0], loc[1], 1.58))
+    smooth(lid, bevel=0.05, sub=1); parent(lid, r)
+    band = add(bpy.ops.mesh.primitive_cone_add, "band", M["label"], vertices=64, radius1=0.81, radius2=0.86, depth=0.42, location=(loc[0], loc[1], 0.62))
+    parent(band, r)
+    bpy.ops.object.text_add(location=(loc[0], loc[1] - 0.86, 0.55), rotation=(math.radians(90), 0, 0))
+    tx = bpy.context.active_object; tx.data.body = "SORVETE"; tx.data.align_x = "CENTER"; tx.data.size = 0.26
+    tx.data.extrude = 0.012; tx.data.materials.append(M["labeltxt"]); parent(tx, r)
+    bpy.ops.object.text_add(location=(loc[0], loc[1] - 0.85, 0.4), rotation=(math.radians(90), 0, 0))
+    t2 = bpy.context.active_object; t2.data.body = "creme"; t2.data.align_x = "CENTER"; t2.data.size = 0.13
+    t2.data.materials.append(M["labeltxt"]); parent(t2, r)
+    eyes, mo = face(r, loc[0], loc[1] - 0.86, 1.15, 0.17, 0.25, mouth_dz=-0.25, mouth_w=0.14)
+    a = arms(r, [(loc[0] - 0.85, 0.85, -1), (loc[0] + 0.85, 0.85, 1)], loc[1])
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.7)
+
+
+def build_bottle(loc):
+    r = new_root("garrafa", loc)
+    x, y = loc[0], loc[1]
+    parts = []
+    body = add(bpy.ops.mesh.primitive_cylinder_add, "pet", M["pet"], vertices=64, radius=0.5, depth=2.0, location=(x, y, 1.05)); parts.append(body)
+    sh = add(bpy.ops.mesh.primitive_cone_add, "shoulder", M["pet"], vertices=64, radius1=0.5, radius2=0.2, depth=0.7, location=(x, y, 2.4)); parts.append(sh)
+    nk = add(bpy.ops.mesh.primitive_cylinder_add, "neck", M["pet"], vertices=48, radius=0.2, depth=0.3, location=(x, y, 2.9)); parts.append(nk)
+    for p in parts:
+        smooth(p, bevel=0.05, sub=1); parent(p, r)
+    liq = add(bpy.ops.mesh.primitive_cylinder_add, "soda", M["soda"], vertices=48, radius=0.46, depth=1.85, location=(x, y, 1.0))
+    smooth(liq, bevel=0.04, sub=1); parent(liq, r)
+    cap = add(bpy.ops.mesh.primitive_cylinder_add, "cap", M["cap"], vertices=32, radius=0.23, depth=0.22, location=(x, y, 3.12))
+    smooth(cap, bevel=0.03, sub=1); parent(cap, r)
+    lb = add(bpy.ops.mesh.primitive_cylinder_add, "sodalabel", M["sodalabel"], vertices=64, radius=0.515, depth=0.6, location=(x, y, 1.0))
+    parent(lb, r)
+    bpy.ops.object.text_add(location=(x, y - 0.53, 0.92), rotation=(math.radians(90), 0, 0))
+    tx = bpy.context.active_object; tx.data.body = "REFRI"; tx.data.align_x = "CENTER"; tx.data.size = 0.24
+    tx.data.extrude = 0.01; tx.data.materials.append(M["sodatxt"]); parent(tx, r)
+    # bubbles rising inside (animated later)
+    bubbles = []
+    for i in range(14):
+        bb = add(bpy.ops.mesh.primitive_ico_sphere_add, f"bubble{i}", M["pet"], radius=rnd.uniform(0.025, 0.05),
+                 location=(x + rnd.uniform(-0.3, 0.3), y + rnd.uniform(-0.3, 0.3), rnd.uniform(0.1, 1.8)))
+        parent(bb, r); bubbles.append((bb, bb.location.copy(), rnd.uniform(0.5, 1.4)))
+    eyes, mo = face(r, x, y - 0.5, 1.9, 0.15, 0.2, mouth_dz=-0.32, mouth_w=0.14)
+    a = arms(r, [(x - 0.52, 1.55, -1), (x + 0.52, 1.55, 1)], y)
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=3.2, bubbles=bubbles)
+
+
+CH = {
+    "limao": build_lemon((-2.55, 0.55, 0)),
+    "pote": build_tub((-0.85, 0.05, 0)),
+    "ovo": build_egg((0.75, -0.35, 0)),
+    "garrafa": build_bottle((2.45, 0.55, 0)),
+}
+
+# ---------------- lights ----------------
+def area(name, loc, rot, energy, color, size):
+    bpy.ops.object.light_add(type="AREA", location=loc); L = bpy.context.active_object; L.name = name
+    L.data.energy = energy; L.data.color = color; L.data.size = size; L.rotation_euler = rot
+    return L
+
+
+L_fill = area("fill", (-3, -7, 3.5), (math.radians(70), 0, math.radians(-20)), 260, (0.55, 0.7, 1.0), 4)
+L_rim = area("rim", (3, 2.0, 3.8), (math.radians(-55), 0, math.radians(160)), 160, (0.7, 0.8, 1.0), 2)
+L_door = area("door", (0, -9, 2.2), (math.radians(90), 0, 0), 0, (1.0, 0.95, 0.85), 9)
+bpy.ops.object.light_add(type="POINT", location=(0, 1.2, 3.9)); L_bulb = bpy.context.active_object
+L_bulb.data.energy = 0; L_bulb.data.color = (1.0, 0.96, 0.88); L_bulb.data.shadow_soft_size = 0.5
+
+# ---------------- camera ----------------
+bpy.ops.object.camera_add(); cam = bpy.context.active_object; sc.camera = cam
+cam.data.dof.use_dof = True; cam.data.dof.aperture_fstop = 2.2
+
+
+def shot(kind, who=None):
+    if kind == "wide":
+        return Vector((0.0, -6.6, 1.7)), Vector((0.0, 0.3, 1.3)), 22
+    c = CH[who]; h = c["home"]
+    head = h.z + c["height"] * 0.78
+    if kind == "close":
+        return Vector((h.x * 0.85, h.y - 3.0, head + 0.25)), Vector((h.x, h.y, head - 0.15)), 42
+    if kind == "medium":
+        return Vector((h.x * 0.7, h.y - 5.0, head + 0.4)), Vector((h.x * 0.85, h.y, head - 0.35)), 30
+    if kind == "low":
+        return Vector((h.x * 0.8, h.y - 2.6, 0.35)), Vector((h.x, h.y, head)), 30
+
+
+plan = []
+spoken = 0
+for i, s in enumerate(timeline):
+    if s.get("event") in ("door",):
+        plan.append(("wide", None))
+    elif s.get("event") == "turn":
+        plan.append(("medium", "pote"))
+    elif "who" in s and s["who"] not in CH:
+        plan.append(("wide", None))
+    else:
+        kind = ["close", "medium", "close", "low", "close"][spoken % 5]
+        if s["text"].strip().endswith("!") and spoken > 0:
+            kind = "close"
+        plan.append((kind, s["who"])); spoken += 1
+
+
+def seg_at(t):
+    idx = 0
+    for i, s in enumerate(timeline):
+        if t >= s["start"] - 0.12:
+            idx = i
+    return idx
+
+
+def look_at(obj, target):
+    obj.rotation_euler = (target - obj.location).to_track_quat("-Z", "Y").to_euler()
+
+
+def ease(x):
+    x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
+
+
+blinks = {n: [] for n in CH}
+for n in CH:
+    t = rnd.uniform(0.3, 1.5)
+    while t < TOTAL:
+        blinks[n].append(t); t += rnd.uniform(2.0, 4.0)
+
+# door state over time
+door_open = np.zeros(NF)
+stay = False
+for s in timeline:
+    if s.get("event") == "door":
+        a, b = int(s["start"] * FPS), int(s["end"] * FPS)
+        door_open[a:b] = 1
+        if s.get("stay_open"):
+            door_open[a:] = 1
+turn_start = next((s["start"] for s in timeline if s.get("event") == "turn"), None)
+final_pote = [s for s in timeline if s.get("who") == "pote"][-1]
+
+KEYED = []
+for f in range(1, NF + 1):
+    t = (f - 1) / FPS
+    fi = min(f - 1, NF - 1)
+    i = seg_at(t)
+    seg = timeline[i]
+    talking_who = seg.get("who") if seg.get("start", 0) - 0.04 <= t <= seg.get("end", 0) + 0.1 else None
+    loud = min(1.0, float(rms[fi]) / PEAK)
+    opened = door_open[fi] > 0
+    # door just opened in this event (freeze time)
+    freeze = opened and seg.get("event") == "door"
+    for n, c in CH.items():
+        root = c["root"]; h = c["home"]
+        talking = talking_who == n
+        z = 0.0; jx = 0.0
+        sq = 1 + 0.012 * math.sin(t * 2.3 + len(n))
+        if talking and not freeze:
+            z += 0.05 * abs(math.sin(t * 10)) * (0.4 + loud)
+            sq = 1 + 0.05 * math.sin(t * 10) * loud
+            if seg.get("text", "").strip().endswith("!"):
+                lt = t - seg["start"]
+                if lt < 0.42:
+                    z += 0.45 * math.sin(math.pi * lt / 0.42)
+        if freeze:
+            sq = 1.0
+            if n == "ovo":
+                jx = 0.02 * math.sin(t * 70)
+        if n == "pote" and talking and seg is final_pote:
+            jx = 0.06 * math.sin(t * 55)
+        # facing: listeners turn toward the speaker; everyone turns to the tub during 'turn'
+        face_target = None
+        if talking_who in CH and talking_who != n:
+            face_target = CH[talking_who]["home"]
+        if turn_start is not None and t >= turn_start and n != "pote":
+            face_target = CH["pote"]["home"]
+        rz = 0.0
+        if face_target is not None and not freeze:
+            dx = face_target.x - h.x
+            rz = max(-0.45, min(0.45, dx * 0.18))
+            if turn_start is not None and t >= turn_start and n != "pote":
+                rz *= ease((t - turn_start) / 1.0)
+        root.location = h + Vector((jx, 0, z))
+        root.scale = (1 / math.sqrt(sq), 1 / math.sqrt(sq), sq)
+        root.rotation_euler = (0, 0, rz)
+        # mouth
+        m = c["mouth"]
+        op = loud * (0.6 + 0.4 * abs(math.sin(t * 17))) if talking else 0.0
+        if freeze:
+            op = 0.35  # gasp
+        m.scale = (1.0 - 0.25 * op, 0.35, 0.15 + 0.85 * op)
+        # eyes / brows
+        blink = any(b <= t < b + 0.11 for b in blinks[n]) and not freeze
+        for e in c["eyes"]:
+            es = 1.25 if freeze else 1.0
+            e["eye"].scale = (es, es, 0.08 if blink else es)
+            look = Vector((0, 0, 0))
+            if face_target is not None:
+                look.x = (0.35 if face_target.x > h.x else -0.35) * e["r"]
+            if freeze:
+                look.z = 0.0
+            e["pupil"].location = e["phome"] + look
+            ps = 0.6 if freeze else 1.0
+            e["pupil"].scale = (ps, 0.35, ps)
+            up = 0.0; tilt = 0.0
+            if freeze: up = 0.18
+            elif talking and seg.get("text", "").strip().endswith(("!", "?")): up = 0.1
+            if (turn_start is not None and t >= turn_start and n != "pote") or c.get("grumpy"):
+                tilt = 0.35 * e["side"]  # angry / grumpy V
+                up -= 0.02
+            if n == "pote" and seg is final_pote:
+                tilt = 0.45 * e["side"]
+            e["brow"].location = e["bhome"] + Vector((0, 0, up))
+            e["brow"].rotation_euler = (e["brot"][0], e["brot"][1], tilt)
+        # arms
+        for a in c["arms"]:
+            s_ = a["side"]
+            if freeze:
+                ang = s_ * 1.2
+            elif talking:
+                ang = s_ * (0.3 + (0.5 + 0.5 * loud) * math.sin(t * 7 + s_))
+            else:
+                ang = s_ * (0.9 + 0.05 * math.sin(t * 2 + s_))
+            a["p"].rotation_euler = (0, ang, 0)
+        # soda bubbles rise (faster when the bottle talks / panics)
+        for bb, home, sp in c.get("bubbles", []):
+            k = sp * (2.5 if (talking or freeze) else 1.0)
+            zz = (home.z + t * k * 0.6) % 1.8 + 0.1
+            bb.location = Vector((home.x, home.y, zz))
+    # lights
+    L_door.data.energy = 3800 if opened else 0
+    L_bulb.data.energy = 280 if opened else 0
+    L_fill.data.energy = 120 if opened else 260
+    # camera
+    kind, who = plan[i]
+    pos, tgt, lens = shot(kind, who)
+    st = seg.get("start", 0)
+    push = 0.45 * ease((t - st) / 3.0)
+    d = (tgt - pos).normalized()
+    p = pos + d * push + Vector((0.04 * math.sin(t * 1.3), 0, 0.03 * math.sin(t * 1.9)))
+    if who == "pote" and seg is final_pote:
+        p += Vector((rnd.uniform(-0.08, 0.08), 0, rnd.uniform(-0.06, 0.06)))
+    if opened and seg.get("event") == "door" and t - st < 0.3:
+        p += Vector((rnd.uniform(-0.05, 0.05), 0, rnd.uniform(-0.04, 0.04)))
+    cam.location = p; look_at(cam, tgt)
+    if kind == "close" and who == "pote" and seg is not final_pote and spoken > 3:
+        cam.rotation_euler.y += 0.0
+    cam.data.lens = lens
+    cam.data.dof.focus_distance = (tgt - p).length
+    # write keys
+    for n, c in CH.items():
+        c["root"].keyframe_insert("location", frame=f); c["root"].keyframe_insert("scale", frame=f)
+        c["root"].keyframe_insert("rotation_euler", frame=f)
+        c["mouth"].keyframe_insert("scale", frame=f)
+        for e in c["eyes"]:
+            e["eye"].keyframe_insert("scale", frame=f); e["pupil"].keyframe_insert("location", frame=f)
+            e["pupil"].keyframe_insert("scale", frame=f); e["brow"].keyframe_insert("location", frame=f)
+            e["brow"].keyframe_insert("rotation_euler", frame=f)
+        for a in c["arms"]:
+            a["p"].keyframe_insert("rotation_euler", frame=f)
+        for bb, _, _ in c.get("bubbles", []):
+            bb.keyframe_insert("location", frame=f)
+    for L in (L_door, L_bulb, L_fill):
+        L.data.keyframe_insert("energy", frame=f)
+    cam.keyframe_insert("location", frame=f); cam.keyframe_insert("rotation_euler", frame=f)
+    cam.data.keyframe_insert("lens", frame=f); cam.data.dof.keyframe_insert("focus_distance", frame=f)
+
+sc.frame_start, sc.frame_end = 1, NF
+frames = OUT / "frames"; frames.mkdir(parents=True, exist_ok=True)
+a, b = (int(x) for x in opt.get("frames", f"1:{NF}").split(":"))
+sc.render.image_settings.file_format = "PNG"
+for f in range(a, b + 1):
+    sc.frame_set(f)
+    sc.render.filepath = str(frames / f"f{f:05d}.png")
+    bpy.ops.render.render(write_still=True)
+    if f % 24 == 0:
+        print(f"frame {f}/{b}", flush=True)
+print("done", NF)
