@@ -1,0 +1,25 @@
+{
+ "slug": "ep1-gato-reuniao",
+ "title": "O gato convocou uma reunião de emergência",
+ "banner": "O GATO E A REUNIÃO",
+ "bg": "bg_cozinha",
+ "characters": {
+  "gato": {"label": "GATO", "color": "#9aa3b5", "x": 290, "bottom": 1500, "height": 640, "flip": false,
+           "voices": ["George", "Daniel", "Brian"], "pitch": 1.0, "speed": 0.95},
+  "cachorro": {"label": "CACHORRO", "color": "#e8a94f", "x": 800, "bottom": 1500, "height": 620, "flip": false,
+               "voices": ["Liam", "Will", "Charlie"], "pitch": 1.12, "speed": 1.1}
+ },
+ "lines": [
+  {"who": "gato", "text": "Atenção, cachorro. Temos uma emergência."},
+  {"who": "cachorro", "text": "Emergência?! Eu adoro emergência!"},
+  {"who": "gato", "text": "O pote de ração. Olha. Dá pra ver o fundo."},
+  {"who": "cachorro", "text": "O fundo! Que lindo! Eu nunca tinha visto o fundo!"},
+  {"who": "gato", "text": "Isso não é bonito. Isso é uma tragédia."},
+  {"who": "cachorro", "text": "Ah. Então a gente vai chorar?"},
+  {"who": "gato", "text": "Não. Vamos sentar na frente do humano e encarar. Sem piscar."},
+  {"who": "cachorro", "text": "Por quanto tempo?"},
+  {"who": "gato", "text": "O tempo que for preciso."},
+  {"who": "cachorro", "text": "Pisquei."},
+  {"who": "gato", "text": "Você tinha uma única função."}
+ ]
+}
