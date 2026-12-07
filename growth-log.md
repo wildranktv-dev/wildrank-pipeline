@@ -18,7 +18,12 @@
   18:00) would justify it, but the localize workflow matches Shorts by the exact job `short_titles` and jobs/*.json must
   not be touched here, so changing them would cost the pt-BR subtitles/title.
 - Found (reported, not fixed): localize workflow fails ~half of its runs with HTTP 403 on channels.list — most likely YouTube API
-  daily quota exhaustion: every run (48/day) re-checks captions of every already-localized video.
+  daily quota exhaustion: every run re-checks captions of every already-localized video (~25 × captions.list).
+  Re-check same day: failures started 04/12 and grow with the video count; every day all runs from 08–15 UTC (right
+  after the quota reset at midnight Pacific) succeed and the failures cluster later, but some late runs still succeed,
+  so the cause is likely but not proven (the script does not print the error reason). Impact so far: none — the last
+  successful run shows all 25 published Wild Rank videos/Shorts with pt-BR + en subtitles and pt-BR title; a video
+  published late in the day may wait until the next morning.
 
 ## 2026-12-01 — manual review (owner request)
 - Long videos moved 18:00 → 16:00 (both channels); production runs moved 15:17 → 10:43.
