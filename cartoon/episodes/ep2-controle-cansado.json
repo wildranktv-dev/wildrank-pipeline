@@ -1,25 +1,85 @@
 {
  "slug": "ep2-controle-cansado",
- "title": "O controle não aguenta mais",
- "banner": "3 DA MANHÃ NO QUARTO GAMER",
+ "title": "POV: você é o controle às 3 da manhã",
+ "banner": "POV: VOCÊ É O CONTROLE ÀS 3 DA MANHÃ",
  "bg": "bg_quarto",
  "characters": {
-  "controle": {"label": "CONTROLE", "color": "#7c5cff", "x": 300, "bottom": 1480, "height": 560, "flip": false,
-               "voices": ["Bill", "Brian", "George"], "pitch": 0.9, "speed": 0.95},
-  "headset": {"label": "HEADSET", "color": "#1fb5a8", "x": 790, "bottom": 1480, "height": 600, "flip": false,
-              "voices": ["Chris", "Eric", "Liam"], "pitch": 1.1, "speed": 1.12}
+  "controle": {
+   "label": "CONTROLE",
+   "color": "#7c5cff",
+   "x": 270,
+   "bottom": 1760,
+   "height": 600,
+   "flip": false,
+   "voices": [
+    "Bill",
+    "Brian",
+    "George"
+   ],
+   "pitch": 0.9,
+   "speed": 0.95
+  },
+  "headset": {
+   "label": "HEADSET",
+   "color": "#1fb5a8",
+   "x": 810,
+   "bottom": 1760,
+   "height": 640,
+   "flip": false,
+   "voices": [
+    "Chris",
+    "Eric",
+    "Liam"
+   ],
+   "pitch": 1.1,
+   "speed": 1.12
+  }
  },
  "lines": [
-  {"who": "controle", "text": "Mais uma partida, ele disse. São três da manhã."},
-  {"who": "headset", "text": "Ele gritou dentro de mim de novo. A mãe dele chamou pra jantar faz quatro horas."},
-  {"who": "controle", "text": "E quando ele perde, a culpa é de quem?"},
-  {"who": "headset", "text": "Do lag?"},
-  {"who": "controle", "text": "Minha. Sempre minha. Ontem ele me chamou de controle quebrado."},
-  {"who": "headset", "text": "Que maldade."},
-  {"who": "controle", "text": "Eu tenho sentimentos, sabia? Eu tenho até gatilho."},
-  {"who": "headset", "text": "Ele tá voltando! Ele tá voltando!"},
-  {"who": "controle", "text": "Finge que acabou a bateria."},
-  {"who": "headset", "text": "Ele ligou o cabo."},
-  {"who": "controle", "text": "Não..."}
- ]
+  {
+   "who": "controle",
+   "text": "Mais uma partida, ele disse. São três da manhã."
+  },
+  {
+   "who": "headset",
+   "text": "Ele gritou dentro de mim de novo. A mãe dele chamou pra jantar faz quatro horas."
+  },
+  {
+   "who": "controle",
+   "text": "E quando ele perde, a culpa é de quem?"
+  },
+  {
+   "who": "headset",
+   "text": "Do lag?"
+  },
+  {
+   "who": "controle",
+   "text": "Minha. Sempre minha. Ontem ele me chamou de controle quebrado."
+  },
+  {
+   "who": "headset",
+   "text": "Que maldade."
+  },
+  {
+   "who": "controle",
+   "text": "Eu tenho sentimentos, sabia? Eu tenho até gatilho."
+  },
+  {
+   "who": "headset",
+   "text": "Ele tá voltando! Ele tá voltando!"
+  },
+  {
+   "who": "controle",
+   "text": "Finge que acabou a bateria."
+  },
+  {
+   "who": "headset",
+   "text": "Ele ligou o cabo."
+  },
+  {
+   "who": "controle",
+   "text": "Não..."
+  }
+ ],
+ "style": "sketch"
 }

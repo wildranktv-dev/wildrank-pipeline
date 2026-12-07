@@ -1,25 +1,90 @@
 {
  "slug": "ep3-pote-sorvete",
- "title": "Todo pote de sorvete esconde um segredo",
- "banner": "MEIA-NOITE NA COZINHA",
+ "title": "POV: o pote de sorvete da casa da vó",
+ "banner": "POV: O POTE DE SORVETE DA CASA DA VÓ",
  "bg": "bg_cozinha_noite",
  "characters": {
-  "pote": {"label": "POTE DE SORVETE", "color": "#ff5d73", "x": 280, "bottom": 1500, "height": 470, "flip": false,
-           "voices": ["Lily", "Jessica", "Matilda"], "pitch": 1.12, "speed": 1.05},
-  "geladeira": {"label": "GELADEIRA", "color": "#b8c4d0", "x": 770, "bottom": 1500, "height": 980, "flip": false,
-                "voices": ["Laura", "Alice", "Sarah"], "pitch": 0.94, "speed": 0.95},
-  "mae": {"label": "MÃE, LÁ DO QUARTO", "color": "#ffd23f", "offscreen": true, "shake": true,
-          "voices": ["Charlotte", "Sarah", "Alice"], "pitch": 1.0, "speed": 1.1}
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "x": 250,
+   "bottom": 1760,
+   "height": 470,
+   "flip": false,
+   "voices": [
+    "Lily",
+    "Jessica",
+    "Matilda"
+   ],
+   "pitch": 1.12,
+   "speed": 1.05
+  },
+  "geladeira": {
+   "label": "GELADEIRA",
+   "color": "#b8c4d0",
+   "x": 780,
+   "bottom": 1780,
+   "height": 920,
+   "flip": false,
+   "voices": [
+    "Laura",
+    "Alice",
+    "Sarah"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "mae": {
+   "label": "MÃE, LÁ DO QUARTO",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "shake": true,
+   "voices": [
+    "Charlotte",
+    "Sarah",
+    "Alice"
+   ],
+   "pitch": 1.0,
+   "speed": 1.1
+  }
  },
  "lines": [
-  {"who": "pote", "text": "Lá vem ele de novo. Abrindo a geladeira todo feliz."},
-  {"who": "geladeira", "text": "Ele acha que você é sorvete."},
-  {"who": "pote", "text": "Eu sei. Eu vejo a esperança nos olhos dele."},
-  {"who": "geladeira", "text": "Conta a verdade pra ele."},
-  {"who": "pote", "text": "Não consigo! Eu sou feijão desde março!"},
-  {"who": "geladeira", "text": "E eu? Ele me abre de cinco em cinco minutos e não pega nada."},
-  {"who": "pote", "text": "Ele tá olhando pra mim..."},
-  {"who": "mae", "text": "Fecha essa geladeira, menino! Tá pensando que a luz é de graça?"},
-  {"who": "geladeira", "text": "Obrigada, mãe."}
- ]
+  {
+   "who": "pote",
+   "text": "Lá vem ele de novo. Abrindo a geladeira todo feliz."
+  },
+  {
+   "who": "geladeira",
+   "text": "Ele acha que você é sorvete."
+  },
+  {
+   "who": "pote",
+   "text": "Eu sei. Eu vejo a esperança nos olhos dele."
+  },
+  {
+   "who": "geladeira",
+   "text": "Conta a verdade pra ele."
+  },
+  {
+   "who": "pote",
+   "text": "Não consigo! Eu sou feijão desde março!"
+  },
+  {
+   "who": "geladeira",
+   "text": "E eu? Ele me abre de cinco em cinco minutos e não pega nada."
+  },
+  {
+   "who": "pote",
+   "text": "Ele tá olhando pra mim..."
+  },
+  {
+   "who": "mae",
+   "text": "Fecha essa geladeira, menino! Tá pensando que a luz é de graça?"
+  },
+  {
+   "who": "geladeira",
+   "text": "Obrigada, mãe."
+  }
+ ],
+ "style": "sketch"
 }

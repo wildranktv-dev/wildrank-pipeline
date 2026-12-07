@@ -87,14 +87,17 @@ def read_wav(p):
 
 
 # ---------- drawing ----------
-def load_char(name, height):
+def load_char(name, height, sketch=False):
+    """Variants keyed (mouth, eyes, seed). Sketch style has 3 line-boil seeds per pose."""
     v = {}
     for mo in (0, 1):
         for ec in (0, 1):
-            im = Image.open(ASSETS / f"{name}_m{mo}_e{ec}.png").convert("RGBA")
-            im = im.crop(im.getbbox())
-            w = int(im.width * height / im.height)
-            v[(mo, ec)] = im.resize((w, height), Image.LANCZOS)
+            for sd in (range(3) if sketch else [0]):
+                f = ASSETS / ("sketch" if sketch else "") / (f"{name}_m{mo}_e{ec}_s{sd}.png" if sketch else f"{name}_m{mo}_e{ec}.png")
+                im = Image.open(f).convert("RGBA")
+                im = im.crop(im.getbbox())
+                w = int(im.width * height / im.height)
+                v[(mo, ec, sd)] = im.resize((w, height), Image.LANCZOS)
     return v
 
 
@@ -166,11 +169,13 @@ def main(ep_path, fake=False):
     thr = max(0.02, np.percentile(rms[rms > 0.005], 35) if (rms > 0.005).any() else 0.02)
 
     # 3) frames
-    bg = Image.open(ASSETS / f"{ep['bg']}.png").convert("RGBA").resize((W, H))
-    sprites = {n: load_char(n, c["height"]) for n, c in chars.items() if not c.get("offscreen")}
-    f_cap = ImageFont.truetype(FONT, 66)
-    f_tag = ImageFont.truetype(FONT, 38)
-    f_ban = ImageFont.truetype(FONT, 46)
+    sketch = ep.get("style") == "sketch"
+    bg = Image.open(ASSETS / ("sketch" if sketch else "") / f"{ep['bg']}.png").convert("RGBA").resize((W, H))
+    sprites = {n: load_char(n, c["height"], sketch) for n, c in chars.items() if not c.get("offscreen")}
+    hand = str(ROOT / "fonts" / "PatrickHandSC-Regular.ttf")
+    f_cap = ImageFont.truetype(hand if sketch else FONT, 84 if sketch else 66)
+    f_tag = ImageFont.truetype(hand if sketch else FONT, 50 if sketch else 38)
+    f_ban = ImageFont.truetype(hand if sketch else FONT, 58 if sketch else 46)
     rnd = random.Random(7)
     blink_at = {n: [] for n in sprites}
     for n in sprites:
@@ -202,7 +207,8 @@ def main(ep_path, fake=False):
             else:
                 mouth_state[n] = 0
             ec = 1 if any(b <= ts < b + 0.13 for b in blink_at[n]) else 0
-            im = sprites[n][(mouth_state[n], ec)]
+            sd = (fi // 4) % 3 if sketch else 0  # line boil at 7.5 fps
+            im = sprites[n][(mouth_state[n], ec, sd)]
             if talking:
                 sc = 1.0 + 0.035 * abs(math.sin(ts * 9))
                 im = im.resize((int(im.width * sc), int(im.height * sc)), Image.BILINEAR)
@@ -219,6 +225,17 @@ def main(ep_path, fake=False):
             frame.alpha_composite(sh, (c["x"] - sh.width // 2, c["bottom"] - 22))
             frame.alpha_composite(im, (x, y))
         d = ImageDraw.Draw(frame)
+        if sketch:
+            pen, red = (43, 38, 34), (122, 34, 34)
+            d.text((W / 2, 170), ep["banner"], font=f_ban, fill=red, anchor="mm")
+            if cur:
+                c = chars[cur["who"]]
+                d.text((W / 2, 270), c["label"] + ":", font=f_tag, fill=red, anchor="mm")
+                lines = wrap(d, cur["text"].upper(), f_cap, 940)
+                for k, ln in enumerate(lines[:5]):
+                    d.text((W / 2, 370 + k * 98), ln, font=f_cap, fill=pen, anchor="mm")
+            proc.stdin.write(frame.convert("RGB").tobytes())
+            continue
         # banner (episode context) at the top
         bw = d.textlength(ep["banner"], font=f_ban)
         d.rounded_rectangle([(W - bw) / 2 - 30, 150, (W + bw) / 2 + 30, 230], radius=24, fill=(20, 18, 35, 220))
