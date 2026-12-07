@@ -113,6 +113,17 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Problema encontrado: o workflow de legendas (localize) falha em cerca de metade das execuções com erro 403 do YouTube,
   muito provavelmente cota diária da API esgotada (ele reconfere todos os vídeos a cada 30 min). Reportado ao dono.
 
+### 07/12/2026 (tarde) — Wild Rank: 5º vídeo, animais mais rápidos
+- Publicado (agendado 16:00): "10 Fastest Animals on Earth (The Cheetah Is Only #5)" — terra, mar e ar, com o critério
+  dito no vídeo (melhor velocidade medida; mergulhos contam; avisamos quando é estimativa). Momento mito x verdade: os
+  "110 km/h" do peixe-vela (estudo de 2016 estima ~30 km/h). 10 Shorts: 6 agendados (11–14/12), 4 na fila; os 6 Shorts
+  da fila de mitos também foram agendados (11–13/12). Miniatura A (falcão, "242 MPH") e B (guepardo, "ONLY #5?").
+- Números (Metricool, atraso 2–3 dias, iguais aos da revisão da manhã): 15 inscritos, ~11,6 mil views em Shorts,
+  longos 282 views e ~8,0 h.
+- Aprendizado: o Pixabay já tem clipes de animais gerados por IA que parecem reais (guepardos, orcas saltando). Foram
+  precisas 5 rodadas de conferência para tirar IA, desenhos animados, leão-marinho, lince, carruagens e uma foto de
+  bastidor de pesquisa. Nova regra: bloquear tags "generated ai"/"photorealistic" e desconfiar de clipe "cinematográfico".
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

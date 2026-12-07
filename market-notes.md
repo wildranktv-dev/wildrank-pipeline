@@ -122,3 +122,21 @@ YouTube view counts of competitors not reachable from this run (no YouTube acces
   ("a partir de R$ 100", "até R$ 100") are a recurring search format on Tecnoblog and others.
 - Adopt: Related-video link (owner), mouse-first Setup topics, Superlight 2 SE vs Superlight 2 "vale a pena?", physical-
   power topics first on Wild Rank, lion vs tiger earlier for search. Avoid: inventing launch "deals", single exact prices.
+
+## 2026-12-07 — Wild Rank — fastest-animals
+- Top content found (web search; YouTube view counts not reachable from this run): WatchMojo "Top 10 Ridiculously Fast
+  Animals", many "Top 10 Fastest Animals in the World (Land, Air & Water)" compilations (Dailymotion/Rumble re-uploads,
+  A-Z Animals "fastest animal in every category"), GeeksforGeeks/India.com/RangerPlanet listicles. Viral moment in 2026:
+  IShowSpeed racing a cheetah (Jan 2026) and Guinness Kids "Can you outrun the world's fastest animals?" (Oct 2025) → the
+  human-vs-animal comparison is the hook people share.
+- Patterns: "Land, Sea and Air" in the title; peregrine #1, cheetah as the face; nearly every list repeats sailfish
+  110 km/h, black marlin 129 km/h and horsefly-type claims with no source. Commenters correct exactly those (sailfish,
+  "dives shouldn't count", "the cheetah is the real #1 on land").
+- Adopt: true surprise title "10 Fastest Animals on Earth (The Cheetah Is Only #5)" (52 chars); hook = 3 concrete
+  numbers in 10 s (falcon 389 km/h, 12 g bat > 160 km/h, cheetah only #5) + Usain Bolt 44 km/h for scale (Britannica);
+  criterion stated openly (best measured top speed, dives count, gravity flagged); myth-vs-truth moment on the sailfish
+  (Svendsen et al. 2016: ~30 km/h estimate, the 110 km/h figure traced to fishing-reel records); estimate vs measurement
+  said out loud (golden eagle, lion); close call hummingbird vs cheetah justified; small-animal + physical-number Shorts
+  first (hummingbird 385 body lengths/s, 12 g bat 160 km/h).
+- Avoid: sailfish/marlin/horsefly numbers as fact, "fastest animal ever" for the bat without the caveat, fight/kill
+  footage (deny kill/carcass/blood), captive orca shows (deny seaworld/trainer/performance).

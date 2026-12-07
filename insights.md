@@ -163,3 +163,15 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - Low-views flags: Wild Rank long Strongest Bites 39 and Superpowers 74 after > 72 h; Setup Rank long Headsets 15 after
   > 72 h; Setup Shorts Huntsman 42, G Pro X TKL 40, G203 50, G435 27 after > 72 h (cause: non-mouse category + no
   scroll-stopping first frame; fix already in production = `hook`). Wild Rank Shorts crab/gorilla (known causes).
+
+## Wild Rank — 2026-12-07 production run (fastest-animals; Metricool unchanged since the 10:10 review)
+- Low-views flags (no new Short past 48 h since the review): long "Animal Myths" 8 views in Metricool at ~70 h (lag; best
+  retention 3:29) → likely cause: topic/title found mostly via search, and long videos still get almost no Shorts spillover.
+  Fix applied today: a high-search evergreen keyword ("Fastest Animals on Earth") + one true surprise in the title
+  ("The Cheetah Is Only #5"), 3 concrete numbers + a human comparison (Usain Bolt ~44 km/h) in the first 10 s, and
+  Shorts ordered small-animal + physical-speed number first (hummingbird 385 body lengths/s, 12 g bat > 160 km/h).
+- Footage lesson: Pixabay now returns AI-generated wildlife clips (tags "generated ai", "photorealistic", "cinematic, 8k")
+  that look real at first glance (cheetahs in dust, leaping orca pods in turquoise water). They break the no-AI-footage
+  rule → default deny tags `generated ai`, `ai generated`, `photorealistic`; in QA treat too-perfect "cinematic" clips as
+  suspect and deny their ids. Also: "lion running"/"horse racing" queries return green-screen cartoon animations; orca
+  and golden eagle are safer from Wikimedia Commons (Pixabay "golden eagle" includes buzzards and bald-eagle juveniles).
