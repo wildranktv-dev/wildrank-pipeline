@@ -72,7 +72,7 @@
  ],
  "segments": [
   {
-   "overlay": "10 FASTEST ANIMALS: LAND, SEA, AIR",
+   "overlay": "10 FASTEST ANIMALS",
    "text": "A falcon was clocked diving at two hundred and forty-two miles per hour, about three hundred and eighty-nine kilometres per hour. A bat about as heavy as two coins was tracked flying level at more than one hundred and sixty kilometres per hour. And the cheetah, the animal almost everyone names first, only makes number five on this list. Today we rank the ten fastest animals on land, in the sea and in the air, using the best top speeds that scientists have measured, and we'll tell you when a famous number is only an estimate. Dives count, because that's how these birds really hunt, but we'll always say when gravity is doing part of the work. For scale, Usain Bolt's top speed was measured at about forty-four kilometres per hour. Every animal on this list beats him. Let's start in the ocean, with a speed record set in 1958.",
    "text_pt": "Um falcão foi cronometrado mergulhando a trezentos e oitenta e nove quilômetros por hora. Um morcego que pesa mais ou menos o mesmo que duas moedas foi rastreado voando na horizontal a mais de cento e sessenta quilômetros por hora. E o guepardo, o animal que quase todo mundo cita primeiro, só aparece no número cinco desta lista. Hoje vamos ranquear os dez animais mais rápidos da terra, do mar e do ar, usando as melhores velocidades máximas que cientistas mediram, e vamos avisar quando um número famoso é só uma estimativa. Mergulhos contam, porque é assim que essas aves caçam de verdade, mas sempre vamos dizer quando a gravidade está fazendo parte do trabalho. Para comparar, a velocidade máxima de Usain Bolt foi medida em cerca de quarenta e quatro quilômetros por hora. Todos os animais desta lista são mais rápidos que ele. Vamos começar no oceano, com um recorde de velocidade de 1958.",
    "queries": [
@@ -114,6 +114,49 @@
    "photo_queries": [
     "orca",
     "killer whale"
+   ],
+   "footage": "commons",
+   "commons_queries": [
+    "Orcinus orca",
+    "killer whale",
+    "orca breaching"
+   ],
+   "commons_require_any": [
+    "orcinus orca",
+    "orcinus_orca",
+    "orca",
+    "killer whale",
+    "killer-whale",
+    "schwertwal"
+   ],
+   "commons_deny": [
+    "seaworld",
+    "sea world",
+    "captiv",
+    "show",
+    "shamu",
+    "marineland",
+    "loro parque",
+    "tank",
+    "skeleton",
+    "skull",
+    "dead",
+    "stranded",
+    "drawing",
+    "illustration",
+    "stamp",
+    "map",
+    "diagram",
+    "model",
+    "toy",
+    "museum",
+    "sculpture",
+    "statue",
+    "tilikum",
+    "kiska",
+    "keiko",
+    "aquarium",
+    "park"
    ]
   },
   {
@@ -125,26 +168,28 @@
    "text_pt": "Número nove: o cavalo puro-sangue de corrida. Em catorze de maio de 2008, no hipódromo Penn National, na Pensilvânia, uma potra de dois anos chamada Winning Brew percorreu dois furlongs, cerca de quatrocentos e dois metros, em vinte vírgula cinquenta e sete segundos. O Guinness World Records registra isso como setenta vírgula trinta e cinco quilômetros por hora, a maior velocidade já registrada para um cavalo de corrida. Um animal tão pesado correndo tão rápido é resultado de séculos de criação para corridas. Também é uma das medições mais limpas desta lista, cronometrada numa distância conhecida, num hipódromo de verdade. Mas um cavalo de corrida carrega um jóquei e corre numa pista preparada. O número oito corre na savana irregular, não carrega nada além de si mesmo, e costuma ser creditado com uma velocidade ainda maior, embora ninguém o tenha cronometrado com tanta precisão.",
    "queries": [
     "horse racing",
-    "racehorse",
-    "galloping horse"
+    "jockey horse race",
+    "racehorse"
    ],
    "must": [
     "horse racing",
+    "horse race",
     "racehorse",
     "race horse",
-    "horse race",
     "racehorses",
-    "thoroughbred",
-    "racing horse",
+    "jockey",
+    "racecourse",
     "horseracing",
     "racetrack",
-    "derby"
+    "thoroughbred"
    ],
    "photo_queries": [
     "horse racing",
+    "jockey",
     "racehorse",
-    "thoroughbred"
-   ]
+    "horse race"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 8,
@@ -154,7 +199,6 @@
    "text": "Number eight: the lion. Encyclopaedia Britannica says lions can run at up to about eighty kilometres per hour, fifty miles per hour. That's faster than the record racehorse, but here's the honest catch. It's an often-cited estimate, not a precise measurement like the horse's, and lions can only hold top speed for short bursts. That's why lions rely on stalking and teamwork. Lionesses, who do most of the hunting, creep as close as they can before the final sprint, because in a long chase the advantage swings to the prey. So why does the lion rank below number seven, an animal with a similar top speed? Because number seven's speed has been measured over distance, and it keeps running long after any lion would have given up. It's the marathon champion of the animal kingdom, and it evolved to escape a predator that no longer exists.",
    "text_pt": "Número oito: o leão. A Enciclopédia Britannica diz que leões podem correr a até cerca de oitenta quilômetros por hora. Isso é mais rápido que o cavalo recordista, mas aqui vai a ressalva honesta. É uma estimativa muito citada, não uma medição precisa como a do cavalo, e leões só mantêm a velocidade máxima em arrancadas curtas. Por isso os leões dependem de tocaia e trabalho em grupo. As leoas, que fazem a maior parte da caça, se aproximam o máximo possível antes do sprint final, porque numa perseguição longa a vantagem passa para a presa. Então por que o leão fica abaixo do número sete, um animal com velocidade máxima parecida? Porque a velocidade do número sete foi medida ao longo de uma distância, e ele continua correndo muito depois de qualquer leão ter desistido. É o campeão de maratona do reino animal, e evoluiu para fugir de um predador que não existe mais.",
    "queries": [
-    "lion running",
     "lioness",
     "lion"
    ],
@@ -166,8 +210,7 @@
     "panthera leo"
    ],
    "photo_queries": [
-    "lion running",
-    "lioness running",
+    "lioness",
     "lion"
    ]
   },
@@ -244,7 +287,9 @@
     "dead",
     "hand",
     "window",
-    "feeder"
+    "feeder",
+    "in the rain",
+    "arizona"
    ]
   },
   {
@@ -318,7 +363,12 @@
     "skull",
     "museum",
     "ring",
-    "ringing"
+    "ringing",
+    "tomaszow",
+    "polstianoi",
+    "fondo trasparente",
+    "apodidae",
+    "hirundinidae"
    ]
   },
   {
@@ -377,7 +427,12 @@
     "rabies",
     "sign",
     "dropping",
-    "guano"
+    "guano",
+    "brazilian free-tailed bat.jpg",
+    "22 july 2013",
+    "captured",
+    "held",
+    "glove"
    ]
   },
   {
@@ -396,10 +451,48 @@
     "golden eagles",
     "aquila chrysaetos"
    ],
-   "footage": "photos",
+   "footage": "commons",
    "photo_queries": [
     "golden eagle",
     "aquila chrysaetos"
+   ],
+   "commons_queries": [
+    "Aquila chrysaetos",
+    "golden eagle",
+    "Aquila chrysaetos flight"
+   ],
+   "commons_require_any": [
+    "aquila chrysaetos",
+    "aquila_chrysaetos",
+    "golden eagle",
+    "golden-eagle",
+    "steinadler",
+    "águila real",
+    "aigle royal",
+    "kungsörn"
+   ],
+   "commons_deny": [
+    "drawing",
+    "illustration",
+    "stamp",
+    "specimen",
+    "museum",
+    "egg",
+    "nest",
+    "chick",
+    "skull",
+    "map",
+    "falconry",
+    "glove",
+    "hand",
+    "coin",
+    "statue",
+    "sculpture",
+    "stuffed",
+    "taxiderm",
+    "range",
+    "diagram",
+    "prey"
    ]
   },
   {
@@ -533,7 +626,35 @@
   "sea eagle",
   "kite bird",
   "swallow",
-  "martin"
+  "martin",
+  "generated ai",
+  "ai generated",
+  "ai-generated",
+  "photorealistic",
+  "sea lions",
+  "animation"
  ],
- "deny_ids": []
+ "deny_ids": [
+  307555,
+  330874,
+  320960,
+  388021,
+  7969,
+  269663,
+  269664,
+  269667,
+  269669,
+  269901,
+  269902,
+  269898,
+  269899,
+  3344,
+  111244,
+  111240,
+  163298,
+  387867,
+  7602108,
+  184566,
+  319746
+ ]
 }
