@@ -118,5 +118,25 @@
   "views_28d": null,
   "watch_hours_28d": 2.9,
   "notes": "Metricool unchanged since 03/12 (lag); no new data"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "10:10",
+  "channel": "Wild Rank",
+  "source": "metricool",
+  "subscribers": 15,
+  "views_28d": null,
+  "watch_hours_28d": 8.0,
+  "notes": "weekly review; Metricool lags 2-3 days; 15 Shorts with data = 11,623 views (median 933); long videos 282 views total"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "10:10",
+  "channel": "Setup Rank",
+  "source": "metricool",
+  "subscribers": 2,
+  "views_28d": null,
+  "watch_hours_28d": 3.3,
+  "notes": "weekly review; Metricool lags (GTA 6 video not in data yet); 7 Shorts with data = 545 views (median 50); long videos 308 views total"
  }
 ]
