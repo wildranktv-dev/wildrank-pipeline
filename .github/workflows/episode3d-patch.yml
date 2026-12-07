@@ -1,0 +1,83 @@
+name: episode3d-patch
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        default: "cartoon/episodes/ep4-geladeira-da-vo.json"
+      prev_run:
+        description: "Run id whose frames/audio artifacts are reused"
+        required: true
+      first:
+        required: true
+      last:
+        required: true
+      release:
+        default: "piloto-3d-v2"
+      res:
+        default: "720x1280"
+      samples:
+        default: "20"
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio
+          path: aud
+          run-id: ${{ github.event.inputs.prev_run }}
+          github-token: ${{ github.token }}
+      - name: Render slice
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6
+          pip install -q bpy numpy
+          slug=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}'))['slug'])")
+          f=${{ github.event.inputs.first }}; l=${{ github.event.inputs.last }}
+          per=$(( (l - f + 4) / 4 ))
+          a=$(( f + ${{ matrix.part }} * per )); b=$(( a + per - 1 )); [ $b -gt $l ] && b=$l
+          echo "frames $a..$b"
+          python cartoon/fridge3d.py aud/${slug}_timeline.json aud/${slug}_mix.wav out3d --res ${{ github.event.inputs.res }} --samples ${{ github.event.inputs.samples }} --fps 24 --frames $a:$b 2>&1 | grep -E "frame |done|Error|Traceback" || true
+          ls out3d/frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: patch-${{ matrix.part }}
+          path: out3d/frames
+  finish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: prev
+          run-id: ${{ github.event.inputs.prev_run }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: patch
+          pattern: patch-*
+      - name: Finish and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q pillow numpy
+          slug=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}'))['slug'])")
+          mkdir frames && cp prev/frames-*/*.png frames/ && cp patch/patch-*/*.png frames/
+          ls frames | wc -l
+          python cartoon/finish3d.py ${{ github.event.inputs.episode }} prev/audio/${slug}_timeline.json prev/audio/${slug}_mix.wav frames 24 ${slug}_3d.mp4
+          gh release upload "${{ github.event.inputs.release }}" ${slug}_3d.mp4 --clobber

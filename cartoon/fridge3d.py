@@ -152,10 +152,10 @@ def box(name, material, loc, size, bevel=0.03):
 
 # ---- fridge interior: walls, ridges, glass shelves, background food ----
 box("back", M["plastic"], (0, 2.4, 2.0), (8.4, 0.2, 16.0), 0)
-box("left", M["plastic"], (-4.1, -1.5, 2.0), (0.2, 9, 16.0), 0)
-box("right", M["plastic"], (4.1, -1.5, 2.0), (0.2, 9, 16.0), 0)
-box("ceiling", M["plastic"], (0, -1.5, 8.0), (8.4, 9, 0.2), 0)
-box("bottom", M["plastic"], (0, -1.5, -4.2), (8.4, 9, 0.2), 0)
+box("left", M["plastic"], (-4.1, -6.0, 2.0), (0.2, 18, 16.0), 0)
+box("right", M["plastic"], (4.1, -6.0, 2.0), (0.2, 18, 16.0), 0)
+box("ceiling", M["plastic"], (0, -6.0, 8.0), (8.4, 18, 0.2), 0)
+box("bottom", M["plastic"], (0, -6.0, -4.2), (8.4, 18, 0.2), 0)
 box("shelf3", M["glass"], (0, 0.2, 6.65), (8.0, 4.4, 0.1), 0.01)
 box("shelf3trim", M["trim"], (0, -2.02, 6.65), (8.0, 0.12, 0.2), 0.03)
 for z in (1.0, 2.0, 3.0, 5.2, 6.2):
@@ -528,6 +528,34 @@ for f in range(1, NF + 1):
     cam.data.keyframe_insert("lens", frame=f); cam.data.dof.keyframe_insert("focus_distance", frame=f)
 
 sc.frame_start, sc.frame_end = 1, NF
+if opt.get("still"):
+    # channel art: everyone lit by the open door, front camera
+    kind = opt["still"]
+    f0 = int(next(s["start"] for s in timeline if s.get("who") == "vo") * FPS) + 10
+    sc.frame_set(f0)
+    cam.animation_data_clear(); cam.data.animation_data_clear()
+    for n, c in CH.items():  # neutral happy pose facing camera
+        c["root"].animation_data_clear(); c["root"].location = c["home"]; c["root"].rotation_euler = (0, 0, 0)
+        c["root"].scale = (1, 1, 1)
+        c["mouth"].animation_data_clear(); c["mouth"].scale = (1.35, 0.35, 0.42)
+        for e in c["eyes"]:
+            for o in (e["eye"], e["pupil"], e["brow"]): o.animation_data_clear()
+            e["eye"].scale = (1.1, 1.1, 1.1); e["pupil"].location = e["phome"]; e["pupil"].scale = (1, 0.35, 1)
+            e["brow"].location = e["bhome"] + Vector((0, 0, 0.08)); e["brow"].rotation_euler = e["brot"]
+        for a in c["arms"]:
+            a["p"].animation_data_clear(); a["p"].rotation_euler = (0, a["side"] * -0.6, 0)
+    for L in (L_door, L_bulb, L_fill): L.data.animation_data_clear()
+    L_door.data.energy = 1700; L_bulb.data.energy = 200; L_fill.data.energy = 160
+    if kind == "banner":
+        cam.location = Vector((0, -9.0, 1.6)); cam.data.lens = float(opt.get("lens", 19)); look_at(cam, Vector((0, 0.3, 1.6)))
+        cam.data.shift_x = float(opt.get("shiftx", -0.24)); cam.data.shift_y = float(opt.get("shifty", -0.02))
+    else:  # avatar: the tub
+        h = CH["pote"]["home"]; cam.location = Vector((h.x, h.y - 3.4, 1.15)); cam.data.lens = 40
+        look_at(cam, Vector((h.x, h.y, 1.0)))
+    cam.data.dof.focus_distance = 6.5 if kind == "banner" else 3.3
+    sc.render.filepath = str(OUT / f"{kind}.png")
+    bpy.ops.render.render(write_still=True)
+    print("still", kind); sys.exit(0)
 frames = OUT / "frames"; frames.mkdir(parents=True, exist_ok=True)
 a, b = (int(x) for x in opt.get("frames", f"1:{NF}").split(":"))
 sc.render.image_settings.file_format = "PNG"
