@@ -96,3 +96,29 @@ One entry per production run (newest first). Format:
 - Avoid: "you still believe"/"everyone is wrong" framing, unsourced memory spans ("goldfish remember 5 months" is a viral
   claim without a clear study → we say "weeks to months" per Culum Brown), bullfighting footage (bull myth skipped), lemmings
   (no licensed footage).
+
+## 2026-12-07 — weekly growth review (both channels)
+Sources: vidIQ "First 10 Videos" study (vidiq.com/research/youtube-first-10-videos-study, Jul 2026); vidIQ "Related
+Links" (vidiq.com/blog/post/youtube-related-links-connect-shorts-long-videos); vidIQ "Get more views on Shorts 2026";
+Metricool YouTube Study 2026 via Tubefilter (03/08/2026); Canaltech 23/09/2026 (Logitech G PLAY 2026 launches in
+Brazil); TecMundo / Olhar Digital / Tecnoblog Natal gift guides and "mouse gamer barato a partir de R$ 100" guide;
+A-Z Animals "2026 census of new species" (Feb 2026); NPR/phys.org 04/12/2026 (frozen bat museum samples).
+YouTube view counts of competitors not reachable from this run (no YouTube access), so evidence is studies + visibility.
+- New channels (vidIQ, 448k channels): Shorts median ~1,300 views/30 days and FLAT from upload 1 to 10; long videos
+  start at ~180 and grow ~51% by upload 10; the best of the first 10 is 6.5x (Shorts) / 10.8x (long) the first. → More
+  uploads = more outlier chances; our long videos should improve with count, but ours are below median today.
+- Shorts → long bridge: YouTube "Related video" link on each Short (Studio, desktop, verified channel only); vidIQ calls
+  it the most direct way to turn Shorts reach into long-form views. Shorts length 15–35 s to test; push mostly in the
+  first 24–72 h (matches our 72 h rule); 2–3 hashtags; CTA ≤ 2 s.
+- Metricool 2026 study (800k videos): Shorts = 61% of views, long-form views +76% YoY but watch time only +11% and
+  engagement -45% → viewers leave long videos sooner; 2–4 long videos/week recommended (we do 3 + 2, fine).
+- Wild Rank topics: no viral new-species story this week worth a full video (news is virology on museum bat samples,
+  pigeon "drones" — not our tone). Evergreen ranking demand stays the play; "A vs B" (lion vs tiger) is a classic
+  search query that could help long videos, which depend on search/suggested more than Shorts do.
+- Setup Rank (Brazil): Logitech launched in Brazil the PRO X Superlight 2 SE (60 g, 88 h, 1,000 Hz, R$ 699,90 suggested,
+  R$ 300 below the original) and the PRO X3 Superstrike (135 h, 8,000 Hz wireless, R$ 1.299,90) in Oct 2026 → a true
+  "vale a pena?" / "vs" moment in our best category (mouse). Natal gift guides from TecMundo, Olhar Digital, Fast
+  Company Brasil and KaBuM hotsite confirm seasonal demand (already planned for 08/12). Budget mouse guides
+  ("a partir de R$ 100", "até R$ 100") are a recurring search format on Tecnoblog and others.
+- Adopt: Related-video link (owner), mouse-first Setup topics, Superlight 2 SE vs Superlight 2 "vale a pena?", physical-
+  power topics first on Wild Rank, lion vs tiger earlier for search. Avoid: inventing launch "deals", single exact prices.

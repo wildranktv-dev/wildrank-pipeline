@@ -133,3 +133,33 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   ("Goldfish Remember for Months"), the 3 most famous myths stated in the first 8 s, myth → truth → source per item, and
   each Short description points to the full ranking. Next lever to test if long views stay < 100: a Short that is a
   direct trailer of the long video (same thumbnail promise) scheduled on the long video's day.
+
+## Both channels — 2026-12-07 weekly growth review (Metricool, lags 2–3 days; data up to ~05/12)
+- Wild Rank, 15 Shorts with data: 11,623 views, median 933. Ranked by views/hour since publication: great white 1.8 t
+  (15.3/h), piranha 30x (12.8/h), saltwater croc 3,700 lbs (11.3/h), trap-jaw ant 145 mph (10.0/h), elephant 0 bones
+  (9.6/h), alligator 2,125 lbs (8.9/h), beetle carries 100x (8.8/h), mite (7.7/h), harpy talons vs grizzly (7.3/h), beetle
+  1,141x (6.6/h). Losers: mantis shrimp 23 m/s (3.1/h), tardigrade 10 days in space 129 (2.0/h), wood frog 218 days
+  frozen 124 (1.5/h), crab 21, gorilla 28. Subscribers 15 (+12 in 7 days).
+- New pattern (hypothesis, 13 vs 2 samples): every Short ≥ 600 views is a FORCE/POWER claim (bite, pull, carry, punch
+  speed, talons); the two "survival/endurance" Shorts (frog frozen, tardigrade in space) stalled at ~125 even with a
+  concrete number and the tardigrade's high 59 s average. A number is necessary but not sufficient: a physical power the
+  viewer can picture beats an abstract endurance record. Prefer topics with physical-power numbers for Shorts
+  (fastest, jumpers, loudest) and put endurance/longevity Shorts last in each `shorts` order. Re-check at 15 samples.
+- Benchmark (vidIQ First 10 Videos study, July 2026, 448k new channels): median Short ~1,300 views in 30 days, median
+  long video 180–270. Our Wild Rank Shorts are at the median (not yet outliers); our long videos (8–161) are BELOW it.
+- Long videos are the bottleneck on both channels: Wild Rank long views 282 total from ~11.6k Shorts views (2.4%);
+  long-form watch time ~8.0 h. Animal Myths has the best retention (3:29 average) but only 8 views in Metricool (lag).
+  Lever with the best evidence: YouTube's "Related video" link on every Short pointing to its long video (vidIQ calls it
+  the most direct Shorts → long bridge). Only settable in YouTube Studio on desktop (verified channel); Metricool/API
+  can't → owner action. Until it is set, each Short description already says "Full Top 10 on the channel".
+- Setup Rank, 7 Shorts with data: 545 views, median 50. Average view duration 3–5 s on 6 of 7 (instant swipe).
+  Category beats title: all 3 MOUSE Shorts got 116–136 views (Viper V3 Pro 54 g, 31 s average!, Superlight 2, X11),
+  while keyboard/headset Shorts got 27–50 even with numbers (0,1 mm, 50 h, 165 g). The "number in every title" rule from
+  Wild Rank is NOT confirmed on Setup Rank; keep it, but prioritise mouse topics (best long video too: mouses 193 vs
+  teclados 100 vs headsets 15). The first `hook` Shorts (GTA 6) only go out from 10/12 → measure then.
+- 21:00 test, mid-point (ends 15/12): Wild Rank 21:00 mean 910 views (n=4) vs 18:00 756 (n=7) vs 12:00 672 (n=4) →
+  21:00 is not weaker, keep. Setup Rank 21:00 mean 34 (n=2, both keyboard/headset) vs 12:00 100 (n=3, 2 mouse) →
+  confounded by category, keep testing; decide on 15/12 with ≥ 5 Shorts per slot.
+- Low-views flags: Wild Rank long Strongest Bites 39 and Superpowers 74 after > 72 h; Setup Rank long Headsets 15 after
+  > 72 h; Setup Shorts Huntsman 42, G Pro X TKL 40, G203 50, G435 27 after > 72 h (cause: non-mouse category + no
+  scroll-stopping first frame; fix already in production = `hook`). Wild Rank Shorts crab/gorilla (known causes).

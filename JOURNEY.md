@@ -96,11 +96,29 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Aprendizado: Shorts que pareciam fracassos em 14–41 h (formiga 10, elefante 12, ácaro 32) passaram de 1.200 depois.
   Short só é julgado com 72 h. O gargalo agora são os vídeos longos: os Shorts ainda não levam público para eles.
 
+### 07/12/2026 — 1ª revisão semanal de crescimento
+- Números (Metricool, atraso de 2–3 dias): Wild Rank 15 inscritos (+12 na semana), 15 Shorts com dados somam 11.623
+  views (mediana 933; 10 deles acima de 600), longos somam 282 views e ~8,0 h. Setup Rank 2 inscritos, 7 Shorts somam
+  545 views (mediana 50), longos 308 views e ~3,3 h.
+- Comparação com o mercado (estudo vidIQ de 448 mil canais novos): nossos Shorts do Wild Rank estão na mediana de canal
+  novo (~1.300 em 30 dias); os longos dos dois canais estão abaixo da mediana (180–270).
+- Aprendizados: (1) no Wild Rank todo Short acima de 600 views é número de FORÇA/VELOCIDADE (mordida, puxar, carregar,
+  soco); recordes de resistência (sapo congelado, tardígrado no espaço) travaram em ~125 mesmo com número. (2) No Setup
+  Rank a categoria pesou mais que o título: os 3 Shorts de mouse fizeram 116–136; teclado/headset 27–50. (3) Os longos
+  são o gargalo: Shorts ainda não levam público para eles → ligar cada Short ao seu longo pelo "vídeo relacionado" do
+  YouTube Studio (ação do dono).
+- Mudanças: filas de temas reordenadas (força/velocidade primeiro no Wild Rank, novo tema "tiny-giants"; mouse primeiro no
+  Setup Rank depois de Natal e mitos, com "Superlight 2 SE vs Superlight 2: vale a pena?" e "mouse barato por faixa").
+  Horários sem mudança: teste das 21h segue até 15/12 (no Wild Rank as 21h estão na frente até agora).
+- Problema encontrado: o workflow de legendas (localize) falha em cerca de metade das execuções com erro 403 do YouTube,
+  muito provavelmente cota diária da API esgotada (ele reconfere todos os vídeos a cada 30 min). Reportado ao dono.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
    GitHub Actions → conferência visual quadro a quadro → publicação agendada (Metricool).
-3. Cada vídeo longo gera 10 Shorts; publicar Shorts todos os dias em horários fixos.
+3. Cada vídeo longo gera 10 Shorts; publicar Shorts todos os dias em horários fixos. Julgar um Short só com 72 h
+   (comprovado duas vezes: Shorts com 10–30 views em 1–2 dias passaram de 1.200 depois).
 4. Embalagem honesta que gera clique: título curto com número concreto e verdadeiro; gancho que cumpre a promessa em
    até 8 s; nada de falso positivo.
 5. Medir sempre: diagnóstico de cada vídeo fraco, revisão semanal com mercado, mudanças registradas e comparadas.

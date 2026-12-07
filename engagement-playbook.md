@@ -45,6 +45,12 @@ do not raise the median, they only widen the spread (more hits AND more flops): 
 ## Shorts
 - The hook is the first second (image + one sentence). Swipe-away rate is the key metric.
 - 20–40 s, no dead seconds, ending that loops into the start, 2–3 hashtags max.
+- Judge a Short only at ≥ 72 h (confirmed 04/12 and 07/12: Shorts at 10–30 views after 1–2 days later passed 1,200).
+- Every Short should carry YouTube's "Related video" link to its long video (Studio, desktop) — the honest bridge from
+  Shorts reach to long-form views; the Short must genuinely be a piece of that long video (07/12/2026).
+- Wild Rank (our data, 07/12): a concrete number about a PHYSICAL POWER the viewer can picture (bite, pull, speed)
+  wins; abstract endurance records underperform even with a number. Setup Rank: the product category (mouse) mattered
+  more than the number in the title so far.
 
 ## Monetization guardrail
 YouTube's July 2026 clarification of "inauthentic content" demonetizes generic/repetitive/template content,
