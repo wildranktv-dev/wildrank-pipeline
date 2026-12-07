@@ -159,7 +159,9 @@ def main(ep_path, fake=False):
     for seg in timeline:
         s = int(seg["start"] * SR); mix[s:s + len(seg["audio"])] += seg["audio"]
     mix = np.clip(mix, -1, 1)
-    audio_path = work / "mix.wav"
+    audio_path = out / f"{slug}_mix.wav"
+    (out / f"{slug}_timeline.json").write_text(json.dumps(
+        [{k: v for k, v in sg.items() if k != "audio"} for sg in timeline], ensure_ascii=False, indent=1))
     with wave.open(str(audio_path), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((mix * 32767).astype(np.int16).tobytes())
