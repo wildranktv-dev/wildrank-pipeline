@@ -39,9 +39,12 @@ for i, f in enumerate(files):
     im = Image.open(f).convert("RGB").resize((W, H), Image.LANCZOS)
     d = ImageDraw.Draw(im, "RGBA")
     ban = ep["banner"]
-    bw = d.textlength(ban, font=f_ban)
+    fb = f_ban
+    while d.textlength(ban, font=fb) > 900:
+        fb = ImageFont.truetype(FONT, fb.size - 2)
+    bw = d.textlength(ban, font=fb)
     d.rounded_rectangle([(W - bw) / 2 - 28, 150, (W + bw) / 2 + 28, 236], radius=26, fill=(15, 14, 28, 200))
-    d.text((W / 2, 193), ban, font=f_ban, fill=(255, 210, 63), anchor="mm")
+    d.text((W / 2, 193), ban, font=fb, fill=(255, 210, 63), anchor="mm")
     cur = next((s for s in timeline if s["start"] - 0.05 <= t <= s["end"] + 0.12), None)
     if cur:
         c = ep["characters"][cur["who"]]
