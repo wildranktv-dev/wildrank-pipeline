@@ -1,0 +1,76 @@
+name: blender3d
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode json"
+        default: "cartoon/episodes/ep3-pote-sorvete.json"
+      audio_release:
+        description: "Release holding <slug>_timeline.json and <slug>_mix.wav"
+        default: "piloto-audio"
+      release:
+        default: "piloto-3d"
+      res:
+        default: "540x960"
+      samples:
+        default: "16"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6
+          pip install -q bpy numpy
+      - name: Render part
+        run: |
+          slug=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}'))['slug'])")
+          base=https://github.com/${{ github.repository }}/releases/download/${{ github.event.inputs.audio_release }}
+          curl -sL -o tl.json $base/${slug}_timeline.json
+          curl -sL -o mix.wav $base/${slug}_mix.wav
+          n=$(python -c "import wave;w=wave.open('mix.wav');print(int(w.getnframes()/w.getframerate()*24))")
+          per=$(( (n + 3) / 4 ))
+          a=$(( ${{ matrix.part }} * per + 1 )); b=$(( a + per - 1 )); [ $b -gt $n ] && b=$n
+          echo "frames $a..$b of $n"
+          python cartoon/blender3d.py tl.json mix.wav out3d --res ${{ github.event.inputs.res }} --samples ${{ github.event.inputs.samples }} --fps 24 --frames $a:$b 2>&1 | grep -E "frame |done|Error|Traceback" || true
+          ls out3d/frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.part }}
+          path: out3d/frames
+  finish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Finish and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q pillow
+          mkdir frames && cp parts/*/*.png frames/
+          slug=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}'))['slug'])")
+          base=https://github.com/${{ github.repository }}/releases/download/${{ github.event.inputs.audio_release }}
+          curl -sL -o tl.json $base/${slug}_timeline.json
+          curl -sL -o mix.wav $base/${slug}_mix.wav
+          python cartoon/finish3d.py ${{ github.event.inputs.episode }} tl.json mix.wav frames 24 ${slug}_3d.mp4
+          tag="${{ github.event.inputs.release }}"
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "3D pilot (Blender)"
+          gh release upload "$tag" ${slug}_3d.mp4 --clobber
