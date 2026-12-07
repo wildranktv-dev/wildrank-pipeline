@@ -163,7 +163,9 @@
     "terra x",
     "slow motion",
     "woman",
-    "swims"
+    "swims",
+    "ballance",
+    "5430"
    ]
   },
   {
@@ -647,7 +649,12 @@
   "stallion",
   "countryside",
   "cartoon horse",
-  "horse animation"
+  "horse animation",
+  "harness racing",
+  "trotter",
+  "chariot races",
+  "roman chariot",
+  "four-in-hand"
  ],
  "deny_ids": [
   3344,
@@ -699,6 +706,10 @@
   387867,
   388021,
   7602108,
-  7352736
+  7352736,
+  7494113,
+  7398644,
+  7398650,
+  380420
  ]
 }
