@@ -134,6 +134,20 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   às 3 da manhã" (38 s), capa e foto de perfil, 11 Shorts antigos viraram rascunho, tarefa Setup Rank desligada e nova
   tarefa "Geladeira da Vó" (ter/qui 10h43).
 
+### 08/12/2026 — Geladeira da Vó: 1º episódio no ar e o 2º renderizado
+- Publicação: "POV: a geladeira da vó às 3 da manhã" agendado para hoje 18:00 (1º episódio do canal novo, 38 s).
+  Novo: "POV: o tomate descobriu que é fruta" (42 s), agendado para 09/12 18:00. Fato verdadeiro no roteiro: para a
+  botânica o tomate é fruto (nasce da flor e tem sementes).
+- Pesquisa de mercado: as "novelinhas de frutas" com IA (Moranguete, Abacatudo) seguem em alta no Brasil (~400 mil
+  seguidores na maior conta), mas com críticas por tramas de abuso num visual que atrai criança; o formato que funciona é
+  rosto do personagem no 1º quadro + frase forte + série recorrente. Adotado: gancho direto, crise de identidade (tema
+  leve), bordão "Eu sou feijão!" como fecho.
+- Números (Metricool, atraso 2–3 dias): o canal ainda só tem dados do antigo Setup Rank: 10 vídeos, 853 views em 14 dias,
+  2 inscritos. Ponto de partida para comparar os episódios.
+- Aprendizado: as vozes brasileiras da ElevenLabs passaram a funcionar (o ep5 já usa); na conferência, a última fala saiu
+  de perfil e com meio rosto fora do quadro (o personagem continuava virado para o "culpado"); corrigido no código e
+  re-renderizado só o trecho final, sem pagar voz de novo.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

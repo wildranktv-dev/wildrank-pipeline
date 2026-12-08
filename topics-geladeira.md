@@ -2,8 +2,8 @@
 Elenco fixo: Pote de Sorvete (é feijão), Ovo (medroso), Refri (agitado), Limão (ranzinza), Pudim (diva), Tomate,
 Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 
-- [x] POV: a geladeira da vó às 3 da manhã (ep4-geladeira-da-vo, já renderizado; publicar no 1º dia do canal novo)
-- [ ] POV: o tomate descobriu que é fruta (crise de identidade; o Limão confirma; fato verdadeiro de botânica)
+- [x] POV: a geladeira da vó às 3 da manhã (ep4-geladeira-da-vo; agendado 08/12/2026 18:00)
+- [x] POV: o tomate descobriu que é fruta (ep5-tomate-fruta; renderizado 08/12, publicação 09/12 18:00)
 - [ ] POV: o pudim vai pra festa e ninguém mais (Pudim diva, todos com ciúmes; Ovo quer ir junto)
 - [ ] POV: a vó fazendo faxina na geladeira (todos se escondem atrás do Refri; quem venceu a validade?)
 - [ ] POV: chegou visita e a vó tirou o refri "bom" do fundo (o Refri se acha; o outro refri é de ontem)

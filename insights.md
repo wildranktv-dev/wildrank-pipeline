@@ -175,3 +175,15 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   rule → default deny tags `generated ai`, `ai generated`, `photorealistic`; in QA treat too-perfect "cinematic" clips as
   suspect and deny their ids. Also: "lion running"/"horse racing" queries return green-screen cartoon animations; orca
   and golden eagle are safer from Wikimedia Commons (Pixabay "golden eagle" includes buzzards and bald-eagle juveniles).
+
+## Geladeira da Vó — 2026-12-08 (1st production run of the new format)
+- No episode has data yet: ep4 "POV: a geladeira da vó às 3 da manhã" goes out 08/12 18:00, ep5 "POV: o tomate
+  descobriu que é fruta" 09/12 18:00. Baseline to beat = the old Setup Rank content on the same channel (Metricool,
+  24/11–08/12, lag 2–3 days): 10 videos with data, 853 views; Shorts 27–136 (avg view 3–12 s, except Viper V3 Pro 31 s);
+  2 subscribers. Measure each episode at 48 h: views, average view duration (target > 50% of length = 20 s+), likes.
+- Production lessons: (1) ElevenLabs shared Brazilian voices now work (ep5 used BR voices; ep4 used English premade
+  voices speaking PT) → the cast's voices changed between ep4 and ep5; from ep6 keep the same BR voice per character
+  (voices.py picks the most used free BR voice per gender/age, so keep the same cast order/criteria or pin `voice_id`).
+  (2) After a `turn`, the closing speaker used to stay rotated toward the target → punchline in profile, half face off
+  frame; fixed in fridge3d.py (speaker faces the camera). (3) Door-open close-ups of the white tub are very bright;
+  watch in QA. (4) ~470 characters of dialogue ≈ 42 s with BR voices; keep scripts ≤ 450 characters for 30–40 s.
