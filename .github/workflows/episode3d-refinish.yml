@@ -1,0 +1,46 @@
+name: episode3d-refinish
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        default: "cartoon/episodes/ep4-geladeira-da-vo.json"
+      run_a:
+        description: "Run id with the audio + main frames"
+        required: true
+      run_b:
+        description: "Optional patch run id with extra frames (patch-*)"
+        default: ""
+      release:
+        default: "piloto-3d-v2"
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  finish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: a
+          run-id: ${{ github.event.inputs.run_a }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        if: github.event.inputs.run_b != ''
+        with:
+          path: b
+          run-id: ${{ github.event.inputs.run_b }}
+          github-token: ${{ github.token }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q pillow numpy
+          slug=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}'))['slug'])")
+          mkdir frames && cp a/frames-*/*.png frames/ 2>/dev/null; [ -d b ] && cp b/patch-*/*.png frames/ 2>/dev/null; true
+          ls frames | wc -l
+          python cartoon/finish3d.py ${{ github.event.inputs.episode }} a/audio/${slug}_timeline.json a/audio/${slug}_mix.wav frames 24 ${slug}_3d.mp4
+          gh release upload "${{ github.event.inputs.release }}" ${slug}_3d.mp4 --clobber
