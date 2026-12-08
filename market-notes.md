@@ -140,3 +140,23 @@ YouTube view counts of competitors not reachable from this run (no YouTube acces
   first (hummingbird 385 body lengths/s, 12 g bat 160 km/h).
 - Avoid: sailfish/marlin/horsefly numbers as fact, "fastest animal ever" for the bat without the caveat, fight/kill
   footage (deny kill/carcass/blood), captive orca shows (deny seaworld/trainer/performance).
+
+## 2026-12-08 — Geladeira da Vó — ep5 (tomate descobriu que é fruta)
+Sources: O Povo 06/04/2026 ("novela de Moranguete e Abacatudo vira febre"); OpusClip blog "AI Talking Object Videos"
+(2026, vendor content, unsourced numbers treated as marketing); Know Your Meme "AI Food Yelling At You"; YouTube Blog BR
+"A nova onda da animação" (11/06/2026); TecMundo (Brasil entre os que mais consomem "slop" de IA no YouTube).
+YouTube view counts of competitors not reachable from this run.
+- Brazil: AI fruit "novelinhas" (Moranguete, Abacatudo, Brigadeiro x Pão de Queijo) are still a craze on Instagram/TikTok:
+  "Mundo das Frutas" ~400k followers, "História das Frutas Falantes" ~69.7k; serialized melodrama, twists, very Brazilian
+  dialogue, many near-identical copycat accounts. Criticism: storylines with abuse/violence in a cartoon look that
+  attracts children.
+- International: "AI food yelling at you" (food scolding the viewer) is a confirmed meme; talking-object guides push face
+  in the first frame at peak expression, tight framing, one recurring object turned into a series, setup → escalation →
+  button.
+- YouTube (BR survey, Apr 2025): 67% of Brazilian animation fans like independent YouTube series as much as or more than
+  studio series → original recurring cast is the right bet.
+- Adopt: first line = the character's face + a bold claim ("Acabei de descobrir que eu sou fruta!"); identity-crisis
+  premise (relatable, family-safe); recurring callback (pote = feijão) as the button; a true fact said clearly (tomato is
+  botanically a fruit: develops from the flower and carries seeds).
+- Avoid: telenovela abuse/violence plots, copying fruit-novela character names, generic AI-slop look (we keep scripted 3D
+  cast), food "shaming the viewer" tone.
