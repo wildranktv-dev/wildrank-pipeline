@@ -10,7 +10,7 @@ on:
       res:
         default: "720x1280"
       samples:
-        default: "20"
+        default: "16"
       reuse_audio:
         description: "true = reuse timeline/mix already in the release (no new TTS)"
         default: "false"
@@ -54,7 +54,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7]
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -70,10 +70,10 @@ jobs:
           pip install -q bpy numpy
           slug=${{ needs.voices.outputs.slug }}
           n=$(python -c "import wave;w=wave.open('aud/${slug}_mix.wav');print(int(w.getnframes()/w.getframerate()*24))")
-          per=$(( (n + 7) / 8 ))
+          per=$(( (n + 11) / 12 ))
           a=$(( ${{ matrix.part }} * per + 1 )); b=$(( a + per - 1 )); [ $b -gt $n ] && b=$n
           echo "frames $a..$b of $n"
-          python cartoon/fridge3d.py aud/${slug}_timeline.json aud/${slug}_mix.wav out3d --res ${{ github.event.inputs.res }} --samples ${{ github.event.inputs.samples }} --fps 24 --frames $a:$b 2>&1 | grep -E "frame |done|Error|Traceback|line [0-9]" || true
+          python cartoon/fridge3d.py aud/${slug}_timeline.json aud/${slug}_mix.wav out3d --episode ${{ github.event.inputs.episode }} --res ${{ github.event.inputs.res }} --samples ${{ github.event.inputs.samples }} --fps 24 --frames $a:$b 2>&1 | grep -E "frame |done|Error|Traceback|line [0-9]" || true
           ls out3d/frames | wc -l
       - uses: actions/upload-artifact@v4
         with:

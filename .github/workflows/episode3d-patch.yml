@@ -50,7 +50,7 @@ jobs:
           per=$(( (l - f + 4) / 4 ))
           a=$(( f + ${{ matrix.part }} * per )); b=$(( a + per - 1 )); [ $b -gt $l ] && b=$l
           echo "frames $a..$b"
-          python cartoon/fridge3d.py aud/${slug}_timeline.json aud/${slug}_mix.wav out3d --res ${{ github.event.inputs.res }} --samples ${{ github.event.inputs.samples }} --fps 24 --frames $a:$b 2>&1 | grep -E "frame |done|Error|Traceback" || true
+          python cartoon/fridge3d.py aud/${slug}_timeline.json aud/${slug}_mix.wav out3d --episode ${{ github.event.inputs.episode }} --res ${{ github.event.inputs.res }} --samples ${{ github.event.inputs.samples }} --fps 24 --frames $a:$b 2>&1 | grep -E "frame |done|Error|Traceback" || true
           ls out3d/frames | wc -l
       - uses: actions/upload-artifact@v4
         with:

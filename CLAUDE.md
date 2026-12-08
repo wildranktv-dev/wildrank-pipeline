@@ -94,32 +94,34 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 - Footage only from Pixabay, or Wikimedia Commons with CC0/public-domain/CC BY licences (credited). Narration is an AI voice
   (disclosed in the description).
 
-# Setup Rank (@SetupRank) — second channel, Portuguese (Brazil)
-Channel ID UC0yBf_m6h0EnOBoijVSM2Lg. Metricool brand/blogId 8422245, timezone America/Sao_Paulo.
-Same renderer; jobs live in `jobs/setup/<slug>.json` following `jobs/setup/melhores-mouses-gamer-2026.json`
-(lang "pt", voice_id 7lu3ze7orhWaNeSPowWx, brand "SETUP RANK", always_illustrative, photos, deny/pool lists).
-- Topic queue: `topics-setup.md`. `shorts` = all 10 ranks; Video Tue and Thu 16:00 (see step 6). Shorts fill the free 12:00/18:00/21:00 slots
-  of the next 7 days (getScheduledPosts of 8422245), the rest go to `shorts-queue.md` like Wild Rank.
-- Each product segment has a spec card: `specs` (4 short lines), `tier`, `for`. Specs only from manufacturer pages or
-  reputable reviews (Tom's Hardware, PC Gamer, RTINGS…); no prices in the script (they change), say "em promoção" at most.
-  Exception (owner, 02/12/2026): gift guides and budget-tier videos may use APPROXIMATE price ranges ("até ~R$ 150",
-  "R$ 150–300"), checked on Amazon Brasil/big stores on the day of the run, always with "preços aproximados na data do
-  vídeo; confira no link" in the narration and description. Never a single exact price, never "menor preço"/fake deals.
-- Packaging (owner, 02/12/2026, Setup Rank views far below Wild Rank): (1) every product segment has `hook` = the most
-  striking TRUE spec in ≤ 18 characters (e.g. "Só 165 g sem fio", "120 h de bateria"); the Short shows it big in the
-  first 3 s and the spec card only after that; (2) ride real moments honestly: tie topics to what people are searching
-  now (big game launches, Natal/Black Friday, big events) when the products genuinely fit; name the game/event only in
-  title/script, never its images, logos or footage, and never imply a platform/feature the game doesn't have (e.g. GTA 6
-  is console-only); (3) vary formats (vs, "vale a pena?", tier list, myths) instead of back-to-back "10 melhores";
-  (4) myth-vs-truth Shorts (DPI, polling rate, 7.1, RGB) are a good fit because they don't depend on product footage.
-- Footage is generic (Pixabay video + photos) with "Imagem ilustrativa". QA the frame grid: no off-topic images (pianos, cartoons,
-  people-only office scenes, fire), no visible brand logos that contradict the product (e.g. Corsair on a Logitech segment),
-  no game/character IP. Block bad items with `deny` tags or `deny_ids` and re-render.
-- Description: Amazon links `https://www.amazon.com.br/s?k=<produto>&tag=setuprank-20` for every product, the official
-  disclosure "Como Associado Amazon, ganho com compras qualificadas." ONCE, discreetly near the end (required by the
-  Associates program — the owner asked to keep it minimal, never drop it), sources, "imagens ilustrativas", "narração com voz de IA".
-- Publish via Metricool: type video, public, madeForKids false, category SCIENCE_TECHNOLOGY, thumbnail, first comment =
-  "🏆 O #1 do ranking: <produto> → <link Amazon com tag> (link de afiliado) | Todos os links na descrição." + a question.
-  (Pinning is not possible via Metricool/API; the owner's browser is needed. Mention in the report that it can be pinned.)
-  Shorts: type short, text with "Link de afiliado: <link Amazon com tag>" (short label, not the long sentence).
-- Pushes that change only render.py don't trigger renders; dispatch render.yml with input job=<path> if needed.
+# Geladeira da Vó — second channel (replaces Setup Rank since 07/12/2026), Portuguese (Brazil)
+Same YouTube channel as the old Setup Rank (ID UC0yBf_m6h0EnOBoijVSM2Lg), Metricool brand/blogId 8422245, timezone
+America/Sao_Paulo. Owner, 07/12/2026: Setup Rank no longer exists; the channel is now "Geladeira da Vó": short 3D comedy
+episodes (POV format) where the food in grandma's fridge talks. Family humor that makes kids AND adults laugh. Strategy and
+market research: `cartoon/STRATEGY.md`. Old peripheral videos are to be made private (owner's decision); the old Setup Rank
+rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
+
+## How an episode is made
+1. Topic: next unchecked line in `topics-geladeira.md` (vary situations; seasonal ones on their date).
+2. Script `cartoon/episodes/<slug>.json` following `cartoon/episodes/ep4-geladeira-da-vo.json`: 30–45 s, 8–14 lines,
+   POV title, `banner`, `star` (the character the punchline lands on), cast from the builder library in
+   `cartoon/fridge3d.py` (`BUILDERS`: limao, pote, ovo, garrafa, tomate, pudim, manteiga) plus off-screen voices (vó).
+   Events: `{"event": "door", "dur": 2.2}` (door opens, light floods, everyone freezes), `"stay_open": true`,
+   `{"event": "turn", "target": <name>}` (everyone turns to the guilty one). A new character = a new builder function in
+   fridge3d.py (primitives + `face()` + `arms()`), tested locally with `pip install bpy` at 270x480 / 6 samples before pushing.
+3. Humor rules (owner): clean, NO sexual or double-meaning jokes, no violence, no alcohol, no brands, no real people,
+   nobody humiliated for who they are. Jokes from everyday Brazilian family life (vó, conta de luz, comida esquecida,
+   visita, feira, Natal), recurring catchphrases ("Eu sou feijão!"), a twist in the last line, first line = hook.
+   Original ideas only: never copy another channel's episode, characters or catchphrases.
+4. Render: dispatch workflow `episode3d.yml` (inputs episode, release=<slug>): voices (ElevenLabs; Brazilian voices from
+   the shared library when the key has "Voices: write", otherwise the premade fallbacks), 12 parallel Blender parts,
+   finish (captions, banner, SFX) → release asset `<slug>_3d.mp4`. ~60–90 min. If a part times out, re-render only that
+   frame range with `episode3d-patch.yml` (prev_run, first, last). Never pay TTS twice: reuse_audio=true for re-renders.
+5. QA (mandatory): frame grid of the MP4 (one frame every 2 s): characters visible, faces readable, captions not cut,
+   no frame with broken geometry/black frames, audio present, length ≤ 60 s.
+6. Publish via Metricool createScheduledPost: type short, privacy public, category COMEDY, madeForKids false (the
+   channel targets the whole family, with adult everyday-life humor; it is NOT a kids-directed channel — keep scripts
+   that way), title = the POV title + " #shorts", text with 2–3 hashtags (#geladeiradavo #humor #shorts) and the line
+   "Personagens e animação 3D originais; vozes geradas por IA." First comment = a question to the audience.
+   Slot: 18:00 local on the production day; extra episodes go to the next free 18:00. Never two Shorts in one slot.
+7. Log the episode in `topics-geladeira.md` (date) and in JOURNEY.md / metrics like the other channel.

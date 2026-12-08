@@ -82,14 +82,17 @@ for i, f in enumerate(files):
     cur = next((s for s in timeline if "who" in s and s["start"] - 0.05 <= t <= s["end"] + 0.12), None)
     if cur:
         c = ep["characters"][cur["who"]]
-        lines = wrap(d, cur["text"], f_cap, 920)
+        fc = f_cap
+        lines = wrap(d, cur["text"], fc, 920)
+        while len(lines) > 4 and fc.size > 46:
+            fc = ImageFont.truetype(FONT, fc.size - 4); lines = wrap(d, cur["text"], fc, 920)
         y0 = 1480
         tag = c["label"]; tw = d.textlength(tag, font=f_tag)
         col = tuple(int(c["color"][k:k + 2], 16) for k in (1, 3, 5))
         d.rounded_rectangle([60, y0 - 72, 60 + tw + 40, y0 - 14], radius=18, fill=col + (255,), outline=(20, 20, 30), width=5)
         d.text((80, y0 - 43), tag, font=f_tag, fill=(20, 20, 30), anchor="lm")
         for k, ln in enumerate(lines[:4]):
-            d.text((W / 2, y0 + 40 + k * 86), ln, font=f_cap, fill="white", anchor="mm", stroke_width=9, stroke_fill=(20, 18, 30))
+            d.text((W / 2, y0 + 40 + k * int(fc.size * 1.22)), ln, font=fc, fill="white", anchor="mm", stroke_width=9, stroke_fill=(20, 18, 30))
     p.stdin.write(im.tobytes())
 p.stdin.close(); p.wait()
 print("ok", out)

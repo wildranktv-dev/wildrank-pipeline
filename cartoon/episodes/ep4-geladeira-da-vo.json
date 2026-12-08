@@ -4,31 +4,137 @@
  "banner": "A GELADEIRA DA VÓ, 3 DA MANHÃ",
  "scene": "fridge",
  "characters": {
-  "ovo": {"label": "OVO", "color": "#f3e2c4", "br": {"gender": "male", "age": "young"}, "voices": ["Liam", "Will"],
-          "pitch": 1.1, "speed": 1.1},
-  "pote": {"label": "POTE DE SORVETE", "color": "#ff5d73", "br": {"gender": "female", "age": "young"},
-           "voices": ["Lily", "Jessica"], "pitch": 1.04, "speed": 1.0},
-  "garrafa": {"label": "REFRI", "color": "#ff9f1c", "br": {"gender": "male", "age": "middle_aged"},
-              "voices": ["Chris", "Eric"], "pitch": 1.0, "speed": 1.12},
-  "limao": {"label": "LIMÃO", "color": "#8bc34a", "br": {"gender": "male", "age": "old"}, "voices": ["Bill", "George"],
-            "pitch": 0.94, "speed": 0.95},
-  "vo": {"label": "VÓ, LÁ DA COZINHA", "color": "#ffd23f", "offscreen": true, "br": {"gender": "female", "age": "old"},
-         "voices": ["Alice", "Laura"], "pitch": 1.0, "speed": 1.05}
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "garrafa": {
+   "label": "REFRI",
+   "color": "#ff9f1c",
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Chris",
+    "Eric"
+   ],
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
  },
  "lines": [
-  {"who": "ovo", "text": "Psiu! Tem alguém vindo!"},
-  {"event": "door", "dur": 2.2},
-  {"who": "garrafa", "text": "Ufa! Passou! Eu tava tremendo tanto que quase estourei!"},
-  {"who": "pote", "text": "Ele olhou pra mim de novo... com aquela esperança nos olhos."},
-  {"who": "limao", "text": "Conta logo pra ele que você é feijão, criatura."},
-  {"who": "pote", "text": "Não consigo! Eu sou feijão desde março!"},
-  {"who": "ovo", "text": "Março de que ano?"},
-  {"who": "pote", "text": "Não quero falar sobre isso."},
-  {"who": "limao", "text": "Pelo menos você é aberto. Eu tô aqui desde o Natal e ninguém me espreme nem pra fazer suco."},
-  {"event": "door", "dur": 0.8, "stay_open": true},
-  {"who": "vo", "text": "Quem comeu o pudim?!"},
-  {"event": "turn", "dur": 1.2},
-  {"who": "ovo", "text": "Foi o pote."},
-  {"who": "pote", "text": "Eu sou feijão!"}
- ]
+  {
+   "who": "ovo",
+   "text": "Psiu! Tem alguém vindo!"
+  },
+  {
+   "event": "door",
+   "dur": 2.2
+  },
+  {
+   "who": "garrafa",
+   "text": "Ufa! Passou! Eu tava tremendo tanto que quase estourei!"
+  },
+  {
+   "who": "pote",
+   "text": "Ele olhou pra mim de novo... com aquela esperança nos olhos."
+  },
+  {
+   "who": "limao",
+   "text": "Conta logo pra ele que você é feijão, criatura."
+  },
+  {
+   "who": "pote",
+   "text": "Não consigo! Eu sou feijão desde março!"
+  },
+  {
+   "who": "ovo",
+   "text": "Março de que ano?"
+  },
+  {
+   "who": "pote",
+   "text": "Não quero falar sobre isso."
+  },
+  {
+   "who": "limao",
+   "text": "Pelo menos você é aberto. Eu tô aqui desde o Natal e ninguém me espreme nem pra fazer suco."
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Quem comeu o pudim?!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "pote"
+  },
+  {
+   "who": "ovo",
+   "text": "Foi o pote."
+  },
+  {
+   "who": "pote",
+   "text": "Eu sou feijão!"
+  }
+ ],
+ "star": "pote"
 }

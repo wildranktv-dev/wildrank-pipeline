@@ -313,12 +313,62 @@ def build_bottle(loc):
     return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=3.2, bubbles=bubbles)
 
 
-CH = {
-    "limao": build_lemon((-2.55, 0.55, 0)),
-    "pote": build_tub((-0.85, 0.05, 0)),
-    "ovo": build_egg((0.75, -0.35, 0)),
-    "garrafa": build_bottle((2.45, 0.55, 0)),
-}
+
+
+def build_tomato(loc):
+    r = new_root("tomate", loc)
+    b = add(bpy.ops.mesh.primitive_uv_sphere_add, "tomato", mat("tomato", srgb("#d8281c"), 0.25, coat=0.6, sss=0.1),
+            segments=48, ring_count=32, radius=0.62, location=(loc[0], loc[1], 0.56))
+    b.scale = (1.08, 1.0, 0.88); smooth(b, sub=1); parent(b, r)
+    for k in range(5):  # green calyx
+        a = math.radians(72 * k)
+        lf = add(bpy.ops.mesh.primitive_cone_add, "leaf", mat("calyx", srgb("#2f7d22"), 0.5), radius1=0.06, radius2=0.0,
+                 depth=0.32, location=(loc[0] + 0.12 * math.cos(a), loc[1] + 0.12 * math.sin(a), 1.1),
+                 rotation=(math.radians(80) * math.sin(a), math.radians(80) * -math.cos(a) * -1, 0))
+        parent(lf, r)
+    eyes, mo = face(r, loc[0], loc[1] - 0.6, 0.72, 0.15, 0.2, mouth_dz=-0.3, mouth_w=0.15)
+    a = arms(r, [(loc[0] - 0.62, 0.5, -1), (loc[0] + 0.62, 0.5, 1)], loc[1])
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.2)
+
+
+def build_pudim(loc):
+    r = new_root("pudim", loc)
+    pl = add(bpy.ops.mesh.primitive_cylinder_add, "pudplate", M["plate"], vertices=48, radius=0.95, depth=0.06, location=(loc[0], loc[1], 0.03))
+    smooth(pl, bevel=0.03, sub=1); parent(pl, r)
+    b = add(bpy.ops.mesh.primitive_cone_add, "pud", mat("pud", srgb("#f0c060"), 0.2, coat=0.9, sss=0.3), vertices=64,
+            radius1=0.78, radius2=0.6, depth=0.85, location=(loc[0], loc[1], 0.5))
+    smooth(b, bevel=0.08, sub=1); parent(b, r)
+    top = add(bpy.ops.mesh.primitive_cylinder_add, "pudtop", M["caramel"], vertices=64, radius=0.6, depth=0.12, location=(loc[0], loc[1], 0.95))
+    smooth(top, bevel=0.05, sub=1); parent(top, r)
+    hole = add(bpy.ops.mesh.primitive_cylinder_add, "pudhole", M["mouth"], vertices=32, radius=0.16, depth=0.14, location=(loc[0], loc[1], 0.97))
+    parent(hole, r)
+    eyes, mo = face(r, loc[0], loc[1] - 0.66, 0.62, 0.14, 0.2, mouth_dz=-0.25, mouth_w=0.14)
+    a = arms(r, [(loc[0] - 0.72, 0.45, -1), (loc[0] + 0.72, 0.45, 1)], loc[1])
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.0, diva=True)
+
+
+def build_butter(loc):
+    r = new_root("manteiga", loc)
+    b = add(bpy.ops.mesh.primitive_cube_add, "butterbox", mat("buttertub", srgb("#f7f3e6"), 0.3, coat=0.4), size=1, location=(loc[0], loc[1], 0.42))
+    b.scale = (1.5, 1.1, 0.8); bpy.ops.object.transform_apply(scale=True); smooth(b, bevel=0.1, sub=1); parent(b, r)
+    lid = add(bpy.ops.mesh.primitive_cube_add, "butterlid2", mat("butterlid2", srgb("#f2c230"), 0.3, coat=0.5), size=1, location=(loc[0], loc[1], 0.86))
+    lid.scale = (1.58, 1.18, 0.1); bpy.ops.object.transform_apply(scale=True); smooth(lid, bevel=0.04, sub=1); parent(lid, r)
+    eyes, mo = face(r, loc[0], loc[1] - 0.57, 0.58, 0.13, 0.22, mouth_dz=-0.24, mouth_w=0.13)
+    a = arms(r, [(loc[0] - 0.75, 0.45, -1), (loc[0] + 0.75, 0.45, 1)], loc[1])
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=0.95)
+
+
+BUILDERS = {"limao": build_lemon, "pote": build_tub, "ovo": build_egg, "garrafa": build_bottle,
+            "tomate": build_tomato, "pudim": build_pudim, "manteiga": build_butter}
+EPISODE = json.loads(Path(opt["episode"]).read_text()) if opt.get("episode") else None
+cast = [n for n, c in (EPISODE or {}).get("characters", {}).items() if not c.get("offscreen") and n in BUILDERS] \
+    or ["limao", "pote", "ovo", "garrafa"]
+# layout: spread across the shelf, alternate depth so nobody hides anybody
+xs = np.linspace(-2.55, 2.45, len(cast)) if len(cast) > 1 else [0.0]
+CH = {}
+for k, n in enumerate(cast):
+    y = [0.55, 0.05, -0.35, 0.55, 0.0][k % 5] if n != "garrafa" else 0.55
+    CH[n] = BUILDERS[n]((float(xs[k]), y, 0))
 
 # ---------------- lights ----------------
 def area(name, loc, rot, energy, color, size):
@@ -351,13 +401,14 @@ def shot(kind, who=None):
         return Vector((h.x * 0.8, h.y - 2.6, 0.35)), Vector((h.x, h.y, head)), 30
 
 
+STAR = (EPISODE or {}).get("star") or ("pote" if "pote" in CH else list(CH)[0])
 plan = []
 spoken = 0
 for i, s in enumerate(timeline):
     if s.get("event") in ("door",):
         plan.append(("wide", None))
     elif s.get("event") == "turn":
-        plan.append(("medium", "pote"))
+        plan.append(("medium", s.get("target", STAR)))
     elif "who" in s and s["who"] not in CH:
         plan.append(("wide", None))
     else:
@@ -399,7 +450,8 @@ for s in timeline:
         if s.get("stay_open"):
             door_open[a:] = 1
 turn_start = next((s["start"] for s in timeline if s.get("event") == "turn"), None)
-final_pote = [s for s in timeline if s.get("who") == "pote"][-1]
+TURN_TO = next((s.get("target") for s in timeline if s.get("event") == "turn" and s.get("target")), STAR)
+final_pote = [s for s in timeline if s.get("who") in CH][-1]
 
 KEYED = []
 for f in range(1, NF + 1):
@@ -428,19 +480,19 @@ for f in range(1, NF + 1):
             sq = 1.0
             if n == "ovo":
                 jx = 0.02 * math.sin(t * 70)
-        if n == "pote" and talking and seg is final_pote:
+        if talking and seg is final_pote:
             jx = 0.06 * math.sin(t * 55)
         # facing: listeners turn toward the speaker; everyone turns to the tub during 'turn'
         face_target = None
         if talking_who in CH and talking_who != n:
             face_target = CH[talking_who]["home"]
-        if turn_start is not None and t >= turn_start and n != "pote":
-            face_target = CH["pote"]["home"]
+        if turn_start is not None and t >= turn_start and n != TURN_TO:
+            face_target = CH[TURN_TO]["home"]
         rz = 0.0
         if face_target is not None and not freeze:
             dx = face_target.x - h.x
             rz = max(-0.45, min(0.45, dx * 0.18))
-            if turn_start is not None and t >= turn_start and n != "pote":
+            if turn_start is not None and t >= turn_start and n != TURN_TO:
                 rz *= ease((t - turn_start) / 1.0)
         root.location = h + Vector((jx, 0, z))
         root.scale = (1 / math.sqrt(sq), 1 / math.sqrt(sq), sq)
@@ -467,10 +519,10 @@ for f in range(1, NF + 1):
             up = 0.0; tilt = 0.0
             if freeze: up = 0.18
             elif talking and seg.get("text", "").strip().endswith(("!", "?")): up = 0.1
-            if (turn_start is not None and t >= turn_start and n != "pote") or c.get("grumpy"):
+            if (turn_start is not None and t >= turn_start and n != TURN_TO) or c.get("grumpy"):
                 tilt = 0.35 * e["side"]  # angry / grumpy V
                 up -= 0.02
-            if n == "pote" and seg is final_pote:
+            if talking and seg is final_pote and seg["text"].strip().endswith("!"):
                 tilt = 0.45 * e["side"]
             e["brow"].location = e["bhome"] + Vector((0, 0, up))
             e["brow"].rotation_euler = (e["brot"][0], e["brot"][1], tilt)
@@ -500,13 +552,11 @@ for f in range(1, NF + 1):
     push = 0.45 * ease((t - st) / 3.0)
     d = (tgt - pos).normalized()
     p = pos + d * push + Vector((0.04 * math.sin(t * 1.3), 0, 0.03 * math.sin(t * 1.9)))
-    if who == "pote" and seg is final_pote:
+    if seg is final_pote and seg["text"].strip().endswith("!"):
         p += Vector((rnd.uniform(-0.08, 0.08), 0, rnd.uniform(-0.06, 0.06)))
     if opened and seg.get("event") == "door" and t - st < 0.3:
         p += Vector((rnd.uniform(-0.05, 0.05), 0, rnd.uniform(-0.04, 0.04)))
     cam.location = p; look_at(cam, tgt)
-    if kind == "close" and who == "pote" and seg is not final_pote and spoken > 3:
-        cam.rotation_euler.y += 0.0
     cam.data.lens = lens
     cam.data.dof.focus_distance = (tgt - p).length
     # write keys
@@ -550,7 +600,7 @@ if opt.get("still"):
         cam.location = Vector((0, -9.0, 1.6)); cam.data.lens = float(opt.get("lens", 19)); look_at(cam, Vector((0, 0.3, 1.6)))
         cam.data.shift_x = float(opt.get("shiftx", -0.24)); cam.data.shift_y = float(opt.get("shifty", -0.02))
     else:  # avatar: the tub
-        h = CH["pote"]["home"]; cam.location = Vector((h.x, h.y - 3.4, 1.15)); cam.data.lens = 40
+        h = CH[STAR]["home"]; cam.location = Vector((h.x, h.y - 3.4, 1.15)); cam.data.lens = 40
         look_at(cam, Vector((h.x, h.y, 1.0)))
     cam.data.dof.focus_distance = 6.5 if kind == "banner" else 3.3
     sc.render.filepath = str(OUT / f"{kind}.png")
