@@ -486,7 +486,9 @@ for f in range(1, NF + 1):
         face_target = None
         if talking_who in CH and talking_who != n:
             face_target = CH[talking_who]["home"]
-        if turn_start is not None and t >= turn_start and n != TURN_TO:
+        # after the turn everyone stares at the guilty one, except whoever is speaking (faces the camera, so the
+        # closing line is never delivered in profile)
+        if turn_start is not None and t >= turn_start and n != TURN_TO and not talking:
             face_target = CH[TURN_TO]["home"]
         rz = 0.0
         if face_target is not None and not freeze:
