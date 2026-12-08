@@ -8,10 +8,10 @@ def num(v):
     except ValueError: return None
 studio = []
 for r in csv.DictReader(open(os.path.join(here, "channel_snapshots.csv"), encoding="utf-8")):
-    studio.append({"date": r["date"], "time": r["time"], "channel": {"wildrank": "Wild Rank", "setuprank": "Setup Rank"}.get(r["channel"], r["channel"]),
+    studio.append({"date": r["date"], "time": r["time"], "channel": {"wildrank": "Wild Rank", "setuprank": "Geladeira da Vó", "geladeiradavo": "Geladeira da Vó"}.get(r["channel"], r["channel"]),
                    "source": r["source"], "subscribers": num(r["subscribers"]), "views_28d": num(r["views_28d"]),
                    "watch_hours_28d": num(r["watch_hours_28d"]), "notes": r["notes"]})
-events = [{"n": int(r["n"]), "date": r["date"], "channel": r["channel"], "change": r["change"]}
+events = [{"n": int(r["n"]), "date": r["date"], "channel": {"Setup Rank": "Geladeira da Vó"}.get(r["channel"], r["channel"]), "change": r["change"]}
           for r in csv.DictReader(open(os.path.join(here, "events.csv"), encoding="utf-8"))]
 json.dump(studio, open(os.path.join(out, "studio.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(events, open(os.path.join(out, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
