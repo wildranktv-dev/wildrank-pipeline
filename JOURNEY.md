@@ -124,6 +124,16 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   precisas 5 rodadas de conferência para tirar IA, desenhos animados, leão-marinho, lince, carruagens e uma foto de
   bastidor de pesquisa. Nova regra: bloquear tags "generated ai"/"photorealistic" e desconfiar de clipe "cinematográfico".
 
+### 07/12/2026 — Setup Rank vira "Geladeira da Vó"
+- Decisão do dono: o Setup Rank deixa de existir. O mesmo canal vira "Geladeira da Vó": episódios curtos em 3D (POV)
+  com a comida da geladeira da vó falando, humor limpo para crianças e adultos. Vídeos antigos de periféricos: privados.
+- Por quê: Setup Rank com ~370 views em 28 dias e 2 inscritos. Pesquisa: comida com emoção exagerada viraliza
+  (Fruit Love Island: 3 mi de seguidores em 9 dias; Annoying Orange: ~9 bi de views), mas "lixo de IA" está sendo
+  reprimido, então o diferencial é roteiro escrito, elenco fixo e bordões.
+- Feito: pipeline 3D grátis (Blender no GitHub, 4+ personagens, vidro, luz da porta), 1º episódio "POV: a geladeira da vó
+  às 3 da manhã" (38 s), capa e foto de perfil, 11 Shorts antigos viraram rascunho, tarefa Setup Rank desligada e nova
+  tarefa "Geladeira da Vó" (ter/qui 10h43).
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
