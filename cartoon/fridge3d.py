@@ -310,7 +310,7 @@ def build_bottle(loc):
         parent(bb, r); bubbles.append((bb, bb.location.copy(), rnd.uniform(0.5, 1.4)))
     eyes, mo = face(r, x, y - 0.5, 1.9, 0.15, 0.2, mouth_dz=-0.32, mouth_w=0.14)
     a = arms(r, [(x - 0.52, 1.55, -1), (x + 0.52, 1.55, 1)], y)
-    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=3.2, bubbles=bubbles)
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=3.2, bubbles=bubbles, head=2.05)
 
 
 
@@ -392,7 +392,7 @@ def shot(kind, who=None):
     if kind == "wide":
         return Vector((0.0, -6.6, 1.7)), Vector((0.0, 0.3, 1.3)), 22
     c = CH[who]; h = c["home"]
-    head = h.z + c["height"] * 0.78
+    head = h.z + c.get("head", c["height"] * 0.78)  # the bottle's face sits low: aim at the face, not the cap
     if kind == "close":
         return Vector((h.x * 0.97, h.y - 3.0, head + 0.25)), Vector((h.x, h.y, head - 0.15)), 42
     if kind == "medium":
