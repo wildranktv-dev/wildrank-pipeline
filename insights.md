@@ -209,3 +209,24 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - QA notes ep14–16: all passed. (1) Melancia close-ups aimed too high → captions covered her mouth; fixed for future
   episodes (`head=1.0` in build_melancia). (2) Door-open close-up of the white Pote is still very bright/washed (ep16
   ending); readable, but next code fix should dim the door light on close-ups of white characters.
+
+## Wild Rank — 2026-12-09 production run (lion-vs-tiger; Metricool lags 2–3 days, data up to ~07/12)
+- Totals: 21 Shorts with data = 17,704 views (11,623 on 07/12); 4 long videos = 312 views, ~8.7 h watch time (Fastest
+  Animals not in Metricool yet). Subscribers 17 (15 on 07/12). New Shorts in the data: hippo jaws 150° 1,325, tiger drags
+  prey heavier than itself 1,188, Tasmanian devil out-bites lions 1,149, jaguar #1 bite for its size 1,003, electric
+  fish 860 V 683 (~3 days), naked mole-rat 18 min with zero oxygen 167 (~4 days).
+- Pattern confirmed (now 4 vs 15): endurance/survival Shorts stall (frog 157, tardigrade 253, mole-rat 167, all with a
+  concrete number), physical-power Shorts pass ~1,000. Also new: a FAMOUS big cat works when the title is a physical
+  power ("The Tiger Drags Prey Heavier Than Itself" 1,188 vs gorilla rank-label 29) → the famous-animal penalty was the
+  rank-label title, not the animal. Applied: lion-vs-tiger Shorts lead with force/athletic numbers (bite 1,768 N vs
+  1,525 N, 6 m leap, 114 dB roar); the history/myth Shorts go last.
+- Low-views flags: (1) long "Animal Myths" 21 views after 5 days (best retention: 112 s average) and (2) long
+  "Superpowers" 89 after 7 days, (3) long "Strongest Bites" 41 after 9 days → all three long videos < 100 after 72 h.
+  Likely cause: topic/title demand (list titles compete with huge evergreen channels) and Shorts viewers don't click
+  through (17.7k Shorts views → 312 long views). Fix applied today: a new FORMAT with strong search demand ("lion vs
+  tiger" is a classic query), a question the video answers in the title, and a two-animal thumbnail (real lion | real
+  tiger photos) instead of one frame. Owner action still open: "Related video" link on each Short (Studio, desktop).
+  Shorts crab 28 / gorilla 29: known causes, nothing new.
+- Footage lesson: Pixabay has only ~60 usable lion/tiger videos with the name in the first 3 tags; a 12-segment job
+  on two species ran out of lion video at round 6 ("no footage"). For two-animal jobs set `footage: photos` on every
+  segment (video first, exact-animal photos fill) and spread queries (lion pride, male lion, tigress, siberian tiger).
