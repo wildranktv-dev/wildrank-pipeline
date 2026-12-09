@@ -1,0 +1,124 @@
+{
+ "slug": "ep8-refri-visita",
+ "title": "POV: chegou visita e o refri do fundo se achou",
+ "banner": "CHEGOU VISITA!",
+ "scene": "fridge",
+ "characters": {
+  "garrafa": {
+   "label": "REFRI",
+   "color": "#ff9f1c",
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Chris",
+    "Eric"
+   ],
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "garrafa",
+   "text": "Silêncio! Chegou visita! Hoje é o meu dia!"
+  },
+  {
+   "who": "ovo",
+   "text": "Por quê? Você é o mesmo refri de sempre."
+  },
+  {
+   "who": "garrafa",
+   "text": "Mesmo nada! Eu sou o refri do fundo. O refri de visita!"
+  },
+  {
+   "who": "limao",
+   "text": "Ele passou o ano inteiro escondido esperando esse momento."
+  },
+  {
+   "who": "pote",
+   "text": "Eu também espero visita. Ninguém me abre na frente dos outros."
+  },
+  {
+   "who": "ovo",
+   "text": "Porque você é feijão."
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Ah, é só a vizinha? Deixa esse refri aí, que ele é pro Natal!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "garrafa"
+  },
+  {
+   "who": "garrafa",
+   "text": "Pro Natal?! Eu tô guardado pro Natal desde o ano passado!"
+  }
+ ],
+ "star": "garrafa"
+}

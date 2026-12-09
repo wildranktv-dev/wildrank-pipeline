@@ -1,0 +1,120 @@
+{
+ "slug": "ep9-limao-suco",
+ "title": "POV: o limão finalmente foi escolhido",
+ "banner": "O LIMÃO FOI ESCOLHIDO",
+ "scene": "fridge",
+ "characters": {
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "tomate": {
+   "label": "TOMATE",
+   "color": "#ff4b3e",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Charlie",
+    "Callum"
+   ],
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "limao",
+   "text": "Escutem todos. Hoje eu fui escolhido. A vó vai fazer suco!"
+  },
+  {
+   "who": "ovo",
+   "text": "O Limão sorrindo? Gente, o Limão tá sorrindo!"
+  },
+  {
+   "who": "tomate",
+   "text": "Que inveja. Eu sou fruta e ninguém me chama pro suco."
+  },
+  {
+   "who": "limao",
+   "text": "Anos nessa gaveta. Finalmente vou ser um suco gelado e famoso."
+  },
+  {
+   "who": "pote",
+   "text": "Aproveita, Limão. A glória é passageira."
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Achei o limão! Mudei de ideia: é pra temperar a salada!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "limao"
+  },
+  {
+   "who": "limao",
+   "text": "Eu sabia. Era bom demais pra ser suco."
+  }
+ ],
+ "star": "limao"
+}

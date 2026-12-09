@@ -1,0 +1,120 @@
+{
+ "slug": "ep10-acabou-luz",
+ "title": "POV: acabou a luz e a geladeira desligou",
+ "banner": "ACABOU A LUZ!",
+ "scene": "fridge",
+ "characters": {
+  "manteiga": {
+   "label": "MANTEIGA",
+   "color": "#f2c230",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Charlotte",
+    "River"
+   ],
+   "pitch": 1.06,
+   "speed": 1.08
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "garrafa": {
+   "label": "REFRI",
+   "color": "#ff9f1c",
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Chris",
+    "Eric"
+   ],
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "manteiga",
+   "text": "Gente! O motor parou! Acabou a luz! Eu vou derreter!"
+  },
+  {
+   "who": "limao",
+   "text": "Calma. Geladeira fechada segura o frio por umas quatro horas."
+  },
+  {
+   "who": "ovo",
+   "text": "Então a regra é uma só: ninguém abre a porta!"
+  },
+  {
+   "who": "garrafa",
+   "text": "Ninguém respira! Eu já tô esquentando de nervoso!"
+  },
+  {
+   "who": "manteiga",
+   "text": "Eu nasci pra ficar firme! Eu não sei viver mole!"
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Já que acabou a luz, hoje é pão com manteiga!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "manteiga"
+  },
+  {
+   "who": "manteiga",
+   "text": "Mole... e perfeita pra passar no pão! Que dia lindo!"
+  }
+ ],
+ "star": "manteiga"
+}

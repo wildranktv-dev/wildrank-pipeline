@@ -123,7 +123,10 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
    channel targets the whole family, with adult everyday-life humor; it is NOT a kids-directed channel — keep scripts
    that way), title = the POV title + " #shorts", text with 2–3 hashtags (#geladeiradavo #humor #shorts) and the line
    "Personagens e animação 3D originais; vozes geradas por IA." First comment = a question to the audience.
-   Slot: 18:00 local on the production day; extra episodes go to the next free 18:00. Never two Shorts in one slot.
-   This channel does NOT use the 12:00/18:00/21:00 grid of step 6 and has no shorts-queue entries (retired Setup Rank Shorts
-   stay as Metricool drafts and must not be rescheduled).
+   Slots (owner, 09/12/2026: same cadence the channel had as Setup Rank): 3 episodes per day at 12:00, 18:00 and 21:00,
+   every day; fill the next free slots in order, never two Shorts in one slot. A daily production run renders 3 episodes
+   (dispatch all 3 renders at once). Retired Setup Rank Shorts stay as Metricool drafts in some of these slots: drafts
+   don't publish and must not be rescheduled, so a draft does not count as occupying the slot. No shorts-queue entries.
+   Voices: every character keeps its voice from `cartoon/cast.json` (voices.py reads it); add a new character's voice
+   there after its first render. Keep at least 9 unchecked topics in topics-geladeira.md (write new original ones).
 7. Log the episode in `topics-geladeira.md` (date) and in JOURNEY.md / metrics like the other channel.

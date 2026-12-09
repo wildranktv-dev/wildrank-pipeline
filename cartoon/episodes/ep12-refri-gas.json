@@ -1,0 +1,120 @@
+{
+ "slug": "ep12-refri-gas",
+ "title": "POV: esqueceram a tampa do refri aberta",
+ "banner": "ESQUECERAM A TAMPA DO REFRI",
+ "scene": "fridge",
+ "characters": {
+  "garrafa": {
+   "label": "REFRI",
+   "color": "#ff9f1c",
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Chris",
+    "Eric"
+   ],
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "tomate": {
+   "label": "TOMATE",
+   "color": "#ff4b3e",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Charlie",
+    "Callum"
+   ],
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "garrafa",
+   "text": "Gente... alguém esqueceu a minha tampa aberta!"
+  },
+  {
+   "who": "ovo",
+   "text": "E daí? Você tá bonito do mesmo jeito."
+  },
+  {
+   "who": "garrafa",
+   "text": "E daí que o meu gás tá indo embora! Eu tô ficando sem graça!"
+  },
+  {
+   "who": "limao",
+   "text": "É o gás carbônico escapando. Refri aberto perde as bolhas mesmo."
+  },
+  {
+   "who": "tomate",
+   "text": "Força, Refri! Pensa nas bolhas boas!"
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Refri sem gás? Que bom, é desse jeito que o vô gosta!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "garrafa"
+  },
+  {
+   "who": "garrafa",
+   "text": "Sem gás... e o preferido do vô!"
+  }
+ ],
+ "star": "garrafa"
+}

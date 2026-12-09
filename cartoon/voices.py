@@ -94,10 +94,18 @@ def main(ep_path, out_dir):
     by_name = {v["name"]: v["voice_id"] for v in mine}
     short = {v["name"].split(" ")[0]: v["voice_id"] for v in mine}
     taken, chosen = set(), {}
+    # fixed cast voices (cartoon/cast.json): every character keeps the same voice in every episode; all registered
+    # voices are reserved so a new character never takes a recurring character's voice
+    cast_file = Path(__file__).with_name("cast.json")
+    CAST = json.loads(cast_file.read_text()) if cast_file.exists() else {}
+    taken |= {by_name[v["voice_name"]] for v in CAST.values() if v.get("voice_name") in by_name}
     for n, c in ep["characters"].items():
         vid = label = None
+        pinned = CAST.get(n, {}).get("voice_name")
         if c.get("voice_id"):
             vid, label = c["voice_id"], c["voice_id"]
+        elif pinned in by_name:
+            vid, label = by_name[pinned], pinned
         elif c.get("br"):
             v = find_br(c["br"], taken)
             if v:

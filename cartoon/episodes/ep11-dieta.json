@@ -1,0 +1,124 @@
+{
+ "slug": "ep11-dieta",
+ "title": "POV: segunda-feira a casa começou a dieta",
+ "banner": "SEGUNDA: COMEÇOU A DIETA",
+ "scene": "fridge",
+ "characters": {
+  "pudim": {
+   "label": "PUDIM",
+   "color": "#f0c060",
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Matilda",
+    "Sarah"
+   ],
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "pudim",
+   "text": "Socorro! A família começou a dieta! Ninguém mais vai me querer!"
+  },
+  {
+   "who": "limao",
+   "text": "Bem-vinda ao meu mundo. Ninguém me quer faz anos."
+  },
+  {
+   "who": "ovo",
+   "text": "Já eu tô bombando! Ovo cozido de manhã, de tarde e de noite!"
+  },
+  {
+   "who": "pote",
+   "text": "E feijão? Feijão é saudável, né?"
+  },
+  {
+   "who": "ovo",
+   "text": "Feijão é. Pote de sorvete eu não sei."
+  },
+  {
+   "who": "pudim",
+   "text": "Uma diva como eu, esquecida no fundo da geladeira..."
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Dieta é com vocês. Esse pudim aqui é da vó!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "pudim"
+  },
+  {
+   "who": "pudim",
+   "text": "Eu sabia. Diva de verdade tem fã fiel."
+  }
+ ],
+ "star": "pudim"
+}

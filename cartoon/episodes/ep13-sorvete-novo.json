@@ -1,0 +1,143 @@
+{
+ "slug": "ep13-sorvete-novo",
+ "title": "POV: chegou um sorvete novo no congelador",
+ "banner": "CHEGOU SORVETE NOVO",
+ "scene": "fridge",
+ "characters": {
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "tomate": {
+   "label": "TOMATE",
+   "color": "#ff4b3e",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Charlie",
+    "Callum"
+   ],
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "sorvete": {
+   "label": "SORVETE NOVO, LÁ DO CONGELADOR",
+   "color": "#7fd6ff",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Charlotte",
+    "Sarah"
+   ],
+   "pitch": 1.08,
+   "speed": 1.05
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "pote",
+   "text": "Gente, chegou um sorvete novo lá no congelador!"
+  },
+  {
+   "who": "ovo",
+   "text": "Um sorvete de verdade? Aqui em casa?"
+  },
+  {
+   "who": "sorvete",
+   "text": "Oi, gente! Prazer, sorvete de flocos!"
+  },
+  {
+   "who": "limao",
+   "text": "Nessa casa? Isso não dura uma semana."
+  },
+  {
+   "who": "tomate",
+   "text": "Pote, é a sua chance! Pergunta como é ser sorvete!"
+  },
+  {
+   "who": "pote",
+   "text": "Sorvete novo... como é ser docinho e gelado por dentro?"
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Pronto! A sobra do feijão já foi pro pote de sorvete novo!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "pote"
+  },
+  {
+   "who": "sorvete",
+   "text": "Peraí... agora eu sou feijão?!"
+  },
+  {
+   "who": "pote",
+   "text": "Bem-vindo à família. Eu sou feijão!"
+  }
+ ],
+ "star": "pote"
+}

@@ -1,0 +1,124 @@
+{
+ "slug": "ep6-pudim-festa",
+ "title": "POV: a vó vai levar o pudim pra festa",
+ "banner": "O PUDIM VAI PRA FESTA",
+ "scene": "fridge",
+ "characters": {
+  "pudim": {
+   "label": "PUDIM",
+   "color": "#f0c060",
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Matilda",
+    "Sarah"
+   ],
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "pudim",
+   "text": "Abram alas! A vó vai me levar pra festa da família!"
+  },
+  {
+   "who": "ovo",
+   "text": "Me leva junto! Pudim de leite leva ovo, eu sou da equipe!"
+  },
+  {
+   "who": "pudim",
+   "text": "Equipe de bastidor, meu bem. A estrela sou eu."
+  },
+  {
+   "who": "limao",
+   "text": "Toda festa é igual. O pudim vai e eu fico aqui esperando a salada."
+  },
+  {
+   "who": "pote",
+   "text": "Calma, gente. Em festa de família, sucesso mesmo é feijão."
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "O pudim fica pra domingo. Pra festa eu vou levar o feijão!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "pote"
+  },
+  {
+   "who": "pote",
+   "text": "Eu sou feijão!"
+  },
+  {
+   "who": "pudim",
+   "text": "Trocada... por um pote de sorvete."
+  }
+ ],
+ "star": "pudim"
+}
