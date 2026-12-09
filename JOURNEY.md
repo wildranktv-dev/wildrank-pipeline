@@ -148,6 +148,17 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   de perfil e com meio rosto fora do quadro (o personagem continuava virado para o "culpado"); corrigido no código e
   re-renderizado só o trecho final, sem pagar voz de novo.
 
+### 09/12/2026 — Geladeira da Vó passa a 3 episódios por dia
+- Decisão do dono: postar no mesmo ritmo do antigo Setup Rank, 3 Shorts por dia (12:00, 18:00 e 21:00). A tarefa de
+  produção virou diária (04:37) e produz 3 episódios por vez.
+- Feito: 8 episódios novos escritos e renderizados de uma vez (limão escolhido, sorvete novo, faxina, pudim na festa,
+  acabou a luz, refri de visita, dieta, refri sem gás) para cobrir 09/12 a 11/12. Cada personagem agora tem voz
+  brasileira fixa (cartoon/cast.json), para o público reconhecer o elenco.
+- Aprendizado: com várias renderizações ao mesmo tempo, o GitHub limita a 20 tarefas simultâneas e a etapa final de cada
+  episódio fica na fila; um lote de 8 leva de 6 a 8 horas. Na conferência apareceram 3 problemas de enquadramento
+  (personagem da ponta cortado, legenda sobre os olhos do Refri, manteiga parecendo uma parede branca), corrigidos no
+  código e re-renderizados sem pagar voz de novo.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

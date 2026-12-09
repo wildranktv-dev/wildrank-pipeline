@@ -187,3 +187,8 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   (2) After a `turn`, the closing speaker used to stay rotated toward the target → punchline in profile, half face off
   frame; fixed in fridge3d.py (speaker faces the camera). (3) Door-open close-ups of the white tub are very bright;
   watch in QA. (4) ~470 characters of dialogue ≈ 42 s with BR voices; keep scripts ≤ 450 characters for 30–40 s.
+- 2026-12-09 (3/day batch, owner's decision): GitHub Actions free concurrency is 20 jobs; each episode = 12 render jobs +
+  finish, and finish jobs can wait hours behind other renders → dispatch at most ~3 episodes at once and keep ≥ 1 day of
+  buffer. QA framing rules learned: edge characters' close-ups must face the camera straight on; the Refri's face sits low
+  (aim at the face, not the cap, or captions cover the eyes); the butter tub needs a wider close-up or it reads as a white
+  wall. All three fixed in fridge3d.py.
