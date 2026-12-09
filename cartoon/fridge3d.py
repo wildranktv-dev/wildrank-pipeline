@@ -392,7 +392,7 @@ def build_melancia(loc):
     smooth(st, bevel=0.02, sub=1); parent(st, r)
     eyes, mo = face(r, loc[0], loc[1] - 0.83, 1.0, 0.18, 0.27, mouth_dz=-0.36, mouth_w=0.2)
     a = arms(r, [(loc[0] - 0.95, 0.75, -1), (loc[0] + 0.95, 0.75, 1)], loc[1])
-    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.6)
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.6, head=1.0)  # aim at the face so captions miss the mouth
 
 
 BUILDERS = {"limao": build_lemon, "pote": build_tub, "ovo": build_egg, "garrafa": build_bottle,

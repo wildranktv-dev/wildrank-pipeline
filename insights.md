@@ -192,3 +192,20 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   buffer. QA framing rules learned: edge characters' close-ups must face the camera straight on; the Refri's face sits low
   (aim at the face, not the cap, or captions cover the eyes); the butter tub needs a wider close-up or it reads as a white
   wall. All three fixed in fridge3d.py.
+
+## Geladeira da Vó — 2026-12-09 (daily run: ep14–16 for 12/12)
+- Still no episode data in Metricool (lag 2–3 days; ep4 went out 08/12 18:00, ep5/ep9/ep13 09/12). Nothing to flag yet
+  (first 48 h checks: ep4 on 10/12 18:00, ep5/ep9/ep13 on 11/12). Channel subscribers 2 → 9 on 09/12 (Metricool), the
+  first move since the switch; cannot be attributed to one episode yet.
+- Last 14 days on the channel (old Setup Rank content, Metricool 25/11–09/12): 23 videos with data, 1,776 views; best
+  Shorts Mouse Redragon Cobra 154, Superlight 2 138, Attack Shark X11 137 (avg view 5–13 s); retired format.
+- Format risk found: ep4–ep13 all use the same beat (setup → door → vó → turn → star). This batch varies it: ep15 brings
+  the first new on-screen character (Melancia), ep16 is a whodunit with Limão as detective and the catchphrase subverted
+  ("hoje eu sou pudim"). Next batch: at least one episode without the vó/door twist. Compare at 72 h whether the new
+  formats hold average view duration (target ≥ 50% of ~33 s).
+- Production: ~400 characters of dialogue ≈ 30–32 s with the pinned BR voices (ep14 31.9 s, ep15 30.4 s, ep16 31.7 s of
+  audio, ~33 s final). Render queue: when another batch is rendering, GitHub's 20-job limit delays our 36 parts by ~2–3 h
+  → dispatch the daily batch early.
+- QA notes ep14–16: all passed. (1) Melancia close-ups aimed too high → captions covered her mouth; fixed for future
+  episodes (`head=1.0` in build_melancia). (2) Door-open close-up of the white Pote is still very bright/washed (ep16
+  ending); readable, but next code fix should dim the door light on close-ups of white characters.

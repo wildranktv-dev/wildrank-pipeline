@@ -159,6 +159,17 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   (personagem da ponta cortado, legenda sobre os olhos do Refri, manteiga parecendo uma parede branca), corrigidos no
   código e re-renderizados sem pagar voz de novo.
 
+### 09/12/2026 — Geladeira da Vó: lote diário ep14–16 (12/12) e a primeira personagem nova
+- Produzidos e agendados 3 episódios para 12/12: "a vó voltou da feira com ovos novos" (12:00, estrela: Ovo, pela
+  primeira vez), "alguém guardou a melancia inteira na geladeira" (18:00, estreia da Melancia, primeira personagem 3D
+  nova da semana) e "alguém comeu o último pedaço do pudim" (21:00, mistério com o Limão detetive; o bordão virou
+  "hoje eu não sou feijão... hoje eu sou pudim!").
+- Números: episódios ainda sem dados no Metricool (atraso de 2–3 dias); inscritos do canal subiram de 2 para 9 em 09/12.
+- Mercado: a moda de "se os alimentos falassem" no Brasil está cheia de dicas de saúde falsas (Aos Fatos); nosso
+  diferencial segue sendo humor de roteiro e fato verdadeiro (melancia tem mais de 90% de água).
+- Aprendizado: os 10 primeiros episódios tinham a mesma estrutura (porta → vó → todos se viram → piada final); a partir
+  deste lote, variar o formato (personagem nova, mistério, episódio sem a vó) para o canal não parecer feito em série.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

@@ -148,5 +148,25 @@
   "views_28d": null,
   "watch_hours_28d": 8.0,
   "notes": "production run (fastest-animals); Metricool unchanged since the 10:10 weekly review (lag 2-3 days)"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "12:45",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 2,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "1st Geladeira da Vó run; ep4 scheduled 08/12 18:00, ep5 09/12 18:00; channel data still only old Setup Rank content: 10 videos with data = 853 views in 14 days (lag 2-3 days)"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "11:50",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 9,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep14-16 rendered for 12/12 12:00/18:00/21:00; Geladeira episodes not yet in Metricool data (lag 2-3 days); subscribers 2 -> 9; 30-day data = 23 old Setup Rank videos, 1776 views"
  }
 ]
