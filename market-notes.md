@@ -179,3 +179,23 @@ competitor channels not reachable from this run.
   repeated ("hoje eu não sou feijão... hoje eu sou pudim!").
 - Avoid: health tips or "drink me if…" claims, scolding-the-viewer tone, copying fruit-novela names, the exact same beat
   in every episode (next batch: at least one episode with no door/vó twist).
+
+## 2026-12-09 — Wild Rank — lion-vs-tiger
+Sources: web search (YouTube view counts not reachable from this run); Yahoo/AOL Lifestyle "Lion vs. Tiger: Why This
+'Epic Encounter' Would Never Happen in the Wild" (viral captive-fight clip, experts quoted); DNA India / Bol News "watch
+who wins" viral fight clips; Dailymotion re-uploads of "Lion vs Tiger who would win" compilations; Tapatalk "Bestiary"
+and Wildfact forums (long debates on weights, Amur vs Southern lion, historical accounts).
+- Top content: two families. (1) Fight clips from captivity/circuses and CGI "simulations" with "who wins" titles: huge
+  reach, but they are exactly what YouTube's reused-content / graphic-violence rules hit, and experts say captive fights
+  show nothing about wild animals. (2) Stat-by-stat comparisons (size, bite, speed, "verdict") with a winner at the end:
+  the evergreen format; length 8-15 min.
+- What commenters ask for / correct: weights inflated on both sides (record captive animals used as averages), bite
+  force numbers without source, "the mane protects the neck" stated as fact, "lions and tigers never met" (they did, in
+  India), "the tiger is smarter" from the brain study without caveats, "who wins depends on the individual".
+- Adopt: honest rounds format (10 rounds, one point per round, ties allowed, live scoreboard as the open loop between
+  rounds); title with the question the video answers + the format promise ("10 Rounds of Real Data", 49 chars);
+  thumbnail = real lion photo | real tiger photo, 2 lines "LION VS TIGER / WHO WINS?"; hook = 3 concrete, sourced
+  numbers in 10 s (114 dB roar, ~6 m tiger leap, bite estimate twist); every estimate flagged; myth-vs-truth round (mane
+  is a signal, not armour, U. Minnesota Lion Center); a close call (round 7) explicitly handed to the comments.
+- Avoid: any fight/attack/kill footage (deny tags fight, attack, prey, kill, blood, circus, liger, white tiger), "the
+  tiger would definitely win" (no study of wild fights), record captive weights as averages, CGI fight simulations.

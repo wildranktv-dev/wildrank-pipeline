@@ -10,6 +10,7 @@ Reads a job JSON (jobs/<slug>.json) and produces in out/<slug>/:
 Needs env: ELEVENLABS_API_KEY, PIXABAY_API_KEY. Needs ffmpeg/ffprobe on PATH.
 """
 import hashlib
+import itertools
 import json
 import os
 import random
@@ -294,8 +295,16 @@ def _get_video_clips(seg, workdir, need_seconds):
     fallback = [(q, seg.get("fallback_must")) for q in seg.get("fallback", [])]
     for group, illustrative in ((plans, False), (fallback, True)):
         files, total = [], 0.0
-        for q, must in group:
-            for h, v in search_clips(q, must):
+        if seg.get("interleave"):
+            # alternate between the queries (e.g. lion, tiger, lion...) instead of exhausting the first one
+            lists = [[(q, must, hv) for hv in search_clips(q, must)] for q, must in group]
+            order = [x for row in itertools.zip_longest(*lists) for x in row if x]
+        else:
+            order = ((q, must, hv) for q, must in group for hv in search_clips(q, must))
+        for q, must, (h, v) in order:
+            if h["id"] in used_ids and not JOB.get("allow_reuse"):
+                continue
+            if True:
                 p = workdir / f"px_{h['id']}.mp4"
                 if not p.exists():
                     rr = request_retry("GET", v["url"])
@@ -417,12 +426,15 @@ def build_segment(seg, idx, voice, work):
             f"drawtext=fontfile={FONT}:text='#{seg['rank']}':fontsize=320:fontcolor=white:"
             f"borderw=10:bordercolor=black@0.7:x=(w-tw)/2:y=(h-th)/2:enable='lt(t,2.0)'")
     elif seg.get("rank") is not None:
-        label = esc(f"#{seg['rank']}  {seg['name'].upper()}")
+        # "vs" episodes use rounds: `label` replaces "#N NAME", `big` replaces the big "#N" (e.g. "ROUND 3")
+        label = esc(seg.get("label") or f"#{seg['rank']}  {seg['name'].upper()}")
+        big = seg.get("big") or f"#{seg['rank']}"
+        big_fs = 320 if len(big) <= 3 else max(120, int(1500 / len(big)))
         filters.append(
             f"drawtext=fontfile={FONT}:text='{label}':fontsize=64:fontcolor=white:"
             f"box=1:boxcolor=black@0.55:boxborderw=24:x=60:y=h-th-90")
         filters.append(
-            f"drawtext=fontfile={FONT}:text='#{seg['rank']}':fontsize=320:fontcolor=white:"
+            f"drawtext=fontfile={FONT}:text='{esc(big)}':fontsize={big_fs}:fontcolor=white:"
             f"borderw=10:bordercolor=black@0.7:x=(w-tw)/2:y=(h-th)/2:enable='lt(t,2.2)'")
         if seg.get("stat"):
             filters.append(
@@ -559,7 +571,7 @@ def make_card(seg, path, accent=CY):
 
 def make_short(seg_file, raw_file, seg, out, illustrative=False):
     d = min(duration(seg_file), 58.0)
-    label = f"#{seg['rank']} {seg['name'].upper()}"
+    label = seg.get("short_label") or seg.get("label") or f"#{seg['rank']} {seg['name'].upper()}"
     fs = 78 if len(label) <= 16 else max(44, int(78 * 16 / len(label)))
     top = esc(label)
     # whole frame visible in the vertical Short (no 9:16 centre crop that cuts the animal):
@@ -602,14 +614,49 @@ def make_short(seg_file, raw_file, seg, out, illustrative=False):
          "-c:a", "aac", "-b:a", "160k", str(out)])
 
 
-def make_thumb(src_video, text_lines, out):
+def thumb_pair_image(pair, workdir):
+    """Two exact-animal Pixabay photos side by side (for "A vs B" thumbnails)."""
+    halves = []
+    for spec in pair:
+        hits = search_photos(spec["query"], spec.get("must"), allow_used=True)
+        if spec.get("id"):
+            hits = [h for h in hits if h["id"] == spec["id"]] or hits
+        if not hits:
+            return None
+        h = hits[0]
+        p = workdir / f"thumb_{h['id']}.jpg"
+        p.write_bytes(request_retry("GET", h.get("largeImageURL") or h["webformatURL"]).content)
+        credits.append({"id": h["id"], "type": "thumb-photo", "user": h.get("user"), "page": h.get("pageURL"),
+                        "query": spec["query"], "tags": h.get("tags")})
+        im = Image.open(p).convert("RGB")
+        tw, th = 640, 720
+        sc = max(tw / im.width, th / im.height)
+        im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1))
+        fx = spec.get("focus_x", 0.5)
+        left = int(min(max(im.width * fx - tw / 2, 0), im.width - tw))
+        top = int((im.height - th) / 2)
+        halves.append(im.crop((left, top, left + tw, top + th)))
+    img = Image.new("RGB", (1280, 720))
+    img.paste(halves[0], (0, 0))
+    img.paste(halves[1], (640, 0))
+    ImageDraw.Draw(img).rectangle((634, 0, 646, 720), fill=(255, 210, 63))
+    return img
+
+
+def make_thumb(src_video, text_lines, out, pair_img=None):
     frame = out.with_suffix(".frame.jpg")
-    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "3", "-i", str(src_video), "-frames:v", "1", str(frame)])
+    if pair_img is not None:
+        pair_img.save(frame)
+    else:
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "3", "-i", str(src_video), "-frames:v", "1", str(frame)])
     img = Image.open(frame).convert("RGB").resize((1280, 720))
     img = ImageEnhance.Brightness(img).enhance(0.75)
     img = ImageEnhance.Contrast(img).enhance(1.25)
     d = ImageDraw.Draw(img)
     y = 70
+    if pair_img is not None:
+        # "A vs B": the animals' faces sit in the upper half, so the text goes to the bottom
+        y = 720 - 40 - sum((120 if i == 0 else 84) + 24 for i in range(len(text_lines)))
     for i, line in enumerate(text_lines):
         size = 120 if i == 0 else 84
         f = ImageFont.truetype(FONT, size)
@@ -667,7 +714,13 @@ def main(job_path):
 
     thumb_src = raw_files[next(k for k, s in enumerate(segments) if s.get("rank") == job.get("thumb_rank", 1))]
     thumb = out_dir / f"{slug}_thumb.jpg"
-    make_thumb(thumb_src, job["thumbnail_text"], thumb)
+    pair_img = None
+    if job.get("thumb_pair"):
+        try:
+            pair_img = thumb_pair_image(job["thumb_pair"], work)
+        except Exception as e:  # never lose a render over the thumbnail
+            print(f"thumb_pair failed: {e}")
+    make_thumb(thumb_src, job["thumbnail_text"], thumb, pair_img)
     files.append(thumb.name)
 
     for f in work.glob("tts_*.mp3"):
