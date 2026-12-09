@@ -1,0 +1,125 @@
+{
+ "slug": "ep14-feira-ovos",
+ "title": "POV: a vó voltou da feira com ovos novos",
+ "banner": "A VÓ VOLTOU DA FEIRA",
+ "scene": "fridge",
+ "characters": {
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "tomate": {
+   "label": "TOMATE",
+   "color": "#ff4b3e",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Charlie",
+    "Callum"
+   ],
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "caipiras": {
+   "label": "OVOS CAIPIRAS, LÁ DA PORTA",
+   "color": "#e8b66a",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Jessica",
+    "Lily"
+   ],
+   "pitch": 1.12,
+   "speed": 1.08
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "ovo",
+   "text": "Alerta! A vó voltou da feira com uma dúzia de ovos novos!"
+  },
+  {
+   "who": "caipiras",
+   "text": "Bom dia, geladeira! A gente é caipira, veio direto do sítio!"
+  },
+  {
+   "who": "ovo",
+   "text": "Caipira, é? Pois eu sou de granja, e com muito orgulho!"
+  },
+  {
+   "who": "tomate",
+   "text": "Ovo... isso aí é ciúme?"
+  },
+  {
+   "who": "ovo",
+   "text": "Ciúme nenhum! É que agora a vó vai me esquecer no fundo."
+  },
+  {
+   "who": "limao",
+   "text": "Bem-vindo ao clube do fundo."
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Ovo mais antigo a gente usa primeiro. Esse aqui vai pro bolo de domingo!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "ovo"
+  },
+  {
+   "who": "ovo",
+   "text": "Ouviram, caipiras? Eu sou o primeiro da fila!"
+  }
+ ],
+ "star": "ovo"
+}

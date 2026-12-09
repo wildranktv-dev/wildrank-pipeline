@@ -358,8 +358,45 @@ def build_butter(loc):
     return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=0.95)
 
 
+def melon_mat():
+    """Watermelon rind: dark green with light, slightly wavy stripes running pole to pole."""
+    m = mat("melonrind", srgb("#1f5e1f"), 0.35, coat=0.5, sss=0.05)
+    nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    gr = nt.nodes.new("ShaderNodeTexGradient"); gr.gradient_type = "RADIAL"
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 3.0; nz.inputs["Detail"].default_value = 4
+    nt.links.new(tc.outputs["Object"], gr.inputs["Vector"]); nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    wob = nt.nodes.new("ShaderNodeMath"); wob.operation = "MULTIPLY_ADD"
+    wob.inputs[1].default_value = 0.035
+    nt.links.new(nz.outputs["Fac"], wob.inputs[0]); nt.links.new(gr.outputs["Fac"], wob.inputs[2])
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 2 * math.pi * 11
+    nt.links.new(wob.outputs[0], mul.inputs[0])
+    sn = nt.nodes.new("ShaderNodeMath"); sn.operation = "SINE"; nt.links.new(mul.outputs[0], sn.inputs[0])
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position = 0.35; ramp.color_ramp.elements[0].color = (*srgb("#1d4f17"), 1)
+    ramp.color_ramp.elements[1].position = 0.6; ramp.color_ramp.elements[1].color = (*srgb("#7fbf4a"), 1)
+    half = nt.nodes.new("ShaderNodeMapRange")
+    nt.links.new(sn.outputs[0], half.inputs["Value"]); half.inputs["From Min"].default_value = -1
+    nt.links.new(half.outputs["Result"], ramp.inputs["Fac"]); nt.links.new(ramp.outputs["Color"], b.inputs["Base Color"])
+    return m
+
+
+def build_melancia(loc):
+    """A whole watermelon: big, round, striped, a little curly stem; friendly round face."""
+    r = new_root("melancia", loc)
+    b = add(bpy.ops.mesh.primitive_uv_sphere_add, "melon", melon_mat(), segments=64, ring_count=40, radius=0.85,
+            location=(loc[0], loc[1], 0.8))
+    b.scale = (1.12, 1.0, 0.94); smooth(b, sub=1); parent(b, r)
+    st = add(bpy.ops.mesh.primitive_cylinder_add, "melonstem", mat("melonstem", srgb("#6b4a1f"), 0.6), vertices=16,
+             radius=0.05, depth=0.2, location=(loc[0] + 0.04, loc[1], 1.62), rotation=(0, math.radians(18), 0))
+    smooth(st, bevel=0.02, sub=1); parent(st, r)
+    eyes, mo = face(r, loc[0], loc[1] - 0.83, 1.0, 0.18, 0.27, mouth_dz=-0.36, mouth_w=0.2)
+    a = arms(r, [(loc[0] - 0.95, 0.75, -1), (loc[0] + 0.95, 0.75, 1)], loc[1])
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.6)
+
+
 BUILDERS = {"limao": build_lemon, "pote": build_tub, "ovo": build_egg, "garrafa": build_bottle,
-            "tomate": build_tomato, "pudim": build_pudim, "manteiga": build_butter}
+            "tomate": build_tomato, "pudim": build_pudim, "manteiga": build_butter, "melancia": build_melancia}
 EPISODE = json.loads(Path(opt["episode"]).read_text()) if opt.get("episode") else None
 cast = [n for n, c in (EPISODE or {}).get("characters", {}).items() if not c.get("offscreen") and n in BUILDERS] \
     or ["limao", "pote", "ovo", "garrafa"]

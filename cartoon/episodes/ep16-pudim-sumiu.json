@@ -1,0 +1,124 @@
+{
+ "slug": "ep16-pudim-sumiu",
+ "title": "POV: alguém comeu o último pedaço do pudim",
+ "banner": "CADÊ O ÚLTIMO PEDAÇO?",
+ "scene": "fridge",
+ "characters": {
+  "tomate": {
+   "label": "TOMATE",
+   "color": "#ff4b3e",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Charlie",
+    "Callum"
+   ],
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "garrafa": {
+   "label": "REFRI",
+   "color": "#ff9f1c",
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Chris",
+    "Eric"
+   ],
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "tomate",
+   "text": "Gente! Sumiu o último pedaço do pudim!"
+  },
+  {
+   "who": "limao",
+   "text": "Ninguém sai dessa geladeira. Eu vou investigar."
+  },
+  {
+   "who": "garrafa",
+   "text": "Eu não fui! Eu tava a noite toda borbulhando!"
+  },
+  {
+   "who": "tomate",
+   "text": "Nem olha pra mim, eu sou da salada!"
+  },
+  {
+   "who": "limao",
+   "text": "Pote. Você tá muito quieta hoje."
+  },
+  {
+   "who": "pote",
+   "text": "Eu? Eu sou feijão! Feijão nem liga pra doce!"
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Ninguém mexe! O último pedaço do pudim eu guardei no pote de sorvete!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "pote"
+  },
+  {
+   "who": "pote",
+   "text": "Tá bom, confesso! Hoje eu não sou feijão... hoje eu sou pudim!"
+  }
+ ],
+ "star": "pote"
+}

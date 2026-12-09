@@ -1,0 +1,120 @@
+{
+ "slug": "ep15-melancia",
+ "title": "POV: alguém guardou a melancia inteira na geladeira",
+ "banner": "MELANCIA INTEIRA NA GELADEIRA",
+ "scene": "fridge",
+ "characters": {
+  "garrafa": {
+   "label": "REFRI",
+   "color": "#ff9f1c",
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Chris",
+    "Eric"
+   ],
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "melancia": {
+   "label": "MELANCIA",
+   "color": "#5fbf3a",
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Matilda",
+    "Sarah"
+   ],
+   "pitch": 0.98,
+   "speed": 1.0
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "manteiga": {
+   "label": "MANTEIGA",
+   "color": "#f2c230",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Charlotte",
+    "River"
+   ],
+   "pitch": 1.06,
+   "speed": 1.08
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "garrafa",
+   "text": "Quem foi que guardou uma melancia inteira aqui dentro?!"
+  },
+  {
+   "who": "melancia",
+   "text": "Licença, gente! Sou grandona, mas sou mais de noventa por cento água!"
+  },
+  {
+   "who": "ovo",
+   "text": "Água ou não, você tá me espremendo!"
+  },
+  {
+   "who": "manteiga",
+   "text": "Eu tô encolhendo a barriga desde que ela chegou!"
+  },
+  {
+   "who": "melancia",
+   "text": "Calma! Quando me cortarem, sobra espaço pra todo mundo."
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Melancia inteira não cabe! Vou cortar e guardar em cinco potes de sorvete!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "melancia"
+  },
+  {
+   "who": "melancia",
+   "text": "Cinco potes! E finalmente um pote de sorvete que não é feijão!"
+  }
+ ],
+ "star": "melancia"
+}
