@@ -394,7 +394,7 @@ def shot(kind, who=None):
     c = CH[who]; h = c["home"]
     head = h.z + c["height"] * 0.78
     if kind == "close":
-        return Vector((h.x * 0.85, h.y - 3.0, head + 0.25)), Vector((h.x, h.y, head - 0.15)), 42
+        return Vector((h.x * 0.97, h.y - 3.0, head + 0.25)), Vector((h.x, h.y, head - 0.15)), 42
     if kind == "medium":
         return Vector((h.x * 0.7, h.y - 5.0, head + 0.4)), Vector((h.x * 0.85, h.y, head - 0.35)), 30
     if kind == "low":
