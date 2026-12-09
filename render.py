@@ -158,8 +158,16 @@ def get_photos(seg, workdir, count):
     queries = seg.get("photo_queries", seg["queries"]) + ([] if seg.get("footage") == "photos" else JOB.get("photo_queries", []))
     seen = set()
     for allow_used in (False, True):
-      for q in queries:
-        for h in search_photos(q, seg.get("must") or JOB.get("pool_must"), allow_used=allow_used):
+      if seg.get("interleave"):
+          # alternate photo queries too (lion, tiger, lion...) so a two-animal segment shows both
+          lists = [[(q, h) for h in search_photos(q, seg.get("must") or JOB.get("pool_must"), allow_used=allow_used)]
+                   for q in queries]
+          pairs = [x for row in itertools.zip_longest(*lists) for x in row if x]
+      else:
+          pairs = ((q, h) for q in queries
+                   for h in search_photos(q, seg.get("must") or JOB.get("pool_must"), allow_used=allow_used))
+      for q, h in pairs:
+        if True:
             if len(out) >= count:
                 return out
             if h["id"] in seen:
@@ -650,7 +658,7 @@ def make_thumb(src_video, text_lines, out, pair_img=None):
     else:
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "3", "-i", str(src_video), "-frames:v", "1", str(frame)])
     img = Image.open(frame).convert("RGB").resize((1280, 720))
-    img = ImageEnhance.Brightness(img).enhance(0.75)
+    img = ImageEnhance.Brightness(img).enhance(0.75 if pair_img is None else 0.95)
     img = ImageEnhance.Contrast(img).enhance(1.25)
     d = ImageDraw.Draw(img)
     y = 70

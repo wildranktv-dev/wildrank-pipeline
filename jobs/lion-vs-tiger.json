@@ -19,7 +19,8 @@
     "male lion",
     "african lion",
     "asiatic lion"
-   ]
+   ],
+   "id": 1118467
   },
   {
    "query": "tiger",
@@ -806,7 +807,19 @@
   "tiger cub cartoon",
   "teddy",
   "tigers eye",
-  "mating"
+  "mating",
+  "albino",
+  "white",
+  "rare",
+  "moth",
+  "butterfly",
+  "bug",
+  "banner",
+  "cut out",
+  "red background",
+  "white lioness",
+  "white lion",
+  "blue animals"
  ],
  "deny_ids": [
   3344,
@@ -863,6 +876,14 @@
   7398644,
   7398650,
   380420,
-  387990
+  387990,
+  133593,
+  8303760,
+  3897316,
+  3897312,
+  3897315,
+  3528376,
+  9579,
+  1526704
  ]
 }
