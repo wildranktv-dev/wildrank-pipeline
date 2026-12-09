@@ -170,6 +170,18 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Aprendizado: os 10 primeiros episódios tinham a mesma estrutura (porta → vó → todos se viram → piada final); a partir
   deste lote, variar o formato (personagem nova, mistério, episódio sem a vó) para o canal não parecer feito em série.
 
+### 09/12/2026 — Wild Rank: primeiro vídeo "versus" (Leão vs Tigre)
+- Publicado (agendado 16:00): "Lion vs Tiger: 10 Rounds of Real Data (Who Wins?)", 12 min, formato novo de 10 rounds
+  com placar (tigre 4, leão 3, 1 empate, 2 rounds sem ponto), miniatura com foto real de leão | foto real de tigre e
+  nenhuma imagem de briga. O renderizador ganhou suporte a rounds (rótulo "ROUND N"), alternância leão/tigre nas cenas
+  e miniatura dupla.
+- Números (Metricool, atraso 2–3 dias): 21 Shorts com dados = 17.704 views (eram 11.623 em 07/12); 4 longos = 312 views,
+  ~8,7 h de exibição; 17 inscritos.
+- Aprendizado: Shorts de "resistência" (sapo congelado, tardígrado, rato-toupeira) seguem travados em 150–250 views,
+  enquanto força física passa de 1.000 — inclusive com animal famoso ("o tigre arrasta presa mais pesada que ele",
+  1.188). O problema do gorila era o título de ranking sem número, não o animal. A conferência visual pegou uma
+  mariposa ("tiger moth") e um tigre albino tingido de vermelho no meio do vídeo: corrigidos antes de publicar.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
