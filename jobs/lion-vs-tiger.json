@@ -121,7 +121,15 @@
     "lion",
     "tiger",
     "lioness",
-    "bengal tiger"
+    "bengal tiger",
+    "lions",
+    "tigers",
+    "male lion",
+    "siberian tiger",
+    "african lion",
+    "sumatran tiger",
+    "lion pride",
+    "tigress"
    ],
    "must": [
     "lion",
@@ -142,7 +150,16 @@
     "panthera tigris",
     "royal bengal tiger"
    ],
-   "interleave": true
+   "interleave": true,
+   "footage": "photos",
+   "photo_queries": [
+    "lion",
+    "tiger",
+    "lioness",
+    "bengal tiger",
+    "male lion",
+    "siberian tiger"
+   ]
   },
   {
    "rank": 1,
@@ -158,7 +175,15 @@
     "lion",
     "tiger",
     "lioness",
-    "bengal tiger"
+    "bengal tiger",
+    "lions",
+    "tigers",
+    "male lion",
+    "siberian tiger",
+    "african lion",
+    "sumatran tiger",
+    "lion pride",
+    "tigress"
    ],
    "must": [
     "lion",
@@ -182,8 +207,13 @@
    "interleave": true,
    "photo_queries": [
     "lion",
-    "tiger"
-   ]
+    "tiger",
+    "lioness",
+    "bengal tiger",
+    "male lion",
+    "siberian tiger"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 2,
@@ -199,7 +229,15 @@
     "lion",
     "tiger",
     "lioness",
-    "bengal tiger"
+    "bengal tiger",
+    "lions",
+    "tigers",
+    "male lion",
+    "siberian tiger",
+    "african lion",
+    "sumatran tiger",
+    "lion pride",
+    "tigress"
    ],
    "must": [
     "lion",
@@ -223,8 +261,13 @@
    "interleave": true,
    "photo_queries": [
     "lion",
-    "tiger"
-   ]
+    "tiger",
+    "lioness",
+    "bengal tiger",
+    "male lion",
+    "siberian tiger"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 3,
@@ -240,7 +283,15 @@
     "lion",
     "tiger",
     "lioness",
-    "bengal tiger"
+    "bengal tiger",
+    "lions",
+    "tigers",
+    "male lion",
+    "siberian tiger",
+    "african lion",
+    "sumatran tiger",
+    "lion pride",
+    "tigress"
    ],
    "must": [
     "lion",
@@ -264,8 +315,13 @@
    "interleave": true,
    "photo_queries": [
     "lion",
-    "tiger"
-   ]
+    "tiger",
+    "lioness",
+    "bengal tiger",
+    "male lion",
+    "siberian tiger"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 4,
@@ -281,7 +337,15 @@
     "lion",
     "tiger",
     "lioness",
-    "bengal tiger"
+    "bengal tiger",
+    "lions",
+    "tigers",
+    "male lion",
+    "siberian tiger",
+    "african lion",
+    "sumatran tiger",
+    "lion pride",
+    "tigress"
    ],
    "must": [
     "lion",
@@ -305,8 +369,13 @@
    "interleave": true,
    "photo_queries": [
     "lion",
-    "tiger"
-   ]
+    "tiger",
+    "lioness",
+    "bengal tiger",
+    "male lion",
+    "siberian tiger"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 5,
@@ -321,8 +390,10 @@
    "queries": [
     "lion",
     "lioness",
-    "lion roar",
-    "lions"
+    "lions",
+    "male lion",
+    "african lion",
+    "lion pride"
    ],
    "must": [
     "lion",
@@ -336,8 +407,11 @@
    ],
    "photo_queries": [
     "lion",
-    "lioness"
-   ]
+    "lioness",
+    "male lion",
+    "lions"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 6,
@@ -352,8 +426,10 @@
    "queries": [
     "lion",
     "lioness",
-    "lion roar",
-    "lions"
+    "lions",
+    "male lion",
+    "african lion",
+    "lion pride"
    ],
    "must": [
     "lion",
@@ -367,8 +443,11 @@
    ],
    "photo_queries": [
     "lion",
-    "lioness"
-   ]
+    "lioness",
+    "male lion",
+    "lions"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 7,
@@ -383,8 +462,10 @@
    "queries": [
     "tiger",
     "bengal tiger",
-    "tiger water",
-    "tigers"
+    "tigers",
+    "siberian tiger",
+    "sumatran tiger",
+    "tigress"
    ],
    "must": [
     "tiger",
@@ -399,8 +480,11 @@
    ],
    "photo_queries": [
     "tiger",
-    "bengal tiger"
-   ]
+    "bengal tiger",
+    "siberian tiger",
+    "tigers"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 8,
@@ -415,8 +499,10 @@
    "queries": [
     "tiger",
     "bengal tiger",
-    "tiger water",
-    "tigers"
+    "tigers",
+    "siberian tiger",
+    "sumatran tiger",
+    "tigress"
    ],
    "must": [
     "tiger",
@@ -431,8 +517,11 @@
    ],
    "photo_queries": [
     "tiger",
-    "bengal tiger"
-   ]
+    "bengal tiger",
+    "siberian tiger",
+    "tigers"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 9,
@@ -447,8 +536,10 @@
    "queries": [
     "lion",
     "lioness",
-    "lion roar",
-    "lions"
+    "lions",
+    "male lion",
+    "african lion",
+    "lion pride"
    ],
    "must": [
     "lion",
@@ -462,8 +553,11 @@
    ],
    "photo_queries": [
     "lion",
-    "lioness"
-   ]
+    "lioness",
+    "male lion",
+    "lions"
+   ],
+   "footage": "photos"
   },
   {
    "rank": 10,
@@ -479,7 +573,15 @@
     "lion",
     "tiger",
     "lioness",
-    "bengal tiger"
+    "bengal tiger",
+    "lions",
+    "tigers",
+    "male lion",
+    "siberian tiger",
+    "african lion",
+    "sumatran tiger",
+    "lion pride",
+    "tigress"
    ],
    "must": [
     "lion",
@@ -503,18 +605,31 @@
    "interleave": true,
    "photo_queries": [
     "lion",
-    "tiger"
-   ]
+    "tiger",
+    "lioness",
+    "bengal tiger",
+    "male lion",
+    "siberian tiger"
+   ],
+   "footage": "photos"
   },
   {
    "overlay": "FINAL SCORE: TIGER 4, LION 3",
    "text": "Final score: tiger four, lion three, one tie, and two rounds with no winner. On paper, the tiger wins: it's the biggest cat alive, it has the relatively bigger brain and the stronger bite for its size, it leaps and swims, and it hunts completely alone. The lion wins on speed, voice and, above all, teamwork, and in the wild a lion rarely faces anything on its own. But be careful with anyone who claims a definite answer to a one-on-one fight. There is no scientific study of wild lions fighting wild tigers, and experts warn that clashes between captive animals tell us little, because stress, space and how the animals were raised all change their behaviour. The closest call was the bite: raw force for the lion, force for its size for the tiger. Which round would you score differently? Tell us in the comments. And if you like comparisons built on real data, subscribe to Wild Rank. New videos every Monday, Wednesday and Friday.",
    "text_pt": "Placar final: tigre quatro, leão três, um empate e dois rounds sem vencedor. No papel, o tigre ganha: é o maior felino vivo, tem o cérebro relativamente maior e a mordida mais forte para o seu tamanho, salta e nada, e caça completamente sozinho. O leão ganha em velocidade, voz e, acima de tudo, trabalho em equipe, e na natureza um leão raramente enfrenta qualquer coisa sozinho. Mas desconfie de quem diz ter uma resposta definitiva para uma briga um contra um. Não existe estudo científico de leões selvagens lutando contra tigres selvagens, e especialistas alertam que confrontos entre animais em cativeiro dizem pouco, porque estresse, espaço e o jeito como os animais foram criados mudam o comportamento deles. A decisão mais apertada foi a mordida: força bruta para o leão, força para o tamanho para o tigre. Qual round você pontuaria diferente? Conta nos comentários. E se você gosta de comparações baseadas em dados reais, se inscreva no Wild Rank. Vídeos novos toda segunda, quarta e sexta.",
    "queries": [
-    "tiger",
     "lion",
+    "tiger",
+    "lioness",
     "bengal tiger",
-    "lioness"
+    "lions",
+    "tigers",
+    "male lion",
+    "siberian tiger",
+    "african lion",
+    "sumatran tiger",
+    "lion pride",
+    "tigress"
    ],
    "must": [
     "lion",
@@ -535,7 +650,16 @@
     "panthera tigris",
     "royal bengal tiger"
    ],
-   "interleave": true
+   "interleave": true,
+   "footage": "photos",
+   "photo_queries": [
+    "lion",
+    "tiger",
+    "lioness",
+    "bengal tiger",
+    "male lion",
+    "siberian tiger"
+   ]
   }
  ],
  "deny": [
