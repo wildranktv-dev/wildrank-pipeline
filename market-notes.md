@@ -160,3 +160,22 @@ YouTube view counts of competitors not reachable from this run.
   botanically a fruit: develops from the flower and carries seeds).
 - Avoid: telenovela abuse/violence plots, copying fruit-novela character names, generic AI-slop look (we keep scripted 3D
   cast), food "shaming the viewer" tone.
+
+## 2026-12-09 — Geladeira da Vó — ep14–16 (feira, melancia, pudim sumiu)
+Sources: Aos Fatos 26/01/2026 ("alimentos e objetos falantes espalham mentiras"); Anijam blog "YouTube Shorts Trends
+2026" (vendor content, numbers unsourced → used only as format hints); Know Your Meme "AI Food Yelling At You"; Star 101.9
+"viral AI talking veggies"; Band/TNH1/Jornal Opção 2026 coverage of "objetos falantes" in Brazil. YouTube view counts of
+competitor channels not reachable from this run.
+- Brazil: the talking food/object trend is still everywhere, but the dominant format is now "se os alimentos falassem":
+  a food scolds the viewer and gives a health/house tip. Aos Fatos found tens of millions of views on videos with false or
+  unsourced health claims (rice "turns into sugar", cinnamon tea instead of medicine). → our edge: any fact we say is true
+  and simple (watermelon > 90% water; older eggs used first), and we never give health advice.
+- International: "Friend Group POV" skits with clearly defined roles are a named Shorts format in 2026; hook in the first
+  2–3 s with the most expressive moment; captions on screen (most mobile viewing starts muted).
+- Our own risk: ep4–ep13 all follow the same beat (setup → door → vó's line → turn → star's punchline). Same skeleton
+  every time is what "mass-produced" looks like.
+- Adopt: fixed roles (Limão = dry detective/skeptic, Ovo = insecure, Pote = feijão catchphrase), a NEW visual character
+  (Melancia, first new builder of the week) and a new format (mystery/whodunit in ep16); catchphrase SUBVERTED instead of
+  repeated ("hoje eu não sou feijão... hoje eu sou pudim!").
+- Avoid: health tips or "drink me if…" claims, scolding-the-viewer tone, copying fruit-novela names, the exact same beat
+  in every episode (next batch: at least one episode with no door/vó twist).
