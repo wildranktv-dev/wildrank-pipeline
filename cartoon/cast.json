@@ -1,7 +1,26 @@
 {
- "tomate": {"voice_name": "BR Lax - Funny, Sarcastic and Smo"},
- "limao": {"voice_name": "BR Sergio - Deep, Resonant and Cl"},
- "pote": {"voice_name": "BR Keren - Sweet, Vibrant and Rhy"},
- "ovo": {"voice_name": "BR Borges - Slow, Calm and Confid"},
- "vo": {"voice_name": "BR Edna - Warm, Motherly and Calm"}
+ "tomate": {
+  "voice_name": "BR Lax - Funny, Sarcastic and Smo"
+ },
+ "limao": {
+  "voice_name": "BR Sergio - Deep, Resonant and Cl"
+ },
+ "pote": {
+  "voice_name": "BR Keren - Sweet, Vibrant and Rhy"
+ },
+ "ovo": {
+  "voice_name": "BR Borges - Slow, Calm and Confid"
+ },
+ "vo": {
+  "voice_name": "BR Edna - Warm, Motherly and Calm"
+ },
+ "garrafa": {
+  "voice_name": "BR Will - Deep, Smooth and Affect"
+ },
+ "pudim": {
+  "voice_name": "BR Amandoca - Fun, Breathy and Vi"
+ },
+ "sorvete": {
+  "voice_name": "BR Ester - Natural & engaging"
+ }
 }
