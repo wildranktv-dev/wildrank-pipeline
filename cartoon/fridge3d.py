@@ -355,7 +355,7 @@ def build_butter(loc):
     lid.scale = (1.58, 1.18, 0.1); bpy.ops.object.transform_apply(scale=True); smooth(lid, bevel=0.04, sub=1); parent(lid, r)
     eyes, mo = face(r, loc[0], loc[1] - 0.57, 0.58, 0.13, 0.22, mouth_dz=-0.24, mouth_w=0.13)
     a = arms(r, [(loc[0] - 0.75, 0.45, -1), (loc[0] + 0.75, 0.45, 1)], loc[1])
-    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=0.95)
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=0.95, close_d=4.3)  # pull back so the box reads as a butter tub
 
 
 def melon_mat():
@@ -431,7 +431,7 @@ def shot(kind, who=None):
     c = CH[who]; h = c["home"]
     head = h.z + c.get("head", c["height"] * 0.78)  # the bottle's face sits low: aim at the face, not the cap
     if kind == "close":
-        return Vector((h.x * 0.97, h.y - 3.0, head + 0.25)), Vector((h.x, h.y, head - 0.15)), 42
+        return Vector((h.x * 0.97, h.y - c.get("close_d", 3.0), head + 0.25)), Vector((h.x, h.y, head - 0.15)), 42
     if kind == "medium":
         return Vector((h.x * 0.7, h.y - 5.0, head + 0.4)), Vector((h.x * 0.85, h.y, head - 0.35)), 30
     if kind == "low":
