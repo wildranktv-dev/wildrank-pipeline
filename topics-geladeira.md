@@ -1,6 +1,8 @@
 # Geladeira da Vó — fila de episódios (POV, 30–45 s, humor limpo para a família)
 Elenco fixo: Pote de Sorvete (é feijão), Ovo (medroso), Refri (agitado), Limão (ranzinza), Pudim (diva), Tomate,
 Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
+> Reserva (09/12/2026, 01h): os episódios ep6–ep13 estão renderizando em outra sessão e já têm horário: 09/12 12:00 e 21:00, 10/12 12:00/18:00/21:00, 11/12 12:00/18:00/21:00 (09/12 18:00 = ep5). Não agendar outro Short nesses horários; a produção diária começa pelo próximo horário livre depois deles (12/12 12:00).
+
 
 - [x] POV: a geladeira da vó às 3 da manhã (ep4-geladeira-da-vo; agendado 08/12/2026 18:00)
 - [x] POV: o tomate descobriu que é fruta (ep5-tomate-fruta; renderizado 08/12, publicação 09/12 18:00)
