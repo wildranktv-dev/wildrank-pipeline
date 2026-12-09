@@ -168,5 +168,15 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; ep14-16 rendered for 12/12 12:00/18:00/21:00; Geladeira episodes not yet in Metricool data (lag 2-3 days); subscribers 2 -> 9; 30-day data = 23 old Setup Rank videos, 1776 views"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "12:30",
+  "channel": "Wild Rank",
+  "source": "metricool",
+  "subscribers": 17,
+  "views_28d": null,
+  "watch_hours_28d": 8.7,
+  "notes": "production run (lion-vs-tiger); 21 Shorts with data = 17704 views; 4 long videos = 312 views (Fastest Animals not in data yet, lag 2-3 days)"
  }
 ]
