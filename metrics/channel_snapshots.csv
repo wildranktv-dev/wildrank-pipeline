@@ -18,3 +18,5 @@ date,time,channel,source,subscribers,views_28d,watch_hours_28d,long_videos,short
 2026-12-09,11:50,geladeiradavo,metricool,9,,,0,,"daily run; ep14-16 rendered for 12/12 12:00/18:00/21:00; Geladeira episodes not yet in Metricool data (lag 2-3 days); subscribers 2 -> 9; 30-day data = 23 old Setup Rank videos, 1776 views"
 2026-12-09,12:30,wildrank,metricool,17,,8.7,6,,"production run (lion-vs-tiger); 21 Shorts with data = 17704 views; 4 long videos = 312 views (Fastest Animals not in data yet, lag 2-3 days)"
 2026-12-10,10:20,geladeiradavo,metricool,19,,,0,,"daily run; ep17-19 rendered for 13/12 12:00/18:00/21:00 (new character Panela de Pressão; 2 of 3 without door/vó); Geladeira episodes still not in Metricool data (lag 2-3 days); subscribers 9 -> 19; 30-day data = 23 old Setup Rank videos, 1776 views"
+2026-12-10,14:20,wildrank,studio,17,21500,107.1,6,30,"Studio 28 dias; Shorts: 0,7 inscritos por mil views; CTR dos longos 1,4–3,9%"
+2026-12-10,13:55,geladeiradavo,studio,21,,,0,5,"Página pública: 21 inscritos, 5 episódios POV públicos"

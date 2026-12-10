@@ -188,5 +188,25 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; ep17-19 rendered for 13/12 12:00/18:00/21:00 (new character Panela de Pressão; 2 of 3 without door/vó); Geladeira episodes still not in Metricool data (lag 2-3 days); subscribers 9 -> 19; 30-day data = 23 old Setup Rank videos, 1776 views"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "14:20",
+  "channel": "Wild Rank",
+  "source": "studio",
+  "subscribers": 17,
+  "views_28d": 21500,
+  "watch_hours_28d": 107.1,
+  "notes": "Studio 28 dias; Shorts: 0,7 inscritos por mil views; CTR dos longos 1,4–3,9%"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "13:55",
+  "channel": "Geladeira da Vó",
+  "source": "studio",
+  "subscribers": 21,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Página pública: 21 inscritos, 5 episódios POV públicos"
  }
 ]
