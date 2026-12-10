@@ -400,7 +400,7 @@ def build_panela(loc):
     handles on pot and lid (pointing back so they never poke the neighbours); grumpy-but-sweet face on the front."""
     r = new_root("panela", loc)
     x, y = loc[0], loc[1]
-    steel = mat("steel", srgb("#c7cbd2"), 0.28, metal=1.0)
+    steel = mat("steel", srgb("#aab0b9"), 0.34, metal=1.0)
     blk = mat("bakelite", srgb("#1c1c1f"), 0.45, coat=0.3)
     pot = add(bpy.ops.mesh.primitive_cylinder_add, "pot", steel, vertices=64, radius=0.78, depth=1.05, location=(x, y, 0.53))
     smooth(pot, bevel=0.06, sub=1); parent(pot, r)
@@ -421,7 +421,7 @@ def build_panela(loc):
         g.scale = (0.16, 0.3, 0.08); bpy.ops.object.transform_apply(scale=True); smooth(g, bevel=0.03, sub=1); parent(g, r)
     eyes, mo = face(r, x, y - 0.78, 0.66, 0.15, 0.22, brow_w=0.3, mouth_dz=-0.3, mouth_w=0.15)
     a = arms(r, [(x - 0.8, 0.5, -1), (x + 0.8, 0.5, 1)], y)
-    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.55, head=0.72)
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.55, head=0.72, close_d=4.2)  # pull back: the lid and valve must stay in frame
 
 
 BUILDERS = {"limao": build_lemon, "pote": build_tub, "ovo": build_egg, "garrafa": build_bottle,
@@ -611,8 +611,10 @@ for f in range(1, NF + 1):
             zz = (home.z + t * k * 0.6) % 1.8 + 0.1
             bb.location = Vector((home.x, home.y, zz))
     # lights
-    L_door.data.energy = 3800 if opened else 0
-    L_bulb.data.energy = 280 if opened else 0
+    # close-ups with the door open were washing out white/steel characters (Pote, Panela): dim the door light there
+    close_up = plan[i][0] == "close"
+    L_door.data.energy = (1500 if close_up else 3800) if opened else 0
+    L_bulb.data.energy = (150 if close_up else 280) if opened else 0
     L_fill.data.energy = 120 if opened else 260
     # camera
     kind, who = plan[i]
