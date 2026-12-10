@@ -395,8 +395,38 @@ def build_melancia(loc):
     return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.6, head=1.0)  # aim at the face so captions miss the mouth
 
 
+def build_panela(loc):
+    """Pressure cooker: brushed-steel pot, lid with a little dome, the valve with its weight on top, long black
+    handles on pot and lid (pointing back so they never poke the neighbours); grumpy-but-sweet face on the front."""
+    r = new_root("panela", loc)
+    x, y = loc[0], loc[1]
+    steel = mat("steel", srgb("#c7cbd2"), 0.28, metal=1.0)
+    blk = mat("bakelite", srgb("#1c1c1f"), 0.45, coat=0.3)
+    pot = add(bpy.ops.mesh.primitive_cylinder_add, "pot", steel, vertices=64, radius=0.78, depth=1.05, location=(x, y, 0.53))
+    smooth(pot, bevel=0.06, sub=1); parent(pot, r)
+    lid = add(bpy.ops.mesh.primitive_cylinder_add, "potlid", steel, vertices=64, radius=0.82, depth=0.12, location=(x, y, 1.1))
+    smooth(lid, bevel=0.04, sub=1); parent(lid, r)
+    dome = add(bpy.ops.mesh.primitive_uv_sphere_add, "potdome", steel, segments=48, ring_count=24, radius=0.7, location=(x, y, 1.12))
+    dome.scale = (1, 1, 0.22); smooth(dome, sub=1); parent(dome, r)
+    stem = add(bpy.ops.mesh.primitive_cylinder_add, "valve", steel, vertices=24, radius=0.05, depth=0.2, location=(x, y, 1.35))
+    parent(stem, r)
+    wt = add(bpy.ops.mesh.primitive_cylinder_add, "valveweight", blk, vertices=32, radius=0.11, depth=0.12, location=(x, y, 1.48))
+    smooth(wt, bevel=0.03, sub=1); parent(wt, r)
+    for nm, z in (("lidhandle", 1.17), ("pothandle", 1.0)):
+        hd = add(bpy.ops.mesh.primitive_cube_add, nm, blk, size=1, location=(x + 0.55, y + 0.95, z),
+                 rotation=(0, 0, math.radians(55)))
+        hd.scale = (0.95, 0.16, 0.09); bpy.ops.object.transform_apply(scale=True); smooth(hd, bevel=0.04, sub=1); parent(hd, r)
+    for sx in (-1, 1):  # small side grips
+        g = add(bpy.ops.mesh.primitive_cube_add, "grip", blk, size=1, location=(x + sx * 0.86, y, 0.98))
+        g.scale = (0.16, 0.3, 0.08); bpy.ops.object.transform_apply(scale=True); smooth(g, bevel=0.03, sub=1); parent(g, r)
+    eyes, mo = face(r, x, y - 0.78, 0.66, 0.15, 0.22, brow_w=0.3, mouth_dz=-0.3, mouth_w=0.15)
+    a = arms(r, [(x - 0.8, 0.5, -1), (x + 0.8, 0.5, 1)], y)
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.55, head=0.72)
+
+
 BUILDERS = {"limao": build_lemon, "pote": build_tub, "ovo": build_egg, "garrafa": build_bottle,
-            "tomate": build_tomato, "pudim": build_pudim, "manteiga": build_butter, "melancia": build_melancia}
+            "tomate": build_tomato, "pudim": build_pudim, "manteiga": build_butter, "melancia": build_melancia,
+            "panela": build_panela}
 EPISODE = json.loads(Path(opt["episode"]).read_text()) if opt.get("episode") else None
 cast = [n for n, c in (EPISODE or {}).get("characters", {}).items() if not c.get("offscreen") and n in BUILDERS] \
     or ["limao", "pote", "ovo", "garrafa"]

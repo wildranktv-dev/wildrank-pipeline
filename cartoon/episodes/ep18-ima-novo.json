@@ -1,0 +1,118 @@
+{
+ "slug": "ep18-ima-novo",
+ "title": "POV: a geladeira ganhou um ímã novo",
+ "banner": "QUEM SAIU NA PORTA?",
+ "scene": "fridge",
+ "characters": {
+  "tomate": {
+   "label": "TOMATE",
+   "color": "#ff4b3e",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Charlie",
+    "Callum"
+   ],
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "pudim": {
+   "label": "PUDIM",
+   "color": "#f0c060",
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Matilda",
+    "Sarah"
+   ],
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "garrafa": {
+   "label": "REFRI",
+   "color": "#ff9f1c",
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Chris",
+    "Eric"
+   ],
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "tomate",
+   "text": "Urgente! Colaram um ímã novo lá fora, na porta!"
+  },
+  {
+   "who": "pudim",
+   "text": "Óbvio que é a minha foto. Diva sai na capa."
+  },
+  {
+   "who": "garrafa",
+   "text": "Que nada! Sou eu, o refri mais gelado da casa!"
+  },
+  {
+   "who": "limao",
+   "text": "Deve ser o número do gás. É sempre o número do gás."
+  },
+  {
+   "who": "ovo",
+   "text": "Eu vi quando a porta abriu... é um ímã de tomate."
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "tomate"
+  },
+  {
+   "who": "pudim",
+   "text": "Tomate? Na porta? E eu aqui dentro?"
+  },
+  {
+   "who": "limao",
+   "text": "Pronto. Agora ninguém aguenta mais esse tomate."
+  },
+  {
+   "who": "tomate",
+   "text": "Agora me chamem de Tomate da Porta. Autógrafo, só depois da salada!"
+  }
+ ],
+ "star": "tomate"
+}

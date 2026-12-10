@@ -1,0 +1,103 @@
+{
+ "slug": "ep19-limao-coach",
+ "title": "POV: o limão virou coach de autoestima",
+ "banner": "O LIMÃO TÁ ESTRANHO",
+ "scene": "fridge",
+ "characters": {
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "manteiga": {
+   "label": "MANTEIGA",
+   "color": "#f2c230",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Charlotte",
+    "River"
+   ],
+   "pitch": 1.06,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "limao",
+   "text": "Atenção, geladeira! A partir de hoje, eu sou um limão positivo!"
+  },
+  {
+   "who": "ovo",
+   "text": "O Limão? Positivo? Ontem ele brigou com a luz da geladeira."
+  },
+  {
+   "who": "limao",
+   "text": "Ovo, repete comigo: eu sou forte!"
+  },
+  {
+   "who": "ovo",
+   "text": "Eu sou... frágil. Mas tô tentando."
+  },
+  {
+   "who": "limao",
+   "text": "Isso! Pote, quem é você?"
+  },
+  {
+   "who": "pote",
+   "text": "Eu sou feijão!"
+  },
+  {
+   "who": "limao",
+   "text": "Não! Você é um sorvete que acredita em si mesmo!"
+  },
+  {
+   "who": "manteiga",
+   "text": "Limão, de onde veio essa bondade toda?"
+  },
+  {
+   "who": "limao",
+   "text": "Dizem: se a vida te der um limão, faça uma limonada. Eu tô sendo legal pra ninguém me espremer!"
+  }
+ ],
+ "star": "limao"
+}

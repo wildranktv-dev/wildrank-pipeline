@@ -1,0 +1,128 @@
+{
+ "slug": "ep17-panela-pressao",
+ "title": "POV: a vó guardou a panela de pressão na geladeira",
+ "banner": "NINGUÉM SENTA DO LADO DELA",
+ "scene": "fridge",
+ "characters": {
+  "manteiga": {
+   "label": "MANTEIGA",
+   "color": "#f2c230",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Charlotte",
+    "River"
+   ],
+   "pitch": 1.06,
+   "speed": 1.08
+  },
+  "panela": {
+   "label": "PANELA DE PRESSÃO",
+   "color": "#b8c0cc",
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Matilda",
+    "Sarah"
+   ],
+   "pitch": 0.97,
+   "speed": 1.05
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "manteiga",
+   "text": "Ninguém senta do lado da panela de pressão! Ela chia desde ontem!"
+  },
+  {
+   "who": "panela",
+   "text": "Psssss! Eu não tô brava. Eu sou assim."
+  },
+  {
+   "who": "ovo",
+   "text": "Eu é que não vou. Sou frágil, ela me cozinha só de olhar."
+  },
+  {
+   "who": "limao",
+   "text": "Deixa comigo. Azedo aqui sou eu."
+  },
+  {
+   "who": "panela",
+   "text": "Psssss!"
+  },
+  {
+   "who": "limao",
+   "text": "Mudei de ideia."
+  },
+  {
+   "who": "ovo",
+   "text": "Viu? Até o azedo tem medo dela."
+  },
+  {
+   "event": "door",
+   "dur": 0.8,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Ô panela, hoje tem feijão! Você volta pro fogão!"
+  },
+  {
+   "event": "turn",
+   "dur": 1.2,
+   "target": "panela"
+  },
+  {
+   "who": "panela",
+   "text": "Finalmente! Psssss... gente, esse é o meu chiado de felicidade!"
+  }
+ ],
+ "star": "panela"
+}
