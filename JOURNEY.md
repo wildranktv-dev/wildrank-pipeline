@@ -215,6 +215,9 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Apagados os 3 envios presos de "10 Fastest Animals" (nunca processados; o vídeo publicado continua no ar).
 - Automação: o fluxo localize agora coloca cada vídeo/Short novo na playlist da série (playlists.json).
 - A medir: views de vídeos longos vindas de Shorts (Studio > origem de tráfego) antes/depois de 10/12.
+- Falha encontrada: o fluxo de legendas/títulos em português esgotava todo dia a cota da API do YouTube (conferia todos
+  os vídeos a cada 30 min), por isso falhava à noite. Corrigido: vídeos já finalizados ficam guardados e não são
+  conferidos de novo.
 
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
