@@ -193,6 +193,14 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   cortada no topo; corrigido no código para todos os próximos (luz da porta mais fraca nos closes) e refeito só o trecho
   final, sem pagar voz de novo.
 
+### 10/12/2026 (tarde) — Geladeira da Vó: números por episódio e vitrine do canal
+- Studio: "3 da manhã" 5.346 views (67% continuaram a ver, 90% assistido); tomate 1.398 (61,5%); sorvete 1.114 (39%);
+  limão 961 (35,5%); faxina 851 em 1,7 h. Todos convertem ~2 inscritos por 1.000 views.
+- Aprendizado: o que separa os episódios é o primeiro segundo (continuaram a ver vs. deslizaram). Primeira fala com
+  urgência ou surpresa segura o público; fala de preâmbulo perde 60%+.
+- Mudanças: playlist "Geladeira da Vó – todos os episódios" em destaque no Início (Início ativado); vídeo relacionado
+  do hit apontando para o episódio mais novo.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

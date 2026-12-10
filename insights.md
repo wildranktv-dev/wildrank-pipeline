@@ -233,6 +233,32 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   pão no forno), openings that start in the middle of the action, ensemble reactions, and titles with a concrete moment
   or place. Measure at 48 h whether those beat single-character premises.
 
+## Geladeira da Vó — 2026-12-10 13:55 (YouTube Studio, per-episode analytics read in the owner's Chrome)
+| Episode (published) | Views | Views/h | Viewed vs swiped | Avg view (length) | % viewed | Subs | Subs/1,000 |
+|---|---|---|---|---|---|---|---|
+| ep4 3 da manhã (08/12 18:03) | 5,346 | 122 | 67.2% / 32.8% | 0:35 (0:39) | 90% | +11 | 2.1 |
+| ep9 limão escolhido (09/12 12:07) | 961 | 37 | 35.5% / 64.5% | 0:44 (0:36) | ~122%* | +2 | 2.1 |
+| ep5 tomate é fruta (09/12 18:04) | 1,398 | 71 | 61.5% / 38.5% | 0:31 (0:43) | ~72%* | +3 | 2.1 |
+| ep13 sorvete novo (09/12 21:04) | 1,114 | 66 | 39.0% / 61.0% | 0:30 (0:36) | ~83%* | +2 | 1.8 |
+| ep7 faxina (10/12 12:10, 1.7 h old) | 851 | ~500 (1st hours) | 43.7% / 56.3% | 0:37 (0:33) | ~112%* | +2 | 2.3 |
+*Studio's official % is still processing (up to 2 days); estimated as avg view ÷ length (> 100% = rewatches).
+- The metric that separates winners from losers is **viewed vs swiped**, not retention: everyone who stays watches to
+  the end (72–120%), but ep9 and ep13 lost ~61–65% of the feed in the first second while ep4 and ep5 kept 61–67%. None
+  reaches the 70% target yet.
+- First lines explain it (hypothesis, n = 5): the two keepers open with urgency or a surprising claim in the first
+  2 s ("Psiu! Tem alguém vindo!", "Gente! Acabei de descobrir que eu sou fruta!"); the two leakers open with a preamble
+  or a plain statement ("Escutem todos. Hoje eu fui escolhido...", "Gente, chegou um sorvete novo..."). ep7 ("Alerta
+  geral! A vó pegou o pano!") sits in between at 43.7%, too early to judge.
+- Conversion is steady at ~2 subscribers per 1,000 views on every episode (better than the 1.1 channel estimate from
+  Metricool), so reach (viewed %) is the lever, not the content's ability to convert.
+- Decision: line 1 of every new script must put urgency, a whisper/alarm or the surprising claim in the first 2 s
+  (no "Escutem todos", no scene-setting); first frame already shows the speaking character close and the conflict.
+  Experiment `exp: abertura` — compare viewed-vs-swiped of the next 6 episodes with this rule vs the 5 above.
+- Channel changes today (owner-approved): public playlist "Geladeira da Vó – todos os episódios" (order: publish date,
+  oldest first, so new episodes enter at the end), featured as the first section of the Home tab (Home tab was off and
+  was turned on); ep4's related video = ep7 (latest published). Measure: subscribers per 1,000 views and playlist views
+  over the next 7 days.
+
 ## Geladeira da Vó — 2026-12-10 (daily run: ep17–19 for 13/12)
 - Still no episode data in Metricool (latest rows are the 23 old Setup Rank videos, 1,776 views in 30 days; lag 2–3
   days). First 48 h checks are due today (ep4, 08/12 18:00) and tomorrow (ep5/ep9/ep13). Nothing to flag yet.
