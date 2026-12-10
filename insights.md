@@ -272,6 +272,32 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   Panela close_d 4.2 and darker steel; only the last line was re-rendered (episode3d-patch, frames 630–801, no new TTS).
   Lengths: ep17 33.4 s, ep18 32.9 s, ep19 42.5 s (408 characters + 9 lines → keep ≤ 400 for ~33 s).
 
+## Wild Rank — 2026-12-10 14:20 (YouTube Studio, every Short and long video read in the owner's Chrome)
+- Channel, last 28 days: 21.5k views, 107.1 watch hours, +17 subscribers (17 total) → 0.8 subscribers per 1,000 views
+  (Shorts alone: 15 subs on 21.2k views = 0.7/1,000), less than half of Geladeira da Vó (~2/1,000).
+- Shorts: **viewed vs swiped decides reach**. The 13 Shorts with ≥ 48% "viewed" have a median of 1,155 views; the 9 with
+  < 35% have a median of 253. Best: trap-jaw ant 65.0% (1,357), saltwater crocodile 64.9% (1,074), elephant 61.9%
+  (1,383), electric eel 59.2% (770). Worst: oribatid mite close-up 15.3%, gecko 18.4% (453), falcon 18.8% (98),
+  leafcutter 23.5%, great white 24.8%, octopus 25.0%, weaver ant 25.6%.
+- Cause found in the code: every Wild Rank Short's audio is the long-video segment, so it opens with "Number ten: the
+  gecko. ..." — a list preamble, the same mistake that cost Geladeira's limão/sorvete episodes 60%+ of the feed. The
+  footage is also a 16:9 frame letterboxed on a blurred background, and the yellow `hook` text (from 04/12) did not fix
+  it (myths/superpowers Shorts still 18–43%). Shorts plateau at ~1,000–1,500 views: none passed YouTube's second test batch.
+- Length: Shorts ≥ 53 s (mostly the superpowers series) have a median of 185 views vs 767 for ≤ 35 s, with similar
+  viewed %; confounded with the series, so it becomes an experiment, not a rule.
+- Long videos: CTR is the bottleneck — strongest 1.4% (6.2k impressions), fastest 1.6%, myths 1.6%, superpowers 2.4%,
+  bites 2.8%, **lion vs tiger 3.9%** (2.0k impressions in its first day, 134 views, 6.1 h). Average view: 17% (fastest,
+  1:46 of 11:11) to 42% (bites). Subscribers from long videos ≈ 0.
+- Decisions (CLAUDE.md "Both channels", 10/12): (1) every new job gets `short_text`/`short_text_pt` per segment — a
+  Short-only narration opening on the surprising true fact with its number; render.py now voices it and uses it for the
+  Short (tested locally; jobs without it behave as before); target ≥ 55% viewed. (2) Short narration ~22–30 s
+  (`exp: short-length` vs the 50–59 s cuts). (3) At least 1 of every 3 long videos is head-to-head or myth/fact-check
+  (the vs format has the best CTR); thumbnails = one subject + ≤ 4 words. (4) Proposed to the owner (needs approval):
+  set each Short's "related video" to its long video, so Shorts feed long-form watch hours (the monetization metric),
+  and a series playlist section on the channel Home, as done on Geladeira da Vó.
+- Housekeeping found: 3 stuck uploads of "10 Fastest Animals" sit in Studio as "Pendente / processing will start soon"
+  (not public); left untouched pending the owner's decision.
+
 ## Wild Rank — 2026-12-09 production run (lion-vs-tiger; Metricool lags 2–3 days, data up to ~07/12)
 - Totals: 21 Shorts with data = 17,704 views (11,623 on 07/12); 4 long videos = 312 views, ~8.7 h watch time (Fastest
   Animals not in Metricool yet). Subscribers 17 (15 on 07/12). New Shorts in the data: hippo jaws 150° 1,325, tiger drags

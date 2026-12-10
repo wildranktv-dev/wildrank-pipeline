@@ -524,6 +524,8 @@ def write_srt(segments, timings, field, path, max_t=None):
 def write_short_subs(job, seg, n, adur, out_dir):
     """Subtitles for Short n (its audio is the segment narration, capped at 58 s)."""
     files = []
+    if seg.get("short_text"):  # Short-only narration: subtitles follow it, not the long-video segment
+        seg = {"text": seg["short_text"], "text_pt": seg.get("short_text_pt", "")}
     for field, lang in (("text", job.get("lang", "en")), ("text_pt", "pt")):
         if seg.get(field):
             sp = out_dir / f"{job['slug']}_short_{n}_{lang}.srt"
@@ -577,8 +579,10 @@ def make_card(seg, path, accent=CY):
     img.save(path)
 
 
-def make_short(seg_file, raw_file, seg, out, illustrative=False):
-    d = min(duration(seg_file), 58.0)
+def make_short(seg_file, raw_file, seg, out, illustrative=False, audio=None):
+    # audio: optional Short-only narration (seg["short_text"]) that opens on the hook instead of "Number N: ..."
+    d = min(duration(audio) + 0.4, 58.0) if audio else min(duration(seg_file), 58.0)
+    a_src = str(audio) if audio else str(seg_file)
     label = seg.get("short_label") or seg.get("label") or f"#{seg['rank']} {seg['name'].upper()}"
     fs = 78 if len(label) <= 16 else max(44, int(78 * 16 / len(label)))
     top = esc(label)
@@ -611,12 +615,12 @@ def make_short(seg_file, raw_file, seg, out, illustrative=False):
         cs = card.with_name(card.stem + "_short.png")
         im.save(cs)
         fc = f"[0:v]{vf}[b];[2:v]format=rgba[c];[b][c]overlay=(W-w)/2:H-h-430:enable='gte(t,{card_at})'[v]"
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw_file), "-i", str(seg_file), "-loop", "1",
+        run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(raw_file), "-i", a_src, "-loop", "1",
              "-i", str(cs), "-t", f"{d:.3f}", "-filter_complex", fc, "-map", "[v]", "-map", "1:a",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "160k", str(out)])
         return
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw_file), "-i", str(seg_file), "-t", f"{d:.3f}",
+    run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(raw_file), "-i", a_src, "-t", f"{d:.3f}",
          "-map", "0:v", "-map", "1:a", "-vf", vf,
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", str(out)])
@@ -716,9 +720,13 @@ def main(job_path):
     for n, rank in enumerate(job.get("shorts", []), 1):
         i = next(k for k, s in enumerate(segments) if s.get("rank") == rank)
         sp = out_dir / f"{slug}_short_{n}.mp4"
-        make_short(seg_files[i], raw_files[i], segments[i], sp, illus_flags[i])
+        s_audio = None
+        if segments[i].get("short_text"):
+            s_audio = work / f"short{i:02d}.mp3"
+            tts(segments[i]["short_text"], voice, s_audio, SLUG)
+        make_short(seg_files[i], raw_files[i], segments[i], sp, illus_flags[i], audio=s_audio)
         files.append(sp.name)
-        files += write_short_subs(job, segments[i], n, audio_durs[i], out_dir)
+        files += write_short_subs(job, segments[i], n, duration(s_audio) if s_audio else audio_durs[i], out_dir)
 
     thumb_src = raw_files[next(k for k, s in enumerate(segments) if s.get("rank") == job.get("thumb_rank", 1))]
     thumb = out_dir / f"{slug}_thumb.jpg"

@@ -88,6 +88,25 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
     `events.json` with upload_asset, and point datasets `studio` and `events` to the new urls (db_write update of
     source.url and updated {at, by: "Claude"}). If the tools are not available, say so in the report.
 
+## Both channels: analysis and decisions (owner, 10/12/2026: always analyse BOTH channels and decide from the numbers)
+- Every production run (Wild Rank and Geladeira da Vó) and every weekly review analyses BOTH channels with the same
+  framework, then writes a dated decision per channel in insights.md. Raw view totals alone decide nothing.
+- Shorts (both channels): (1) viewed vs swiped away (Studio) — the first-second metric; targets: Wild Rank ≥ 55% now,
+  Geladeira ≥ 70%; (2) average % viewed; (3) velocity = views per hour since publication vs the channel median at the
+  same age; (4) subscribers per 1,000 views. Long videos (Wild Rank): thumbnail impressions, CTR (target ≥ 4%), average
+  view duration and % (target ≥ 35%), subscribers, watch hours (the monetization metric).
+- Studio-only metrics (viewed vs swiped, CTR, impressions, retention) need the owner's Chrome. When a session has Claude
+  in Chrome, read them for every video of both channels and store them as rows with source = studio; otherwise use the
+  latest studio rows in metrics/video_snapshots.csv and say in the report that a Studio refresh is due.
+- Wild Rank Shorts (decision 10/12/2026, Studio data in insights.md): every segment of a new job gets `short_text`
+  (and `short_text_pt` for the PT subtitles): a Short-only narration of ~55–75 words (~22–30 s) whose FIRST sentence is
+  the most surprising TRUE fact with its number (no "Number N:", no rank, no "the X" preamble), then 2–3 sentences of
+  payoff/context, ending on a line that loops back to the start. render.py voices it separately and the Short uses it;
+  without `short_text` a Short falls back to the long segment (which opens with "Number N: ..." and loses the feed).
+- Wild Rank long videos: CTR is the bottleneck (1.4–3.9%); "A vs B" (lion vs tiger) had the best CTR and watch time per
+  day → at least 1 of every 3 long videos is a head-to-head or myth/fact-check, and every thumbnail shows one clear
+  subject + ≤ 4 words.
+
 ## Content rules (monetization)
 - No sexual content or nudity, no children, no reuploaded third-party clips, no graphic violence or animal suffering.
 - Original script with analysis in every video. Avoid copy-paste structure between videos.

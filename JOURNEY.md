@@ -201,6 +201,12 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Mudanças: playlist "Geladeira da Vó – todos os episódios" em destaque no Início (Início ativado); vídeo relacionado
   do hit apontando para o episódio mais novo.
 
+### 10/12/2026 (tarde) — Wild Rank: diagnóstico completo no Studio
+- 28 dias: 21,5 mil views, 107 h, 17 inscritos (0,8 por mil views). Shorts com ≥ 48% "continuaram a ver" têm mediana
+  de 1.155 views; os com < 35%, 253.
+- Causa: os Shorts abriam com "Number ten: the gecko…" (preâmbulo do vídeo longo). Agora cada Short ganha narração própria
+  que começa no fato surpreendente. Vídeos longos: CTR de 1,4% a 3,9%; o formato "vs" foi o melhor.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
