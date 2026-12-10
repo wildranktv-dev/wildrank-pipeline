@@ -10,6 +10,7 @@ Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (OAuth, scope youtube.forc
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -35,9 +36,15 @@ def main():
     H = {"Authorization": f"Bearer {token()}"}
 
     def get(path, **params):
-        r = requests.get(f"{API}/{path}", headers=H, params=params, timeout=60)
-        r.raise_for_status()
-        return r.json()
+        # Intermittent 403/5xx from the API (seen 09-10/12) clear on retry; log Google's reason when they don't.
+        for attempt in range(4):
+            r = requests.get(f"{API}/{path}", headers=H, params=params, timeout=60)
+            if r.ok:
+                return r.json()
+            if r.status_code not in (403, 429, 500, 502, 503) or attempt == 3:
+                print(f"   API {path} {r.status_code}: {r.text[:300]}")
+                r.raise_for_status()
+            time.sleep(10 * (attempt + 1))
 
     ch = get("channels", part="contentDetails", mine="true")["items"][0]
     uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
