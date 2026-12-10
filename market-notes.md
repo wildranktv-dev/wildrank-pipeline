@@ -161,6 +161,23 @@ YouTube view counts of competitors not reachable from this run.
 - Avoid: telenovela abuse/violence plots, copying fruit-novela character names, generic AI-slop look (we keep scripted 3D
   cast), food "shaming the viewer" tone.
 
+## 2026-12-10 — Geladeira da Vó — ep17–19 (panela de pressão, ímã novo, limão coach)
+Sources: Tubefilter 09/04/2026 (YouTube Culture & Trends report on creator animators: original series such as The
+Amazing Digital Circus prove that original IP built on YouTube competes with studios); Nerdbot 16/06/2026 ("AI-powered
+episodic content is taking over social media"); Know Your Meme / meme.com "AI Food Yelling At You"; Opus blog "AI Talking
+Object Videos" (vendor content, used only as format hints); O Liberal / Meio & Mensagem on the "novelas de frutas";
+O Imparcial 02/2026 and TNH1 on talking-object tip videos in Brazil. Competitor view counts not reachable from this run.
+- What is breaking out: (1) episodic micro-series with recurring characters (fruit soap operas, "friend group" skits),
+  people come back for the cast, not for one video; (2) talking objects in Brazil still dominated by "dica doméstica"
+  videos where the object scolds the viewer; (3) "AI food yelling at you" meme = the food judges the person, shaming tone.
+- The report on creator animation says the winners own their characters (original IP), which is our bet: fixed cast,
+  catchphrases, each character with one clear trait.
+- Adopt today: a character with a single readable trait that grows the cast (Panela de Pressão: grumpy hiss that turns
+  out to be happiness, a twist on the trait itself); two episodes WITHOUT the door/vó beat (ep18 twist from the Ovo,
+  ep19 twist from the Limão's own motive) so the skeleton doesn't repeat; hook = the first line states the conflict.
+- Avoid: novela-of-fruits drama (betrayal, romance, slaps: not our tone and under scrutiny), shaming the viewer, health
+  tips, any brand on the ímã (the joke uses a generic "número do gás").
+
 ## 2026-12-09 — Geladeira da Vó — ep14–16 (feira, melancia, pudim sumiu)
 Sources: Aos Fatos 26/01/2026 ("alimentos e objetos falantes espalham mentiras"); Anijam blog "YouTube Shorts Trends
 2026" (vendor content, numbers unsourced → used only as format hints); Know Your Meme "AI Food Yelling At You"; Star 101.9

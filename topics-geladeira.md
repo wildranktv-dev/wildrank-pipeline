@@ -18,14 +18,19 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: esqueceram a tampa do refri aberta (ep12-refri-gas; 11/12 21:00)
 - [x] POV: chegou um sorvete novo no congelador (ep13-sorvete-novo; 09/12 21:00)
 - [x] POV: alguém comeu o último pedaço do pudim (ep16-pudim-sumiu; 12/12 21:00; o Limão virou o detetive)
-- [ ] POV: a vó guardou a panela de pressão na geladeira (a panela chiando de mau humor; ninguém quer ficar do lado)
-- [ ] POV: a geladeira ganhou um ímã novo (todo mundo quer aparecer na porta)
-- [ ] POV: o limão virou coach de autoestima (o ranzinza tentando ser positivo)
+- [x] POV: a vó guardou a panela de pressão na geladeira (ep17-panela-pressao; 13/12 12:00; 1º episódio da Panela, novo builder)
+- [x] POV: a geladeira ganhou um ímã novo (ep18-ima-novo; 13/12 18:00; sem porta/vó, reviravolta pelo Ovo)
+- [x] POV: o limão virou coach de autoestima (ep19-limao-coach; 13/12 21:00; sem porta/vó)
 - [ ] POV: a vó fez a lista do mercado (ninguém da geladeira foi lembrado... ou foi?)
 - [ ] POV: Ano Novo na geladeira, as promessas de cada um (publicar até 31/12)
 - [ ] POV: o pote de requeijão virou copo (o novo primo do Pote; sem a vó no final: a reviravolta vem do próprio copo)
 - [ ] POV: o Ovo tem medo do escuro (a luz só acende quando abre a porta; formato sem a vó)
 - [ ] POV: a geladeira fez amigo secreto (cada um tira alguém; o Limão tirou ele mesmo; publicar perto de 20/12)
 - [ ] POV: o gelo do congelador fez greve (a forminha de gelo vazia; a culpa é de quem bebeu e não encheu)
+- [ ] POV: a gelatina chegou e não para de tremer (o Ovo finalmente acha alguém mais nervoso que ele)
+- [ ] POV: o neto abriu a geladeira e ficou só olhando (todo mundo faz pose pra ser escolhido; ele fecha sem pegar nada)
+- [ ] POV: a vó ganhou uma geladeira nova (quem vai de mudança e quem fica pra trás?)
 > 09/12/2026: ep14–16 ocupam 12/12 12:00/18:00/21:00. Pulei o Natal (publicar perto de 20–24/12) e o pote de margarina
 > (mesma premissa do ep13 "sorvete novo", 3 dias antes; fica para a semana que vem).
+> 10/12/2026: ep17–19 ocupam 13/12 12:00/18:00/21:00. Pulei de novo o Natal (perto de 20–24/12) e o pote de margarina
+> (premissa parecida com o ep13; entra na semana de 14/12). Dois dos três episódios de hoje não usam porta/vó.
