@@ -34,6 +34,17 @@ def main():
         print("YouTube API secrets not configured; skipping.")
         return
     H = {"Authorization": f"Bearer {token()}"}
+    # Quota (10,000 units/day): captions.list costs 50 per video, so checking every video every 30 min exhausted it
+    # (403 quotaExceeded, 09-10/12). Finished videos are remembered in a state file kept by actions/cache.
+    state_path = Path(os.environ.get("LOCALIZE_STATE", "localize_state.json"))
+    try:
+        state = json.loads(state_path.read_text())
+    except (OSError, ValueError):
+        state = {}
+    done, in_pl = set(state.get("done", [])), set(state.get("in_playlist", []))
+
+    def save_state():
+        state_path.write_text(json.dumps({"done": sorted(done), "in_playlist": sorted(in_pl)}))
 
     def get(path, **params):
         # Intermittent 403/5xx from the API (seen 09-10/12) clear on retry; log Google's reason when they don't.
@@ -62,7 +73,10 @@ def main():
             break
 
     def localize(vid, base, label, title_pt, desc_pt):
+        if vid in done:
+            return
         print(f"== {label} -> {vid}")
+        ok = True
         tracks = get("captions", part="snippet", videoId=vid).get("items", [])
         have = {(t["snippet"]["language"].lower(), t["snippet"].get("trackKind")) for t in tracks}
         for lang, code, name in (("pt", "pt-BR", "Português"), ("en", "en", "English")):
@@ -72,6 +86,7 @@ def main():
             srt = requests.get(f"{base}_{lang}.srt", timeout=60)
             if not srt.ok:
                 print(f"   no {lang} srt in release")
+                ok = False
                 continue
             meta = json.dumps({"snippet": {"videoId": vid, "language": code, "name": name}})
             r = requests.post(
@@ -80,12 +95,15 @@ def main():
                 files={"metadata": ("metadata", meta, "application/json; charset=UTF-8"),
                        "file": (f"{label}_{lang}.srt", srt.content, "application/octet-stream")})
             print(f"   upload {code} subtitles: {r.status_code} {r.text[:200] if not r.ok else ''}")
+            ok = ok and r.ok
 
         if title_pt:
             v = get("videos", part="snippet,localizations", id=vid)["items"][0]
             loc = v.get("localizations", {})
             if loc.get("pt-BR", {}).get("title") == title_pt[:100]:
                 print("   pt-BR title already set")
+                if ok:
+                    done.add(vid)
                 return
             sn = v["snippet"]
             body = {
@@ -98,6 +116,9 @@ def main():
             r = requests.put(f"{API}/videos", params={"part": "snippet,localizations"}, headers=H,
                              json=body, timeout=60)
             print(f"   pt-BR title/description: {r.status_code} {r.text[:200] if not r.ok else ''}")
+            ok = ok and r.ok
+        if ok:
+            done.add(vid)
 
     def safe(*args):
         # One video failing (e.g. a transient 403 right after publishing) must not stop the others;
@@ -134,6 +155,8 @@ def main():
         return pl_ids[title]
 
     def add_to_playlist(vid, title):
+        if f"{title}|{vid}" in in_pl:
+            return
         try:
             pid = playlist_id(title)
             if pid not in pl_items:
@@ -149,6 +172,7 @@ def main():
                         break
                 pl_items[pid] = have
             if vid in pl_items[pid]:
+                in_pl.add(f"{title}|{vid}")
                 return
             r = requests.post(f"{API}/playlistItems", params={"part": "snippet"}, headers=H, timeout=60,
                               json={"snippet": {"playlistId": pid,
@@ -156,8 +180,12 @@ def main():
             print(f"   add {vid} to playlist '{title}': {r.status_code} {r.text[:200] if not r.ok else ''}")
             if r.ok:
                 pl_items[pid].add(vid)
+                in_pl.add(f"{title}|{vid}")
         except requests.exceptions.RequestException as e:
             print(f"   WARN playlist {title}: {e} (will retry on the next run)")
+
+    import atexit
+    atexit.register(save_state)
 
     for jp in sorted(Path("jobs").glob("*.json")):
         job = json.loads(jp.read_text())
@@ -179,6 +207,8 @@ def main():
                      descs_pt[n - 1] if n <= len(descs_pt) else None)
             if slug in series:
                 add_to_playlist(svid, series[slug])
+    save_state()
+    print(f"state: {len(done)} videos done, {len(in_pl)} playlist entries")
 
 if __name__ == "__main__":
     sys.exit(main())

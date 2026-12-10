@@ -16,9 +16,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q requests
+      - name: Restore list of finished videos (saves YouTube API quota)
+        uses: actions/cache/restore@v4
+        with:
+          path: localize_state.json
+          key: localize-state-${{ github.run_id }}
+          restore-keys: localize-state-
       - name: Add Portuguese subtitles and titles
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python localize.py
+      - name: Save list of finished videos
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: localize_state.json
+          key: localize-state-${{ github.run_id }}
