@@ -207,6 +207,15 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Causa: os Shorts abriam com "Number ten: the gecko…" (preâmbulo do vídeo longo). Agora cada Short ganha narração própria
   que começa no fato surpreendente. Vídeos longos: CTR de 1,4% a 3,9%; o formato "vs" foi o melhor.
 
+### 10/12/2026 (fim da tarde) — Wild Rank: Shorts levam ao vídeo longo
+- Vídeo relacionado definido nos 30 Shorts publicados, cada um apontando para o vídeo longo de onde saiu (objetivo:
+  transformar views de Shorts em horas assistidas de vídeo longo, que contam para a monetização).
+- 6 playlists públicas por série (Strongest Animals, Strongest Bites, Animal Superpowers, Animal Myths vs Facts,
+  Fastest Animals, Animal Face-Offs) com vídeo longo + Shorts; Início do canal ativado com a seção de playlists.
+- Apagados os 3 envios presos de "10 Fastest Animals" (nunca processados; o vídeo publicado continua no ar).
+- Automação: o fluxo localize agora coloca cada vídeo/Short novo na playlist da série (playlists.json).
+- A medir: views de vídeos longos vindas de Shorts (Studio > origem de tráfego) antes/depois de 10/12.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

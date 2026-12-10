@@ -106,6 +106,13 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 - Wild Rank long videos: CTR is the bottleneck (1.4–3.9%); "A vs B" (lion vs tiger) had the best CTR and watch time per
   day → at least 1 of every 3 long videos is a head-to-head or myth/fact-check, and every thumbnail shows one clear
   subject + ≤ 4 words.
+- Wild Rank series playlists + related video (10/12/2026): every job belongs to a public series playlist listed in
+  `playlists.json` (slug -> playlist title; add the new slug in the production run, reuse an existing series title
+  when the topic fits, e.g. a new "A vs B" goes to "Animal Face-Offs (A vs B)"). The localize workflow adds the long
+  video and each published Short to it automatically. The Shorts' "related video" (link to the parent long video) has
+  no API: when a session has Claude in Chrome, set it in Studio for every Short published since the last time
+  (Short > Details > Vídeo relacionado > the job's long video). Shorts published before the parent long video go
+  public get it in the next Chrome session.
 
 ## Content rules (monetization)
 - No sexual content or nudity, no children, no reuploaded third-party clips, no graphic violence or animal suffering.

@@ -100,12 +100,66 @@ def main():
         except requests.exceptions.RequestException as e:
             print(f"   WARN {args[2]}: {e} (will retry on the next run)")
 
+    # Series playlists (playlists.json: slug -> playlist title). Only missing items are inserted.
+    series = {k: v for k, v in json.loads(Path("playlists.json").read_text()).items()
+              if not k.startswith("_")} if Path("playlists.json").exists() else {}
+    pl_ids, pl_items = {}, {}
+
+    def playlist_id(title):
+        if not pl_ids:
+            page = None
+            while True:
+                params = dict(part="snippet", mine="true", maxResults=50)
+                if page:
+                    params["pageToken"] = page
+                data = get("playlists", **params)
+                for it in data.get("items", []):
+                    pl_ids[it["snippet"]["title"].strip()] = it["id"]
+                page = data.get("nextPageToken")
+                if not page:
+                    break
+        if title not in pl_ids:
+            r = requests.post(f"{API}/playlists", params={"part": "snippet,status"}, headers=H, timeout=60,
+                              json={"snippet": {"title": title}, "status": {"privacyStatus": "public"}})
+            r.raise_for_status()
+            pl_ids[title] = r.json()["id"]
+            print(f"   created playlist {title}")
+        return pl_ids[title]
+
+    def add_to_playlist(vid, title):
+        try:
+            pid = playlist_id(title)
+            if pid not in pl_items:
+                have, page = set(), None
+                while True:
+                    params = dict(part="contentDetails", playlistId=pid, maxResults=50)
+                    if page:
+                        params["pageToken"] = page
+                    data = get("playlistItems", **params)
+                    have |= {it["contentDetails"]["videoId"] for it in data.get("items", [])}
+                    page = data.get("nextPageToken")
+                    if not page:
+                        break
+                pl_items[pid] = have
+            if vid in pl_items[pid]:
+                return
+            r = requests.post(f"{API}/playlistItems", params={"part": "snippet"}, headers=H, timeout=60,
+                              json={"snippet": {"playlistId": pid,
+                                                "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+            print(f"   add {vid} to playlist '{title}': {r.status_code} {r.text[:200] if not r.ok else ''}")
+            if r.ok:
+                pl_items[pid].add(vid)
+        except requests.exceptions.RequestException as e:
+            print(f"   WARN playlist {title}: {e} (will retry on the next run)")
+
     for jp in sorted(Path("jobs").glob("*.json")):
         job = json.loads(jp.read_text())
         slug = job["slug"]
         vid = videos.get(job["title"].strip())
         if vid:
             safe(vid, f"{RELEASES}/{slug}/{slug}", slug, job.get("title_pt"), job.get("description_pt"))
+            if slug in series:
+                add_to_playlist(vid, series[slug])
         # Shorts: matched by the exact titles used when scheduling them (job["short_titles"]).
         titles_pt = job.get("short_titles_pt", [])
         descs_pt = job.get("short_descriptions_pt", [])
@@ -116,6 +170,8 @@ def main():
             safe(svid, f"{RELEASES}/{slug}/{slug}_short_{n}", f"{slug}_short_{n}",
                      titles_pt[n - 1] if n <= len(titles_pt) else None,
                      descs_pt[n - 1] if n <= len(descs_pt) else None)
+            if slug in series:
+                add_to_playlist(svid, series[slug])
 
 if __name__ == "__main__":
     sys.exit(main())

@@ -1,0 +1,9 @@
+{
+  "_doc": "Series playlist of each Wild Rank job (slug -> exact public playlist title). localize.py adds the long video and every published Short of the job to it (creating the playlist if missing). Add the new slug here in every production run.",
+  "strongest-animals": "Strongest Animals (Pound for Pound)",
+  "strongest-bites": "Strongest Bites",
+  "animal-superpowers": "Animal Superpowers",
+  "animal-myths": "Animal Myths vs Facts",
+  "fastest-animals": "Fastest Animals",
+  "lion-vs-tiger": "Animal Face-Offs (A vs B)"
+}
