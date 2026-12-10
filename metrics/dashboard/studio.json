@@ -178,5 +178,15 @@
   "views_28d": null,
   "watch_hours_28d": 8.7,
   "notes": "production run (lion-vs-tiger); 21 Shorts with data = 17704 views; 4 long videos = 312 views (Fastest Animals not in data yet, lag 2-3 days)"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "10:20",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 19,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep17-19 rendered for 13/12 12:00/18:00/21:00 (new character Panela de Pressão; 2 of 3 without door/vó); Geladeira episodes still not in Metricool data (lag 2-3 days); subscribers 9 -> 19; 30-day data = 23 old Setup Rank videos, 1776 views"
  }
 ]

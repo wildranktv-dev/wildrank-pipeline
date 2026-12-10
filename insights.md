@@ -221,7 +221,7 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - Production/QA: ep17's punchline close-up with the door open washed the steel pot out to near-white and framed it too
   tight (valve cut). Fixed in fridge3d.py for every future episode: the door light is dimmed on close-ups (1500 vs 3800),
   Panela close_d 4.2 and darker steel; only the last line was re-rendered (episode3d-patch, frames 630–801, no new TTS).
-  Lengths: ep17 33.4 s, ep18 32.9 s, ep19 ~42 s (408 characters + 9 lines → keep ≤ 400 for ~33 s).
+  Lengths: ep17 33.4 s, ep18 32.9 s, ep19 42.5 s (408 characters + 9 lines → keep ≤ 400 for ~33 s).
 
 ## Wild Rank — 2026-12-09 production run (lion-vs-tiger; Metricool lags 2–3 days, data up to ~07/12)
 - Totals: 21 Shorts with data = 17,704 views (11,623 on 07/12); 4 long videos = 312 views, ~8.7 h watch time (Fastest
