@@ -3,6 +3,15 @@ Elenco fixo: Pote de Sorvete (é feijão), Ovo (medroso), Refri (agitado), Limã
 Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 
 
+> 10/12/2026 (dados do Studio): o ep4 "3 da manhã" fez 5,3 mil em 48 h, 4x os outros. Hipótese: verdade universal da
+> casa brasileira + começo já na ação + elenco reagindo junto + título com momento concreto. Os primeiros temas abaixo
+> testam isso (exp: verdade-universal) e a duração curta (exp: curto, ≤ 300 caracteres).
+- [ ] POV: o pote de margarina que guarda tudo, menos margarina (exp: verdade-universal; novo personagem com modelo 3D)
+- [ ] POV: o pote da vizinha que nunca foi devolvido (exp: verdade-universal; a vizinha manda buscar; curto)
+- [ ] POV: a vó guardou o pão dentro do forno desligado (exp: verdade-universal + 1º cenário novo: fogão/bancada)
+- [ ] POV: a sacola de sacolas atrás da porta da cozinha (exp: verdade-universal; cenário bancada; curto)
+- [ ] POV: o Ovo sonhou que virou bolo de aniversário (cenário de sonho; formato sem a vó)
+- [ ] POV: a geladeira da vó visitou a geladeira da outra vó (cenário: geladeira rival da vizinha)
 - [x] POV: a geladeira da vó às 3 da manhã (ep4-geladeira-da-vo; agendado 08/12/2026 18:00)
 - [x] POV: o tomate descobriu que é fruta (ep5-tomate-fruta; renderizado 08/12, publicação 09/12 18:00)
 - [x] POV: a vó vai levar o pudim pra festa (ep6-pudim-festa; 10/12 18:00)
@@ -13,7 +22,6 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: a vó voltou da feira com ovos novos (ep14-feira-ovos; 12/12 12:00)
 - [ ] POV: Natal na geladeira da vó (a piada do "é pavê ou pra comer?"; publicar até 24/12)
 - [x] POV: alguém guardou a melancia inteira na geladeira (ep15-melancia; 12/12 18:00)
-- [ ] POV: o pote de margarina que guarda tudo, menos margarina (o primo do Pote de Sorvete)
 - [x] POV: segunda-feira a casa começou a dieta (ep11-dieta; 11/12 18:00)
 - [x] POV: esqueceram a tampa do refri aberta (ep12-refri-gas; 11/12 21:00)
 - [x] POV: chegou um sorvete novo no congelador (ep13-sorvete-novo; 09/12 21:00)

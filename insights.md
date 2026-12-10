@@ -210,6 +210,29 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   episodes (`head=1.0` in build_melancia). (2) Door-open close-up of the white Pote is still very bright/washed (ep16
   ending); readable, but next code fix should dim the door light on close-ups of white characters.
 
+## Geladeira da Vó — 2026-12-10 13:38 (YouTube Studio real time sent by the owner, last 48 h)
+- Totals: 9,356 views in 48 h, 479 in the last 60 min. Per episode (lifetime, all < 48 h old): ep4 "a geladeira da vó
+  às 3 da manhã" 5,332 (pub 08/12 18:00); ep5 "o tomate descobriu que é fruta" 1,399; ep13 "chegou um sorvete novo no
+  congelador" 1,116; ep9 "o limão finalmente foi escolhido" 961 (all 09/12); ep7 "a vó resolveu fazer faxina" 548 in its
+  first ~1.5 h (441 in the last 60 min, i.e. a strong start). Old Setup Rank Shorts never passed ~150. No episode is
+  low yet; ep4 is the outlier.
+- What ep4 has that the others don't (n = 5, hypothesis to test, not a rule yet): (1) it opens on action ("Psiu! Tem
+  alguém vindo!") and the viewer IS the one opening the door (literal POV); (2) its core joke is a truth every Brazilian
+  family knows (the ice-cream tub full of beans); (3) the title has a specific, curious moment ("às 3 da manhã");
+  (4) the whole cast reacts together (ensemble), not one character's problem. ep5 (2nd, 1,399) is a true curious fact
+  (tomato is botanically a fruit).
+- Sharper reading (not just totals): conversion ≈ 10 new subscribers on ~9,000 views ≈ 1.1 per 1,000 — the same
+  level as Wild Rank (~17 subs on 17.7k Shorts views), so the leak is structural: a viewer who taps the channel must
+  instantly see a SERIES (banner, description, a playlist "todos os episódios", the hit pinned/related). Length is not
+  ep4's edge (ep4 38 s, others 31–35 s). The faxina episode did 441 views in its first hour at 12:00, so the 12:00 slot
+  is not dead; compare first-hour/24 h velocity by slot from now on.
+- Metric change (CLAUDE.md, 10/12): "< 100 views after 48 h" dropped for this channel; replaced by velocity index vs the
+  median of the last 10 episodes, retention / viewed-vs-swiped, subscribers per 1,000 views, comments/shares per 1,000.
+- Decision: the next topics favour universal Brazilian-household truths (pote de sorvete com feijão, pote de margarina
+  que guarda tudo, sacola de sacolas, o pote da vizinha que nunca volta, carne descongelando na pia, a vó que guarda
+  pão no forno), openings that start in the middle of the action, ensemble reactions, and titles with a concrete moment
+  or place. Measure at 48 h whether those beat single-character premises.
+
 ## Geladeira da Vó — 2026-12-10 (daily run: ep17–19 for 13/12)
 - Still no episode data in Metricool (latest rows are the 23 old Setup Rank videos, 1,776 views in 30 days; lag 2–3
   days). First 48 h checks are due today (ep4, 08/12 18:00) and tomorrow (ep5/ep9/ep13). Nothing to flag yet.

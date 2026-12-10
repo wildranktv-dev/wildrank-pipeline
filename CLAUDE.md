@@ -130,3 +130,34 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
    Voices: every character keeps its voice from `cartoon/cast.json` (voices.py reads it); add a new character's voice
    there after its first render. Keep at least 9 unchecked topics in topics-geladeira.md (write new original ones).
 7. Log the episode in `topics-geladeira.md` (date) and in JOURNEY.md / metrics like the other channel.
+
+## Owner, 10/12/2026: every voice has a body, new places, decisions from the numbers
+- Every new character with a voice gets a 3D model on screen (new builder in fridge3d.py, tested locally before the
+  render). No more voice-only characters (the new ice cream of ep13 and the caipira eggs of ep14 were voice-only: build
+  them the next time they appear). Only exception: the Vó, who stays off screen by design (at most her hand/apron at
+  the door) unless the owner decides otherwise.
+- Stories are NOT limited to the fridge interior. Build new environments in the 3D script (`"scene"` in the episode
+  JSON): kitchen counter/pia, freezer, the fruit bowl, the feira bag, the lunch box, the fridge of ANOTHER grandma
+  (rival/visiting fridge), the Christmas table, a dream sequence (a character dreams: soft color grade, floating set).
+  Each new scene is built once, tested at 270x480 / 6 samples, then reused. Aim for at least 1 of every 3 episodes in
+  a different place or format once the first new scene exists. Keep the cast and the house rules so it is still one
+  series.
+- Metrics that matter for this channel (owner, 10/12/2026: think like someone growing the channel, change metrics
+  that don't make sense). The CLAUDE.md "< 100 views after 48 h" flag is meaningless here (episodes do 500–5,000 in
+  48 h) and is replaced by: (1) velocity index = views at ~24 h and ~48 h divided by the median of the last 10
+  episodes at the same age (top quartile = study it, bottom quartile = diagnose it); (2) retention = average % viewed
+  and, when the owner sends Studio data, "viewed vs swiped away" (Shorts live or die on the first second; target
+  ≥ 70% viewed); (3) conversion = subscribers gained per 1,000 views (channel level, Metricool YTEV01 day deltas ÷
+  views); (4) comments/shares per 1,000 views when available. Raw view totals alone decide nothing.
+- Run experiments, one variable at a time, labelled in topics-geladeira.md (`exp:`), and close them in insights.md
+  with the numbers: length (≤ 300 characters ≈ 24 s vs ~400 ≈ 33 s), premise (universal Brazilian-household truth vs a
+  single character's problem), opening (first line already in the middle of the action), slot.
+- Decisions from the numbers, every production run: rank all episodes by views per hour since publication (Metricool,
+  and Studio numbers the owner sends), compare what the top third has in common (premise, star, opening line, length,
+  slot, door/vó beat or not) and write the decision in insights.md before choosing today's topics. Do more of what the
+  top third shares; change what the bottom third shares. Never judge an episode before 48 h.
+- Platform safety (so YouTube never blocks the channel or its monetization): every episode an original script with a
+  new situation (never the same script re-voiced, never re-uploads), no clickbait the video doesn't deliver, clean humor,
+  no sub4sub/view buying/engagement bait ("comenta 1 se..."), not "made for kids" but never adult themes, AI voices
+  disclosed in the description, cadence stays at 3/day unless the numbers say quality is dropping.
+
