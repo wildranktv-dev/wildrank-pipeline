@@ -182,6 +182,17 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   1.188). O problema do gorila era o título de ranking sem número, não o animal. A conferência visual pegou uma
   mariposa ("tiger moth") e um tigre albino tingido de vermelho no meio do vídeo: corrigidos antes de publicar.
 
+### 10/12/2026 — Geladeira da Vó: lote ep17–19 (13/12), estreia da Panela de Pressão
+- Produzidos 3 episódios para domingo 13/12: 12h "a vó guardou a panela de pressão na geladeira" (nova personagem 3D,
+  a Panela, que chia de mau humor... e no fim é chiado de felicidade), 18h "a geladeira ganhou um ímã novo" e 21h "o
+  limão virou coach de autoestima". Dois dos três não usam a virada da porta/vó, para o canal não repetir a mesma
+  estrutura todo dia.
+- Números: inscritos 9 → 19 em um dia (Metricool), com só episódios da Geladeira saindo. Os episódios ainda não aparecem
+  nos dados (atraso de 2–3 dias).
+- Aprendizado: a conferência quadro a quadro pegou a fala final da Panela estourada de luz (porta aberta + aço) e
+  cortada no topo; corrigido no código para todos os próximos (luz da porta mais fraca nos closes) e refeito só o trecho
+  final, sem pagar voz de novo.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

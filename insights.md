@@ -210,6 +210,19 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   episodes (`head=1.0` in build_melancia). (2) Door-open close-up of the white Pote is still very bright/washed (ep16
   ending); readable, but next code fix should dim the door light on close-ups of white characters.
 
+## Geladeira da Vó — 2026-12-10 (daily run: ep17–19 for 13/12)
+- Still no episode data in Metricool (latest rows are the 23 old Setup Rank videos, 1,776 views in 30 days; lag 2–3
+  days). First 48 h checks are due today (ep4, 08/12 18:00) and tomorrow (ep5/ep9/ep13). Nothing to flag yet.
+- Subscribers 9 → 19 on 10/12 (Metricool), +10 in a day while only Geladeira episodes are new on the channel: the first
+  sign that the new format is reaching people; still not attributable to one episode.
+- Format variety applied (from the 09/12 risk note): ep18 (ímã) and ep19 (limão coach) have NO door/vó twist; ep17 adds
+  the 2nd new on-screen character (Panela de Pressão, builder build_panela). Compare at 72 h: no-door episodes vs the
+  classic beat, on average view duration (target ≥ 50% of length).
+- Production/QA: ep17's punchline close-up with the door open washed the steel pot out to near-white and framed it too
+  tight (valve cut). Fixed in fridge3d.py for every future episode: the door light is dimmed on close-ups (1500 vs 3800),
+  Panela close_d 4.2 and darker steel; only the last line was re-rendered (episode3d-patch, frames 630–801, no new TTS).
+  Lengths: ep17 33.4 s, ep18 32.9 s, ep19 ~42 s (408 characters + 9 lines → keep ≤ 400 for ~33 s).
+
 ## Wild Rank — 2026-12-09 production run (lion-vs-tiger; Metricool lags 2–3 days, data up to ~07/12)
 - Totals: 21 Shorts with data = 17,704 views (11,623 on 07/12); 4 long videos = 312 views, ~8.7 h watch time (Fastest
   Animals not in Metricool yet). Subscribers 17 (15 on 07/12). New Shorts in the data: hippo jaws 150° 1,325, tiger drags
