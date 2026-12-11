@@ -399,6 +399,30 @@ def envelope(wav, fps):
     return np.clip(rms / (np.percentile(rms[rms > 0.005], 90) + 1e-6), 0, 1.2) if (rms > 0.005).any() else rms, len(a) / sr
 
 
+def build_sfx(path, total, door, t_end, sr=44100):
+    """Fridge hum under everything, a door whoosh on door events, a suspense sting on the final 'continua'."""
+    n = int(total * sr) + sr
+    t = np.arange(n) / sr
+    rng = np.random.default_rng(1)
+    hum = 0.018 * np.sin(2 * np.pi * 60 * t) + 0.01 * np.sin(2 * np.pi * 120 * t)
+    out = hum.astype(np.float32)
+    for d in door:
+        s0 = int(d["start"] * sr); ln = int(0.9 * sr)
+        nz = rng.standard_normal(ln).astype(np.float32)
+        nz = np.convolve(nz, np.ones(40) / 40, mode="same")
+        envl = np.sin(np.linspace(0, np.pi, ln)) ** 2
+        out[s0:s0 + ln] += 0.5 * nz * envl
+        ck = int(0.04 * sr)
+        out[s0:s0 + ck] += 0.35 * np.sin(2 * np.pi * 900 * np.arange(ck) / sr) * np.linspace(1, 0, ck)
+    s0 = int((t_end + 0.9) * sr); ln = int(1.6 * sr)
+    tt = np.arange(ln) / sr
+    sting = sum(np.sin(2 * np.pi * f * tt) for f in (196, 233.1, 277.2)) / 3
+    out[s0:s0 + ln] += 0.25 * sting * np.exp(-tt * 1.6) * np.minimum(1, tt * 30)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((np.clip(out, -1, 1) * 32767).astype(np.int16).tobytes())
+
+
 def ease(x):
     x = max(0.0, min(1.0, x))
     return x * x * (3 - 2 * x)
@@ -426,15 +450,21 @@ def main():
     fridge, kitchen = set_fridge(), set_kitchen()
     cast = [n for n in LAYOUT if n in ep["characters"]]
     lines = [l for l in tl if "who" in l]
+    script = [l for l in ep["lines"] if "text" in l]  # acting direction comes from the script (same order)
+    for l, sl in zip(lines, script):
+        l.setdefault("tone", sl.get("tone") or "")
     door = [l for l in tl if l.get("event") == "door"]
     t_end = tl[-1]["end"] + 0.4
     title = ep.get("title", "").split(" | ")[0]
     arc_label = (ep.get("title", "").split(" | ") + [""])[1].upper()
     blink_at = {n: sorted(random.Random(i).uniform(0.5, total) for _ in range(int(total / 2.6))) for i, n in enumerate(cast)}
 
+    sfx = Path(a.out).with_suffix(".sfx.wav")
+    build_sfx(sfx, total, door, t_end)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
-                           "-r", str(a.fps), "-i", "-", "-i", str(a.mix), "-filter_complex",
-                           f"[1:a]apad=pad_dur={outro + 1}[a]", "-map", "0:v", "-map", "[a]", "-c:v", "libx264",
+                           "-r", str(a.fps), "-i", "-", "-i", str(a.mix), "-i", str(sfx), "-filter_complex",
+                           f"[1:a]apad=pad_dur={outro + 1}[v];[v][2:a]amix=inputs=2:duration=longest:normalize=0[a]",
+                           "-map", "0:v", "-map", "[a]", "-c:v", "libx264",
                            "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
                            "-shortest", str(a.out)], stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
