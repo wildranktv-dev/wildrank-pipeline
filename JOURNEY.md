@@ -219,6 +219,17 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   os vídeos a cada 30 min), por isso falhava à noite. Corrigido: vídeos já finalizados ficam guardados e não são
   conferidos de novo.
 
+### 11/12/2026 — Geladeira da Vó: primeiro cenário fora da geladeira
+- Produzidos ep20–22 para 14/12: pote de margarina que guarda tudo menos margarina (12:00, personagem novo Margarina),
+  o pote da vizinha que nunca foi devolvido (18:00, 1º episódio curto: 268 caracteres, 27 s, sem porta/vó) e a vó
+  guardou o pão no forno desligado (21:00, 1º cenário novo: dentro do forno; personagem novo Pão de Ontem).
+- Números: inscritos 19 → 28 em 24 h (Metricool). Sem dados novos por episódio (Metricool atrasa 2–3 dias e só mostra o
+  ep4; sem Studio novo). Índice de velocidade com o Studio de 10/12: ep4 1,78, tomate 1,04, sorvete 0,96, limão 0,54.
+- Aprendizado/decisão: as 3 primeiras falas são alarmes (regra de 10/12, experimento "abertura" episódios 1–3 de 6).
+  O Metricool não serve para medir 24/48 h; pedido ao dono um token de leitura do canal para registrar isso sozinho.
+- Infra: a nova imagem do GitHub Actions quebrou o `apt-get update` (repositório da Microsoft) e o ffmpeg não era
+  instalado; corrigido em todos os fluxos (o ep22 foi finalizado de novo, sem pagar voz de novo).
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

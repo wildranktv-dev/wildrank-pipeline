@@ -290,6 +290,11 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   neighbour's tub never returned, bread kept in the switched-off oven). `exp: curto` gets its first episode (ep21,
   268 characters, no door/vó). First new environment built: inside the oven (`scene: "forno"`), so from now on at
   least 1 of every 3 episodes leaves the fridge. Two new on-screen characters: Pote de Margarina and Pão de Ontem.
+- Production/QA ep20–22 (all passed): lengths 31.2 s (316 characters), 26.9 s (268), 38.3 s (388). The oven set
+  works (moody, warm); door-open wide shots in the oven read a bit grey and the Pão close-ups crop the top of the roll
+  (readable). The margarine tub's last close-up with the door open is pale but readable (known white-character issue).
+  New runner image broke `apt-get update` (Microsoft repo) so ffmpeg was silently skipped → ep22 finish failed; fixed in
+  every workflow, ep22 re-finished from the same frames (no new TTS).
 - To close next run (when ep20–22 have 48 h, i.e. 16/12): viewed-vs-swiped of ep20–22 vs ep9/ep13 (preamble openings)
   and ep21 (short) vs ep20/ep22 on average % viewed.
 
