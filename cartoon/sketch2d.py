@@ -225,8 +225,9 @@ def face(c, cx, cy, sc, st, seed, skin):
             yl = ey - er * 1.3 + er * 2.6 * lid
             stroke(c, [(ex - er * 1.05, yl), (ex + er * 1.05, yl)], lw, seed + 5, amp=0.4)
         by = ey - er * 1.5
-        tilt = {"sad": -0.55 * side, "angry": 0.55 * side, "sarcastic": 0.3 * side, "nervous": -0.4 * side, "dramatically": -0.3 * side, "shouts": 0.4 * side,
-                "curious": -0.25 * side, "whispers": 0.15 * side, "excited": -0.15 * side}.get(mood, 0)
+        tilt = {"sad": 0.55 * side, "angry": -0.55 * side, "sarcastic": 0.3 * side, "nervous": 0.4 * side,
+                "dramatically": 0.3 * side, "gasps": 0, "shouts": -0.4 * side, "curious": 0.2 * side,
+                "whispers": -0.1 * side, "excited": 0.15 * side}.get(mood, 0)
         if mood == "sarcastic" and side == 1:
             by -= 9 * sc; tilt = -0.3
         bl = er * 0.85
@@ -405,6 +406,12 @@ def draw_char(c, name, x, yb, sc, st, seed):
 
 
 # ---------------------------------------------------------------- effects drawn in ink
+def heart(c, x, y, size, col, seed):
+    pts = [(x + size * 16 * math.sin(a) ** 3 / 16, y - size * (13 * math.cos(a) - 5 * math.cos(2 * a) - 2 * math.cos(3 * a) - math.cos(4 * a)) / 16)
+           for a in [2 * math.pi * k / 40 for k in range(40)]]
+    ink(c, pts, col, 3, seed, amp=0.5)
+
+
 def fx_bang(c, x, y, sc, p, seed):
     s = (0.6 + 0.6 * min(1, p * 4)) * sc
     for k, dx in enumerate((0, 34)):
@@ -558,6 +565,8 @@ def main():
     script = [l for l in ep["lines"] if "text" in l]
     for l, sl in zip([l for l in tl if "who" in l], script):
         l.setdefault("tone", sl.get("tone") or "")
+    import house2d as HZ
+    ALL = {**SIZE, **HZ.SIZE}
     env, dur = envelope(a.mix, a.fps)
     t_end = tl[-1]["end"] + 0.4
     outro = 3.0 if any(s_["seg"] == "outro" for s_ in ep["shots"]) else 1.2
@@ -581,10 +590,12 @@ def main():
     def bg(i):
         if i not in cache:
             s = shots[i]
-            if s["type"] == "kitchen":
+            if s.get("type") == "kitchen":
                 cache[i] = (bg_kitchen(paper), 1240)
-            elif s["type"] == "list":
+            elif s.get("type") == "list":
                 cache[i] = (bg_kitchen(paper, close=True), 1240)
+            elif ep.get("scene") == "sala":
+                cache[i] = HZ.bg_sala(paper, s.get("angle", "front"), 100 + i)
             else:
                 cache[i] = bg_shelf(paper, s.get("angle", "front"), 100 + i,
                                     "table" if ep.get("scene") == "fruteira" else "fridge")
@@ -618,7 +629,7 @@ def main():
         zoom = 1.0 + 0.06 * ease(u)
         if shot.get("fx") == "!!" and lt < 0.18:
             zoom += 0.12 * (1 - lt / 0.18)
-        if shot["type"] == "squeeze":
+        if shot.get("type", "place") == "squeeze":
             zoom += 0.01 * math.sin(t * 40)
         loud = cur and set(q.strip() for q in cur.get("tone", "").split(",")) & {"shouts", "angry", "offended", "crying", "screaming"}
         if loud and t - cur["start"] < 0.25:
@@ -629,7 +640,7 @@ def main():
         c.translate(W / 2 + random.uniform(-sh, sh), H / 2 + random.uniform(-sh, sh)); c.rotate(rot); c.scale(zoom, zoom); c.translate(-W / 2, -H / 2)
         bsurf, edge = bg(si)
         c.set_source_surface(bsurf, -M, -M); c.paint()
-        typ = shot["type"]
+        typ = shot.get("type", "place")
         if typ in ("kitchen", "list"):
             if typ == "kitchen":
                 reach = ease(min(1, lt / 1.6))
@@ -640,10 +651,22 @@ def main():
                 c.set_source_rgba(*PAPER, 0.92); c.rectangle(0, 1140, W, 140); c.fill()
                 htext(c, "CONTINUA...", W / 2, 1225 + 30 * (1 - p), 72, RED)
         else:
-            L = layout(shot, edge)
+            extra = {}
+            if "place" in shot:
+                L = [(q["n"], q["x"], q["y"], q["sc"]) for q in shot["place"]]
+                extra = {q["n"]: q for q in shot["place"]}
+            else:
+                L = layout(shot, edge)
+            for prop in shot.get("props", []):
+                if prop == "sofa":
+                    HZ.prop_sofa(c, edge, 400 + boil)
+                elif prop == "tv":
+                    HZ.prop_tv(c, edge, t, 420 + boil)
+                elif prop == "rug":
+                    HZ.prop_rug(c, edge, 440 + boil)
             fruit = ep.get("scene") == "fruteira" and typ in ("group", "two", "close", "squeeze")
             if fruit:
-                span = (max(x + SIZE[n][0] * sc / 2 for n, x, _, sc in L) - min(x - SIZE[n][0] * sc / 2 for n, x, _, sc in L))
+                span = (max(x + ALL[n][0] * sc / 2 for n, x, _, sc in L) - min(x - ALL[n][0] * sc / 2 for n, x, _, sc in L))
                 bhw = max(span / 2 + 50, 300) if typ != "close" else 470
                 btop = edge - (80 if typ != "close" else 70)
                 bowl(c, 360, btop, bhw, 600 + boil, front=False)
@@ -662,7 +685,7 @@ def main():
             xs = {n: x for n, x, _, _ in L}
             if shot.get("fx") == "rays":
                 n, x, yb, sc = L[0]
-                fx_rays(c, x, yb - SIZE[n][1] * sc * 0.7, 120, t, 500)
+                fx_rays(c, x, yb - ALL[n][1] * sc * 0.7, 120, t, 500)
             if typ == "phone":
                 kid_ear(c, 900 + boil)
             for k, (n, x, yb, sc) in enumerate(L):
@@ -743,6 +766,32 @@ def main():
                 st["mood"] = mood
                 if shot.get("lean") == n:
                     st["tilt"] += 0.16; st["arms"] = "mouth"; st["mood"] = "whispers"
+                ex_ = extra.get(n, {})
+                if ex_.get("tilt") is not None:
+                    st["tilt"] += ex_["tilt"]
+                if ex_.get("mood") and n != speaker:
+                    st["mood"] = ex_["mood"]
+                if ex_.get("arms") and n != speaker:
+                    st["arms"] = ex_["arms"]
+                xx = x
+                anim = ex_.get("anim")
+                if anim == "lift":
+                    yb = yb - 520 * ease(u); st["tilt"] += 0.25 * ease(u); st["mood"] = "gasps"
+                elif anim == "fall":
+                    q = min(1, u / 0.7)
+                    xx = x + 260 * q
+                    yb = yb - 520 * math.sin(q * math.pi) * (1 - 0.3 * q)
+                    st["tilt"] += q * 1.7 + 0.2 * math.sin(t * 20) * (q < 1)
+                    st["mood"] = "dramatically" if q < 1 else "sad"
+                    if q >= 1:
+                        st["arms"] = "down"
+                elif anim == "tap":
+                    for k0 in (0.25, 0.55):
+                        if 0 <= u - k0 < 0.12:
+                            st["squash"] = 0.25 * (1 - (u - k0) / 0.12); st["mood"] = "gasps"
+                    if u > 0.7:
+                        st["mood"] = "excited"
+                x = xx
                 yb2 = yb
                 if shot.get("grab") == n:
                     yb2 = yb - grab_dy
@@ -751,7 +800,19 @@ def main():
                     st["tilt"] += -0.32
                 if typ == "held":
                     st["tilt"] += 0.05 * math.sin(t * 5)
-                top, w2, h2 = draw_char(c, n, x, yb2, sc, st, seed=200 * k + 31 * boil)
+                drawer = HZ.draw_obj if HZ.is_mine(n) else draw_char
+                top, w2, h2 = drawer(c, n, x, yb2, sc, st, seed=200 * k + 31 * boil)
+                if anim == "fall" and u > 0.75:  # tiny white flag of surrender
+                    stroke(c, [(x + 30, yb2 - 20), (x + 30, yb2 - 140)], 3, 77)
+                    ink(c, [(x + 30, yb2 - 140), (x + 90, yb2 - 125), (x + 30, yb2 - 105)], (1, 1, 1), 2, 78)
+                if anim == "tap":
+                    hu = None
+                    for k0 in (0.25, 0.55):
+                        if -0.12 <= u - k0 < 0.12:
+                            hu = abs(u - k0) / 0.12
+                    vo_hand(c, x + 120 + 60 * (hu if hu is not None else 1), top - 40 - 80 * (hu if hu is not None else 1), 1.0, 330 + boil)
+                    if hu is not None and hu < 0.5:
+                        htext(c, "TUM!", x - 170, top + 40, 64, RED)
                 if shot.get("fx") == "!!" and n == speaker:
                     fx_bang(c, x + w2 * 0.42, top - 10, min(2.2, sc * 0.9), lt, 700 + boil)
                 if (shot.get("fx") == "sweat" and (typ != "squeeze" or k % 2 == 0)) or st["mood"] == "nervous":
@@ -767,6 +828,11 @@ def main():
                 c.restore()
             if shot.get("fx") == "speed":
                 c.save(); c.identity_matrix(); fx_speed(c, t, 990); c.restore()
+            if shot.get("fx") == "hearts":
+                for k0 in range(6):
+                    hx_ = 360 + 230 * math.cos(k0 * 1.1 + t)
+                    hy_ = 700 - ((t * 120 + k0 * 90) % 500)
+                    heart(c, hx_, hy_, 34, (0.88, 0.35, 0.4), 990 + k0)
             if shot.get("fx") == "confetti":
                 fx_confetti(c, t, 900)
             if shot.get("fx") == "balloon":
@@ -788,7 +854,7 @@ def main():
             htext(c, thesis[1], W / 2, 202, 44, RED)
             y0 = 268
         if cur and typ not in ("list",):
-            who_in = speaker in [n for n in shot.get("chars", [])]
+            who_in = speaker in [n for n in shot.get("chars", [])] + [q["n"] for q in shot.get("place", [])]
             txt = cur["text"] if who_in else f"{NAMES.get(speaker, speaker.upper())}: {cur['text']}"
             col = RED if speaker == "vo" else BLUE
             lns = hwrap(c, txt, 32, W - 110)[:3]

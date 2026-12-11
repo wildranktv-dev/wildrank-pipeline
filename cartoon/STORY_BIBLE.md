@@ -21,10 +21,21 @@ outros núcleos, cada um com seu elenco (personagens fixos, voz fixa, mesmo tra�
   bigode, "o coroa").
 - **Outros núcleos a criar:** armário (biscoito escondido, pote de açúcar que é sal), pia (esponja velha, panela que
   ninguém lava), varal/quintal, sala (o controle remoto da vó, o sofá com capa de plástico), mesa da ceia, sacola da feira.
-- **Humanos ficam fora do quadro:** a vó aparece só pela voz e pela mão (manga florida); o **neto** aparece pela mão e
-  pela manga listrada (e, no máximo, a orelha ou o tênis), sem rosto. Isso mantém os objetos como protagonistas e o
-  canal como humor de família, não infantil.
+- **Pessoas aparecem (dono, 11/12/2026, depois do teste 3):** a vó (coque grisalho, óculos redondos, vestido florido,
+  avental, colar de pérolas) e o neto (boné vermelho virado, camiseta listrada) são personagens desenhados, com rosto e
+  fala. Novos personagens (humanos ou objetos) podem ser criados à vontade, sempre no mesmo traço.
 - Núcleos se cruzam: a fruta da fruteira vai parar na geladeira, o neto mexe em tudo, a vó decide o destino de todos.
+
+## Como nasce uma boa história (aprendido com a referência, 11/12/2026)
+- Comece de uma **verdade que todo brasileiro reconhece** na casa da vó (o controle embrulhado no plástico, o pote de
+  sorvete com feijão, a fruta que só enfeita) e transforme essa verdade numa **personalidade** com um defeito humano
+  (o chefão folgado, a diva, o puxa-saco).
+- **Escada de piadas sobre o mesmo defeito** (3–5 degraus), cada uma um plano, até um momento de pânico/grito.
+- **Virada que muda o sentido de tudo** e fecha com uma fala que soa verdadeira (ex.: "Porque ele sabe quem paga a
+  pilha."). Nunca um trocadilho solto no fim.
+- Fala brasileira natural, gíria leve, frases curtas.
+- Erros já cometidos: premissa que é só o desejo de um personagem (a banana querendo ser escolhida) e final de
+  trocadilho ("não sou telefone") — sem graça para o dono.
 
 ## Emoção e reviravolta (dono, 11/12/2026: mais gritos, decepção real e enfática)
 - Todo episódio tem uma virada clara (a expectativa do personagem se quebra) e um momento de emoção forte: grito,
