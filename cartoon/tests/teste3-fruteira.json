@@ -1,0 +1,40 @@
+{
+ "slug": "teste3-fruteira",
+ "title": "POV: o neto chegou e a banana tem certeza que é a preferida",
+ "arc": "avulso", "ending": "virada_interna", "scene": "fruteira", "star": "banana",
+ "thesis": ["TODA FRUTEIRA TEM", "UMA QUE SE ACHA:"],
+ "characters": {
+  "banana": {"br": {"gender": "female", "age": "young"}, "pitch": 1.05, "speed": 1.08},
+  "maca": {"br": {"gender": "female", "age": "middle_aged"}, "pitch": 1.0, "speed": 1.06},
+  "abacaxi": {"br": {"gender": "male", "age": "old"}, "pitch": 0.96, "speed": 1.02},
+  "vo": {"pitch": 1.0, "speed": 1.05}
+ },
+ "lines": [
+  {"who": "banana", "tone": "shouts, excited", "text": "Ele chegou! O neto chegou! E ele SEMPRE me escolhe primeiro!"},
+  {"who": "maca", "tone": "sarcastic", "text": "Sempre? Semana passada ele te deixou ficar pretinha."},
+  {"who": "banana", "tone": "shouts, offended", "text": "Eu tava BRONZEADA!"},
+  {"who": "abacaxi", "tone": "whispers", "text": "Shh! A mão dele tá vindo..."},
+  {"event": "hand_pass", "dur": 2.0},
+  {"who": "maca", "tone": "gasps", "text": "Ele passou direto! Foi no biscoito!"},
+  {"who": "vo", "tone": "cheerfully", "text": "Biscoito não, menino! Pega uma fruta!"},
+  {"event": "hand_grab", "dur": 1.6},
+  {"who": "banana", "tone": "laughs, excited", "text": "EU SABIA! A preferida sou EU!"},
+  {"who": "abacaxi", "tone": "curious", "text": "Peraí... por que ele tá te segurando no ouvido?"},
+  {"who": "banana", "tone": "crying, disappointed", "text": "Alô?! Eu não sou TELEFONE! Eu sou FRUTAAA!"}
+ ],
+ "shots": [
+  {"seg": 0, "from": 0, "type": "close", "chars": ["banana"], "angle": "low", "fx": "speed"},
+  {"seg": 0, "from": 0.55, "type": "group", "chars": ["maca", "banana", "abacaxi"], "angle": "high"},
+  {"seg": 1, "from": 0, "type": "two", "chars": ["maca", "banana"], "angle": "front", "mood": {"banana": "excited"}},
+  {"seg": 2, "from": 0, "type": "xclose", "chars": ["banana"], "fx": "steam"},
+  {"seg": 3, "from": 0, "type": "close", "chars": ["abacaxi"], "angle": "tilt"},
+  {"seg": 4, "from": 0, "type": "group", "chars": ["maca", "banana", "abacaxi"], "angle": "high", "hand": "pass", "look": "hand"},
+  {"seg": 5, "from": 0, "type": "close", "chars": ["maca"], "angle": "tilt", "fx": "!!"},
+  {"seg": 5, "from": 0.6, "type": "two", "chars": ["banana", "abacaxi"], "angle": "front", "mood": {"banana": "disappointed", "abacaxi": "nervous"}},
+  {"seg": 6, "from": 0, "type": "group", "chars": ["maca", "banana", "abacaxi"], "angle": "front", "fx": "balloon", "look": "up"},
+  {"seg": 7, "from": 0, "type": "group", "chars": ["maca", "banana", "abacaxi"], "angle": "high", "hand": "grab", "grab": "banana"},
+  {"seg": 8, "from": 0, "type": "held", "chars": ["banana"], "fx": "confetti"},
+  {"seg": 9, "from": 0, "type": "two", "chars": ["abacaxi", "maca"], "angle": "low", "look": "up", "mood": {"maca": "curious"}},
+  {"seg": 10, "from": 0, "type": "phone", "chars": ["banana"], "fx": "speed"}
+ ]
+}

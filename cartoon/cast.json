@@ -83,5 +83,32 @@
   "voice_name": "BR Diego - Confident Announcer",
   "tone": "excited",
   "speed_min": 1.08
+ },
+ "banana": {
+  "tone": "dramatically",
+  "speed_min": 1.08,
+  "recast": {
+   "gender": "female",
+   "age": "young",
+   "search": "Expressive"
+  }
+ },
+ "maca": {
+  "tone": "sarcastic",
+  "speed_min": 1.06,
+  "recast": {
+   "gender": "female",
+   "age": "middle_aged",
+   "search": "Funny"
+  }
+ },
+ "abacaxi": {
+  "tone": "curious",
+  "speed_min": 1.02,
+  "recast": {
+   "gender": "male",
+   "age": "old",
+   "search": "Funny"
+  }
  }
 }

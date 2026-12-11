@@ -63,6 +63,8 @@ def add_shared(v):
     return None, None
 
 
+INTENSE = {"shouts", "shouting", "crying", "angry", "furious", "desperate", "laughs", "gasps", "panicking",
+            "frustrated", "disappointed", "offended", "dramatically", "screaming", "sobbing"}
 TAG = re.compile(r"\[[^\]]{1,30}\]\s*")
 
 
@@ -156,11 +158,14 @@ def main(ep_path, out_dir):
         cc = CAST.get(ln["who"], {})
         mp3, wav = work / f"l{i:02d}.mp3", work / f"l{i:02d}.wav"
         spoken = ln["text"]
-        if not TAG.match(spoken):
-            tone = ln.get("tone") or cc.get("tone")
-            if tone:
-                spoken = f"[{tone}] {spoken}"
-        tts(c["_vid"], spoken, mp3, ln.get("stability", cc.get("stability", 0.5)))
+        tone = ln.get("tone") or ("" if TAG.match(spoken) else cc.get("tone", ""))
+        tags = [x.strip() for x in tone.split(",") if x.strip()]
+        if tags and not TAG.match(spoken):
+            spoken = " ".join(f"[{x}]" for x in tags[:2]) + " " + spoken
+        # strong emotions (owner, 11/12/2026: more shouting, real disappointment) use v3's creative setting
+        inline = set(re.findall(r"\[([^\]]{1,30})\]", ln["text"]))
+        stab = ln.get("stability", 0.0 if INTENSE & (set(tags) | inline) else cc.get("stability", 0.5))
+        tts(c["_vid"], spoken, mp3, stab)
         to_wav(mp3, wav, c.get("pitch", 1.0), max(c.get("speed", 1.0), cc.get("speed_min", 0)))
         a = read(wav)
         tl.append({"who": ln["who"], "text": clean(ln["text"]), "start": t, "end": t + len(a) / SR,
