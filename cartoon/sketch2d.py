@@ -33,9 +33,13 @@ FILL = {
     "limao": {"body": (0.76, 0.83, 0.45)},
     "tomate": {"body": (0.86, 0.38, 0.31), "leaf": (0.47, 0.62, 0.36)},
     "garrafa": {"body": (0.8, 0.89, 0.78), "liquid": (0.5, 0.32, 0.22), "label": (0.86, 0.45, 0.4)},
+    "banana": {"body": (0.97, 0.86, 0.38), "tip": (0.45, 0.33, 0.2)},
+    "maca": {"body": (0.82, 0.25, 0.25), "leaf": (0.47, 0.62, 0.36)},
+    "abacaxi": {"body": (0.92, 0.72, 0.32), "leaf": (0.4, 0.58, 0.32)},
 }
-SIZE = {"pote": (190, 200), "ovo": (95, 135), "limao": (125, 105), "tomate": (125, 115), "garrafa": (90, 260)}
-NAMES = {"garrafa": "REFRI", "limao": "LIMÃO", "vo": "VÓ", "pote": "POTE", "ovo": "OVO", "tomate": "TOMATE"}
+SIZE = {"pote": (190, 200), "ovo": (95, 135), "limao": (125, 105), "tomate": (125, 115), "garrafa": (90, 260),
+        "banana": (120, 210), "maca": (130, 125), "abacaxi": (130, 250)}
+NAMES = {"maca": "MAÇÃ", "abacaxi": "ABACAXI", "banana": "BANANA", "garrafa": "REFRI", "limao": "LIMÃO", "vo": "VÓ", "pote": "POTE", "ovo": "OVO", "tomate": "TOMATE"}
 
 
 # ---------------------------------------------------------------- ink helpers (double wobbly stroke = hand drawn)
@@ -107,7 +111,7 @@ def paper_surface():
     return s
 
 
-def bg_shelf(paper, angle, seed):
+def bg_shelf(paper, angle, seed, kind="fridge"):
     """Fridge interior reduced to essentials: back wall ribs + glass shelf with tiles in perspective."""
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W + 2 * M, H + 2 * M)
     c = cairo.Context(s)
@@ -115,13 +119,19 @@ def bg_shelf(paper, angle, seed):
     c.translate(M, M)
     hz, vx, edge = {"low": (1080, 360, 1180), "front": (900, 360, 1090), "high": (330, 360, 1060),
                     "tilt": (900, 300, 1090)}[angle]
-    # wall ribs (converge slightly upward on low angle)
-    for i in range(-3, 11):
+    if kind == "table":  # kitchen wall: azulejos + a window
+        for y in range(-M, min(hz, edge), 70):
+            stroke(c, [(-M, y), (W + M, y)], 1.3, seed + y, (0.45, 0.6, 0.8), 0.6)
+        for x in range(-M, W + M, 70):
+            stroke(c, [(x, -M), (x, min(hz, edge))], 1.3, seed + x, (0.45, 0.6, 0.8), 0.6)
+        ink(c, rrect(470, 120, 210, 260, 10), (0.85, 0.9, 0.95), 4, seed + 1)
+        stroke(c, [(575, 120), (575, 380)], 3, seed + 2); stroke(c, [(470, 250), (680, 250)], 3, seed + 3)
+    for i in (range(-3, 11) if kind == "fridge" else []):
         x = i * 90
         top_x = 360 + (x - 360) * (0.55 if angle == "low" else 1.0)
         stroke(c, [(x, min(hz, edge)), (top_x, -M)], 1.6, seed + i, (0.55, 0.62, 0.7), 0.6)
     # shelf surface with perspective tiles (like the reference's board)
-    c.set_source_rgba(0.82, 0.88, 0.92, 0.55)
+    c.set_source_rgba(*((0.82, 0.88, 0.92, 0.55) if kind == "fridge" else (0.84, 0.66, 0.46, 0.55)))
     c.move_to(-M, edge); c.line_to(W + M, edge); c.line_to(W + M, hz); c.line_to(-M, hz); c.close_path()
     if angle != "low":
         c.fill()
@@ -147,7 +157,7 @@ def bg_shelf(paper, angle, seed):
             p = [(vx + (a0 + (a0 - vx) * 0.6 - vx) * f0, y0), (vx + (a1 + (a1 - vx) * 0.6 - vx) * f0, y0),
                  (vx + (a1 + (a1 - vx) * 0.6 - vx) * f1, y1), (vx + (a0 + (a0 - vx) * 0.6 - vx) * f1, y1)]
             c.move_to(*p[0]); [c.line_to(*q) for q in p[1:]]; c.close_path()
-            c.set_source_rgba(0.45, 0.52, 0.6, 0.14); c.fill()
+            c.set_source_rgba(*((0.45, 0.52, 0.6, 0.14) if kind == "fridge" else (0.55, 0.35, 0.2, 0.16))); c.fill()
     # shelf front edge (thick double ink line) + frost below
     stroke(c, [(-M, edge), (W + M, edge)], 5, seed + 90)
     stroke(c, [(-M, edge + 14), (W + M, edge + 14)], 2, seed + 91)
@@ -215,7 +225,7 @@ def face(c, cx, cy, sc, st, seed, skin):
             yl = ey - er * 1.3 + er * 2.6 * lid
             stroke(c, [(ex - er * 1.05, yl), (ex + er * 1.05, yl)], lw, seed + 5, amp=0.4)
         by = ey - er * 1.5
-        tilt = {"sarcastic": 0.3 * side, "nervous": -0.4 * side, "dramatically": -0.3 * side, "shouts": 0.4 * side,
+        tilt = {"sad": -0.55 * side, "angry": 0.55 * side, "sarcastic": 0.3 * side, "nervous": -0.4 * side, "dramatically": -0.3 * side, "shouts": 0.4 * side,
                 "curious": -0.25 * side, "whispers": 0.15 * side, "excited": -0.15 * side}.get(mood, 0)
         if mood == "sarcastic" and side == 1:
             by -= 9 * sc; tilt = -0.3
@@ -223,12 +233,15 @@ def face(c, cx, cy, sc, st, seed, skin):
         stroke(c, [(ex - bl, by + tilt * bl * side), (ex + bl, by - tilt * bl * side)], lw * 1.5, seed + 7, amp=0.5)
     mx, my = cx, cy + 55 * sc
     m = st.get("mouth", 0)
-    if m > 0.08 or mood in ("gasps", "shouts"):
-        oh = max(m, 0.5 if mood in ("gasps", "shouts") else 0) * 36 * sc
+    if m > 0.08 or mood in ("gasps", "shouts", "angry"):
+        boost = 1.35 if st.get("loud") else 1.0
+        oh = max(m * boost, 0.5 if mood in ("gasps", "shouts", "angry") else 0) * 36 * sc
         ow = (15 + 12 * (mood in ("excited", "shouts", "cheerfully", "dramatically"))) * sc + oh * 0.25
         ink(c, ell(mx, my, ow, oh * 0.5 + 3, 26), (0.45, 0.12, 0.12), lw, seed + 9, amp=0.5)
         if oh > 10:
             c.set_source_rgb(0.86, 0.45, 0.45); c.arc(mx, my + oh * 0.28, ow * 0.5, 0, math.pi); c.fill()
+    elif mood == "sad":
+        stroke(c, bezier_pts((mx - 22 * sc, my + 8 * sc), (mx, my - 12 * sc), (mx + 22 * sc, my + 8 * sc), 8), lw, seed + 11, amp=0.4)
     elif mood in ("nervous", "whispers"):
         stroke(c, [(mx - 22 * sc, my), (mx - 11 * sc, my - 7 * sc), (mx, my), (mx + 11 * sc, my - 7 * sc), (mx + 22 * sc, my)],
                lw, seed + 11, amp=0.4)
@@ -236,6 +249,15 @@ def face(c, cx, cy, sc, st, seed, skin):
         stroke(c, [(mx - 18 * sc, my + 2 * sc), (mx + 20 * sc, my - 7 * sc)], lw, seed + 11, amp=0.4)
     else:
         stroke(c, bezier_pts((mx - 22 * sc, my - 4 * sc), (mx, my + 15 * sc), (mx + 22 * sc, my - 4 * sc), 8), lw, seed + 11, amp=0.4)
+
+
+def tears(c, cx, cy, sc, t, seed):
+    for side in (-1, 1):
+        x = cx + side * 33 * sc
+        for k in range(3):
+            y = cy + 20 * sc + ((t * 140 + k * 45) % 135) * sc * 0.5
+            ink(c, [(x, y), (x + 6 * sc, y + 14 * sc), (x, y + 20 * sc), (x - 6 * sc, y + 14 * sc)], (0.55, 0.75, 0.95), 2, seed + k)
+        stroke(c, [(x, cy + 18 * sc), (x + side * 2, cy + 70 * sc)], 5 * sc ** 0.5, seed + 9, (0.55, 0.75, 0.95), 0.4)
 
 
 def arm(c, sx, sy, ex, ey, sc, seed, bend):
@@ -273,23 +295,27 @@ def draw_char(c, name, x, yb, sc, st, seed):
         else:
             ex, ey = sx + side * 28 * sc, ay + 52 * sc
         arm(c, sx, ay, ex, ey, sc, seed + 20 + side, 22 * side if ap != "up" else -18)
+    fcx = fcy = fsc = None
     if name == "pote":
         body = rrect(x - w2 / 2, top + 22 * sc, w2, h2 - 22 * sc, 26 * sc)
         ink(c, body, F["body"], lw, seed)
         hatch(c, body, x + w2 * 0.22, x + w2 / 2 + 4, top, yb, 9 * sc ** 0.7, seed + 2)
         ink(c, rrect(x - w2 / 2 - 9 * sc, top, w2 + 18 * sc, 40 * sc, 14 * sc), F["lid"], lw, seed + 1)
-        face(c, x, top + h2 * 0.44, sc, st, seed + 3, F["body"])
+        fcx, fcy, fsc = x, top + h2 * 0.44, sc
+        face(c, fcx, fcy, fsc, st, seed + 3, F["body"])
     elif name == "ovo":
         body = egg(x, top + h2 / 2, w2 / 2, h2 / 2)
         ink(c, body, F["body"], lw, seed)
         hatch(c, body, x + w2 * 0.18, x + w2 / 2 + 4, top, yb, 8 * sc ** 0.7, seed + 2)
-        face(c, x, top + h2 * 0.5, sc * 0.62, st, seed + 3, F["body"])
+        fcx, fcy, fsc = x, top + h2 * 0.5, sc * 0.62
+        face(c, fcx, fcy, fsc, st, seed + 3, F["body"])
     elif name == "limao":
         body = ell(x, top + h2 / 2, w2 / 2, h2 / 2, 50, rot=-0.12)
         ink(c, body, F["body"], lw, seed)
         ink(c, [(x - w2 / 2, top + h2 * 0.5), (x - w2 / 2 - 20 * sc, top + h2 * 0.45), (x - w2 / 2 - 2, top + h2 * 0.38)], F["body"], lw * 0.8, seed + 1)
         hatch(c, body, x + w2 * 0.2, x + w2 / 2 + 4, top, yb, 8 * sc ** 0.7, seed + 2)
-        face(c, x + 4 * sc, top + h2 * 0.48, sc * 0.66, st, seed + 3, F["body"])
+        fcx, fcy, fsc = x + 4 * sc, top + h2 * 0.48, sc * 0.66
+        face(c, fcx, fcy, fsc, st, seed + 3, F["body"])
     elif name == "tomate":
         body = ell(x, top + h2 / 2 + 5 * sc, w2 / 2, h2 / 2 - 4 * sc, 50)
         ink(c, body, F["body"], lw, seed)
@@ -298,7 +324,8 @@ def draw_char(c, name, x, yb, sc, st, seed):
             a = -math.pi / 2 + (k - 2) * 0.55
             ink(c, [(x, top + 12 * sc), (x + 36 * sc * math.cos(a), top + 12 * sc + 16 * sc * math.sin(a) + 12 * sc),
                     (x + 8 * sc * math.cos(a + 0.4), top + 16 * sc)], F["leaf"], lw * 0.8, seed + 4 + k)
-        face(c, x, top + h2 * 0.53, sc * 0.68, st, seed + 3, F["body"])
+        fcx, fcy, fsc = x, top + h2 * 0.53, sc * 0.68
+        face(c, fcx, fcy, fsc, st, seed + 3, F["body"])
     elif name == "garrafa":
         nk = w2 * 0.38
         body = [(x - nk / 2, top + 30 * sc), (x - nk / 2, top + h2 * 0.25), (x - w2 / 2, top + h2 * 0.4),
@@ -315,7 +342,64 @@ def draw_char(c, name, x, yb, sc, st, seed):
         ink(c, body, None, lw, seed)
         hatch(c, body, x + w2 * 0.2, x + w2 / 2 + 4, top, yb, 8 * sc ** 0.7, seed + 2)
         ink(c, rrect(x - nk / 2 - 5 * sc, top, nk + 10 * sc, 32 * sc, 7 * sc), F["label"], lw * 0.9, seed + 1)
-        face(c, x, top + h2 * 0.4, sc * 0.58, st, seed + 3, F["body"])
+        fcx, fcy, fsc = x, top + h2 * 0.4, sc * 0.58
+        face(c, fcx, fcy, fsc, st, seed + 3, F["body"])
+    elif name == "banana":
+        bw = w2 * 0.62
+        def prof(k):  # thick middle, tapered ends, strong curve (banana)
+            f = k / 20
+            return 0.35 + 0.65 * math.sin(math.pi * f) ** 0.6, w2 * 0.42 * math.sin(math.pi * f)
+        outer, inner = [], []
+        for k in range(21):
+            wk, cv = prof(k)
+            yk = top + h2 * k / 20
+            outer.append((x - cv + w2 * 0.12 - bw * wk / 2, yk))
+            inner.append((x - cv + w2 * 0.12 + bw * wk / 2 * 0.9, yk))
+        inner = inner[::-1]
+        body = outer + inner
+        ink(c, body, F["body"], lw, seed)
+        hatch(c, body, x + w2 * 0.1, x + w2, top, yb, 8 * sc ** 0.7, seed + 2)
+        ink(c, rrect(x - bw * 0.25 - w2 * 0.05, top - 16 * sc, bw * 0.45, 22 * sc, 6 * sc), F["tip"], lw * 0.8, seed + 1)
+        ink(c, ell(x + w2 * 0.05, yb - 4 * sc, bw * 0.28, 8 * sc), F["tip"], lw * 0.8, seed + 4)
+        fcx, fcy, fsc = x + w2 * 0.08, top + h2 * 0.42, sc * 0.6
+        face(c, fcx, fcy, fsc, st, seed + 3, F["body"])
+    elif name == "maca":
+        body = [(x + w2 / 2 * math.cos(a) * (1 - 0.12 * max(0, -math.sin(a)) ** 6),
+                 top + h2 * 0.55 + h2 * 0.47 * math.sin(a) - (h2 * 0.08 if abs(math.cos(a)) < 0.25 and math.sin(a) < 0 else 0))
+                for a in [2 * math.pi * k / 60 for k in range(60)]]
+        ink(c, body, F["body"], lw, seed)
+        hatch(c, body, x + w2 * 0.2, x + w2 / 2 + 4, top, yb, 8 * sc ** 0.7, seed + 2)
+        stroke(c, [(x, top + h2 * 0.12), (x + 6 * sc, top - 14 * sc)], lw, seed + 5)
+        ink(c, ell(x + 26 * sc, top - 4 * sc, 22 * sc, 10 * sc, 20, rot=-0.4), F["leaf"], lw * 0.8, seed + 6)
+        fcx, fcy, fsc = x, top + h2 * 0.55, sc * 0.68
+        face(c, fcx, fcy, fsc, st, seed + 3, F["body"])
+    elif name == "abacaxi":
+        by0 = top + h2 * 0.36
+        body = ell(x, by0 + (yb - by0) / 2, w2 / 2, (yb - by0) / 2, 50)
+        ink(c, body, F["body"], lw, seed)
+        c.save(); jitter_path(c, body, 0.2, seed); c.clip()
+        c.set_source_rgba(*INK, 0.35); c.set_line_width(1.8)
+        for k in range(-8, 9):
+            c.move_to(x + k * 22 * sc - 200 * sc, by0); c.line_to(x + k * 22 * sc + 200 * sc, yb); c.stroke()
+            c.move_to(x + k * 22 * sc + 200 * sc, by0); c.line_to(x + k * 22 * sc - 200 * sc, yb); c.stroke()
+        c.restore()
+        for k in range(7):  # crown
+            a = -math.pi / 2 + (k - 3) * 0.32
+            ln = (90 if k == 3 else 70 - abs(k - 3) * 6) * sc
+            ink(c, [(x - 10 * sc, by0 + 4), (x + ln * math.cos(a), by0 + ln * math.sin(a)), (x + 10 * sc, by0 + 4)], F["leaf"], lw * 0.8, seed + 10 + k)
+        fcx, fcy, fsc = x, by0 + (yb - by0) * 0.42, sc * 0.66
+        face(c, fcx, fcy, fsc, st, seed + 3, F["body"])
+        # grumpy old moustache
+        mx, my = fcx, fcy + 40 * fsc
+        ink(c, ell(mx - 22 * fsc, my, 24 * fsc, 10 * fsc, 20, rot=0.2), (0.96, 0.95, 0.9), lw * 0.7, seed + 20)
+        ink(c, ell(mx + 22 * fsc, my, 24 * fsc, 10 * fsc, 20, rot=-0.2), (0.96, 0.95, 0.9), lw * 0.7, seed + 21)
+    if st.get("mood") == "sad" and fcx is not None:
+        tears(c, fcx, fcy, fsc, t, seed + 50)
+    if st.get("mood") == "angry" and fcx is not None:
+        for k in range(3):
+            p = ((t * 1.6 + k / 3) % 1)
+            ink(c, ell(fcx + (k - 1) * 40 * fsc, fcy - 120 * fsc - p * 140 * fsc, (14 + 18 * p) * fsc, (12 + 14 * p) * fsc, 20),
+                (1, 1, 1, 0.9 - 0.8 * p), 2, seed + 60 + k)
     c.restore()
     return top, w2, h2
 
@@ -359,6 +443,55 @@ def fx_balloon(c, t, seed):
         c.set_source_rgb(*INK); c.arc(510 + k * 50, 460 + 6 * math.sin(t * 8 + k), 9, 0, 7); c.fill()
 
 
+def fx_speed(c, t, seed):
+    r = random.Random(seed + int(t * 12))
+    for k in range(26):
+        a = r.uniform(0, 2 * math.pi)
+        r0 = r.uniform(430, 520)
+        stroke(c, [(360 + r0 * math.cos(a), 640 + r0 * 1.5 * math.sin(a)),
+                   (360 + (r0 + r.uniform(120, 260)) * math.cos(a), 640 + (r0 + 200) * 1.5 * math.sin(a))], 3, seed + k, amp=0.3)
+
+
+def bowl(c, cx, top_y, half_w, seed, front=True):
+    """Ceramic fruit bowl: back rim (front=False) is drawn before the fruits, the body after them."""
+    if not front:
+        ink(c, ell(cx, top_y, half_w, half_w * 0.16, 40, math.pi, 2 * math.pi), (0.93, 0.9, 0.84), 4, seed)
+        return
+    pts = ell(cx, top_y, half_w, half_w * 0.16, 40, 0, math.pi)[::-1] + \
+          [(cx - half_w * 0.98, top_y + 6), (cx - half_w * 0.6, top_y + half_w * 0.42), (cx + half_w * 0.6, top_y + half_w * 0.42),
+           (cx + half_w * 0.98, top_y + 6)]
+    body = [(cx - half_w, top_y)] + bezier_pts((cx - half_w, top_y), (cx, top_y + half_w * 0.85), (cx + half_w, top_y), 24)
+    ink(c, body, (0.92, 0.9, 0.86), 5, seed)
+    stroke(c, bezier_pts((cx - half_w * 0.8, top_y + half_w * 0.12), (cx, top_y + half_w * 0.5), (cx + half_w * 0.8, top_y + half_w * 0.12), 20),
+           2.4, seed + 1, (0.3, 0.45, 0.75))
+    for k in range(5):
+        fx = cx - half_w * 0.5 + k * half_w * 0.25
+        ink(c, ell(fx, top_y + half_w * 0.2, 10, 10, 14), (0.3, 0.45, 0.75), 2, seed + 2 + k)
+    ink(c, ell(cx, top_y, half_w, half_w * 0.16, 40, 0, math.pi), None, 4, seed + 9, closed=False)
+
+
+def kid_hand(c, x, y, sc, seed, from_top=True, grip=False):
+    """The neto's arm (striped sleeve, no face)."""
+    sleeve = [(x - 55 * sc, y - 90 * sc), (x + 55 * sc, y - 90 * sc), (x + 75 * sc, -400), (x - 75 * sc, -400)]
+    ink(c, sleeve, (0.86, 0.4, 0.35), 4, seed)
+    c.save(); jitter_path(c, sleeve, 0.2, seed); c.clip()
+    for k in range(12):
+        c.set_source_rgba(0.95, 0.93, 0.88, 0.95); c.rectangle(x - 120 * sc, y - 120 * sc - k * 60 * sc, 240 * sc, 26 * sc); c.fill()
+    c.restore()
+    ink(c, sleeve, None, 4, seed)
+    ink(c, ell(x, y - 30 * sc, 52 * sc, 62 * sc, 30), (0.95, 0.8, 0.68), 4, seed + 1)
+    for k in range(4):
+        fx = x - 33 * sc + k * 22 * sc
+        ink(c, ell(fx, y + (18 if not grip else 4) * sc, 10 * sc, (22 if not grip else 14) * sc, 14), (0.95, 0.8, 0.68), 3, seed + 2 + k)
+
+
+def kid_ear(c, seed):
+    ink(c, [(-60, 300), (140, 330), (230, 520), (200, 760), (90, 880), (-60, 900)], (0.95, 0.8, 0.68), 5, seed)
+    stroke(c, bezier_pts((60, 430), (170, 560), (80, 760), 14), 4, seed + 1)
+    for k in range(9):
+        stroke(c, [(-60 + k * 22, 300 - k * 4), (20 + k * 26, 160 + k * 8)], 4, seed + 2 + k, (0.3, 0.2, 0.15))
+
+
 def vo_hand(c, x, y, sc, seed, paper=False):
     """The vó's arm entering from the right (floral sleeve), no face: she stays off screen."""
     sleeve = [(W + 60, y - 60 * sc), (x + 120 * sc, y - 50 * sc), (x + 110 * sc, y + 40 * sc), (W + 60, y + 50 * sc)]
@@ -394,7 +527,8 @@ def layout(shot, edge):
             out.append((n, 200 + i * 320, edge, sc))
         return out
     if typ in ("group", "door", "squeeze"):
-        sc = {"group": 1.12, "door": 1.15, "squeeze": 1.75}[typ]
+        unit = sum(SIZE[n][0] for n in chars) + 4 * (len(chars) - 1)
+        sc = {"group": min(2.1, 640 / unit), "door": min(2.0, 660 / unit), "squeeze": max(1.75, 900 / unit)}[typ]
         widths = [SIZE[n][0] * sc for n in chars]
         gap = {"group": 4, "door": 4, "squeeze": -70}[typ]
         total = sum(widths) + gap * (len(chars) - 1)
@@ -403,6 +537,12 @@ def layout(shot, edge):
         for n, wd in zip(chars, widths):
             out.append((n, x + wd / 2, edge, sc)); x += wd + gap
         return out
+    if typ == "held":
+        n = chars[0]; w, h = SIZE[n]; sc = min(420 / w, 560 / h)
+        return [(n, 360, 1000, sc)]
+    if typ == "phone":
+        n = chars[0]; w, h = SIZE[n]; sc = min(460 / w, 650 / h)
+        return [(n, 420, 1120, sc)]
     return []
 
 
@@ -420,7 +560,7 @@ def main():
         l.setdefault("tone", sl.get("tone") or "")
     env, dur = envelope(a.mix, a.fps)
     t_end = tl[-1]["end"] + 0.4
-    outro = 3.0
+    outro = 3.0 if any(s_["seg"] == "outro" for s_ in ep["shots"]) else 1.2
     total = max(dur, t_end) + outro
     nf = int(total * a.fps)
     # resolve shots to absolute times
@@ -446,11 +586,12 @@ def main():
             elif s["type"] == "list":
                 cache[i] = (bg_kitchen(paper, close=True), 1240)
             else:
-                cache[i] = bg_shelf(paper, s.get("angle", "front"), 100 + i)
+                cache[i] = bg_shelf(paper, s.get("angle", "front"), 100 + i,
+                                    "table" if ep.get("scene") == "fruteira" else "fridge")
         return cache[i]
 
     sfx = Path(a.out).with_suffix(".sfx.wav")
-    build_sfx(sfx, total, [g for g in tl if g.get("event") == "door"], t_end)
+    build_sfx(sfx, total, [g for g in tl if g.get("event") in ("door", "hand_pass", "hand_grab")], t_end)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
                            "-r", str(a.fps), "-i", "-", "-i", str(a.mix), "-i", str(sfx), "-filter_complex",
                            f"[1:a]apad=pad_dur={outro + 1}[v];[v][2:a]amix=inputs=2:duration=longest:normalize=0[a]",
@@ -479,9 +620,13 @@ def main():
             zoom += 0.12 * (1 - lt / 0.18)
         if shot["type"] == "squeeze":
             zoom += 0.01 * math.sin(t * 40)
+        loud = cur and set(q.strip() for q in cur.get("tone", "").split(",")) & {"shouts", "angry", "offended", "crying", "screaming"}
+        if loud and t - cur["start"] < 0.25:
+            zoom += 0.1 * (1 - (t - cur["start"]) / 0.25)
         rot = {"tilt": -0.11}.get(shot.get("angle"), 0.0)
         c.identity_matrix()
-        c.translate(W / 2, H / 2); c.rotate(rot); c.scale(zoom, zoom); c.translate(-W / 2, -H / 2)
+        sh = 6 * e if loud else 0
+        c.translate(W / 2 + random.uniform(-sh, sh), H / 2 + random.uniform(-sh, sh)); c.rotate(rot); c.scale(zoom, zoom); c.translate(-W / 2, -H / 2)
         bsurf, edge = bg(si)
         c.set_source_surface(bsurf, -M, -M); c.paint()
         typ = shot["type"]
@@ -496,70 +641,132 @@ def main():
                 htext(c, "CONTINUA...", W / 2, 1225 + 30 * (1 - p), 72, RED)
         else:
             L = layout(shot, edge)
+            fruit = ep.get("scene") == "fruteira" and typ in ("group", "two", "close", "squeeze")
+            if fruit:
+                span = (max(x + SIZE[n][0] * sc / 2 for n, x, _, sc in L) - min(x - SIZE[n][0] * sc / 2 for n, x, _, sc in L))
+                bhw = max(span / 2 + 50, 300) if typ != "close" else 470
+                btop = edge - (80 if typ != "close" else 70)
+                bowl(c, 360, btop, bhw, 600 + boil, front=False)
+            # the neto's hand
+            hx = hy = None
+            grab_dy = 0.0
+            if shot.get("hand") == "pass":
+                hx, hy = -160 + 1040 * ease(u), edge - 380 + 40 * math.sin(u * math.pi)
+            elif shot.get("hand") == "grab":
+                tx = next((x for n, x, _, _ in L if n == shot.get("grab")), 360)
+                if u < 0.45:
+                    hx, hy = tx + 300 * (1 - ease(u / 0.45)), edge - 520 + 230 * ease(u / 0.45)
+                else:
+                    grab_dy = 1500 * ease((u - 0.45) / 0.55)
+                    hx, hy = tx, edge - 290 - grab_dy
             xs = {n: x for n, x, _, _ in L}
             if shot.get("fx") == "rays":
                 n, x, yb, sc = L[0]
                 fx_rays(c, x, yb - SIZE[n][1] * sc * 0.7, 120, t, 500)
+            if typ == "phone":
+                kid_ear(c, 900 + boil)
             for k, (n, x, yb, sc) in enumerate(L):
                 ph = k * 1.9
                 st = {"t": t, "squash": 0.025 * math.sin(t * 2.6 + ph), "tilt": 0.02 * math.sin(t * 1.4 + ph), "look": (0, 0)}
-                for b in blinks[n]:
-                    if 0 <= t - b < 0.14:
-                        st["blink"] = 1 - abs((t - b) / 0.07 - 1)
+                for bl in blinks.get(n, []):
+                    if 0 <= t - bl < 0.14:
+                        st["blink"] = 1 - abs((t - bl) / 0.07 - 1)
                 mood = shot.get("mood", {}).get(n, "")
                 look = shot.get("look")
                 if look == "up":
-                    st["look"] = (0.7, -0.9)
+                    st["look"] = (0.6, -0.95)
                 elif look == "right":
                     st["look"] = (1, 0)
                 elif look == "each" and len(L) == 2:
                     st["look"] = (1, 0) if k == 0 else (-1, 0)
                 elif look == "scan":
-                    st["look"] = (math.sin(lt * 2.2) * 1.0, 0.1)
+                    st["look"] = (math.sin(lt * 2.2), 0.1)
+                elif (look == "hand" or shot.get("hand")) and hx is not None:
+                    st["look"] = (max(-1, min(1, (hx - x) / 220)), -0.8)
                 elif speaker in xs and speaker != n:
                     st["look"] = (max(-1, min(1, (xs[speaker] - x) / 200)), 0)
                 elif speaker == "vo":
                     st["look"] = (0.8, -0.7)
                 if n == speaker:
-                    tone = cur.get("tone", "")
-                    mood = mood or tone
+                    tags = [q.strip() for q in cur.get("tone", "").split(",") if q.strip()]
+                    T = set(tags)
+                    if T & {"crying", "disappointed", "sobbing"}:
+                        mood = "sad"
+                    elif T & {"offended", "angry", "furious"} or shot.get("fx") == "steam":
+                        mood = "angry"
+                    elif "shouts" in T and not mood:
+                        mood = "shouts"
+                    elif "laughs" in T:
+                        mood = "excited"
+                    else:
+                        mood = mood or (tags[0] if tags else "")
+                    lt2 = t - cur["start"]
                     st["mouth"] = min(1.0, e * 1.1)
-                    st["squash"] += 0.05 * e
+                    st["squash"] += 0.06 * e
                     st["hop"] = 5 * e * sc
-                    if tone in ("gasps", "shouts"):
-                        p = min(1, (t - cur["start"]) / 0.45)
-                        st["hop"] += 60 * sc * math.sin(p * math.pi) if p < 1 else 0
-                        st["arms"] = "up"; st["eyes_big"] = 1.25
-                    elif tone == "excited":
-                        st["hop"] += 16 * sc * abs(math.sin((t - cur["start"]) * 7)); st["arms"] = "wave"
-                    elif tone == "dramatically":
+                    st["loud"] = bool(T & {"shouts", "angry", "offended", "crying", "screaming"})
+                    if T & {"gasps", "shouts", "screaming"}:
+                        p_ = min(1, lt2 / 0.45)
+                        st["hop"] += 60 * sc * math.sin(p_ * math.pi) if p_ < 1 else 0
+                        st["arms"] = "up"; st["eyes_big"] = 1.3
+                    if "excited" in T and "shouts" not in T:
+                        st["hop"] += 16 * sc * abs(math.sin(lt2 * 7)); st["arms"] = "wave"
+                    if "laughs" in T:
+                        st["hop"] += 12 * sc * abs(math.sin(lt2 * 16)); st["tilt"] += 0.08 * math.sin(lt2 * 16); st["arms"] = "up"
+                    if "dramatically" in T:
                         st["arms"] = "up"; st["tilt"] += 0.07 * math.sin(t * 3)
-                    elif tone == "whispers":
+                    if "whispers" in T:
                         st["arms"] = "mouth"; st["tilt"] += 0.07
-                    elif tone == "nervous":
+                    if "nervous" in T:
                         st["tilt"] += 0.03 * math.sin(t * 38)
-                    elif tone == "sarcastic":
+                    if "sarcastic" in T:
                         st["arms"] = "hips"
+                    if mood == "sad":
+                        st["squash"] += 0.08; st["tilt"] += 0.05 * math.sin(t * 9); st["arms"] = "up" if "crying" in T else "down"
+                    if mood == "angry":
+                        st["tilt"] += 0.05 * math.sin(t * 30); st["arms"] = "up"
                 elif mood == "excited":
                     st["hop"] = 12 * sc * abs(math.sin(t * 6 + ph)); st["arms"] = "wave"
                 elif mood == "sarcastic":
                     st["arms"] = "hips"; st["look"] = (0.3, -1) if int(t * 2) % 2 else st["look"]
+                elif mood == "disappointed":
+                    mood = "sad"; st["squash"] += 0.06
                 if typ == "squeeze":
                     st["squash"] = (0.18 if k % 2 else -0.12) + 0.03 * math.sin(t * 30 + k); mood = mood or "nervous"
                     st["tilt"] = 0.08 * (1 if k % 2 else -1)
                 if typ == "door":
-                    p = (t - shot["start"]) / max(0.1, shot["end"] - shot["start"])
                     st["squash"] = -0.12; mood = "gasps"; st["eyes_big"] = 1.3; st["look"] = (0.9, -0.3)
                 if speaker == "vo" and n != speaker and not mood:
-                    mood = "nervous" if n in ("pote", "limao") else "curious"
+                    mood = "nervous" if n in ("pote", "limao", "banana") else "curious"
+                if shot.get("hand") and n != shot.get("grab") and not mood:
+                    mood = "nervous"
                 st["mood"] = mood
                 if shot.get("lean") == n:
                     st["tilt"] += 0.16; st["arms"] = "mouth"; st["mood"] = "whispers"
-                top, w2, h2 = draw_char(c, n, x, yb, sc, st, seed=200 * k + 31 * boil)
+                yb2 = yb
+                if shot.get("grab") == n:
+                    yb2 = yb - grab_dy
+                    st["mood"] = "excited" if grab_dy > 0 else "gasps"; st["arms"] = "up" if grab_dy > 0 else st.get("arms", "down")
+                if typ == "phone":
+                    st["tilt"] += -0.32
+                if typ == "held":
+                    st["tilt"] += 0.05 * math.sin(t * 5)
+                top, w2, h2 = draw_char(c, n, x, yb2, sc, st, seed=200 * k + 31 * boil)
                 if shot.get("fx") == "!!" and n == speaker:
                     fx_bang(c, x + w2 * 0.42, top - 10, min(2.2, sc * 0.9), lt, 700 + boil)
                 if (shot.get("fx") == "sweat" and (typ != "squeeze" or k % 2 == 0)) or st["mood"] == "nervous":
                     fx_sweat(c, x + w2 * 0.38, top + 8, min(2.5, sc * 0.8), t, 800 + k + boil)
+            if fruit:
+                bowl(c, 360, btop, bhw, 600 + boil, front=True)
+            if hx is not None:
+                kid_hand(c, hx, hy, 1.15, 950 + boil, grip=shot.get("hand") == "grab" and u >= 0.45)
+            if typ in ("held", "phone"):
+                n, x, yb, sc = L[0]
+                c.save(); c.translate(0, 2 * (yb + 40)); c.scale(1, -1)
+                kid_hand(c, x + (60 if typ == "phone" else 0), yb + 40, 1.6, 960 + boil, grip=True)
+                c.restore()
+            if shot.get("fx") == "speed":
+                c.save(); c.identity_matrix(); fx_speed(c, t, 990); c.restore()
             if shot.get("fx") == "confetti":
                 fx_confetti(c, t, 900)
             if shot.get("fx") == "balloon":
