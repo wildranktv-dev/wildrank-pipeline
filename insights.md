@@ -295,6 +295,12 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   (readable). The margarine tub's last close-up with the door open is pale but readable (known white-character issue).
   New runner image broke `apt-get update` (Microsoft repo) so ffmpeg was silently skipped → ep22 finish failed; fixed in
   every workflow, ep22 re-finished from the same frames (no new TTS).
+- 11/12 15:00 (owner approved): views at 24 h / 48 h are now automatic. Workflow `geladeira-views` reads public counts
+  every hour with the existing token → metrics/geladeira_views.csv (history) and geladeira_velocity.csv (views at
+  24/48 h + index vs the median of the previous 10). Use it, not Metricool, for the velocity index. First reading:
+  ep4 5,768 at 69 h; ep7 faxina 1,350 at 27 h; ep13 1,292 at 42 h; ep5 1,421 at 45 h; ep9 1,100 at 51 h; ep8 refri
+  916 in its first 2.9 h (fast start at 12:00). Average % viewed and subscribers per episode come only when the owner
+  adds the GDV_* secrets (YouTube Analytics); "viewed vs swiped" stays Studio-only.
 - To close next run (when ep20–22 have 48 h, i.e. 16/12): viewed-vs-swiped of ep20–22 vs ep9/ep13 (preamble openings)
   and ep21 (short) vs ep20/ep22 on average % viewed.
 
