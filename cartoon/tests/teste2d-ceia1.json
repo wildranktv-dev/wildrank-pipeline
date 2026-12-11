@@ -1,25 +1,256 @@
 {
  "slug": "teste2d-ceia1",
  "title": "POV: a vó avisou que a ceia é aqui | A Ceia da Vó, parte 1",
- "arc": "ceia-da-vo", "part": 1, "ending": "gancho", "scene": "fridge", "star": "limao",
+ "arc": "ceia-da-vo",
+ "part": 1,
+ "ending": "gancho",
+ "scene": "fridge",
+ "star": "limao",
  "characters": {
-  "ovo": {"pitch": 1.1, "speed": 1.1},
-  "tomate": {"pitch": 1.08, "speed": 1.08},
-  "garrafa": {"pitch": 1.0, "speed": 1.12},
-  "limao": {"pitch": 0.97, "speed": 1.05},
-  "pote": {"pitch": 1.04, "speed": 1.05},
-  "vo": {"pitch": 1.0, "speed": 1.05}
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "tomate": {
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  },
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
  },
  "lines": [
-  {"who": "ovo", "tone": "gasps", "text": "Gente! A vó tá no telefone falando de Natal!"},
-  {"who": "vo", "tone": "cheerfully", "text": "Pode deixar, minha filha! A ceia esse ano é aqui em casa!"},
-  {"who": "tomate", "tone": "excited", "text": "Ceia aqui?! Vai ter festa, vai ter visita!"},
-  {"who": "garrafa", "tone": "dramatically", "text": "Finalmente! Tô guardado pro Natal desde o ano passado!"},
-  {"who": "limao", "tone": "sarcastic", "text": "Calma. Ceia significa geladeira lotada."},
-  {"who": "vo", "tone": "curious", "text": "Hum... vou ter que abrir espaço nessa geladeira."},
-  {"who": "pote", "tone": "whispers", "text": "Abrir espaço... tirando quem?"},
-  {"event": "door", "dur": 1.6},
-  {"who": "ovo", "tone": "shouts", "text": "Ela colou uma lista na porta!"},
-  {"who": "limao", "tone": "nervous", "text": "O primeiro nome da lista é..."}
+  {
+   "who": "ovo",
+   "tone": "gasps",
+   "text": "Gente! A vó tá no telefone falando de Natal!"
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Pode deixar, minha filha! A ceia esse ano é aqui em casa!"
+  },
+  {
+   "who": "tomate",
+   "tone": "excited",
+   "text": "Ceia aqui?! Vai ter festa, vai ter visita!"
+  },
+  {
+   "who": "garrafa",
+   "tone": "dramatically",
+   "text": "Finalmente! Tô guardado pro Natal desde o ano passado!"
+  },
+  {
+   "who": "limao",
+   "tone": "sarcastic",
+   "text": "Calma. Ceia significa geladeira lotada."
+  },
+  {
+   "who": "vo",
+   "tone": "curious",
+   "text": "Hum... vou ter que abrir espaço nessa geladeira."
+  },
+  {
+   "who": "pote",
+   "tone": "whispers",
+   "text": "Abrir espaço... tirando quem?"
+  },
+  {
+   "event": "door",
+   "dur": 1.6
+  },
+  {
+   "who": "ovo",
+   "tone": "shouts",
+   "text": "Ela colou uma lista na porta!"
+  },
+  {
+   "who": "limao",
+   "tone": "nervous",
+   "text": "O primeiro nome da lista é..."
+  }
+ ],
+ "thesis": [
+  "A VÓ AVISOU QUE",
+  "A CEIA É AQUI:"
+ ],
+ "shots": [
+  {
+   "seg": 0,
+   "from": 0,
+   "type": "close",
+   "chars": [
+    "ovo"
+   ],
+   "angle": "low",
+   "fx": "!!"
+  },
+  {
+   "seg": 1,
+   "from": 0,
+   "type": "group",
+   "chars": [
+    "limao",
+    "pote",
+    "ovo",
+    "tomate",
+    "garrafa"
+   ],
+   "angle": "high",
+   "look": "up",
+   "fx": "balloon"
+  },
+  {
+   "seg": 1,
+   "from": 0.55,
+   "type": "two",
+   "chars": [
+    "tomate",
+    "pote"
+   ],
+   "angle": "front",
+   "mood": {
+    "tomate": "excited",
+    "pote": "excited"
+   },
+   "look": "each"
+  },
+  {
+   "seg": 2,
+   "from": 0,
+   "type": "close",
+   "chars": [
+    "tomate"
+   ],
+   "angle": "tilt",
+   "fx": "confetti"
+  },
+  {
+   "seg": 3,
+   "from": 0,
+   "type": "close",
+   "chars": [
+    "garrafa"
+   ],
+   "angle": "low",
+   "fx": "rays"
+  },
+  {
+   "seg": 3,
+   "from": 0.62,
+   "type": "two",
+   "chars": [
+    "limao",
+    "ovo"
+   ],
+   "angle": "front",
+   "mood": {
+    "limao": "sarcastic",
+    "ovo": "curious"
+   },
+   "look": "right"
+  },
+  {
+   "seg": 4,
+   "from": 0,
+   "type": "close",
+   "chars": [
+    "limao"
+   ],
+   "angle": "front"
+  },
+  {
+   "seg": 4,
+   "from": 0.42,
+   "type": "squeeze",
+   "chars": [
+    "limao",
+    "pote",
+    "ovo",
+    "tomate",
+    "garrafa"
+   ],
+   "angle": "front",
+   "fx": "sweat"
+  },
+  {
+   "seg": 5,
+   "from": 0,
+   "type": "kitchen",
+   "hand": "handle"
+  },
+  {
+   "seg": 6,
+   "from": 0,
+   "type": "close",
+   "chars": [
+    "pote"
+   ],
+   "angle": "high",
+   "look": "scan"
+  },
+  {
+   "seg": 6,
+   "from": 0.5,
+   "type": "two",
+   "chars": [
+    "pote",
+    "limao"
+   ],
+   "angle": "tilt",
+   "mood": {
+    "limao": "nervous"
+   },
+   "lean": "pote"
+  },
+  {
+   "seg": 7,
+   "from": 0,
+   "type": "door",
+   "chars": [
+    "limao",
+    "pote",
+    "ovo",
+    "tomate",
+    "garrafa"
+   ]
+  },
+  {
+   "seg": 8,
+   "from": 0,
+   "type": "close",
+   "chars": [
+    "ovo"
+   ],
+   "angle": "high",
+   "fx": "!!"
+  },
+  {
+   "seg": 9,
+   "from": 0,
+   "type": "xclose",
+   "chars": [
+    "limao"
+   ],
+   "fx": "sweat"
+  },
+  {
+   "seg": "outro",
+   "from": 0,
+   "type": "list"
+  }
  ]
 }
