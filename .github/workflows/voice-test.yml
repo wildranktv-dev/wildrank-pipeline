@@ -1,0 +1,30 @@
+name: voice-test
+# Voices only (no 3D render): runs cartoon/voices.py on a script and uploads timeline + mix to a release.
+# Used for 2D tests and to listen to the acting direction before a full episode.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        default: "cartoon/tests/teste2d-ceia1.json"
+      release:
+        default: "teste-2d"
+permissions:
+  contents: write
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true); sudo apt-get install -y -qq ffmpeg
+          pip install -q requests numpy
+          slug=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}'))['slug'])")
+          mkdir -p aud
+          python cartoon/voices.py "${{ github.event.inputs.episode }}" aud
+          cat aud/${slug}_voices.txt
+          tag="${{ github.event.inputs.release }}"
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "2D / voice tests" --prerelease
+          gh release upload "$tag" aud/${slug}_timeline.json aud/${slug}_mix.wav aud/${slug}_voices.txt --clobber
