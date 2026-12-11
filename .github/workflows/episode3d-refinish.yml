@@ -37,7 +37,7 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true); sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           pip install -q pillow numpy
           slug=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}'))['slug'])")
           mkdir frames && cp a/frames-*/*.png frames/ 2>/dev/null; [ -d b ] && cp b/patch-*/*.png frames/ 2>/dev/null; true
