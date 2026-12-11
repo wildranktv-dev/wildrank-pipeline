@@ -34,5 +34,11 @@
  },
  "panela": {
   "voice_name": "BR Fernanda - Formal and Neutral"
+ },
+ "margarina": {
+  "voice_name": "BR Scheila - Serious and Direct"
+ },
+ "pao": {
+  "voice_name": "BR Diego - Confident Announcer"
  }
 }

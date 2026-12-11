@@ -6,10 +6,11 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > 10/12/2026 (dados do Studio): o ep4 "3 da manhã" fez 5,3 mil em 48 h, 4x os outros. Hipótese: verdade universal da
 > casa brasileira + começo já na ação + elenco reagindo junto + título com momento concreto. Os primeiros temas abaixo
 > testam isso (exp: verdade-universal) e a duração curta (exp: curto, ≤ 300 caracteres).
-- [ ] POV: o pote de margarina que guarda tudo, menos margarina (exp: verdade-universal; novo personagem com modelo 3D)
-- [ ] POV: o pote da vizinha que nunca foi devolvido (exp: verdade-universal; a vizinha manda buscar; curto)
-- [ ] POV: a vó guardou o pão dentro do forno desligado (exp: verdade-universal + 1º cenário novo: fogão/bancada)
-- [ ] POV: a sacola de sacolas atrás da porta da cozinha (exp: verdade-universal; cenário bancada; curto)
+- [x] POV: o pote de margarina que guarda tudo, menos margarina (ep20-pote-margarina; 14/12 12:00; exp: verdade-universal + abertura; novo personagem Margarina)
+- [x] POV: o pote da vizinha que nunca foi devolvido (ep21-pote-vizinha; 14/12 18:00; exp: curto 268 caracteres + abertura; sem porta/vó)
+- [x] POV: a vó guardou o pão dentro do forno desligado (ep22-pao-forno; 14/12 21:00; exp: abertura; 1º cenário novo: forno; novo personagem Pão)
+- [ ] POV: a sacola de sacolas atrás da porta da cozinha (exp: verdade-universal; cenário novo bancada; curto)
+- [ ] POV: as formas da vó moram no forno e alguém quer assar um bolo (cenário forno reaproveitado; Pão e Panela voltam; mudança de casa das formas)
 - [ ] POV: o Ovo sonhou que virou bolo de aniversário (cenário de sonho; formato sem a vó)
 - [ ] POV: a geladeira da vó visitou a geladeira da outra vó (cenário: geladeira rival da vizinha)
 - [x] POV: a geladeira da vó às 3 da manhã (ep4-geladeira-da-vo; agendado 08/12/2026 18:00)
@@ -42,3 +43,6 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > (mesma premissa do ep13 "sorvete novo", 3 dias antes; fica para a semana que vem).
 > 10/12/2026: ep17–19 ocupam 13/12 12:00/18:00/21:00. Pulei de novo o Natal (perto de 20–24/12) e o pote de margarina
 > (premissa parecida com o ep13; entra na semana de 14/12). Dois dos três episódios de hoje não usam porta/vó.
+> 11/12/2026: ep20–22 ocupam 14/12 12:00/18:00/21:00. Sem dados novos por episódio (Metricool atrasado, sem Studio novo);
+> mantida a regra da 1ª fala com alarme e as verdades universais. 1º cenário novo (forno) existe: daqui em diante
+> pelo menos 1 de cada 3 episódios fora da geladeira. Natal fica para 20–24/12.

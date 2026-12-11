@@ -272,6 +272,27 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   Panela close_d 4.2 and darker steel; only the last line was re-rendered (episode3d-patch, frames 630–801, no new TTS).
   Lengths: ep17 33.4 s, ep18 32.9 s, ep19 42.5 s (408 characters + 9 lines → keep ≤ 400 for ~33 s).
 
+## Geladeira da Vó — 2026-12-11 (daily run: ep20–22 for 14/12)
+- Fresh data: none per episode. Metricool still shows only ep4 (2,736 views, stale vs Studio's 5,346 on 10/12) and the
+  old Setup Rank videos; no new Studio numbers from the owner. Channel subscribers (Metricool YTEV01): 9 (09/12) →
+  19 (10/12) → 28 (11/12), +9 today with only Geladeira episodes new on the channel.
+- Velocity index from the only per-episode source (Studio 10/12 13:55, views/h since publication; median of the 4
+  episodes older than 15 h = 68.5/h): ep4 1.78, ep5 1.04, ep13 0.96, ep9 0.54. Top third = ep4/ep5 (first line is an
+  alarm or a surprising true claim; universal truth or true fact); bottom third = ep9 (preamble opening "Escutem
+  todos", single-character premise). Same reading as 10/12; ep5/ep9/ep13 only reach 48 h today, so no new verdict.
+- Metric change: Metricool's per-video data lags 2–3 days, so it can never give "views at 24 h / 48 h" — it is
+  useless for the velocity index and is demoted to channel-level subscribers only. Velocity now needs Studio numbers
+  (owner's Chrome) or an automated public-count snapshot: the repo has an OAuth token only for Wild Rank; a read-only
+  token for this channel would let a workflow log every episode at 24 h and 48 h without the owner. Asked the owner.
+- Decision for today (applies the 10/12 rule; `exp: abertura` episodes 1–3 of 6): every first line is an alarm in
+  the first 2 s ("Ninguém abre a minha tampa!", "Alerta! A vizinha quer o pote dela de volta!", "Socorro! Me trancaram
+  numa caixa escura!"); premises are universal Brazilian-household truths (margarine tub that holds leftovers, the
+  neighbour's tub never returned, bread kept in the switched-off oven). `exp: curto` gets its first episode (ep21,
+  268 characters, no door/vó). First new environment built: inside the oven (`scene: "forno"`), so from now on at
+  least 1 of every 3 episodes leaves the fridge. Two new on-screen characters: Pote de Margarina and Pão de Ontem.
+- To close next run (when ep20–22 have 48 h, i.e. 16/12): viewed-vs-swiped of ep20–22 vs ep9/ep13 (preamble openings)
+  and ep21 (short) vs ep20/ep22 on average % viewed.
+
 ## Wild Rank — 2026-12-10 14:20 (YouTube Studio, every Short and long video read in the owner's Chrome)
 - Channel, last 28 days: 21.5k views, 107.1 watch hours, +17 subscribers (17 total) → 0.8 subscribers per 1,000 views
   (Shorts alone: 15 subs on 21.2k views = 0.7/1,000), less than half of Geladeira da Vó (~2/1,000).

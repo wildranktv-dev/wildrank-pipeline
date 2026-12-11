@@ -161,6 +161,24 @@ YouTube view counts of competitors not reachable from this run.
 - Avoid: telenovela abuse/violence plots, copying fruit-novela character names, generic AI-slop look (we keep scripted 3D
   cast), food "shaming the viewer" tone.
 
+## 2026-12-11 — Geladeira da Vó — ep20–22 (margarina, pote da vizinha, pão no forno)
+Sources: Omelete 11/06/2026 "criadores de animação independente redefinindo o público do YouTube" (YouTube/SmithGeiger
+report "A nova onda da animação"); the report PDF itself (services.google.com, yt-cats-report-a-nova-onda-da-animacao);
+Band Entretê 31/01/2026 "objetos falantes revoltados viram trend"; BNews SP "objetos que falam e viralizam"; Know Your
+Meme / meme.com "AI Food Yelling At You"; Opus blog "AI brainrot characters ranked 2026" (vendor content, used only as a
+trend hint). Competitor view counts not reachable from this run.
+- Brazil: 67% of Brazilian animation fans watch independent YouTube series as much as or more than studio series
+  (YouTube/SmithGeiger, Apr/2025 survey); the Brazilian series cited (Sociedade da Virtude) grew on recurring
+  characters and a long-running world. The report names three animation formats on YouTube: memes, animatics and
+  episodes; the episode format is the one that builds a series audience.
+- Talking objects in Brazil: still "objetos revoltados" made with AI tools, one-off clips, usually a scolding tone or a
+  tip; "AI brainrot" characters (absurd hybrid names) are the other big wave. Both are one-off and generic; neither
+  has a fixed cast or a place.
+- Adopt today: the world grows like a series (the oven is a new room of the same house; Panela de Pressão returns as
+  the "veteran" there, so the cast carries over); recognisable household objects as new characters (margarine tub,
+  yesterday's bread) because the viewer owns them; first line = alarm.
+- Avoid: brainrot names/absurd hybrids, scolding the viewer, health tips, brands (the tub says only "MARGARINA").
+
 ## 2026-12-10 — Geladeira da Vó — ep17–19 (panela de pressão, ímã novo, limão coach)
 Sources: Tubefilter 09/04/2026 (YouTube Culture & Trends report on creator animators: original series such as The
 Amazing Digital Circus prove that original IP built on YouTube competes with studios); Nerdbot 16/06/2026 ("AI-powered
