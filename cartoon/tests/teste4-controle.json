@@ -1,0 +1,418 @@
+{
+ "slug": "teste4-controle",
+ "title": "POV: na casa da vó, quem manda é o controle remoto",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "sala",
+ "star": "controle",
+ "thesis": [
+  "NA CASA DA VÓ,",
+  "QUEM MANDA É ELE:"
+ ],
+ "characters": {
+  "controle": {
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "pitch": 0.98,
+   "speed": 1.06
+  },
+  "almofada": {
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "pitch": 1.02,
+   "speed": 1.05
+  },
+  "pilha": {
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "pitch": 1.12,
+   "speed": 1.1
+  },
+  "neto": {
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "pitch": 1.18,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "controle",
+   "tone": "mischievously",
+   "text": "Controle da vó. Embrulhado no plástico desde 2009."
+  },
+  {
+   "who": "almofada",
+   "tone": "whispers",
+   "text": "Relaxa, chefe. Ninguém te acha aqui embaixo."
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "VÓ! Cadê o controle? Quero ver desenho!"
+  },
+  {
+   "who": "controle",
+   "tone": "nervous, whispers",
+   "text": "Almofada... segura firme."
+  },
+  {
+   "event": "lift",
+   "dur": 1.2
+  },
+  {
+   "who": "controle",
+   "tone": "screaming",
+   "text": "AAAAH! Fui descoberto!"
+  },
+  {
+   "who": "controle",
+   "tone": "shouts, panicking",
+   "text": "Pilha! Plano B!"
+  },
+  {
+   "who": "pilha",
+   "tone": "shouts, dramatically",
+   "text": "Vai, chefe! Eu me sacrifico!"
+  },
+  {
+   "event": "fall",
+   "dur": 1.4
+  },
+  {
+   "who": "neto",
+   "tone": "disappointed",
+   "text": "Vó... quebrou."
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Quebrou nada. Me dá aqui."
+  },
+  {
+   "event": "tap",
+   "dur": 1.4
+  },
+  {
+   "who": "controle",
+   "tone": "laughs, mischievously",
+   "text": "Ai... só ela sabe me ligar."
+  },
+  {
+   "who": "neto",
+   "tone": "curious",
+   "text": "Por que ele só funciona com você?"
+  },
+  {
+   "who": "vo",
+   "tone": "mischievously",
+   "text": "Porque ele sabe quem paga a pilha."
+  }
+ ],
+ "shots": [
+  {
+   "seg": 0,
+   "from": 0,
+   "angle": "low",
+   "props": [
+    "sofa"
+   ],
+   "place": [
+    {
+     "n": "controle",
+     "x": 360,
+     "y": 1120,
+     "sc": 2.5
+    }
+   ]
+  },
+  {
+   "seg": 1,
+   "from": 0,
+   "angle": "front",
+   "props": [
+    "sofa"
+   ],
+   "place": [
+    {
+     "n": "controle",
+     "x": 470,
+     "y": 1080,
+     "sc": 1.5,
+     "tilt": 1.35,
+     "mood": "sarcastic"
+    },
+    {
+     "n": "almofada",
+     "x": 330,
+     "y": 1110,
+     "sc": 2.0
+    }
+   ]
+  },
+  {
+   "seg": 2,
+   "from": 0,
+   "angle": "low",
+   "fx": "speed",
+   "place": [
+    {
+     "n": "neto",
+     "x": 360,
+     "y": 1500,
+     "sc": 1.55
+    }
+   ]
+  },
+  {
+   "seg": 3,
+   "from": 0,
+   "angle": "front",
+   "props": [
+    "sofa"
+   ],
+   "fx": "sweat",
+   "place": [
+    {
+     "n": "controle",
+     "x": 360,
+     "y": 1200,
+     "sc": 3.6,
+     "tilt": 1.45
+    }
+   ]
+  },
+  {
+   "seg": 4,
+   "from": 0,
+   "angle": "high",
+   "props": [
+    "sofa"
+   ],
+   "place": [
+    {
+     "n": "controle",
+     "x": 380,
+     "y": 1090,
+     "sc": 1.5,
+     "tilt": 1.35,
+     "mood": "gasps"
+    },
+    {
+     "n": "almofada",
+     "x": 360,
+     "y": 1110,
+     "sc": 2.0,
+     "anim": "lift"
+    },
+    {
+     "n": "neto",
+     "x": 640,
+     "y": 1330,
+     "sc": 1.25,
+     "mood": "excited",
+     "arms": "up"
+    }
+   ]
+  },
+  {
+   "seg": 5,
+   "from": 0,
+   "angle": "tilt",
+   "fx": "speed",
+   "place": [
+    {
+     "n": "controle",
+     "x": 360,
+     "y": 1160,
+     "sc": 2.7
+    }
+   ]
+  },
+  {
+   "seg": 6,
+   "from": 0,
+   "angle": "front",
+   "props": [
+    "sofa"
+   ],
+   "place": [
+    {
+     "n": "controle",
+     "x": 250,
+     "y": 1120,
+     "sc": 2.1
+    },
+    {
+     "n": "pilha",
+     "x": 540,
+     "y": 1120,
+     "sc": 2.2,
+     "mood": "nervous"
+    }
+   ]
+  },
+  {
+   "seg": 7,
+   "from": 0,
+   "angle": "low",
+   "fx": "rays",
+   "place": [
+    {
+     "n": "pilha",
+     "x": 360,
+     "y": 1140,
+     "sc": 3.0
+    }
+   ]
+  },
+  {
+   "seg": 8,
+   "from": 0,
+   "angle": "high",
+   "props": [
+    "rug"
+   ],
+   "place": [
+    {
+     "n": "pilha",
+     "x": 260,
+     "y": 1060,
+     "sc": 1.7,
+     "anim": "fall"
+    }
+   ]
+  },
+  {
+   "seg": 9,
+   "from": 0,
+   "angle": "front",
+   "place": [
+    {
+     "n": "neto",
+     "x": 330,
+     "y": 1520,
+     "sc": 1.5,
+     "mood": "sad"
+    },
+    {
+     "n": "controle",
+     "x": 520,
+     "y": 1030,
+     "sc": 1.4,
+     "tilt": -0.5,
+     "mood": "dead"
+    }
+   ]
+  },
+  {
+   "seg": 10,
+   "from": 0,
+   "angle": "low",
+   "props": [
+    "sofa"
+   ],
+   "place": [
+    {
+     "n": "neto",
+     "x": 190,
+     "y": 1400,
+     "sc": 1.05,
+     "mood": "sad"
+    },
+    {
+     "n": "vo",
+     "x": 500,
+     "y": 1420,
+     "sc": 1.15
+    }
+   ]
+  },
+  {
+   "seg": 11,
+   "from": 0,
+   "angle": "front",
+   "place": [
+    {
+     "n": "controle",
+     "x": 360,
+     "y": 1150,
+     "sc": 2.6,
+     "anim": "tap"
+    }
+   ]
+  },
+  {
+   "seg": 12,
+   "from": 0,
+   "angle": "tilt",
+   "fx": "hearts",
+   "place": [
+    {
+     "n": "controle",
+     "x": 360,
+     "y": 1150,
+     "sc": 2.6
+    }
+   ]
+  },
+  {
+   "seg": 13,
+   "from": 0,
+   "angle": "high",
+   "place": [
+    {
+     "n": "neto",
+     "x": 360,
+     "y": 1500,
+     "sc": 1.5
+    }
+   ]
+  },
+  {
+   "seg": 14,
+   "from": 0,
+   "angle": "front",
+   "props": [
+    "sofa",
+    "tv"
+   ],
+   "place": [
+    {
+     "n": "vo",
+     "x": 420,
+     "y": 1330,
+     "sc": 1.2,
+     "arms": "hold"
+    },
+    {
+     "n": "controle",
+     "x": 520,
+     "y": 880,
+     "sc": 1.0,
+     "tilt": -0.3,
+     "mood": "excited"
+    },
+    {
+     "n": "neto",
+     "x": 150,
+     "y": 1420,
+     "sc": 0.95,
+     "mood": "sarcastic"
+    }
+   ]
+  }
+ ]
+}

@@ -110,5 +110,41 @@
    "age": "old",
    "search": "Funny"
   }
+ },
+ "controle": {
+  "tone": "mischievously",
+  "speed_min": 1.05,
+  "recast": {
+   "gender": "male",
+   "age": "middle_aged",
+   "search": "Funny"
+  }
+ },
+ "almofada": {
+  "tone": "whispers",
+  "speed_min": 1.04,
+  "recast": {
+   "gender": "female",
+   "age": "middle_aged",
+   "search": "Sweet"
+  }
+ },
+ "pilha": {
+  "tone": "excited",
+  "speed_min": 1.08,
+  "recast": {
+   "gender": "male",
+   "age": "young",
+   "search": "Energetic"
+  }
+ },
+ "neto": {
+  "tone": "excited",
+  "speed_min": 1.06,
+  "recast": {
+   "gender": "female",
+   "age": "young",
+   "search": "Cute"
+  }
  }
 }
