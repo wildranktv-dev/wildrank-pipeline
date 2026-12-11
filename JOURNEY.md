@@ -230,6 +230,21 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Infra: a nova imagem do GitHub Actions quebrou o `apt-get update` (repositório da Microsoft) e o ffmpeg não era
   instalado; corrigido em todos os fluxos (o ep22 foi finalizado de novo, sem pagar voz de novo).
 
+### 11/12/2026 — Wild Rank: 7º vídeo longo, "10 Melhores Saltadores", e os Shorts com narração própria
+- Publicado (agendado para 16:00): "10 Best Jumping Animals on Earth (#1 Out-Jumps the Flea)", 11:32. Critério declarado
+  (salto em relação ao tamanho; em empate ganha o salto mais bem medido), mito checado no ar (aranha-saltadora "50x" →
+  6x medido em 2018) e a decisão apertada entregue aos comentários (pulga x cigarrinha-espumosa).
+- Primeiro trabalho com `short_text`: cada Short abre no número verdadeiro ("This six-millimetre insect launches with
+  about four hundred g"), sem "Number N", 23–27 s, e termina voltando ao começo. Meta: ≥ 55% "assistiram" (mediana
+  anterior 48%). Os 9 Shorts entram na fila (a fila do Leão vs Tigre ocupa os horários até 18/12); o da rã não foi feito
+  porque não existe imagem livre da espécie exata (no vídeo longo aparecem parentes, com aviso "Illustrative").
+- Números (Metricool, atraso 2–3 dias; Studio de 10/12): 18 inscritos; Shorts 0,7 inscrito por mil views; velocidade:
+  terço de cima = força/mordida com o animal grande na tela, terço de baixo = recordes de sobrevivência. CTR dos longos
+  1,4–3,9%. Geladeira da Vó: 28 inscritos (+19 em 2 dias), ~2 por mil views.
+- Aprendizado de produção: busca do Wikimedia Commons por nome científico traz desenhos antigos, larvas, micrografias de
+  genitália e outras espécies do mesmo gênero; foram 4 renders até todo quadro mostrar o animal certo. Para espécies
+  raras, conferir na pesquisa se existe foto livre da espécie exata ANTES de escolher o animal.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

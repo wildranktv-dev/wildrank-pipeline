@@ -374,3 +374,14 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   reading as this morning's run; no new verdict before ep20–22 reach 48 h (16/12).
 - Decision: unchanged — `exp: abertura` (alarm/surprising claim in the first 2 s) continues; Studio refresh needed
   (viewed vs swiped of ep7, ep14–19) in the next Chrome session.
+- Production lessons (best-jumpers, 4 renders): Wikimedia Commons search by scientific name returns old engravings
+  (Brockhaus, Buffon, Wolf, Herms, Hooke), larvae/eggs/cocoons, genitalia micrographs and other species of the same genus;
+  Pixabay "flea" = springtails on snow and flea markets; Pixabay "locust" tags generic grasshoppers. Rules for small/rare
+  species: (1) at topic time, check that free images of the EXACT species exist (Ptychadena oxyrhynchus has none → frog
+  segment shown as related species with an "illustrative" label, no Short); (2) commons_deny the engraving/life-stage
+  words above from the first render; (3) Short first frame must be a photo of the live animal (flea Short opens on a
+  drawing → re-render before it is scheduled). render.py now logs why each Commons file is skipped and supports a
+  per-segment `illustrative` flag + `illustrative_label`.
+- A/B thumbnails prepared for YouTube Test & Compare (owner action): A = froghopper "400 G LAUNCH / BEATS THE FLEA"
+  (live), B = thumbs/best-jumpers_thumb_b.jpg kangaroo "12.8 M / IN ONE JUMP" (concrete record), C =
+  thumbs/best-jumpers_thumb_c.jpg jumping spider "50X? NO. / 6X, MEASURED" (myth check).

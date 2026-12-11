@@ -218,5 +218,25 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; ep20-22 for 14/12 12:00/18:00/21:00 (1st new scene: forno; new characters Margarina and Pão); subscribers 19 -> 28; Metricool per-episode data still only ep4 (lag 2-3 days)"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "11:30",
+  "channel": "Wild Rank",
+  "source": "metricool",
+  "subscribers": 18,
+  "views_28d": null,
+  "watch_hours_28d": 16.6,
+  "notes": "production run (best-jumpers, 1st job with short_text); Metricool per-video unchanged (lag); long-form watch ~16.6 h (Metricool long videos 10.5 h + lion vs tiger 6.1 h Studio)"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "11:30",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 28,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Wild Rank run: analysis only; per-episode data still only ep4 in Metricool"
  }
 ]
