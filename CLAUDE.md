@@ -186,4 +186,10 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
   new situation (never the same script re-voiced, never re-uploads), no clickbait the video doesn't deliver, clean humor,
   no sub4sub/view buying/engagement bait ("comenta 1 se..."), not "made for kids" but never adult themes, AI voices
   disclosed in the description, cadence stays at 3/day unless the numbers say quality is dropping.
+- Automatic numbers (11/12/2026): the hourly `geladeira-views` workflow writes metrics/geladeira_velocity.csv
+  (views at 24 h / 48 h and velocity index) and, with the read-only GDV_* token, metrics/geladeira_analytics.csv
+  (average % viewed, average view duration, subscribers gained, engaged views, likes/comments/shares per episode; the
+  Analytics API lags 2-3 days). Every production run reads both files for the "decisions from the numbers" step: rank by
+  velocity index, then compare average % viewed, subscribers per 1,000 views and engaged views / views. Chrome/Studio is
+  only needed for "viewed vs swiped away", which the API does not give.
 
