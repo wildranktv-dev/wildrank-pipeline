@@ -245,6 +245,14 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   genitália e outras espécies do mesmo gênero; foram 4 renders até todo quadro mostrar o animal certo. Para espécies
   raras, conferir na pesquisa se existe foto livre da espécie exata ANTES de escolher o animal.
 
+### 11/12/2026 (noite) — Geladeira da Vó vira novela
+- Dono: episódios repetitivos (final sempre igual) e vozes sem graça; o Ovo é a referência de energia.
+- Confirmado nos roteiros: 16 de 19 episódios com o mesmo molde; "Eu sou feijão!" em ~10.
+- Mudanças: bíblia da série com arcos e capítulo diário (Arco 1 "A Ceia da Vó", 10 capítulos de 15 a 24/12),
+  catálogo de 10 tipos de final com rodízio checado automaticamente, toda fala com direção de emoção, vozes mais
+  rápidas e 3 vozes trocadas por perfis animados.
+- Token só de leitura da Geladeira salvo: % assistido e inscritos por episódio agora chegam sozinhos.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

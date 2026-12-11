@@ -254,3 +254,13 @@ kangaroo); University of Manchester / Cambridge / AAAS press releases.
   (the real #1) + "400 G LAUNCH / BEATS THE FLEA".
 - Avoid: unsourced "X times body length" figures, dolphin/tree-frog numbers we couldn't source, fight/kill footage, cartoon
   or AI clips, brand shoes/cars named Puma (deny tags shoe/brand/logo/car).
+
+## 2026-12-11 — Geladeira da Vó: formatos seriados e repetição
+- Microdramas de comida/fruta falante (partes numeradas, mesmo elenco, voz própria por personagem, gancho em 3 s,
+  virada no meio, final em aberto) são o formato em alta de 2026; o caso mais conhecido somou >300 mi de views em 22
+  episódios (c21media). Adotar: estrutura em partes, ganchos, callbacks. Evitar: romance adulto/sensual, cópia.
+- Brasil: "novela vertical" (episódios de 1–3 min, núcleo pequeno, ganchos) virou aposta da Globo/SBT.
+- YouTube: política de conteúdo inautêntico (07/2025, esclarecida 07/2026) não monetiza conteúdo genérico, repetitivo
+  ou feito por modelo com pouca variação.
+- ElevenLabs v3: tags de áudio ([excited], [whispers], [laughs]...) dirigem a emoção; estabilidade mais baixa = mais
+  expressivo.

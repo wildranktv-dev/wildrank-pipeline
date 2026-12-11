@@ -7,7 +7,13 @@ Writes <slug>_timeline.json, <slug>_mix.wav and <slug>_voices.txt to out_dir.
 Episode "lines" items: {"who": name, "text": ...} or {"event": "door", "dur": 1.8}.
 Character keys: "br": {"gender": "female"|"male", "age": "young"|"middle_aged"|"old"}, "voices": fallback names,
 "pitch", "speed".
+Acting (owner, 11/12/2026: voices were flat, the Ovo's energy is the reference): every spoken line goes to Eleven v3 with
+an emotion tag. A line may carry "tone": "excited" (or inline tags like "[gasps] Não!" in its text); otherwise the
+character's default "tone" from cast.json is used. Tags are spoken as direction, never shown in captions. cast.json may
+also set "speed_min" (floor for the episode's speed) and "stability" (v3: 0.0 creative, 0.5 natural, 1.0 robust).
+A cast entry with "recast" and no "voice_name" gets a new Brazilian voice from the shared library on its next episode.
 """
+import re
 import json
 import os
 import subprocess
@@ -32,7 +38,7 @@ def my_voices():
 def find_br(crit, taken):
     """Most used Brazilian-Portuguese shared voice matching gender/age that we don't use yet."""
     params = {"language": "pt", "accent": "brazilian", "page_size": 30, "sort": "usage_character_count_1y"}
-    params.update({k: v for k, v in crit.items() if k in ("gender", "age", "use_case")})
+    params.update({k: v for k, v in crit.items() if k in ("gender", "age", "use_case", "search", "descriptives")})
     try:
         r = requests.get(f"{API}/shared-voices", headers=HDR, params=params, timeout=60)
         r.raise_for_status()
@@ -42,6 +48,8 @@ def find_br(crit, taken):
         if v["voice_id"] in taken:
             continue
         return v
+    if crit.get("search"):  # nothing matched the descriptive search: same gender/age, most used
+        return find_br({k: v for k, v in crit.items() if k != "search"}, taken)
     return None
 
 
@@ -55,11 +63,19 @@ def add_shared(v):
     return None, None
 
 
-def tts(voice_id, text, out):
+TAG = re.compile(r"\[[^\]]{1,30}\]\s*")
+
+
+def clean(text):
+    """Text without audio tags (captions, v2 fallback)."""
+    return re.sub(r"\s{2,}", " ", TAG.sub("", text)).strip()
+
+
+def tts(voice_id, text, out, stability=0.5):
     for body in ({"text": text, "model_id": "eleven_v3", "language_code": "pt",
-                  "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}},
-                 {"text": text, "model_id": "eleven_multilingual_v2",
-                  "voice_settings": {"stability": 0.35, "similarity_boost": 0.8, "style": 0.5}}):
+                  "voice_settings": {"stability": stability, "similarity_boost": 0.8}},
+                 {"text": clean(text), "model_id": "eleven_multilingual_v2",
+                  "voice_settings": {"stability": 0.3, "similarity_boost": 0.8, "style": 0.6}}):
         r = requests.post(f"{API}/text-to-speech/{voice_id}?output_format=mp3_44100_128",
                           headers={**HDR, "Content-Type": "application/json"}, json=body, timeout=180)
         if r.ok and len(r.content) > 1000:
@@ -98,10 +114,13 @@ def main(ep_path, out_dir):
     # voices are reserved so a new character never takes a recurring character's voice
     cast_file = Path(__file__).with_name("cast.json")
     CAST = json.loads(cast_file.read_text()) if cast_file.exists() else {}
-    taken |= {by_name[v["voice_name"]] for v in CAST.values() if v.get("voice_name") in by_name}
+    taken |= {by_name[v[k]] for v in CAST.values() for k in ("voice_name", "old_voice_name") if v.get(k) in by_name}
     for n, c in ep["characters"].items():
         vid = label = None
-        pinned = CAST.get(n, {}).get("voice_name")
+        cc = CAST.get(n, {})
+        pinned = cc.get("voice_name")
+        if not pinned and cc.get("recast") and not c.get("voice_id"):
+            c["br"] = {**c.get("br", {}), **cc["recast"]}
         if c.get("voice_id"):
             vid, label = c["voice_id"], c["voice_id"]
         elif pinned in by_name:
@@ -134,11 +153,18 @@ def main(ep_path, out_dir):
             t += ln.get("dur", 1.5) + gap
             continue
         c = ep["characters"][ln["who"]]
+        cc = CAST.get(ln["who"], {})
         mp3, wav = work / f"l{i:02d}.mp3", work / f"l{i:02d}.wav"
-        tts(c["_vid"], ln["text"], mp3)
-        to_wav(mp3, wav, c.get("pitch", 1.0), c.get("speed", 1.0))
+        spoken = ln["text"]
+        if not TAG.match(spoken):
+            tone = ln.get("tone") or cc.get("tone")
+            if tone:
+                spoken = f"[{tone}] {spoken}"
+        tts(c["_vid"], spoken, mp3, ln.get("stability", cc.get("stability", 0.5)))
+        to_wav(mp3, wav, c.get("pitch", 1.0), max(c.get("speed", 1.0), cc.get("speed_min", 0)))
         a = read(wav)
-        tl.append({"who": ln["who"], "text": ln["text"], "start": t, "end": t + len(a) / SR, **{k: v for k, v in ln.items() if k not in ("who", "text")}})
+        tl.append({"who": ln["who"], "text": clean(ln["text"]), "start": t, "end": t + len(a) / SR,
+                   **{k: v for k, v in ln.items() if k not in ("who", "text", "tone", "stability")}})
         parts.append((t, a))
         t += len(a) / SR + gap
     total = t + 0.8

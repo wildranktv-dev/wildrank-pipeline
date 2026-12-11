@@ -391,3 +391,14 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - A/B thumbnails prepared for YouTube Test & Compare (owner action): A = froghopper "400 G LAUNCH / BEATS THE FLEA"
   (live), B = thumbs/best-jumpers_thumb_b.jpg kangaroo "12.8 M / IN ONE JUMP" (concrete record), C =
   thumbs/best-jumpers_thumb_c.jpg jumping spider "50X? NO. / 6X, MEASURED" (myth check).
+
+## Geladeira da Vó — 2026-12-11 18:20 (dono: repetitivo e vozes sem graça)
+- Diagnóstico dos roteiros ep4–ep22: 16 de 19 com o mesmo molde (crise → porta → veredito da vó → fala final da
+  estrela); "Eu sou feijão!" em ~10. Vozes: Limão lento (0,95), Panela/Margarina/Melancia com vozes formais/neutras,
+  nenhuma fala com direção de emoção. O Ovo (rápido, 1,1, agitado) é a referência do dono.
+- Risco: a política de monetização do YouTube exclui conteúdo genérico, repetitivo ou feito por modelo.
+- Decisão: série vira novela (cartoon/STORY_BIBLE.md): capítulo diário às 18:00 (Arco 1 "A Ceia da Vó", 15–24/12),
+  avulsos às 12:00/21:00 com subtrama; catálogo de finais com rodízio checado por cartoon/variety_check.py antes de
+  todo render; toda fala com "tone" (tags do Eleven v3), velocidade mínima por personagem, 3 vozes trocadas.
+- Medir (a partir de 15/12): velocidade e % assistido dos capítulos vs avulsos; views da parte N+1 / parte N
+  (retenção entre capítulos); inscritos por mil views antes/depois (base ~2/1.000).

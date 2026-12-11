@@ -1,0 +1,94 @@
+# Geladeira da Vó — bíblia da série (11/12/2026)
+
+Por que existe: o dono viu que os episódios ficaram repetitivos (o final era sempre a mesma regra), que várias vozes
+estavam sem graça (a do Ovo é a referência de energia) e que a série precisa parecer uma **novela**, com história e
+caminhos diferentes. O YouTube não monetiza conteúdo "genérico, repetitivo ou feito por modelo, com pouca variação entre
+vídeos" (política de conteúdo inautêntico, atualizada em 07/2025 e esclarecida em 07/2026). Esta bíblia vale para todo
+episódio novo; `cartoon/variety_check.py` confere as regras antes de cada render.
+
+## O diagnóstico (eps 4–22)
+- 16 de 19 episódios seguiram o mesmo molde: crise → porta abre → a vó decide e vira a expectativa → fala final da
+  estrela. "Eu sou feijão!" apareceu em ~10 episódios.
+- Sem continuidade: cada episódio começa do zero; ninguém lembra do que aconteceu antes.
+- Vozes: Limão lento e grave (velocidade 0,95), Panela/Margarina/Melancia com vozes "formal/neutra/séria"; nenhuma fala
+  com direção de emoção.
+
+## O que está funcionando no mercado (pesquisa 11/12/2026)
+- Microdramas de comida/fruta falante em partes numeradas: mesmo elenco, cada personagem com voz própria, gancho no
+  começo, virada no meio, **final em aberto** que faz pedir a próxima parte (o caso mais conhecido passou de 300 milhões
+  de views somando 22 episódios). Nós pegamos a estrutura (série, partes, ganchos), não o conteúdo: nada de romance
+  adulto/sensual, nada copiado.
+- No Brasil, a "novela vertical" (episódios de 1–3 min, muitos ganchos, núcleo pequeno de personagens) virou aposta da
+  Globo e do SBT: o público brasileiro é noveleiro e maratona partes.
+
+## Como a série funciona agora
+1. **Arcos (minitemporadas) de 4 a 7 partes** com começo, meio e fim. Título: o POV + " | <Arco>, parte N".
+   Cada parte resolve um conflito pequeno (quem chega agora entende e se diverte) e abre uma pergunta nova.
+2. **Capítulo diário**: todo dia o episódio das 18:00 é o capítulo do arco da vez (como a novela das sete); os de
+   12:00 e 21:00 podem ser avulsos, mas carregam pelo menos uma subtrama ou callback (nunca 3 avulsos seguidos).
+   Avulso que for muito bem pode virar arco se o número mandar.
+3. **Personagens mudam e lembram**: o que aconteceu num episódio vale nos próximos (callbacks: o Refri guardado pro
+   Natal desde o ep8, o pote da vizinha do ep21, o Limão coach do ep19, a fama do Tomate da Porta do ep18).
+4. **Subtramas que atravessam arcos** (uma fala por episódio basta): o Ovo tem medo do escuro; o Pote e a identidade
+   de feijão (o bordão vira momento raro e importante, não muleta); o Limão azedo por fora e mole por dentro; o Pudim
+   diva com ciúme de quem chega; o Refri esperando o Natal.
+5. **A vó é força da natureza, não juíza de todo final**: ela pode causar o problema, aparecer no meio, ou nem
+   aparecer. Final com veredito da vó: no máximo 1 a cada 4 episódios.
+
+## Finais (o campo "ending" do episódio) — nunca o mesmo tipo de um dos 2 episódios anteriores
+- gancho — a história continua na próxima parte (o normal dentro de um arco)
+- virada_interna — alguém dentro da cena causa a virada
+- plano_falha — o plano de um personagem volta contra ele
+- revelacao — vem à tona algo escondido (de preferência ligado a um episódio antigo)
+- confissao — alguém confessa
+- final_feliz — resolução carinhosa; a graça está na reação
+- loop — a última fala reencontra a primeira (bom para o replay do Short)
+- inversao_papeis — o perdedor vira vencedor, ou o folgado leva a dele
+- veredito_vo — a vó entra e decide (desgastado: no máximo 1 em 4)
+- bordao — "Eu sou feijão!" fecha (desgastado: no máximo 1 em 5; "Eu sou feijão" em qualquer fala: 1 em 5 episódios)
+
+## Formatos para variar (além do POV clássico)
+noticiário da geladeira (o Tomate apresenta), investigação (o Limão detetive), reality/votação da geladeira (quem
+sai pra ceia), flashback ("ano passado, nessa mesma prateleira..."), sonho (cena de sonho), contagem regressiva (corrida
+contra o tempo antes da porta abrir), episódio-carta (um personagem lê o bilhete que a vó deixou), visita (a geladeira
+de outra vó). Lugares: geladeira, congelador, forno, bancada, fruteira, sacola da feira, mesa da ceia.
+
+## Vozes e interpretação
+- Referência: o Ovo (agitado, rápido, sempre com emoção). Todo personagem tem um tom padrão em `cartoon/cast.json`
+  ("tone") e velocidade mínima ("speed_min"); a vó fala mais devagar, todos os outros ≥ 1,05.
+- Toda fala do roteiro leva direção de atuação: `"tone": "excited" | "whispers" | "shouts" | "sarcastic" | "nervous"
+  | "crying" | "laughs" | "gasps" | "sighs" | "mischievously" | "curious" | "dramatically" | "cheerfully"` (ou a tag
+  no começo do texto, ex.: "[gasps] Sumiu o pudim!"). Tag não aparece na legenda.
+- Variar a energia dentro do episódio: sussurro antes do susto, grito no clímax, risada na virada. Fala plana do começo
+  ao fim é o que deixa a voz "sem graça".
+- Panela, Margarina e Melancia ganham voz nova (perfil animado) na próxima aparição; a escolhida vira a voz fixa.
+
+## Arco 1 — "A Ceia da Vó" (10 capítulos, um por dia às 18:00, de 15 a 24/12)
+1. O aviso — a vó anuncia que a ceia é na casa dela e "vai precisar de espaço na geladeira". Pânico. Final: gancho —
+   aparece um papel colado na porta, com nomes.
+2. A lista — é a lista de quem sai da geladeira pra abrir espaço; todos tentam provar que são indispensáveis. Final:
+   revelacao — o primeiro nome da lista é de quem menos se espera.
+3. O amigo secreto — pra acalmar os ânimos, a geladeira faz amigo secreto; o Limão tira ele mesmo. Final: gancho —
+   alguém tirou "o Peru"… que ainda nem chegou.
+4. Chegou o Peru — personagem novo (modelo 3D novo): ocupa a prateleira inteira e se acha a estrela. Final:
+   inversao_papeis.
+5. Pudim vs. Peru — a diva da casa não aceita perder o posto de estrela da ceia. Final: plano_falha.
+6. O Pavê — personagem novo (modelo 3D novo), cansado de ouvir "é pavê ou é pra comer?". Final: loop.
+7. As luzes de Natal — a vó pendura pisca-pisca na cozinha e a luz da geladeira "pisca": o Ovo enfrenta o medo do
+   escuro. Final: final_feliz.
+8. Operação Refri — o Refri, guardado "pro Natal desde o ano passado" (ep8), monta um plano pra garantir que vai ser
+   servido. Final: gancho.
+9. A véspera — tudo dá errado: a geladeira lota, a porta não fecha, o pote da vizinha (ep21) volta na hora errada.
+   Final: confissao.
+10. A Ceia (24/12) — a porta abre de vez e a casa cheia aparece (só mãos, aventais e vozes, sem rostos de pessoas
+    reais); cada um tem seu momento e as subtramas se resolvem. Final: final_feliz com a última piada de quem menos se
+    espera (aqui o "Eu sou feijão!" pode voltar como recompensa).
+
+## Arco 2 — "A Geladeira Nova" (capítulos diários de 25/12 a 06/01)
+A vó ganha uma geladeira nova: quem vai de mudança e quem fica? Promessas de Ano Novo de cada um, a geladeira nova
+cheia de frescura (cena nova), o Ovo descobre que a luz da nova é automática (fim do medo do escuro?), reencontro final.
+
+## Fora dos arcos (avulsos possíveis)
+os tópicos ainda abertos em `topics-geladeira.md` (gelo em greve, gelatina que treme, o neto que só olha, lista do
+mercado, pote de requeijão que virou copo, sacola de sacolas, sonho do Ovo, geladeira da outra vó) entram nos
+horários de 12:00 e 21:00, sempre com uma subtrama ou callback do arco em andamento.

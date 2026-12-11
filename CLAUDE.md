@@ -147,7 +147,7 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
    no frame with broken geometry/black frames, audio present, length ≤ 60 s.
 6. Publish via Metricool createScheduledPost: type short, privacy public, category COMEDY, madeForKids false (the
    channel targets the whole family, with adult everyday-life humor; it is NOT a kids-directed channel — keep scripts
-   that way), title = the POV title + " #shorts", text with 2–3 hashtags (#geladeiradavo #humor #shorts) and the line
+   that way), title = the POV title (with " | <Arc>, parte N" for arc chapters) + " #shorts", text with 2–3 hashtags (#geladeiradavo #humor #shorts) and the line
    "Personagens e animação 3D originais; vozes geradas por IA." First comment = a question to the audience.
    Slots (owner, 09/12/2026: same cadence the channel had as Setup Rank): 3 episodes per day at 12:00, 18:00 and 21:00,
    every day; fill the next free slots in order, never two Shorts in one slot. A daily production run renders 3 episodes
@@ -192,4 +192,23 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
   Analytics API lags 2-3 days). Every production run reads both files for the "decisions from the numbers" step: rank by
   velocity index, then compare average % viewed, subscribers per 1,000 views and engaged views / views. Chrome/Studio is
   only needed for "viewed vs swiped away", which the API does not give.
+
+## Owner, 11/12/2026: a novela, not a template (repetition, flat voices)
+- The owner found the episodes repetitive (almost every ending = door opens, the vó decides, the star's punchline;
+  "Eu sou feijão!" in ~10 of 19) and several voices flat (the Ovo's energy is the reference). YouTube does not monetize
+  "generic, repetitive or template-based" content. `cartoon/STORY_BIBLE.md` is now the series bible: read it before
+  writing any episode; it wins over older habits in this file.
+- Daily chapter: every day the 18:00 episode is the next chapter of the running arc (topics-geladeira.md, Arc 1 "A Ceia
+  da Vó" 15–24/12, then Arc 2 "A Geladeira Nova"); 12:00 and 21:00 may be standalone but carry a subplot or callback.
+  Characters remember earlier episodes. Each chapter resolves a small conflict AND opens a new question.
+- Every episode JSON declares "arc" (slug or "avulso"), "part" (arc chapters), "ending" (type from the bible), "scene",
+  and gives every spoken line a "tone" (acting direction for Eleven v3: excited, whispers, shouts, sarcastic, nervous,
+  gasps, laughs, sighs, crying, mischievously, curious, dramatically, cheerfully) — energy must change within the
+  episode. cast.json holds each character's default tone and minimum speed; voices.py applies them and strips tags from
+  captions. Panela, Margarina and Melancia are recast (new energetic voice on their next episode): after that render,
+  write the chosen voice into cast.json as "voice_name".
+- Before dispatching a render run `python cartoon/variety_check.py cartoon/episodes/<slug>.json`; on FAIL rewrite the
+  script (never render a FAIL). Rationed devices: vó-verdict ending ≤ 1 in 4, catchphrase ≤ 1 in 5 episodes, never the
+  same ending type as either of the last 2, never the same star as either of the last 2, door beat not 4 in a row.
+- New arc characters (Peru, Pavê) get a 3D builder before their chapter, per the 10/12 rule.
 

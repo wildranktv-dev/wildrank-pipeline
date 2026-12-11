@@ -1,44 +1,87 @@
 {
  "tomate": {
-  "voice_name": "BR Lax - Funny, Sarcastic and Smo"
+  "voice_name": "BR Lax - Funny, Sarcastic and Smo",
+  "tone": "excited",
+  "speed_min": 1.08
  },
  "limao": {
-  "voice_name": "BR Sergio - Deep, Resonant and Cl"
+  "voice_name": "BR Sergio - Deep, Resonant and Cl",
+  "tone": "sarcastic",
+  "speed_min": 1.05
  },
  "pote": {
-  "voice_name": "BR Keren - Sweet, Vibrant and Rhy"
+  "voice_name": "BR Keren - Sweet, Vibrant and Rhy",
+  "tone": "mischievously",
+  "speed_min": 1.05
  },
  "ovo": {
-  "voice_name": "BR Borges - Slow, Calm and Confid"
+  "voice_name": "BR Borges - Slow, Calm and Confid",
+  "tone": "excited",
+  "speed_min": 1.1
  },
  "vo": {
-  "voice_name": "BR Edna - Warm, Motherly and Calm"
+  "voice_name": "BR Edna - Warm, Motherly and Calm",
+  "tone": "cheerfully",
+  "speed_min": 1.0
  },
  "garrafa": {
-  "voice_name": "BR Will - Deep, Smooth and Affect"
+  "voice_name": "BR Will - Deep, Smooth and Affect",
+  "tone": "excited",
+  "speed_min": 1.1
  },
  "pudim": {
-  "voice_name": "BR Amandoca - Fun, Breathy and Vi"
+  "voice_name": "BR Amandoca - Fun, Breathy and Vi",
+  "tone": "dramatically",
+  "speed_min": 1.05
  },
  "sorvete": {
-  "voice_name": "BR Ester - Natural & engaging"
+  "voice_name": "BR Ester - Natural & engaging",
+  "tone": "curious",
+  "speed_min": 1.05
  },
  "manteiga": {
-  "voice_name": "BR Raquel - Expressive and Energe"
+  "voice_name": "BR Raquel - Expressive and Energe",
+  "tone": "excited",
+  "speed_min": 1.08
  },
  "melancia": {
-  "voice_name": "BR Fernanda - Formal, Polite and "
+  "tone": "cheerfully",
+  "speed_min": 1.05,
+  "old_voice_name": "BR Fernanda - Formal, Polite and ",
+  "recast": {
+   "gender": "female",
+   "age": "middle_aged",
+   "search": "Cheerful"
+  }
  },
  "caipiras": {
-  "voice_name": "BR Roberta - Smooth and Confident"
+  "voice_name": "BR Roberta - Smooth and Confident",
+  "tone": "cheerfully",
+  "speed_min": 1.08
  },
  "panela": {
-  "voice_name": "BR Fernanda - Formal and Neutral"
+  "tone": "excited",
+  "speed_min": 1.08,
+  "old_voice_name": "BR Fernanda - Formal and Neutral",
+  "recast": {
+   "gender": "female",
+   "age": "middle_aged",
+   "search": "Energetic"
+  }
  },
  "margarina": {
-  "voice_name": "BR Scheila - Serious and Direct"
+  "tone": "excited",
+  "speed_min": 1.08,
+  "old_voice_name": "BR Scheila - Serious and Direct",
+  "recast": {
+   "gender": "female",
+   "age": "young",
+   "search": "Fun"
+  }
  },
  "pao": {
-  "voice_name": "BR Diego - Confident Announcer"
+  "voice_name": "BR Diego - Confident Announcer",
+  "tone": "excited",
+  "speed_min": 1.08
  }
 }

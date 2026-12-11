@@ -3,6 +3,24 @@ Elenco fixo: Pote de Sorvete (é feijão), Ovo (medroso), Refri (agitado), Limã
 Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 
 
+> 11/12/2026 (dono): episódios repetitivos (o final era sempre a mesma regra) e vozes sem graça. A série vira novela:
+> capítulo diário às 18:00 de um arco + 2 avulsos ligados por subtramas. Regras e arcos em cartoon/STORY_BIBLE.md;
+> rodar `python cartoon/variety_check.py <episódio>` antes de cada render.
+
+### Arco 1 — A Ceia da Vó (capítulo das 18:00, um por dia; título: "POV: ... | A Ceia da Vó, parte N")
+- [ ] parte 1 (15/12) — O aviso: a ceia vai ser aqui e vai precisar de espaço (final: gancho)
+- [ ] parte 2 (16/12) — A lista de quem sai da geladeira (final: revelacao)
+- [ ] parte 3 (17/12) — O amigo secreto: o Limão tirou ele mesmo; alguém tirou o Peru (final: gancho)
+- [ ] parte 4 (18/12) — Chegou o Peru (personagem e modelo 3D novos) (final: inversao_papeis)
+- [ ] parte 5 (19/12) — Pudim vs. Peru (final: plano_falha)
+- [ ] parte 6 (20/12) — O Pavê, cansado do "é pavê ou é pra comer?" (personagem e modelo 3D novos) (final: loop)
+- [ ] parte 7 (21/12) — As luzes de Natal e o medo do escuro do Ovo (final: final_feliz)
+- [ ] parte 8 (22/12) — Operação Refri: guardado pro Natal desde o ano passado (ep8) (final: gancho)
+- [ ] parte 9 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (ep21) (final: confissao)
+- [ ] parte 10 (24/12) — A Ceia (final: final_feliz)
+
+### Avulsos (12:00 e 21:00; cada um com uma subtrama ou callback do arco)
+
 > 10/12/2026 (dados do Studio): o ep4 "3 da manhã" fez 5,3 mil em 48 h, 4x os outros. Hipótese: verdade universal da
 > casa brasileira + começo já na ação + elenco reagindo junto + título com momento concreto. Os primeiros temas abaixo
 > testam isso (exp: verdade-universal) e a duração curta (exp: curto, ≤ 300 caracteres).
@@ -21,7 +39,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: o limão finalmente foi escolhido (ep9-limao-suco; 09/12 12:00)
 - [x] POV: acabou a luz e a geladeira desligou (ep10-acabou-luz; 10/12 21:00)
 - [x] POV: a vó voltou da feira com ovos novos (ep14-feira-ovos; 12/12 12:00)
-- [ ] POV: Natal na geladeira da vó (a piada do "é pavê ou pra comer?"; publicar até 24/12)
+- [x] POV: Natal na geladeira da vó (virou o Arco 1 "A Ceia da Vó", parte 6 = o Pavê)
 - [x] POV: alguém guardou a melancia inteira na geladeira (ep15-melancia; 12/12 18:00)
 - [x] POV: segunda-feira a casa começou a dieta (ep11-dieta; 11/12 18:00)
 - [x] POV: esqueceram a tampa do refri aberta (ep12-refri-gas; 11/12 21:00)
@@ -34,11 +52,11 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] POV: Ano Novo na geladeira, as promessas de cada um (publicar até 31/12)
 - [ ] POV: o pote de requeijão virou copo (o novo primo do Pote; sem a vó no final: a reviravolta vem do próprio copo)
 - [ ] POV: o Ovo tem medo do escuro (a luz só acende quando abre a porta; formato sem a vó)
-- [ ] POV: a geladeira fez amigo secreto (cada um tira alguém; o Limão tirou ele mesmo; publicar perto de 20/12)
+- [x] POV: a geladeira fez amigo secreto (virou o Arco 1, parte 3)
 - [ ] POV: o gelo do congelador fez greve (a forminha de gelo vazia; a culpa é de quem bebeu e não encheu)
 - [ ] POV: a gelatina chegou e não para de tremer (o Ovo finalmente acha alguém mais nervoso que ele)
 - [ ] POV: o neto abriu a geladeira e ficou só olhando (todo mundo faz pose pra ser escolhido; ele fecha sem pegar nada)
-- [ ] POV: a vó ganhou uma geladeira nova (quem vai de mudança e quem fica pra trás?)
+- [ ] POV: a vó ganhou uma geladeira nova (vira o Arco 2 "A Geladeira Nova", capítulos diários de 25/12 a 06/01)
 > 09/12/2026: ep14–16 ocupam 12/12 12:00/18:00/21:00. Pulei o Natal (publicar perto de 20–24/12) e o pote de margarina
 > (mesma premissa do ep13 "sorvete novo", 3 dias antes; fica para a semana que vem).
 > 10/12/2026: ep17–19 ocupam 13/12 12:00/18:00/21:00. Pulei de novo o Natal (perto de 20–24/12) e o pote de margarina
