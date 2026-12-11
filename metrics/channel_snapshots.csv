@@ -21,3 +21,5 @@ date,time,channel,source,subscribers,views_28d,watch_hours_28d,long_videos,short
 2026-12-10,14:20,wildrank,studio,17,21500,107.1,6,30,"Studio 28 dias; Shorts: 0,7 inscritos por mil views; CTR dos longos 1,4–3,9%"
 2026-12-10,13:55,geladeiradavo,studio,21,,,0,5,"Página pública: 21 inscritos, 5 episódios POV públicos"
 2026-12-11,09:00,geladeiradavo,metricool,28,,,0,,"daily run; ep20-22 for 14/12 12:00/18:00/21:00 (1st new scene: forno; new characters Margarina and Pão); subscribers 19 -> 28; Metricool per-episode data still only ep4 (lag 2-3 days)"
+2026-12-11,11:30,wildrank,metricool,18,,16.6,7,,"production run (best-jumpers, 1st job with short_text); Metricool per-video unchanged (lag); long-form watch ~16.6 h (Metricool long videos 10.5 h + lion vs tiger 6.1 h Studio)"
+2026-12-11,11:30,geladeiradavo,metricool,28,,,0,,Wild Rank run: analysis only; per-episode data still only ep4 in Metricool

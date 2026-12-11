@@ -249,8 +249,10 @@ def get_commons(seg, workdir, need_seconds):
                 # exact subject: the file title must name the animal (Commons search also matches descriptions)
                 req = [w.lower() for w in seg.get("commons_require_any", [])]
                 if req and not any(w in h["title"].lower() for w in req):
+                    print(f"commons skip (title lacks subject): {h['title'][:90]}")
                     continue
                 if any(w.lower() in h["title"].lower() for w in seg.get("commons_deny", [])):
+                    print(f"commons skip (denied word): {h['title'][:90]}")
                     continue
                 key = hashlib.md5(h["url"].encode()).hexdigest()[:12]
                 if kind == "video":
@@ -287,6 +289,7 @@ def get_commons(seg, workdir, need_seconds):
                     if not p.exists():
                         rr = request_retry("GET", h["url"], headers=COMMONS_UA)
                         if not rr.ok:
+                            print(f"commons photo download failed {rr.status_code}: {h['title'][:90]}")
                             continue
                         p.write_bytes(rr.content)
                     out.append((p, 4.5))
