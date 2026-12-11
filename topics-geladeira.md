@@ -7,6 +7,14 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > capítulo diário às 18:00 de um arco + 2 avulsos ligados por subtramas. Regras e arcos em cartoon/STORY_BIBLE.md;
 > rodar `python cartoon/variety_check.py <episódio>` antes de cada render.
 
+### Fruteira e outros núcleos da casa (avulsos 12:00/21:00; universo ampliado pelo dono em 11/12/2026)
+- [ ] POV: o neto chegou e a banana tem certeza que é a preferida (teste 3 pronto: cartoon/tests/teste3-fruteira.json)
+- [ ] POV: a maçã descobriu que a vó só compra ela pra enfeitar a mesa (decepção; final: revelacao)
+- [ ] POV: o abacaxi coroa acha que ninguém tem coragem de descascar ele (falsa vitória e queda; final: plano_falha)
+- [ ] POV: o pote de açúcar do armário que, na verdade, é sal (núcleo armário; final: confissao)
+- [ ] POV: a esponja da pia que a vó não troca desde 2019 (núcleo pia; final: inversao_papeis)
+- [ ] POV: o controle remoto da vó com fita adesiva (núcleo sala; o neto tenta usar; final: loop)
+
 ### Arco 1 — A Ceia da Vó (capítulo das 18:00, um por dia; título: "POV: ... | A Ceia da Vó, parte N")
 - [ ] parte 1 (15/12) — O aviso: a ceia vai ser aqui e vai precisar de espaço (final: gancho)
 - [ ] parte 2 (16/12) — A lista de quem sai da geladeira (final: revelacao)

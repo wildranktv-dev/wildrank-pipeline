@@ -253,6 +253,14 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   rápidas e 3 vozes trocadas por perfis animados.
 - Token só de leitura da Geladeira salvo: % assistido e inscritos por episódio agora chegam sozinhos.
 
+### 11/12/2026 (noite) — testes do novo visual 2D
+- Teste 1 (2D colorido, geladeira): o dono achou parado e sem cortes. Teste 2 (traço à mão, linguagem do vídeo de
+  referência: 15 planos em 35 s, ângulo novo a cada corte): bem melhor. Teste 3 (fruteira, com o neto só pela mão):
+  universo ampliado, vozes com gritos e decepção real (estabilidade criativa + 2 tags por fala).
+- Medido na referência (Rafaella Tuma, 333 mil curtidas): 18 cortes em 62 s; a imagem se mexe em ~28% do tempo; um
+  plano por frase, fundo limpo, ângulos variados.
+- Render 2D: 15–20 s de processamento por episódio (o 3D levava 1–2 h).
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no

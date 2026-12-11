@@ -13,6 +13,36 @@ episódio novo; `cartoon/variety_check.py` confere as regras antes de cada rende
 - Vozes: Limão lento e grave (velocidade 0,95), Panela/Margarina/Melancia com vozes "formal/neutra/séria"; nenhuma fala
   com direção de emoção.
 
+## O universo: a casa da vó inteira (dono, 11/12/2026)
+A série não fica só dentro da geladeira: é a casa da vó. A geladeira é a "casa" principal, mas as histórias andam por
+outros núcleos, cada um com seu elenco (personagens fixos, voz fixa, mesmo traço):
+- **Geladeira:** Pote (é feijão), Ovo, Limão, Tomate, Refri, Pudim, Manteiga, Panela.
+- **Fruteira** (mesa da cozinha): Banana (se acha a preferida, dramática), Maçã (irônica), Abacaxi (velho ranzinza de
+  bigode, "o coroa").
+- **Outros núcleos a criar:** armário (biscoito escondido, pote de açúcar que é sal), pia (esponja velha, panela que
+  ninguém lava), varal/quintal, sala (o controle remoto da vó, o sofá com capa de plástico), mesa da ceia, sacola da feira.
+- **Humanos ficam fora do quadro:** a vó aparece só pela voz e pela mão (manga florida); o **neto** aparece pela mão e
+  pela manga listrada (e, no máximo, a orelha ou o tênis), sem rosto. Isso mantém os objetos como protagonistas e o
+  canal como humor de família, não infantil.
+- Núcleos se cruzam: a fruta da fruteira vai parar na geladeira, o neto mexe em tudo, a vó decide o destino de todos.
+
+## Emoção e reviravolta (dono, 11/12/2026: mais gritos, decepção real e enfática)
+- Todo episódio tem uma virada clara (a expectativa do personagem se quebra) e um momento de emoção forte: grito,
+  decepção de verdade, choro exagerado, raiva cômica, risada de vitória antes da queda.
+- Direção de voz com até 2 tags por fala ("shouts, offended", "crying, disappointed", "laughs, excited"); falas intensas
+  usam a estabilidade criativa do Eleven v3 automaticamente (voices.py). No texto: CAIXA ALTA na palavra que explode,
+  vogal esticada no grito ("FRUTAAA!"), "?!" na indignação.
+- Escada emocional: começar alto (hook), uma piada de resposta, falsa vitória, e a queda no final. Nunca a mesma energia
+  do começo ao fim.
+
+## Linguagem visual (estilo A, aprovado pelo dono: traço desenhado à mão)
+- Um plano por fala, corte a cada 2–3 s, ângulo diferente a cada corte (de baixo, de cima, inclinado, close, close
+  extremo, plano de reação). Só quem fala e quem reage no quadro. Fundo limpo em papel creme com chão/mesa em perspectiva.
+- A frase vira imagem: o que a fala diz acontece no quadro (mão do neto passando, todo mundo espremido, a lista na porta).
+- Frase-tese no topo no começo e legendas pequenas coloridas. Efeitos desenhados: "!!", suor, lágrimas, fumaça de
+  raiva, linhas de velocidade nos gritos, confete na falsa vitória.
+- Renderizador: `cartoon/sketch2d.py` com "shots" no roteiro (ver cartoon/tests/teste3-fruteira.json).
+
 ## O que está funcionando no mercado (pesquisa 11/12/2026)
 - Microdramas de comida/fruta falante em partes numeradas: mesmo elenco, cada personagem com voz própria, gancho no
   começo, virada no meio, **final em aberto** que faz pedir a próxima parte (o caso mais conhecido passou de 300 milhões

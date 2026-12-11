@@ -211,4 +211,11 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
   script (never render a FAIL). Rationed devices: vó-verdict ending ≤ 1 in 4, catchphrase ≤ 1 in 5 episodes, never the
   same ending type as either of the last 2, never the same star as either of the last 2, door beat not 4 in a row.
 - New arc characters (Peru, Pavê) get a 3D builder before their chapter, per the 10/12 rule.
+- Owner, 11/12/2026 (later): the series covers the whole house of the vó, not only the fridge (fruit bowl, cupboard,
+  sink, living room, garden), each with a fixed cast; the neto is a recurring off-face character (hand/sleeve only, like
+  the vó). Every episode needs a clear twist and one strong emotional beat (shouting, real disappointment, crying,
+  victory laugh before the fall); use up to two tags per line ("shouts, offended"), CAPS on the word that explodes,
+  stretched vowels on screams. Visual style A (hand-drawn) with one shot per line is the approved direction;
+  renderer `cartoon/sketch2d.py` (shots in the episode JSON). The production switch from 3D to sketch2d happens only
+  after the owner approves the test videos.
 
