@@ -244,22 +244,7 @@
    ],
    "commons_queries": [
     "Osphranter rufus",
-    "Macropus rufus",
-    "red kangaroo",
-    "Rotes Riesenkänguru",
-    "red kangaroo male"
-   ],
-   "commons_require_any": [
-    "osphranter rufus",
-    "macropus rufus",
-    "osphranter_rufus",
-    "macropus_rufus",
-    "red kangaroo",
-    "red_kangaroo",
-    "rotes riesenkänguru",
-    "riesenkänguru",
-    "kangourou roux",
-    "rufus"
+    "Macropus rufus"
    ],
    "commons_deny": [
     "drawing",
@@ -311,16 +296,7 @@
    "commons_queries": [
     "Galago senegalensis",
     "Galago moholi",
-    "Otolemur crassicaudatus",
-    "bushbaby"
-   ],
-   "commons_require_any": [
-    "galago",
-    "bushbaby",
-    "bush baby",
-    "bush-baby",
-    "otolemur",
-    "galagidae"
+    "Otolemur crassicaudatus"
    ],
    "commons_deny": [
     "drawing",
@@ -402,15 +378,7 @@
    ],
    "commons_queries": [
     "Ptychadena oxyrhynchus",
-    "Ptychadena",
-    "sharp-nosed grass frog"
-   ],
-   "commons_require_any": [
-    "ptychadena",
-    "sharp-nosed",
-    "sharp nosed",
-    "rocket frog",
-    "grass frog"
+    "Ptychadena"
    ],
    "commons_deny": [
     "drawing",
@@ -477,15 +445,7 @@
    ],
    "commons_queries": [
     "Ctenocephalides felis",
-    "cat flea",
-    "Ctenocephalides canis",
-    "Siphonaptera flea"
-   ],
-   "commons_require_any": [
-    "ctenocephalides",
-    "flea",
-    "siphonaptera",
-    "pulex"
+    "Ctenocephalides canis"
    ],
    "commons_deny": [
     "drawing",
@@ -558,19 +518,7 @@
    "commons_queries": [
     "Philaenus spumarius",
     "Cercopis vulnerata",
-    "froghopper",
-    "Aphrophora alni",
     "Cercopis sanguinolenta"
-   ],
-   "commons_require_any": [
-    "philaenus",
-    "cercopis",
-    "froghopper",
-    "spittlebug",
-    "aphrophora",
-    "cercopidae",
-    "schaumzikade",
-    "blutzikade"
    ],
    "commons_deny": [
     "drawing",
