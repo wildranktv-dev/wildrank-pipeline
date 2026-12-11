@@ -89,21 +89,23 @@
    "text": "An insect about six millimetres long can jump seventy centimetres straight up. That's more than a hundred times its own length, and the launch hits it with around four hundred g. A frog once leapt more than ninety times its body length in a single jump. And a kangaroo was recorded covering almost thirteen metres in one bound. Today we rank the ten best jumpers in the animal kingdom, and the rule is simple: what counts is how far or how high each animal jumps for its size, using measurements from studies and official records. When a famous number is only an estimate, we'll say so, and when two animals are close, the better-measured jump wins. And yes, the flea is on this list, but it isn't number one. Our champion out-jumps it, and a Cambridge scientist filmed exactly how. We start high in the mountains, with a cat whose jumps are almost impossible to measure.",
    "text_pt": "Um inseto de mais ou menos seis milímetros consegue pular setenta centímetros para cima. Isso é mais de cem vezes o próprio comprimento, e a decolagem o sujeita a cerca de quatrocentos g. Um sapo já saltou mais de noventa vezes o comprimento do corpo num único pulo. E um canguru foi registrado cobrindo quase treze metros num só salto. Hoje vamos ranquear os dez melhores saltadores do reino animal, e a regra é simples: o que conta é a distância ou a altura de cada salto em relação ao tamanho do animal, usando medições de estudos e recordes oficiais. Quando um número famoso for só estimativa, vamos avisar, e quando dois animais estiverem próximos, ganha o salto mais bem medido. E sim, a pulga está na lista, mas ela não é a número um. Nosso campeão pula mais que ela, e um cientista de Cambridge filmou exatamente como. Começamos no alto das montanhas, com um felino cujos saltos são quase impossíveis de medir.",
    "queries": [
-    "kangaroo",
-    "impala"
+    "impala",
+    "cougar",
+    "snow leopard"
    ],
    "must": [
-    "kangaroo",
-    "kangaroos",
     "impala",
     "impalas",
+    "cougar",
+    "puma",
+    "mountain lion",
     "snow leopard"
    ],
    "footage": "photos",
    "photo_queries": [
-    "kangaroo jumping",
     "impala jumping",
-    "snow leopard"
+    "snow leopard",
+    "cougar"
    ]
   },
   {
@@ -317,7 +319,21 @@
     "pet",
     "hand",
     "held",
-    "cage"
+    "cage",
+    "brockhaus",
+    "buffon",
+    "friese",
+    "otolicnus",
+    "naturbeschreibung",
+    "bhl",
+    "mammalia",
+    ".png",
+    "museo",
+    "pl.",
+    "compléments",
+    "engraving",
+    "lithograph",
+    "plate"
    ]
   },
   {
@@ -331,23 +347,47 @@
    "short_text": "A locust can jump up to twenty times its own body length. For you, that would be a thirty-five metre long jump. Muscles can't fire that fast, so the locust cheats: it loads its hind legs like a catapult, locks them, stores the energy in spring-like parts of its skeleton, and releases it in a few hundredths of a second. Load. Lock. Release. Twenty body lengths.",
    "short_text_pt": "Um gafanhoto consegue pular até vinte vezes o comprimento do corpo. Para você, seria um salto em distância de trinta e cinco metros. Músculos não disparam tão rápido, então o gafanhoto trapaceia: carrega as patas traseiras como uma catapulta, trava, guarda a energia em partes do esqueleto que funcionam como molas e solta tudo em poucos centésimos de segundo. Carrega. Trava. Solta. Vinte corpos.",
    "queries": [
-    "locust",
     "desert locust"
    ],
    "must": [
-    "locust",
-    "locusts",
     "desert locust",
-    "schistocerca",
+    "desert locusts",
     "schistocerca gregaria",
-    "migratory locust",
-    "locusta migratoria"
+    "schistocerca"
    ],
-   "footage": "photos",
+   "footage": "commons",
    "photo_queries": [
-    "locust",
     "desert locust",
     "schistocerca gregaria"
+   ],
+   "commons_queries": [
+    "Schistocerca gregaria",
+    "desert locust"
+   ],
+   "commons_require_any": [
+    "schistocerca gregaria",
+    "desert locust",
+    "schistocerca_gregaria",
+    "wüstenheuschrecke",
+    "criquet pèlerin"
+   ],
+   "commons_deny": [
+    "drawing",
+    "illustration",
+    "stamp",
+    "dead",
+    "specimen",
+    "museum",
+    "map",
+    "diagram",
+    ".png",
+    "bhl",
+    "swarm map",
+    "food",
+    "fried",
+    "cooked",
+    "dish",
+    "market"
    ]
   },
   {
@@ -377,7 +417,6 @@
     "sharp-nosed frog"
    ],
    "commons_queries": [
-    "Ptychadena oxyrhynchus",
     "Ptychadena"
    ],
    "commons_deny": [
@@ -403,24 +442,37 @@
     ".wav",
     ".ogg",
     ".mp3",
-    "sonogram"
+    "sonogram",
+    "brockhaus",
+    "buffon",
+    "friese",
+    "otolicnus",
+    "naturbeschreibung",
+    "bhl",
+    "mammalia",
+    ".png",
+    "museo",
+    "pl.",
+    "compléments",
+    "engraving",
+    "lithograph",
+    "plate",
+    "superciliaris",
+    "common frog",
+    "grassland"
    ],
-   "fallback": [
-    "frog jumping",
-    "grass frog"
-   ],
-   "fallback_must": [
-    "frog",
-    "frogs",
-    "grass frog"
+   "illustrative": true,
+   "illustrative_label": "Illustrative: related Ptychadena grass frogs",
+   "commons_require_any": [
+    "ptychadena"
    ]
   },
   {
    "rank": 2,
-   "name": "Cat Flea",
+   "name": "Flea",
    "stat": "Jumps up to ~48 cm; body 1-3 mm (over 100x)",
    "hook": "OVER 100X ITS BODY",
-   "short_label": "CAT FLEA",
+   "short_label": "FLEA",
    "text": "Number two: the cat flea, the most common flea on both cats and dogs. A study of cat fleas published in 2000 in Veterinary Parasitology measured an average jump of about twenty centimetres in length, with the best jumps reaching about forty-eight centimetres. Adult cat fleas are only about one to three millimetres long, so the best jumps are well over a hundred times the flea's body length. For a long time, nobody agreed on how it does it. In 2011, Gregory Sutton and Malcolm Burrows at Cambridge filmed fleas at high speed and settled the debate: the flea stores energy in a pad of resilin, a rubber-like protein, in its body, then pushes off through its legs and toes, not its knees. So why only number two? On distance alone, the flea may well win. But the number one insect jumps higher for its size, and launches with far more force. And it was the same scientist, Malcolm Burrows, who measured it.",
    "text_pt": "Número dois: a pulga-do-gato, a pulga mais comum em gatos e também em cachorros. Um estudo com pulgas-do-gato publicado em 2000 na Veterinary Parasitology mediu um salto médio de cerca de vinte centímetros de distância, com os melhores saltos chegando a cerca de quarenta e oito centímetros. Pulgas-do-gato adultas têm só de um a três milímetros, então os melhores saltos passam bem de cem vezes o comprimento do corpo. Por muito tempo, ninguém concordava sobre como ela faz isso. Em 2011, Gregory Sutton e Malcolm Burrows, em Cambridge, filmaram pulgas em alta velocidade e resolveram o debate: a pulga guarda energia numa almofada de resilina, uma proteína parecida com borracha, e depois empurra pelas pernas e pelos dedos, não pelos joelhos. Então por que só o número dois? Só na distância, a pulga talvez ganhe. Mas o inseto número um pula mais alto em relação ao tamanho, e decola com muito mais força. E foi o mesmo cientista, Malcolm Burrows, quem mediu.",
    "short_text": "A flea about two millimetres long can jump forty-eight centimetres. That's well over a hundred times its own body length, measured in a 2000 study of cat fleas. And for decades nobody knew how. In 2011, Cambridge scientists filmed it in slow motion: a rubber-like protein called resilin stores the energy, and the flea pushes off through its toes. Two millimetres. Forty-eight centimetres.",
@@ -435,6 +487,7 @@
     "cat flea",
     "ctenocephalides",
     "ctenocephalides felis",
+    "pulex irritans",
     "siphonaptera"
    ],
    "footage": "commons",
@@ -445,6 +498,7 @@
    ],
    "commons_queries": [
     "Ctenocephalides felis",
+    "Pulex irritans",
     "Ctenocephalides canis"
    ],
    "commons_deny": [
@@ -480,7 +534,39 @@
     "collar",
     "shampoo",
     "chigger",
-    "tunga"
+    "tunga",
+    "brockhaus",
+    "buffon",
+    "friese",
+    "otolicnus",
+    "naturbeschreibung",
+    "bhl",
+    "mammalia",
+    ".png",
+    "museo",
+    "pl.",
+    "compléments",
+    "engraving",
+    "lithograph",
+    "plate",
+    "ypm",
+    "oeufs",
+    "cocon",
+    "nymphe",
+    "herms",
+    "ctenecephalus",
+    "insecta",
+    "siph",
+    "diversity",
+    "кошачья",
+    "scale",
+    "sem ",
+    "micrograph"
+   ],
+   "commons_require_any": [
+    "ctenocephalides",
+    "pulex",
+    "flea"
    ]
   },
   {
@@ -542,7 +628,25 @@
     "larva",
     "larve",
     "exuvia",
-    "hand"
+    "hand",
+    "brockhaus",
+    "buffon",
+    "friese",
+    "otolicnus",
+    "naturbeschreibung",
+    "bhl",
+    "mammalia",
+    ".png",
+    "museo",
+    "pl.",
+    "compléments",
+    "engraving",
+    "lithograph",
+    "plate",
+    "hemi ",
+    "36733037596",
+    "genital",
+    "aedeagus"
    ]
   },
   {
@@ -550,19 +654,23 @@
    "text": "So that's our ranking: the snow leopard at number ten, the cat flea at number two, and the froghopper at number one, launching at around four hundred g. The kangaroo made the longest single jump on the list, almost thirteen metres, but for its size it can't compete with the frogs and insects. The closest call was the top two. On distance, the flea's best jumps may be longer for its body than the froghopper's. We put the froghopper first because it jumps higher for its size, as Burrows measured, and it launches a heavier body with far more force. Some of you will say the flea deserved number one. Others might ask why the puma's twelve metres sits below the kangaroo: that's because one is a measured record and the other a field estimate. Tell us in the comments which call you would change, and which jumper you think is missing. And if you like rankings that tell you how every record was measured, subscribe to Wild Rank.",
    "text_pt": "Esse é o nosso ranking: o leopardo-das-neves no número dez, a pulga-do-gato no número dois e a cigarrinha-espumosa no número um, decolando a cerca de quatrocentos g. O canguru fez o salto único mais longo da lista, quase treze metros, mas em relação ao tamanho ele não compete com as rãs e os insetos. A decisão mais apertada foram os dois primeiros. Na distância, os melhores saltos da pulga podem ser mais longos para o corpo dela do que os da cigarrinha. Colocamos a cigarrinha em primeiro porque ela pula mais alto em relação ao tamanho, como Burrows mediu, e lança um corpo mais pesado com muito mais força. Alguns de vocês vão dizer que a pulga merecia o número um. Outros podem perguntar por que os doze metros do puma estão abaixo do canguru: é porque um é recorde medido e o outro é estimativa de campo. Conte nos comentários qual decisão você mudaria e qual saltador ficou de fora. E se você gosta de rankings que mostram como cada recorde foi medido, se inscreva no Wild Rank.",
    "queries": [
-    "kangaroo",
-    "impala"
+    "impala",
+    "cougar",
+    "snow leopard"
    ],
    "must": [
-    "kangaroo",
-    "kangaroos",
     "impala",
-    "impalas"
+    "impalas",
+    "cougar",
+    "puma",
+    "mountain lion",
+    "snow leopard"
    ],
    "footage": "photos",
    "photo_queries": [
-    "kangaroo",
-    "impala jumping"
+    "impala jumping",
+    "snow leopard",
+    "cougar"
    ]
   }
  ],
@@ -731,7 +839,10 @@
   "antelope statue",
   "leopard gecko",
   "amur leopard",
-  "clouded leopard"
+  "clouded leopard",
+  "wallaby",
+  "wallabies",
+  "grasshopper cartoon"
  ],
  "deny_ids": []
 }

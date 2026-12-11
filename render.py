@@ -388,6 +388,7 @@ def build_segment(seg, idx, voice, work):
     adur = duration(audio)
     vdur = adur + 0.6
     clips, illustrative = get_clips(seg, work, vdur)
+    illustrative = illustrative or bool(seg.get("illustrative"))  # e.g. only close relatives of the species have footage
 
     # normalise clips and loop through them until vdur is covered
     parts, t, k = [], 0.0, 0
@@ -456,7 +457,7 @@ def build_segment(seg, idx, voice, work):
             f"drawtext=fontfile={FONT}:text='{esc(seg['overlay'])}':fontsize=96:fontcolor=white:"
             f"borderw=8:bordercolor=black@0.7:x=(w-tw)/2:y=(h-th)/2:enable='lt(t,4)'")
     if illustrative or JOB.get("always_illustrative"):
-        filters.append(f"drawtext=fontfile={FONT}:text='{esc(JOB.get('illustrative_label', 'Illustrative footage'))}'"
+        filters.append(f"drawtext=fontfile={FONT}:text='{esc(seg.get('illustrative_label') or JOB.get('illustrative_label', 'Illustrative footage'))}'"
                        f":fontsize=28:fontcolor=white@0.85:box=1:boxcolor=black@0.4:boxborderw=10:x=w-tw-40:y=h-th-40")
     filters.append(f"drawtext=fontfile={FONT}:text='{esc(JOB.get('brand', 'WILD RANK'))}'"
                    f":fontsize=34:fontcolor=white@0.8:x=w-tw-40:y=36")
