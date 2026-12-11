@@ -1,0 +1,41 @@
+name: geladeira-views
+
+# Hourly public view counts of every Geladeira da Vó episode -> metrics/geladeira_views.csv (+ velocity at 24/48 h).
+# Read-only on YouTube (~3 quota units per run). Optional Analytics when the GDV_* secrets exist.
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geladeira-views
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Read view counts
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GDV_CLIENT_ID: ${{ secrets.GDV_CLIENT_ID }}
+          GDV_CLIENT_SECRET: ${{ secrets.GDV_CLIENT_SECRET }}
+          GDV_REFRESH_TOKEN: ${{ secrets.GDV_REFRESH_TOKEN }}
+        run: python metrics/geladeira_views.py
+      - name: Commit
+        run: |
+          git config user.name "daathos-diogenes"
+          git config user.email "diogenes.lopes@daathos.com.br"
+          git add metrics/geladeira_*.csv
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Geladeira views snapshot [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
