@@ -150,42 +150,91 @@ def box(name, material, loc, size, bevel=0.03):
     return smooth(o, bevel=bevel, sub=0) if bevel else o
 
 
-# ---- fridge interior: walls, ridges, glass shelves, background food ----
-box("back", M["plastic"], (0, 2.4, 2.0), (8.4, 0.2, 16.0), 0)
-box("left", M["plastic"], (-4.1, -6.0, 2.0), (0.2, 18, 16.0), 0)
-box("right", M["plastic"], (4.1, -6.0, 2.0), (0.2, 18, 16.0), 0)
-box("ceiling", M["plastic"], (0, -6.0, 8.0), (8.4, 18, 0.2), 0)
-box("bottom", M["plastic"], (0, -6.0, -4.2), (8.4, 18, 0.2), 0)
-box("shelf3", M["glass"], (0, 0.2, 6.65), (8.0, 4.4, 0.1), 0.01)
-box("shelf3trim", M["trim"], (0, -2.02, 6.65), (8.0, 0.12, 0.2), 0.03)
-for z in (1.0, 2.0, 3.0, 5.2, 6.2):
-    box(f"ridge{z}", M["ridge"], (0, 2.28, z), (8.0, 0.06, 0.08), 0.01)
-for z, nm in ((0.0, "shelf0"), (4.4, "shelf1"), (-2.6, "shelf2")):
-    box(nm, M["glass"], (0, 0.2, z - 0.05), (8.0, 4.4, 0.1), 0.01)
-    box(nm + "trim", M["trim"], (0, -2.02, z - 0.05), (8.0, 0.12, 0.2), 0.03)
-# drawer below
-box("drawer", M["glass"], (0, 0.2, -1.3), (7.4, 4.0, 2.2), 0.08)
-for i, x in enumerate((-2.4, -1.2, 0.3, 1.8)):  # blurry veggies in the drawer
-    s = add(bpy.ops.mesh.primitive_uv_sphere_add, f"veg{i}", mat(f"veg{i}", srgb(["#3f8f2a", "#d9471f", "#e0a020", "#5aa83a"][i]), 0.45),
-            radius=0.55, location=(x, 0.6, -1.5))
-    smooth(s, sub=1)
-# top shelf: jam jar + butter + egg carton (out of focus)
-jar = add(bpy.ops.mesh.primitive_cylinder_add, "jar", M["jar"], radius=0.55, depth=1.2, location=(-2.2, 1.0, 5.0)); smooth(jar, bevel=0.05, sub=1)
-jam = add(bpy.ops.mesh.primitive_cylinder_add, "jam", M["jam"], radius=0.5, depth=0.9, location=(-2.2, 1.0, 4.9))
-jl = add(bpy.ops.mesh.primitive_cylinder_add, "jarlid", M["cap"], radius=0.57, depth=0.18, location=(-2.2, 1.0, 5.65)); smooth(jl, bevel=0.03, sub=1)
-bt = box("butter", M["butter"], (0.6, 1.0, 4.75), (1.6, 1.0, 0.6), 0.08)
-bl = box("butterlid", M["lid"], (0.6, 1.0, 5.1), (1.7, 1.1, 0.12), 0.05)
-for i in range(3):
-    e = add(bpy.ops.mesh.primitive_uv_sphere_add, f"bgegg{i}", M["egg"], radius=0.3, location=(2.4 + i * 0.55, 1.2, 4.75))
-    e.scale = (1, 1, 1.3); smooth(e, sub=1)
+# ---- set: "scene" in the episode JSON picks the environment (built once here, reused by every episode) ----
+EPISODE = json.loads(Path(opt["episode"]).read_text()) if opt.get("episode") else None
+SCENE = (EPISODE or {}).get("scene", "fridge")
 
-# pudim plate (empty, caramel smear) — the evidence
-pl = add(bpy.ops.mesh.primitive_cylinder_add, "plate", M["plate"], vertices=48, radius=0.75, depth=0.06, location=(1.55, -1.1, 0.03))
-smooth(pl, bevel=0.03, sub=1)
-cm = add(bpy.ops.mesh.primitive_cylinder_add, "caramel", M["caramel"], vertices=32, radius=0.32, depth=0.02, location=(1.62, -1.12, 0.07))
-cm.scale = (1.3, 0.8, 1); smooth(cm, sub=1)
-for i in range(4):
-    cr = add(bpy.ops.mesh.primitive_ico_sphere_add, f"crumb{i}", M["caramel"], radius=0.05, location=(1.3 + i * 0.18, -1.3 + (i % 2) * 0.2, 0.08))
+
+def build_fridge():
+    """Fridge interior: walls, ridges, glass shelves, background food."""
+    box("back", M["plastic"], (0, 2.4, 2.0), (8.4, 0.2, 16.0), 0)
+    box("left", M["plastic"], (-4.1, -6.0, 2.0), (0.2, 18, 16.0), 0)
+    box("right", M["plastic"], (4.1, -6.0, 2.0), (0.2, 18, 16.0), 0)
+    box("ceiling", M["plastic"], (0, -6.0, 8.0), (8.4, 18, 0.2), 0)
+    box("bottom", M["plastic"], (0, -6.0, -4.2), (8.4, 18, 0.2), 0)
+    box("shelf3", M["glass"], (0, 0.2, 6.65), (8.0, 4.4, 0.1), 0.01)
+    box("shelf3trim", M["trim"], (0, -2.02, 6.65), (8.0, 0.12, 0.2), 0.03)
+    for z in (1.0, 2.0, 3.0, 5.2, 6.2):
+        box(f"ridge{z}", M["ridge"], (0, 2.28, z), (8.0, 0.06, 0.08), 0.01)
+    for z, nm in ((0.0, "shelf0"), (4.4, "shelf1"), (-2.6, "shelf2")):
+        box(nm, M["glass"], (0, 0.2, z - 0.05), (8.0, 4.4, 0.1), 0.01)
+        box(nm + "trim", M["trim"], (0, -2.02, z - 0.05), (8.0, 0.12, 0.2), 0.03)
+    # drawer below
+    box("drawer", M["glass"], (0, 0.2, -1.3), (7.4, 4.0, 2.2), 0.08)
+    for i, x in enumerate((-2.4, -1.2, 0.3, 1.8)):  # blurry veggies in the drawer
+        s = add(bpy.ops.mesh.primitive_uv_sphere_add, f"veg{i}", mat(f"veg{i}", srgb(["#3f8f2a", "#d9471f", "#e0a020", "#5aa83a"][i]), 0.45),
+                radius=0.55, location=(x, 0.6, -1.5))
+        smooth(s, sub=1)
+    # top shelf: jam jar + butter + egg carton (out of focus)
+    jar = add(bpy.ops.mesh.primitive_cylinder_add, "jar", M["jar"], radius=0.55, depth=1.2, location=(-2.2, 1.0, 5.0)); smooth(jar, bevel=0.05, sub=1)
+    jam = add(bpy.ops.mesh.primitive_cylinder_add, "jam", M["jam"], radius=0.5, depth=0.9, location=(-2.2, 1.0, 4.9))
+    jl = add(bpy.ops.mesh.primitive_cylinder_add, "jarlid", M["cap"], radius=0.57, depth=0.18, location=(-2.2, 1.0, 5.65)); smooth(jl, bevel=0.03, sub=1)
+    bt = box("butter", M["butter"], (0.6, 1.0, 4.75), (1.6, 1.0, 0.6), 0.08)
+    bl = box("butterlid", M["lid"], (0.6, 1.0, 5.1), (1.7, 1.1, 0.12), 0.05)
+    for i in range(3):
+        e = add(bpy.ops.mesh.primitive_uv_sphere_add, f"bgegg{i}", M["egg"], radius=0.3, location=(2.4 + i * 0.55, 1.2, 4.75))
+        e.scale = (1, 1, 1.3); smooth(e, sub=1)
+
+    # pudim plate (empty, caramel smear) — the evidence
+    pl = add(bpy.ops.mesh.primitive_cylinder_add, "plate", M["plate"], vertices=48, radius=0.75, depth=0.06, location=(1.55, -1.1, 0.03))
+    smooth(pl, bevel=0.03, sub=1)
+    cm = add(bpy.ops.mesh.primitive_cylinder_add, "caramel", M["caramel"], vertices=32, radius=0.32, depth=0.02, location=(1.62, -1.12, 0.07))
+    cm.scale = (1.3, 0.8, 1); smooth(cm, sub=1)
+    for i in range(4):
+        cr = add(bpy.ops.mesh.primitive_ico_sphere_add, f"crumb{i}", M["caramel"], radius=0.05, location=(1.3 + i * 0.18, -1.3 + (i % 2) * 0.2, 0.08))
+
+
+
+
+def build_forno():
+    """Inside grandma's (switched-off) oven: dark speckled enamel, wire rack the cast stands on, a fan cover on the back
+    wall, the little oven bulb, and the baking pans grandma stores in there. The 'door' event = the oven door opening
+    (kitchen light floods in), same mechanics as the fridge door."""
+    enamel = mat("enamel", srgb("#26262c"), 0.35, coat=0.6, speck=(90, srgb("#5a5a66")))
+    steel = mat("ovensteel", srgb("#9aa0a8"), 0.3, metal=1.0)
+    box("back", enamel, (0, 2.4, 1.2), (8.4, 0.2, 8.0), 0)
+    box("left", enamel, (-4.1, -6.0, 1.2), (0.2, 18, 8.0), 0)
+    box("right", enamel, (4.1, -6.0, 1.2), (0.2, 18, 8.0), 0)
+    box("ceiling", enamel, (0, -6.0, 4.9), (8.4, 18, 0.2), 0)
+    box("bottom", enamel, (0, -6.0, -2.6), (8.4, 18, 0.2), 0)
+    for x in (-4.0, 4.0):  # rack rails on the side walls
+        for z in (-0.12, 2.6):
+            box(f"rail{x}{z}", steel, (x * 0.99, 0.0, z), (0.12, 4.6, 0.08), 0.02)
+    for z0, nm in ((-0.06, "rack"), (-1.9, "rack2")):  # wire racks
+        for k in range(17):
+            y = -2.0 + k * 0.26
+            o = add(bpy.ops.mesh.primitive_cylinder_add, f"{nm}w{k}", steel, vertices=10, radius=0.025, depth=7.9,
+                    location=(0, y, z0), rotation=(0, math.radians(90), 0))
+        for x in (-3.9, 0.0, 3.9):
+            add(bpy.ops.mesh.primitive_cylinder_add, f"{nm}f{x}", steel, vertices=10, radius=0.035, depth=4.4,
+                location=(x, 0.1, z0 - 0.04), rotation=(math.radians(90), 0, 0))
+    # fan cover on the back wall (concentric rings)
+    for k, r in enumerate((1.3, 1.0, 0.7, 0.4)):
+        rg = add(bpy.ops.mesh.primitive_torus_add, f"fanring{k}", steel, major_radius=r, minor_radius=0.03,
+                 location=(0, 2.25, 2.0), rotation=(math.radians(90), 0, 0))
+    # oven bulb (dim, warm) top right of the back wall
+    add(bpy.ops.mesh.primitive_uv_sphere_add, "ovenbulb", mat("bulbglass", srgb("#ffe8b0"), 0.1, emit=(srgb("#ffd890"), 2.0)),
+        radius=0.18, location=(3.2, 2.2, 4.2))
+    # what grandma keeps in the oven: a stack of baking pans on the lower rack + a cake tin behind the cast
+    alu = mat("alu", srgb("#c8ccd2"), 0.42, metal=1.0)
+    for k in range(3):
+        box(f"assadeira{k}", alu, (0.2 + k * 0.08, 0.8, -1.75 + k * 0.16), (5.0 - k * 0.3, 2.6, 0.14), 0.04)
+    ring = add(bpy.ops.mesh.primitive_cylinder_add, "forma", alu, vertices=48, radius=0.75, depth=0.5, location=(-2.9, 1.6, 0.22))
+    smooth(ring, bevel=0.03, sub=1)
+    hole = add(bpy.ops.mesh.primitive_cylinder_add, "formahole", alu, vertices=24, radius=0.2, depth=0.7, location=(-2.9, 1.6, 0.3))
+
+
+{"fridge": build_fridge, "forno": build_forno}.get(SCENE, build_fridge)()
 
 
 # ---------------- characters ----------------
@@ -424,14 +473,59 @@ def build_panela(loc):
     return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.55, head=0.72, close_d=4.2)  # pull back: the lid and valve must stay in frame
 
 
+def build_margarina(loc):
+    """Margarine tub that has held everything except margarine for years: squat round white tub, yellow lid,
+    yellow label band with a generic 'MARGARINA' (no brand) and a scribbled masking-tape note on the lid."""
+    r = new_root("margarina", loc)
+    x, y = loc[0], loc[1]
+    body = add(bpy.ops.mesh.primitive_cone_add, "margtub", mat("margtub", srgb("#f6f4ee"), 0.3, coat=0.4), vertices=64,
+               radius1=0.8, radius2=0.88, depth=1.0, location=(x, y, 0.5))
+    smooth(body, bevel=0.04, sub=1); parent(body, r)
+    lid = add(bpy.ops.mesh.primitive_cylinder_add, "marglid", mat("marglid", srgb("#f5c400"), 0.3, coat=0.6), vertices=64,
+              radius=0.93, depth=0.16, location=(x, y, 1.06))
+    smooth(lid, bevel=0.05, sub=1); parent(lid, r)
+    band = add(bpy.ops.mesh.primitive_cone_add, "margband", mat("margband", srgb("#ffd84a"), 0.45), vertices=64,
+               radius1=0.815, radius2=0.84, depth=0.3, location=(x, y, 0.3))
+    parent(band, r)
+    bpy.ops.object.text_add(location=(x, y - 0.84, 0.25), rotation=(math.radians(90), 0, 0))
+    tx = bpy.context.active_object; tx.data.body = "MARGARINA"; tx.data.align_x = "CENTER"; tx.data.size = 0.17
+    tx.data.extrude = 0.01; tx.data.materials.append(mat("margtxt", srgb("#1f5fa8"), 0.4)); parent(tx, r)
+    tape = add(bpy.ops.mesh.primitive_cube_add, "margtape", mat("tape", srgb("#efe3c2"), 0.7), size=1,
+               location=(x + 0.25, y - 0.2, 1.15), rotation=(0, 0, math.radians(-12)))
+    tape.scale = (0.6, 0.22, 0.02); parent(tape, r)
+    eyes, mo = face(r, x, y - 0.84, 0.72, 0.15, 0.24, mouth_dz=-0.23, mouth_w=0.14)
+    a = arms(r, [(x - 0.86, 0.6, -1), (x + 0.86, 0.6, 1)], y)
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=1.15, head=0.72, close_d=3.4)
+
+
+def build_pao(loc):
+    """Pão francês (yesterday's bread roll): golden crust, the light 'pestana' slash along the top, crumbs; lies on its
+    side with the face on the front of the crust."""
+    r = new_root("pao", loc)
+    x, y = loc[0], loc[1]
+    crust = mat("crust", srgb("#c98a3c"), 0.62, sss=0.05, bump=(40, 0.45))
+    b = add(bpy.ops.mesh.primitive_uv_sphere_add, "pao", crust, segments=48, ring_count=32, radius=0.62, location=(x, y, 0.5))
+    b.scale = (1.55, 0.82, 0.72); smooth(b, sub=1); parent(b, r)
+    for k, (dx, rot) in enumerate(((-0.35, 14), (0.05, 14), (0.45, 14))):  # the slash (pestana), lighter crumb inside
+        sl = add(bpy.ops.mesh.primitive_uv_sphere_add, f"pestana{k}", mat(f"crumb{k}", srgb("#ecc98a"), 0.75), radius=0.2,
+                 location=(x + dx, y + 0.1, 0.88), rotation=(0, 0, math.radians(rot)))
+        sl.scale = (1.3, 0.34, 0.12); smooth(sl, sub=1); parent(sl, r)
+    for k in range(5):
+        cr = add(bpy.ops.mesh.primitive_ico_sphere_add, f"breadcrumb{k}", crust, radius=0.035,
+                 location=(x - 0.8 + k * 0.4, y - 0.55 + (k % 2) * 0.12, 0.03))
+        parent(cr, r)
+    eyes, mo = face(r, x, y - 0.5, 0.58, 0.14, 0.22, mouth_dz=-0.22, mouth_w=0.13)
+    a = arms(r, [(x - 0.95, 0.45, -1), (x + 0.95, 0.45, 1)], y)
+    return dict(root=r, eyes=eyes, mouth=mo, arms=a, home=Vector(loc), height=0.95, head=0.6, close_d=3.4)
+
+
 BUILDERS = {"limao": build_lemon, "pote": build_tub, "ovo": build_egg, "garrafa": build_bottle,
             "tomate": build_tomato, "pudim": build_pudim, "manteiga": build_butter, "melancia": build_melancia,
-            "panela": build_panela}
-EPISODE = json.loads(Path(opt["episode"]).read_text()) if opt.get("episode") else None
+            "panela": build_panela, "margarina": build_margarina, "pao": build_pao}
 cast = [n for n, c in (EPISODE or {}).get("characters", {}).items() if not c.get("offscreen") and n in BUILDERS] \
     or ["limao", "pote", "ovo", "garrafa"]
 # layout: spread across the shelf, alternate depth so nobody hides anybody
-xs = np.linspace(-2.55, 2.45, len(cast)) if len(cast) > 1 else [0.0]
+xs = np.linspace(-2.55, 2.45, len(cast)) if len(cast) > 2 else ([-1.5, 1.5] if len(cast) == 2 else [0.0])
 CH = {}
 for k, n in enumerate(cast):
     y = [0.55, 0.05, -0.35, 0.55, 0.0][k % 5] if n != "garrafa" else 0.55
@@ -447,6 +541,10 @@ def area(name, loc, rot, energy, color, size):
 L_fill = area("fill", (-3, -7, 3.5), (math.radians(70), 0, math.radians(-20)), 260, (0.55, 0.7, 1.0), 4)
 L_rim = area("rim", (3, 2.0, 3.8), (math.radians(-55), 0, math.radians(160)), 160, (0.7, 0.8, 1.0), 2)
 L_door = area("door", (0, -9, 2.2), (math.radians(90), 0, 0), 0, (1.0, 0.95, 0.85), 9)
+if SCENE == "forno":  # inside a switched-off oven: warm kitchen light through the glass door, warm rim from the bulb
+    L_fill.data.color = (1.0, 0.82, 0.62); L_rim.data.color = (1.0, 0.8, 0.55); L_rim.data.energy = 120
+    L_rim.location = (3, 1.2, 2.6)
+    bgn.inputs[0].default_value = (0.05, 0.035, 0.025, 1)
 bpy.ops.object.light_add(type="POINT", location=(0, 1.2, 3.9)); L_bulb = bpy.context.active_object
 L_bulb.data.energy = 0; L_bulb.data.color = (1.0, 0.96, 0.88); L_bulb.data.shadow_soft_size = 0.5
 
@@ -613,8 +711,9 @@ for f in range(1, NF + 1):
     # lights
     # close-ups with the door open were washing out white/steel characters (Pote, Panela): dim the door light there
     close_up = plan[i][0] == "close"
-    L_door.data.energy = (1500 if close_up else 3800) if opened else 0
-    L_bulb.data.energy = (150 if close_up else 280) if opened else 0
+    k_set = 0.4 if SCENE == "forno" else 1.0  # the small dark oven blew out to grey with the fridge's door light
+    L_door.data.energy = k_set * (1500 if close_up else 3800) if opened else 0
+    L_bulb.data.energy = k_set * (150 if close_up else 280) if opened else 0
     L_fill.data.energy = 120 if opened else 260
     # camera
     kind, who = plan[i]
@@ -678,9 +777,13 @@ if opt.get("still"):
     bpy.ops.render.render(write_still=True)
     print("still", kind); sys.exit(0)
 frames = OUT / "frames"; frames.mkdir(parents=True, exist_ok=True)
-a, b = (int(x) for x in opt.get("frames", f"1:{NF}").split(":"))
+fr = opt.get("frames", f"1:{NF}")
+if "," in fr:  # explicit list of frames (local QA stills), e.g. --frames 24,72,120
+    todo = [int(x) for x in fr.split(",")]; b = todo[-1]
+else:
+    a, b = (int(x) for x in fr.split(":")); todo = range(a, b + 1)
 sc.render.image_settings.file_format = "PNG"
-for f in range(a, b + 1):
+for f in todo:
     sc.frame_set(f)
     sc.render.filepath = str(frames / f"f{f:05d}.png")
     bpy.ops.render.render(write_still=True)

@@ -1,0 +1,99 @@
+{
+ "slug": "ep21-pote-vizinha",
+ "title": "POV: o pote da vizinha que nunca foi devolvido",
+ "banner": "DE QUEM É ESSE POTE?",
+ "scene": "fridge",
+ "characters": {
+  "manteiga": {
+   "label": "MANTEIGA",
+   "color": "#f2c230",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Charlotte",
+    "River"
+   ],
+   "pitch": 1.06,
+   "speed": 1.08
+  },
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "ovo",
+   "text": "Alerta! A vizinha quer o pote dela de volta!"
+  },
+  {
+   "who": "limao",
+   "text": "Que pote? Aqui ninguém é da vizinha."
+  },
+  {
+   "who": "manteiga",
+   "text": "Eu sou da vó. Tenho até nota fiscal!"
+  },
+  {
+   "who": "ovo",
+   "text": "Eu vim da feira!"
+  },
+  {
+   "who": "pote",
+   "text": "Eu sou feijão!"
+  },
+  {
+   "event": "turn",
+   "target": "pote"
+  },
+  {
+   "who": "limao",
+   "text": "Ninguém perguntou o que tem dentro. Perguntou de quem é o pote."
+  },
+  {
+   "who": "pote",
+   "text": "Tá bom, eu confesso: o pote é da vizinha. O feijão é da vó!"
+  }
+ ],
+ "star": "pote"
+}

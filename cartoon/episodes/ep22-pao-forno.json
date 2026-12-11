@@ -1,0 +1,103 @@
+{
+ "slug": "ep22-pao-forno",
+ "title": "POV: a vó guardou o pão dentro do forno desligado",
+ "banner": "PÃO NO FORNO?!",
+ "scene": "forno",
+ "characters": {
+  "panela": {
+   "label": "PANELA DE PRESSÃO",
+   "color": "#b8c0cc",
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Matilda",
+    "Sarah"
+   ],
+   "pitch": 0.97,
+   "speed": 1.05
+  },
+  "pao": {
+   "label": "PÃO DE ONTEM",
+   "color": "#c98a3c",
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Chris",
+    "Brian"
+   ],
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "pao",
+   "text": "Socorro! Me trancaram numa caixa escura!"
+  },
+  {
+   "who": "panela",
+   "text": "Calma, novato. Isso é o forno. Desligado."
+  },
+  {
+   "who": "pao",
+   "text": "Forno?! Eu já fui assado uma vez, não quero de novo!"
+  },
+  {
+   "who": "panela",
+   "text": "Relaxa. A vó guarda pão aqui desde sempre. E sempre olha antes de ligar."
+  },
+  {
+   "who": "pao",
+   "text": "Sempre?"
+  },
+  {
+   "who": "panela",
+   "text": "Quase sempre."
+  },
+  {
+   "event": "door",
+   "dur": 1.6,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Vou acender o forno pro bolo... ué, que pão é esse aqui?"
+  },
+  {
+   "event": "turn",
+   "target": "pao"
+  },
+  {
+   "who": "pao",
+   "text": "Sou eu, vó! O pão de ontem!"
+  },
+  {
+   "who": "vo",
+   "text": "Que sorte! Pão amanhecido vira rabanada!"
+  },
+  {
+   "who": "pao",
+   "text": "Escapei do forno pra cair na frigideira!"
+  }
+ ],
+ "star": "pao"
+}

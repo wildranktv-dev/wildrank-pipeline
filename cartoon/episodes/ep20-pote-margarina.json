@@ -1,0 +1,123 @@
+{
+ "slug": "ep20-pote-margarina",
+ "title": "POV: o pote de margarina que guarda tudo, menos margarina",
+ "banner": "O QUE TEM NESSE POTE?",
+ "scene": "fridge",
+ "characters": {
+  "ovo": {
+   "label": "OVO",
+   "color": "#f3e2c4",
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "voices": [
+    "Liam",
+    "Will"
+   ],
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "margarina": {
+   "label": "POTE DE MARGARINA",
+   "color": "#f5c400",
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "voices": [
+    "Sarah",
+    "Matilda"
+   ],
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "limao": {
+   "label": "LIMÃO",
+   "color": "#8bc34a",
+   "br": {
+    "gender": "male",
+    "age": "old"
+   },
+   "voices": [
+    "Bill",
+    "George"
+   ],
+   "pitch": 0.94,
+   "speed": 0.95
+  },
+  "pote": {
+   "label": "POTE DE SORVETE",
+   "color": "#ff5d73",
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "voices": [
+    "Lily",
+    "Jessica"
+   ],
+   "pitch": 1.04,
+   "speed": 1.0
+  },
+  "vo": {
+   "label": "VÓ, LÁ DA COZINHA",
+   "color": "#ffd23f",
+   "offscreen": true,
+   "br": {
+    "gender": "female",
+    "age": "old"
+   },
+   "voices": [
+    "Alice",
+    "Laura"
+   ],
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "margarina",
+   "text": "Ninguém abre a minha tampa! Ninguém!"
+  },
+  {
+   "who": "ovo",
+   "text": "Calma! Você é só a margarina."
+  },
+  {
+   "who": "margarina",
+   "text": "Margarina? Faz três anos que eu não vejo margarina!"
+  },
+  {
+   "who": "limao",
+   "text": "Então o que tem aí dentro?"
+  },
+  {
+   "who": "margarina",
+   "text": "Ontem era arroz. Antes, molho. Hoje... nem eu sei."
+  },
+  {
+   "who": "pote",
+   "text": "Bem-vinda ao clube! Eu sou feijão!"
+  },
+  {
+   "event": "door",
+   "dur": 1.6,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "text": "Pão quentinho! Cadê a margarina?"
+  },
+  {
+   "event": "turn",
+   "target": "margarina"
+  },
+  {
+   "who": "margarina",
+   "text": "Vó... a margarina de verdade tá dentro do pote de sorvete!"
+  }
+ ],
+ "star": "margarina"
+}
