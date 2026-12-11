@@ -237,14 +237,14 @@ def synth_sfx(path, t_hit):
         noise = lowpass(rng.standard_normal(L), 6) * env(L, 0.001, 0.02)
         add(t0, (thud * 0.7 + noise * 0.5).astype(np.float32), gain)
     for k in range(int(4.6 / (math.pi / 9))):
-        step(k * math.pi / 9 + 0.1, 0.35, 90)
+        step(k * math.pi / 9 + 0.1, 0.9, 90)
     for k in range(int(5.0 / (math.pi / 14))):
-        step(k * math.pi / 14, 0.12, 140)
+        step(k * math.pi / 14, 0.35, 140)
     for k in range(int(3.6 / (math.pi / 16))):
-        step(6.2 + k * math.pi / 16, 0.25, 220)
+        step(6.2 + k * math.pi / 16, 0.6, 220)
     for k in range(int(3.0 / (math.pi / 6))):  # slippers: shhk
         L = int(0.18 * SR)
-        add(7.2 + k * math.pi / 6, (lowpass(rng.standard_normal(L), 3) * env(L, 0.02, 0.06)).astype(np.float32), 0.18)
+        add(7.2 + k * math.pi / 6, (lowpass(rng.standard_normal(L), 3) * env(L, 0.02, 0.06)).astype(np.float32), 0.45)
     # plate: whistle while falling, then the crash (impact + shatter noise + glassy tinkles)
     L = int((t_hit - PLATE["t0"]) * SR)
     f = np.linspace(900, 1400, L)
@@ -259,7 +259,7 @@ def synth_sfx(path, t_hit):
         k0 = int(t0 * SR)
         tk = np.sin(2 * np.pi * fq * np.arange(Lk) / SR) * env(Lk, 0.0005, 0.04) * rng.uniform(0.1, 0.35)
         crash[k0:k0 + Lk] += tk[: max(0, min(Lk, L - k0))]
-    add(t_hit, crash.astype(np.float32), 0.9)
+    add(t_hit, crash.astype(np.float32), 0.55)
     # whooshes on the cuts
     for tc in (6.2, 10.3):
         L = int(0.45 * SR)

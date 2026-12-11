@@ -22,7 +22,7 @@ import cairocffi as cairo
 from fridge2d import build_sfx, envelope, ease, ell, egg, rrect, bezier_pts, jitter_path
 
 W, H = 720, 1280
-INK = (0.17, 0.13, 0.11)
+INK = (0.2, 0.15, 0.12)
 PAPER = (0.95, 0.93, 0.88)
 HAND = "Comic Relief"
 BLUE = (0.2, 0.3, 0.55)
@@ -43,34 +43,69 @@ NAMES = {"maca": "MAÇÃ", "abacaxi": "ABACAXI", "banana": "BANANA", "garrafa": 
 
 
 # ---------------------------------------------------------------- ink helpers (double wobbly stroke = hand drawn)
+def tone(col):
+    """Reference palette: softer, slightly aged colors (desaturated, warm)."""
+    r, g, b = col[:3]
+    l = 0.3 * r + 0.59 * g + 0.11 * b
+    r, g, b = (v + (l - v) * 0.28 for v in (r, g, b))
+    r, g, b = (v * 0.9 + w * 0.1 for v, w in zip((r, g, b), (0.86, 0.78, 0.66)))
+    return (r, g, b) + tuple(col[3:])
+
+
 def ink(c, pts, fill=None, lw=4.0, seed=1, closed=True, color=INK, amp=1.1):
+    c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND)
     if fill is not None:
+        f = tone(fill)
         jitter_path(c, pts, amp * 0.4, seed, closed)
-        c.set_source_rgba(*fill) if len(fill) == 4 else c.set_source_rgb(*fill)
+        c.set_source_rgba(*f) if len(f) == 4 else c.set_source_rgb(*f)
         c.fill()
-    for k in range(2):
-        jitter_path(c, pts, amp, seed + 13 * k, closed)
-        c.set_source_rgb(*color)
-        c.set_line_width(lw if k == 0 else lw * 0.45)
-        c.set_line_join(cairo.LINE_JOIN_ROUND); c.set_line_cap(cairo.LINE_CAP_ROUND)
-        c.stroke()
+    jitter_path(c, pts, amp, seed, closed)
+    c.set_source_rgb(*color); c.set_line_width(lw); c.stroke()
+    if fill is not None and closed and lw >= 2.5:  # thick-thin line: heavier on the shadow side (bottom-right)
+        c.save(); c.translate(lw * 0.32, lw * 0.4)
+        jitter_path(c, pts, amp, seed + 13, closed)
+        c.set_source_rgba(*color, 0.55); c.set_line_width(lw * 0.85); c.stroke(); c.restore()
+    else:
+        jitter_path(c, pts, amp, seed + 13, closed)
+        c.set_source_rgb(*color); c.set_line_width(lw * 0.45); c.stroke()
 
 
 def stroke(c, pts, lw=4.0, seed=1, color=INK, amp=0.8):
     ink(c, pts, None, lw, seed, False, color, amp)
 
 
+_GRAIN = None
+
+
+def _grain():
+    global _GRAIN
+    if _GRAIN is None:
+        g = cairo.ImageSurface(cairo.FORMAT_ARGB32, 256, 256)
+        gc = cairo.Context(g)
+        r = random.Random(3)
+        for _ in range(5200):
+            a = r.uniform(0.05, 0.22)
+            gc.set_source_rgba(0.25, 0.18, 0.12, a)
+            x, y = r.uniform(0, 256), r.uniform(0, 256)
+            gc.move_to(x, y); gc.line_to(x + r.uniform(1, 4), y + r.uniform(-1, 1)); gc.set_line_width(1); gc.stroke()
+        _GRAIN = cairo.SurfacePattern(g); _GRAIN.set_extend(cairo.EXTEND_REPEAT)
+    return _GRAIN
+
+
 def hatch(c, pts, x0, x1, y0, y1, step, seed, alpha=0.3):
-    """Diagonal hatching inside a shape, between x0..x1 (the shadow side)."""
+    """Pencil shading like the reference: soft shadow toward the right/bottom, a highlight top-left, graphite grain."""
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    bx0, bx1, by0, by1 = min(xs), max(xs), min(ys), max(ys)
     c.save()
     jitter_path(c, pts, 0.3, seed); c.clip()
-    c.rectangle(x0, y0, x1 - x0, y1 - y0); c.clip()
-    r = random.Random(seed)
-    c.set_source_rgba(*INK, alpha); c.set_line_width(1.6)
-    x = x0 - (y1 - y0)
-    while x < x1:
-        c.move_to(x + r.uniform(-1, 1), y1); c.line_to(x + (y1 - y0) * 0.7 + r.uniform(-2, 2), y0); c.stroke()
-        x += step
+    g = cairo.LinearGradient(bx0 + (bx1 - bx0) * 0.35, by0 + (by1 - by0) * 0.2, bx1, by1)
+    g.add_color_stop_rgba(0, 0.35, 0.26, 0.2, 0.0); g.add_color_stop_rgba(1, 0.35, 0.26, 0.2, 0.38 * alpha / 0.3)
+    c.set_source(g); c.paint()
+    hl = cairo.RadialGradient(bx0 + (bx1 - bx0) * 0.3, by0 + (by1 - by0) * 0.22, 2,
+                              bx0 + (bx1 - bx0) * 0.3, by0 + (by1 - by0) * 0.22, max(bx1 - bx0, by1 - by0) * 0.45)
+    hl.add_color_stop_rgba(0, 1, 1, 0.97, 0.35); hl.add_color_stop_rgba(1, 1, 1, 0.97, 0)
+    c.set_source(hl); c.paint()
+    c.set_source(_grain()); c.paint_with_alpha(0.55)
     c.restore()
 
 
@@ -206,17 +241,18 @@ def bg_kitchen(paper, close=False):
 
 # ---------------------------------------------------------------- characters
 def face(c, cx, cy, sc, st, seed, skin):
-    er = 25 * sc * st.get("eyes_big", 1.0)
-    dx = 33 * sc
+    er = 28 * sc * st.get("eyes_big", 1.0)
+    dx = 34 * sc
     mood = st.get("mood", "")
     lw = max(2.0, 3.2 * sc ** 0.6)
     for side in (-1, 1):
         ex, ey = cx + side * dx, cy
-        ink(c, ell(ex, ey, er, er * 1.12, 30), (1, 0.99, 0.96), lw, seed + side, amp=0.6)
+        ink(c, ell(ex, ey, er, er * 1.15, 30), (1, 1, 1), lw * 0.8, seed + side, amp=0.5)
         lx, ly = st.get("look", (0, 0))
-        px, py = ex + lx * er * 0.4, ey + ly * er * 0.32
-        c.set_source_rgb(*INK); c.arc(px, py, er * 0.5, 0, 7); c.fill()
-        c.set_source_rgb(1, 1, 1); c.arc(px + er * 0.18, py - er * 0.2, er * 0.14, 0, 7); c.fill()
+        px, py = ex + lx * er * 0.45, ey + ly * er * 0.38
+        c.set_source_rgb(*INK); c.arc(px, py, er * 0.36, 0, 7); c.fill()
+        c.set_source_rgb(1, 1, 1); c.arc(px + er * 0.12, py - er * 0.14, er * 0.1, 0, 7); c.fill()
+        stroke(c, ell(ex, ey, er * 1.02, er * 1.17, 16, math.pi * 1.08, math.pi * 1.92), lw * 1.7, seed + 4, amp=0.3)
         lid = max(st.get("blink", 0), {"sarcastic": 0.45, "nervous": 0.15, "whispers": 0.3}.get(mood, 0))
         if lid > 0.02:
             c.save(); c.arc(ex, ey, er * 1.15, 0, 7); c.clip()
@@ -231,16 +267,21 @@ def face(c, cx, cy, sc, st, seed, skin):
         if mood == "sarcastic" and side == 1:
             by -= 9 * sc; tilt = -0.3
         bl = er * 0.85
-        stroke(c, [(ex - bl, by + tilt * bl * side), (ex + bl, by - tilt * bl * side)], lw * 1.5, seed + 7, amp=0.5)
+        stroke(c, bezier_pts((ex - bl, by + tilt * bl * side), (ex, by - er * 0.18 + (tilt * bl * side) * 0), (ex + bl, by - tilt * bl * side), 8),
+               lw * 2.3, seed + 7, amp=0.4)
     mx, my = cx, cy + 55 * sc
     m = st.get("mouth", 0)
     if m > 0.08 or mood in ("gasps", "shouts", "angry"):
         boost = 1.35 if st.get("loud") else 1.0
         oh = max(m * boost, 0.5 if mood in ("gasps", "shouts", "angry") else 0) * 36 * sc
         ow = (15 + 12 * (mood in ("excited", "shouts", "cheerfully", "dramatically"))) * sc + oh * 0.25
-        ink(c, ell(mx, my, ow, oh * 0.5 + 3, 26), (0.45, 0.12, 0.12), lw, seed + 9, amp=0.5)
+        mpts = ell(mx, my, ow, oh * 0.5 + 3, 26)
+        ink(c, mpts, (0.3, 0.12, 0.1), lw, seed + 9, amp=0.5)
         if oh > 10:
-            c.set_source_rgb(0.86, 0.45, 0.45); c.arc(mx, my + oh * 0.28, ow * 0.5, 0, math.pi); c.fill()
+            c.save(); jitter_path(c, mpts, 0.2, seed + 9); c.clip()
+            c.set_source_rgb(*tone((0.86, 0.45, 0.45))); c.arc(mx, my + oh * 0.4, ow * 0.6, 0, 7); c.fill()
+            c.set_source_rgb(1, 0.99, 0.95); c.rectangle(mx - ow, my - oh * 0.5 - 3, ow * 2, oh * 0.18); c.fill()
+            c.restore()
     elif mood == "sad":
         stroke(c, bezier_pts((mx - 22 * sc, my + 8 * sc), (mx, my - 12 * sc), (mx + 22 * sc, my + 8 * sc), 8), lw, seed + 11, amp=0.4)
     elif mood in ("nervous", "whispers"):
@@ -261,10 +302,17 @@ def tears(c, cx, cy, sc, t, seed):
         stroke(c, [(x, cy + 18 * sc), (x + side * 2, cy + 70 * sc)], 5 * sc ** 0.5, seed + 9, (0.55, 0.75, 0.95), 0.4)
 
 
-def arm(c, sx, sy, ex, ey, sc, seed, bend):
+def arm(c, sx, sy, ex, ey, sc, seed, bend, col=(0.96, 0.93, 0.86)):
     lw = max(2.0, 3.0 * sc ** 0.6)
-    stroke(c, bezier_pts((sx, sy), ((sx + ex) / 2, (sy + ey) / 2 + bend * sc), (ex, ey), 10), lw, seed, amp=0.6)
-    ink(c, ell(ex, ey, 10 * sc, 10 * sc, 16), (1, 0.99, 0.96), lw, seed + 1, amp=0.5)
+    pts = bezier_pts((sx, sy), ((sx + ex) / 2, (sy + ey) / 2 + bend * sc), (ex, ey), 12)
+    c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
+    jitter_path(c, pts, 0.4, seed, False); c.set_source_rgb(*INK); c.set_line_width(13 * sc + 2 * lw); c.stroke()
+    jitter_path(c, pts, 0.4, seed, False); c.set_source_rgb(*tone(col)); c.set_line_width(13 * sc); c.stroke()
+    ang = math.atan2(ey - sy, ex - sx)
+    hand = ell(ex + math.cos(ang) * 6 * sc, ey + math.sin(ang) * 6 * sc, 13 * sc, 11 * sc, 18, rot=ang)
+    ink(c, hand, col, lw, seed + 1, amp=0.4)
+    tx, ty = ex + math.cos(ang - 1.2) * 13 * sc, ey + math.sin(ang - 1.2) * 13 * sc  # thumb
+    ink(c, ell(tx, ty, 6 * sc, 5 * sc, 12, rot=ang), col, lw * 0.8, seed + 2, amp=0.3)
 
 
 def draw_char(c, name, x, yb, sc, st, seed):
@@ -295,7 +343,7 @@ def draw_char(c, name, x, yb, sc, st, seed):
             ex, ey = sx + side * 22 * sc, ay + 28 * sc
         else:
             ex, ey = sx + side * 28 * sc, ay + 52 * sc
-        arm(c, sx, ay, ex, ey, sc, seed + 20 + side, 22 * side if ap != "up" else -18)
+        arm(c, sx, ay, ex, ey, sc, seed + 20 + side, 22 * side if ap != "up" else -18, F.get("body", (0.96, 0.93, 0.86))[:3])
     fcx = fcy = fsc = None
     if name == "pote":
         body = rrect(x - w2 / 2, top + 22 * sc, w2, h2 - 22 * sc, 26 * sc)

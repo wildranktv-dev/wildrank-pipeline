@@ -48,8 +48,9 @@ def human_face(c, cx, cy, r, st, seed, old=False):
         ex, ey = cx + side * r * 0.36, cy - r * 0.05
         ink(c, ell(ex, ey, er, er * 1.15, 26), (1, 0.99, 0.96), lw, seed + side, amp=0.5)
         lx, ly = st.get("look", (0, 0))
-        c.set_source_rgb(*INK); c.arc(ex + lx * er * 0.35, ey + ly * er * 0.3, er * 0.52, 0, 7); c.fill()
-        c.set_source_rgb(1, 1, 1); c.arc(ex + lx * er * 0.35 + er * 0.18, ey + ly * er * 0.3 - er * 0.2, er * 0.15, 0, 7); c.fill()
+        c.set_source_rgb(*INK); c.arc(ex + lx * er * 0.42, ey + ly * er * 0.35, er * 0.4, 0, 7); c.fill()
+        c.set_source_rgb(1, 1, 1); c.arc(ex + lx * er * 0.42 + er * 0.12, ey + ly * er * 0.35 - er * 0.15, er * 0.11, 0, 7); c.fill()
+        stroke(c, ell(ex, ey, er * 1.02, er * 1.17, 16, math.pi * 1.08, math.pi * 1.92), lw * 1.7, seed + 4, amp=0.3)
         lid = max(st.get("blink", 0), {"sarcastic": 0.45, "sad": 0.25, "mischievously": 0.35}.get(mood, 0))
         if lid > 0.02:
             c.save(); c.arc(ex, ey, er * 1.2, 0, 7); c.clip()
@@ -61,7 +62,7 @@ def human_face(c, cx, cy, r, st, seed, old=False):
         tilt = {"sad": 0.5 * side, "angry": -0.5 * side, "shouts": -0.3 * side, "curious": 0.3 * side,
                 "sarcastic": 0.3 * side, "mischievously": -0.25 * side, "disappointed": 0.5 * side}.get(mood, 0)
         bl, by = er * 1.15, ey - er * (2.3 if old else 1.8)
-        stroke(c, [(ex - bl, by + tilt * bl * side), (ex + bl, by - tilt * bl * side)], lw * (1.2 if old else 1.8), seed + 7,
+        stroke(c, [(ex - bl, by + tilt * bl * side), (ex + bl, by - tilt * bl * side)], lw * (1.6 if old else 2.4), seed + 7,
                (0.85, 0.85, 0.85) if old else INK, 0.4)
     # nose
     stroke(c, bezier_pts((cx - r * 0.03, cy + r * 0.08), (cx + r * 0.1, cy + r * 0.22), (cx - r * 0.06, cy + r * 0.26), 8), lw, seed + 8)
@@ -128,8 +129,14 @@ def draw_human(c, name, x, yb, sc, st, seed):
     ink(c, body, None, lw, seed)
     hatch(c, body, x + w2 * 0.15, x + w2 * 0.6, top + 2 * r, yb, 9 * sc ** 0.7, seed + 2, 0.22)
     if old:  # apron + pearl necklace
-        apron = rrect(x - w2 * 0.24, top + 2.35 * r, w2 * 0.48, h2 * 0.42, 18 * sc)
-        ink(c, apron, (0.97, 0.95, 0.9), lw * 0.8, seed + 3)
+        apron = rrect(x - w2 * 0.22, top + 2.4 * r, w2 * 0.44, h2 * 0.38, 18 * sc)
+        ink(c, apron, (0.97, 0.92, 0.82), lw * 0.8, seed + 3)
+        ay0 = top + 2.4 * r + h2 * 0.38
+        for k in range(7):  # ruffled hem
+            ink(c, ell(x - w2 * 0.19 + k * w2 * 0.063, ay0, w2 * 0.035, 10 * sc, 12, 0, math.pi), None, lw * 0.6, seed + 80 + k, closed=False, amp=0.3)
+        ink(c, rrect(x - w2 * 0.11, top + 2.4 * r + h2 * 0.17, w2 * 0.22, h2 * 0.1, 8 * sc), (0.9, 0.55, 0.5), lw * 0.7, seed + 90)  # pocket
+        for k in range(3):
+            stroke(c, [(x - w2 * 0.2 + k * w2 * 0.2, top + 2.4 * r + 8 * sc), (x - w2 * 0.2 + k * w2 * 0.2, top + 2.4 * r + 18 * sc)], lw * 0.4, seed + 95 + k, (0.85, 0.5, 0.45))
         for k in range(9):
             a = math.pi * (0.15 + 0.7 * k / 8)
             c.set_source_rgb(0.98, 0.97, 0.94); c.arc(hx + r * 0.62 * math.cos(a), hy + r * 0.95 + r * 0.35 * math.sin(a), 6 * sc, 0, 7); c.fill()
@@ -159,17 +166,22 @@ def draw_human(c, name, x, yb, sc, st, seed):
         human_arm(c, sx, sy, ex, ey, sc, seed + 40 + side, shirt, 20 * side)
     # head
     if old:  # hair bun behind head
-        ink(c, ell(hx, hy - r * 1.05, r * 0.42, r * 0.34, 24), (0.85, 0.85, 0.85), lw, seed + 50)
+        ink(c, ell(hx, hy - r * 1.12, r * 0.36, r * 0.3, 24), (0.86, 0.86, 0.85), lw, seed + 50)
+        for k in range(3):
+            stroke(c, ell(hx, hy - r * 1.12, r * (0.12 + 0.08 * k), r * (0.1 + 0.07 * k), 16, 0.3, 4.5), lw * 0.5, seed + 51 + k, (0.6, 0.6, 0.6))
     head = ell(hx, hy, r, r * 1.02, 48)
     ink(c, head, SKIN, lw, seed + 51)
     hatch(c, head, hx + r * 0.35, hx + r * 1.1, hy - r, hy + r, 9 * sc ** 0.7, seed + 52, 0.18)
     for side in (-1, 1):  # ears
-        ink(c, ell(hx + side * r * 0.98, hy + r * 0.05, r * 0.15, r * 0.22, 16), SKIN, lw, seed + 53 + side)
-    if old:
-        hair = ell(hx, hy - r * 0.45, r * 1.02, r * 0.62, 40, math.pi, 2 * math.pi)
-        ink(c, hair + [(hx + r, hy - r * 0.3), (hx - r, hy - r * 0.3)], (0.86, 0.86, 0.86), lw, seed + 55)
-        for k in range(6):
-            stroke(c, [(hx - r * 0.8 + k * r * 0.3, hy - r * 0.95), (hx - r * 0.7 + k * r * 0.3, hy - r * 0.35)], lw * 0.5, seed + 56 + k, (0.6, 0.6, 0.6))
+        ink(c, ell(hx + side * r * 0.97, hy + r * 0.08, r * (0.1 if old else 0.15), r * (0.16 if old else 0.22), 16), SKIN, lw, seed + 53 + side)
+    if old:  # curly grey hair (little curls around the top of the head) + bun
+        for k in range(13):
+            a = math.pi * (1.02 + 0.96 * k / 12)
+            rr = r * (0.98 + 0.06 * math.sin(k * 2.3))
+            ink(c, ell(hx + rr * math.cos(a), hy - r * 0.12 + rr * 0.92 * math.sin(a), r * 0.24, r * 0.2, 16), (0.88, 0.88, 0.87), lw * 0.8, seed + 56 + k, amp=0.4)
+        for k in range(7):
+            a = math.pi * (1.2 + 0.6 * k / 6)
+            ink(c, ell(hx + r * 0.6 * math.cos(a), hy - r * 0.35 + r * 0.6 * math.sin(a), r * 0.22, r * 0.18, 16), (0.9, 0.9, 0.89), lw * 0.7, seed + 70 + k, amp=0.4)
     else:  # messy hair + backward cap
         ink(c, ell(hx, hy - r * 0.55, r * 0.98, r * 0.5, 40, math.pi, 2 * math.pi), (0.35, 0.22, 0.15), lw, seed + 55)
         ink(c, ell(hx + r * 0.05, hy - r * 0.78, r * 0.85, r * 0.42, 36, math.pi, 2 * math.pi), (0.86, 0.3, 0.28), lw, seed + 57)
@@ -207,7 +219,7 @@ def draw_obj(c, name, x, yb, sc, st, seed):
                 ex, ey = sx + side * 22 * sc, ay + 26 * sc
             else:
                 ex, ey = sx + side * 28 * sc, ay + 50 * sc
-            S.arm(c, sx, ay, ex, ey, sc, seed + 20 + side, 22 * side if ap != "up" else -18)
+            S.arm(c, sx, ay, ex, ey, sc, seed + 20 + side, 22 * side if ap != "up" else -18, F.get("face", F["body"])[:3])
     if name == "controle":
         body = rrect(x - w2 / 2, top, w2, h2, 30 * sc)
         ink(c, body, F["body"], lw, seed)
@@ -227,7 +239,7 @@ def draw_obj(c, name, x, yb, sc, st, seed):
         any_face(c, fcx, fcy, fsc, st, seed + 3, F["face"])
         if st.get("mood") != "dead":  # boss moustache
             for side in (-1, 1):
-                ink(c, ell(fcx + side * 20 * fsc, fcy + 40 * fsc, 22 * fsc, 9 * fsc, 18, rot=side * -0.25), (0.25, 0.2, 0.18), lw * 0.6, seed + 30 + side)
+                ink(c, ell(fcx + side * 19 * fsc, fcy + 33 * fsc, 20 * fsc, 8 * fsc, 18, rot=side * -0.25), (0.25, 0.2, 0.18), lw * 0.6, seed + 30 + side)
     elif name == "almofada":
         body = [(x - w2 / 2 + 10 * sc * math.sin(k), top + h2 * k / 12) for k in range(13)] + \
                [(x + w2 / 2 + 10 * sc * math.sin(k + 1), top + h2 * (12 - k) / 12) for k in range(13)]
