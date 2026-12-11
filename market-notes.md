@@ -234,3 +234,23 @@ and Wildfact forums (long debates on weights, Amur vs Southern lion, historical 
   is a signal, not armour, U. Minnesota Lion Center); a close call (round 7) explicitly handed to the comments.
 - Avoid: any fight/attack/kill footage (deny tags fight, attack, prey, kill, blood, circus, liger, white tiger), "the
   tiger would definitely win" (no study of wild fights), record captive weights as averages, CGI fight simulations.
+
+## 2026-12-11 — Wild Rank — best-jumpers
+Sources: web search (YouTube view counts not reachable from this run); A-Z Animals "10 Highest Jumping Animals" + its
+video "The 9 highest jumping animals in the world"; OneKind "top 10 highest jumping animals" (now redirects); listicles
+from AnimalWised, Shortlist "11 greatest animal jumps", iHeartDogs; Guinness World Records pages (froghopper, frog,
+kangaroo); University of Manchester / Cambridge / AAAS press releases.
+- Top content: "Top 10 highest jumping animals" lists, 5-10 min, thumbnail = kangaroo/impala/cat in mid-air with "X FT"
+  text. Same animals everywhere (flea #1, jumping spider #2 "50-100x body length", grasshopper, dolphin, tree frog,
+  klipspringer, kangaroo, impala, cougar).
+- What they get wrong (what commenters correct): numbers with no source and contradictory between pages (A-Z: cougar
+  vertical "2.8-5 ft" in one place, NPS says 18 ft; kangaroo "30 ft"/"11 ft high" with no source; jumping spider
+  "50-100x" — the only lab measurement we found is 6 body lengths, Manchester 2018); mixing height and distance; no
+  criterion stated; flea always #1 even though Burrows (Nature 2003) showed the froghopper jumps higher for its size.
+- Adopt: explicit criterion (for its size; better-measured jump wins close calls); the true surprise as the title hook
+  ("#1 Out-Jumps the Flea", 56 chars); 3 concrete numbers in the first 10 s (70 cm/6 mm, ~400 g, 12.8 m); a myth-vs-
+  measurement moment (jumping spider 50x → 6x); human-scale comparisons (two-storey house, city bus, astronauts' 3 g);
+  close call handed to the comments (flea vs froghopper, puma estimate vs kangaroo record). Thumbnail = one subject
+  (the real #1) + "400 G LAUNCH / BEATS THE FLEA".
+- Avoid: unsourced "X times body length" figures, dolphin/tree-frog numbers we couldn't source, fight/kill footage, cartoon
+  or AI clips, brand shoes/cars named Puma (deny tags shoe/brand/logo/car).

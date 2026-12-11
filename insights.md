@@ -344,3 +344,33 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - Footage lesson: Pixabay has only ~60 usable lion/tiger videos with the name in the first 3 tags; a 12-segment job
   on two species ran out of lion video at round 6 ("no footage"). For two-animal jobs set `footage: photos` on every
   segment (video first, exact-animal photos fill) and spread queries (lion pride, male lion, tigress, siberian tiger).
+
+## Wild Rank — 2026-12-11 production run (best-jumpers; Metricool lags 2–3 days, Studio rows from 10/12 14:20)
+- Data: Metricool unchanged vs 10/12 for per-video views (lag); subscribers 18 (17 on 10/12). No new Studio read since
+  10/12 14:20 → Studio refresh due in the next Chrome session (viewed vs swiped of the 09–11/12 Shorts).
+- Velocity (views/h since publication, Shorts ≥ 72 h old at the 10/12 Studio read, n = 20, median 6.0/h): top third =
+  hippo jaws 150° (2.79×), jaguar bite for its size (1.88×), tiger drags prey (1.71×), Tasmanian devil out-bites lions
+  (1.65×), electric fish 860 V (1.39×), piranha 30x (1.24×); bottom third = crab (0.02×), wood frog 218 days frozen
+  (0.16×), mole-rat 18 min no oxygen (0.26×), tardigrade 10 days in space (0.30×), mantis shrimp 23 m/s (0.31×), harpy
+  talons (0.74×). Top third shares: a physical force/size claim the viewer can picture + a big, clear animal; viewed %
+  52 vs 47 (bottom), so the topic counts as much as the first second. Subscribers: 0.7 per 1,000 Shorts views.
+- Long videos (Studio 10/12): CTR 1.4–3.9%; lion vs tiger 3.9% best, average view 17–42%. Today is a ranking (the last
+  3 long videos were myths, ranking, vs → rule "1 in 3 head-to-head or myth" is met; next long = head-to-head or myth).
+- Decision applied to best-jumpers: (1) a physical-power topic (jumps = force numbers); (2) FIRST job with `short_text`
+  on every segment (opens on the number, no "Number N", loops back) → `exp: short-text`: compare viewed-vs-swiped of
+  these 10 Shorts vs the 48% median of the long-segment Shorts (target ≥ 55%) when they reach 72 h; (3) Shorts ordered
+  tiny animal + force number first (froghopper 400 g, frog 90x, flea 48 cm, kangaroo 12.8 m), myth-check spider last;
+  (4) title with a true surprise vs the default answer ("#1 Out-Jumps the Flea"), thumbnail one subject + 4 words;
+  (5) Short label = animal name only (no "#N" rank label on screen).
+- Queue note: lion-vs-tiger Shorts still fill the free slots until 18/12, so the first best-jumpers Short (and the
+  short-text experiment) only goes out ~19/12. If the backlog keeps growing (16 Wild Rank Shorts queued), consider
+  putting the newest best-performing format ahead of older weaker ones — needs an owner/weekly-review decision, since
+  CLAUDE.md says oldest first.
+
+## Geladeira da Vó — 2026-12-11 (Wild Rank run: analysis only)
+- No new per-episode data: Metricool still shows only ep4 (2,736 views, avg 0:20) and the old Setup Rank videos;
+  subscribers 28 (19 on 10/12, 9 on 09/12) → +19 in 2 days with only Geladeira episodes new: conversion holds at ~2 per
+  1,000 views (Studio 10/12). Velocity index (Studio 10/12 13:55): ep4 1.78, ep5 1.04, ep13 0.96, ep9 0.54 — same
+  reading as this morning's run; no new verdict before ep20–22 reach 48 h (16/12).
+- Decision: unchanged — `exp: abertura` (alarm/surprising claim in the first 2 s) continues; Studio refresh needed
+  (viewed vs swiped of ep7, ep14–19) in the next Chrome session.
