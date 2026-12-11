@@ -26,5 +26,13 @@ jobs:
           python cartoon/voices.py "${{ github.event.inputs.episode }}" aud
           cat aud/${slug}_voices.txt
           tag="${{ github.event.inputs.release }}"
-          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "2D / voice tests" --prerelease
-          gh release upload "$tag" aud/${slug}_timeline.json aud/${slug}_mix.wav aud/${slug}_voices.txt --clobber
+          for i in 1 2 3 4 5; do
+            (gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "2D / voice tests" --prerelease) \
+              && gh release upload "$tag" aud/${slug}_timeline.json aud/${slug}_mix.wav aud/${slug}_voices.txt --clobber && break
+            echo "release upload failed (attempt $i), retrying"; sleep $((i * 15))
+          done
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voices
+          path: aud/*
