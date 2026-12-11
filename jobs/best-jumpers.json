@@ -333,15 +333,17 @@
     "compléments",
     "engraving",
     "lithograph",
-    "plate"
+    "plate",
+    "wolf",
+    "211167732"
    ]
   },
   {
    "rank": 4,
-   "name": "Desert Locust",
+   "name": "Locust",
    "stat": "Jumps up to ~20 body lengths (Bennet-Clark 1975)",
    "hook": "20X ITS BODY",
-   "short_label": "DESERT LOCUST",
+   "short_label": "LOCUST",
    "text": "Number four: the desert locust. Locusts can jump up to about twenty times their own body length, a figure going back to a classic 1975 study by the biologist Henry Bennet-Clark. Twenty body lengths would be a human long jump of around thirty-five metres. Muscles alone can't release energy that fast, so the locust uses a catapult. It folds its big hind legs, slowly contracts its powerful muscles against a lock, and stores the energy in stiff, spring-like parts of its leg skeleton. Then the lock releases, and the leg snaps straight in a few hundredths of a second. The same jump helps a locust escape a predator and take off into flight. Desert locusts matter far beyond this list: in swarms, they are one of the most destructive migratory pests on Earth, and the jump is how each one gets airborne. Twenty body lengths beats every animal so far. Number three beats it by more than four times.",
    "text_pt": "Número quatro: o gafanhoto-do-deserto. Gafanhotos conseguem pular até cerca de vinte vezes o comprimento do corpo, um número que vem de um estudo clássico de 1975 do biólogo Henry Bennet-Clark. Vinte corpos seriam um salto em distância humano de uns trinta e cinco metros. Músculos sozinhos não liberam energia tão rápido, então o gafanhoto usa uma catapulta. Ele dobra as grandes patas traseiras, contrai devagar os músculos potentes contra uma trava e guarda a energia em partes rígidas, que funcionam como molas, do esqueleto da perna. Aí a trava solta, e a perna se estica em poucos centésimos de segundo. O mesmo salto ajuda o gafanhoto a fugir de predadores e a decolar para voar. Os gafanhotos-do-deserto importam muito além desta lista: em nuvens, são uma das pragas migratórias mais destrutivas do planeta, e o salto é como cada um sai do chão. Vinte corpos supera todos os animais até agora. O número três supera isso mais de quatro vezes.",
    "short_text": "A locust can jump up to twenty times its own body length. For you, that would be a thirty-five metre long jump. Muscles can't fire that fast, so the locust cheats: it loads its hind legs like a catapult, locks them, stores the energy in spring-like parts of its skeleton, and releases it in a few hundredths of a second. Load. Lock. Release. Twenty body lengths.",
@@ -353,15 +355,22 @@
     "desert locust",
     "desert locusts",
     "schistocerca gregaria",
-    "schistocerca"
+    "schistocerca",
+    "migratory locust",
+    "locusta migratoria",
+    "locust",
+    "locusts"
    ],
    "footage": "commons",
    "photo_queries": [
     "desert locust",
+    "migratory locust",
+    "locusta migratoria",
     "schistocerca gregaria"
    ],
    "commons_queries": [
     "Schistocerca gregaria",
+    "Locusta migratoria",
     "desert locust"
    ],
    "commons_require_any": [
@@ -369,7 +378,11 @@
     "desert locust",
     "schistocerca_gregaria",
     "wüstenheuschrecke",
-    "criquet pèlerin"
+    "criquet pèlerin",
+    "locusta migratoria",
+    "locusta_migratoria",
+    "migratory locust",
+    "wanderheuschrecke"
    ],
    "commons_deny": [
     "drawing",
@@ -499,7 +512,9 @@
    "commons_queries": [
     "Ctenocephalides felis",
     "Pulex irritans",
-    "Ctenocephalides canis"
+    "Xenopsylla cheopis",
+    "Siphonaptera",
+    "Ctenocephalides"
    ],
    "commons_deny": [
     "drawing",
@@ -561,12 +576,27 @@
     "кошачья",
     "scale",
     "sem ",
-    "micrograph"
+    "micrograph",
+    "larva",
+    "larvae",
+    "egg",
+    "eggs",
+    "cocoon",
+    "pupa",
+    "circus",
+    "market",
+    "water flea",
+    "snow flea",
+    "daphnia",
+    "beetle",
+    "springtail"
    ],
    "commons_require_any": [
     "ctenocephalides",
     "pulex",
-    "flea"
+    "xenopsylla",
+    "flea",
+    "siphonaptera"
    ]
   },
   {
@@ -646,7 +676,8 @@
     "hemi ",
     "36733037596",
     "genital",
-    "aedeagus"
+    "aedeagus",
+    "penmom"
    ]
   },
   {
@@ -842,7 +873,18 @@
   "clouded leopard",
   "wallaby",
   "wallabies",
-  "grasshopper cartoon"
+  "grasshopper cartoon",
+  "springtail",
+  "flea market",
+  "garage sale",
+  "snow flea",
+  "grasshoppers",
+  "lubber"
  ],
- "deny_ids": []
+ "deny_ids": [
+  1732562,
+  2470440,
+  6946337,
+  10494767
+ ]
 }
