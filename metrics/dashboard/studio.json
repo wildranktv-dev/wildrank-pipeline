@@ -238,5 +238,15 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "Wild Rank run: analysis only; per-episode data still only ep4 in Metricool"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "05:30",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 36,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep26-28 (2D v2) for 13/12 12:00/18:00/21:00, 3D ep17-19 set to draft; 3D episodes plateau at 1.0-1.4k views within 24 h"
  }
 ]
