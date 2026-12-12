@@ -261,17 +261,6 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   plano por frase, fundo limpo, ângulos variados.
 - Render 2D: 15–20 s de processamento por episódio (o 3D levava 1–2 h).
 
-## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
-1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
-2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
-   GitHub Actions → conferência visual quadro a quadro → publicação agendada (Metricool).
-3. Cada vídeo longo gera 10 Shorts; publicar Shorts todos os dias em horários fixos. Julgar um Short só com 72 h
-   (comprovado duas vezes: Shorts com 10–30 views em 1–2 dias passaram de 1.200 depois).
-4. Embalagem honesta que gera clique: título curto com número concreto e verdadeiro; gancho que cumpre a promessa em
-   até 8 s; nada de falso positivo.
-5. Medir sempre: diagnóstico de cada vídeo fraco, revisão semanal com mercado, mudanças registradas e comparadas.
-6. Repetir o que funciona nos nossos números e cortar o que não funciona.
-
 ### 11/12/2026 (noite) — Geladeira da Vó muda de estilo: desenho 2D a mão aprovado
 - O dono aprovou os testes do novo estilo (personagens v2 com olhos saltados e traço a lápis, cenários com
   profundidade, um plano por fala, boca sincronizada com a voz, sons de fundo) e pediu para começar já.
@@ -282,3 +271,14 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   Os 3 episódios 3D desses horários (ep14–16) viraram rascunho no Metricool (nada apagado).
 - Aprendizado a medir: o estilo novo segura mais a atenção que o 3D? Comparar índice de velocidade e % assistido dos
   episódios de 12/12 em diante com os 3D, com 48 h de dados.
+
+## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
+1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
+2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
+   GitHub Actions → conferência visual quadro a quadro → publicação agendada (Metricool).
+3. Cada vídeo longo gera 10 Shorts; publicar Shorts todos os dias em horários fixos. Julgar um Short só com 72 h
+   (comprovado duas vezes: Shorts com 10–30 views em 1–2 dias passaram de 1.200 depois).
+4. Embalagem honesta que gera clique: título curto com número concreto e verdadeiro; gancho que cumpre a promessa em
+   até 8 s; nada de falso positivo.
+5. Medir sempre: diagnóstico de cada vídeo fraco, revisão semanal com mercado, mudanças registradas e comparadas.
+6. Repetir o que funciona nos nossos números e cortar o que não funciona.
