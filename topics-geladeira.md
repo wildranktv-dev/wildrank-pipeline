@@ -73,6 +73,9 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > (mesma premissa do ep13 "sorvete novo", 3 dias antes; fica para a semana que vem).
 > 10/12/2026: ep17–19 ocupam 13/12 12:00/18:00/21:00. Pulei de novo o Natal (perto de 20–24/12) e o pote de margarina
 > (premissa parecida com o ep13; entra na semana de 14/12). Dois dos três episódios de hoje não usam porta/vó.
+> 11/12/2026 (noite): estilo 2D v2 aprovado. 12/12 = ep23 (12:00), ep24 Ceia parte 1 (18:00), ep25 (21:00). Os 3D ep14,
+> ep15 e ep16 de 12/12 viraram rascunho no Metricool (substituídos pelo 2D). Os 3D de 13/12 e 14/12 (ep17–22) serão
+> substituídos pela tarefa diária conforme os episódios 2D ficarem prontos.
 > 11/12/2026: ep20–22 ocupam 14/12 12:00/18:00/21:00. Sem dados novos por episódio (Metricool atrasado, sem Studio novo);
 > mantida a regra da 1ª fala com alarme e as verdades universais. 1º cenário novo (forno) existe: daqui em diante
 > pelo menos 1 de cada 3 episódios fora da geladeira. Natal fica para 20–24/12.

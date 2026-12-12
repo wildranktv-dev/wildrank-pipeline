@@ -271,3 +271,14 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
    até 8 s; nada de falso positivo.
 5. Medir sempre: diagnóstico de cada vídeo fraco, revisão semanal com mercado, mudanças registradas e comparadas.
 6. Repetir o que funciona nos nossos números e cortar o que não funciona.
+
+### 11/12/2026 (noite) — Geladeira da Vó muda de estilo: desenho 2D a mão aprovado
+- O dono aprovou os testes do novo estilo (personagens v2 com olhos saltados e traço a lápis, cenários com
+  profundidade, um plano por fala, boca sincronizada com a voz, sons de fundo) e pediu para começar já.
+- Feito na mesma noite: renderizador de produção `cartoon/render2d.py` com decupagem automática, fluxo
+  `episode2d.yml` (~5 min por episódio, contra 60–120 min do 3D), guia `cartoon/SHOTS.md`, tarefa diária atualizada.
+- 12/12: 12:00 ep23 "quem manda é o controle remoto" (sala), 18:00 ep24 "A Ceia da Vó, parte 1" (o arco começou 3
+  dias antes; agora 13 capítulos até 24/12), 21:00 ep25 "o neto abriu a geladeira e ficou só olhando" (final em loop).
+  Os 3 episódios 3D desses horários (ep14–16) viraram rascunho no Metricool (nada apagado).
+- Aprendizado a medir: o estilo novo segura mais a atenção que o 3D? Comparar índice de velocidade e % assistido dos
+  episódios de 12/12 em diante com os 3D, com 48 h de dados.
