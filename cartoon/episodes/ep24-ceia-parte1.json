@@ -1,0 +1,126 @@
+{
+ "slug": "ep24-ceia-parte1",
+ "title": "POV: a vó avisou que a ceia é aqui | A Ceia da Vó, parte 1",
+ "arc": "ceia-da-vo",
+ "part": 1,
+ "ending": "gancho",
+ "scene": "fridge",
+ "star": "limao",
+ "characters": {
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "tomate": {
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  },
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "ovo",
+   "tone": "gasps",
+   "text": "Gente! A vó tá no telefone falando de Natal!"
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Pode deixar, minha filha! A ceia esse ano é aqui em casa!",
+   "shot": {
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "tomate",
+   "tone": "excited",
+   "text": "Ceia aqui?! Vai ter festa, vai ter visita!"
+  },
+  {
+   "who": "garrafa",
+   "tone": "dramatically",
+   "text": "Finalmente! Tô guardado pro Natal desde o ano passado!"
+  },
+  {
+   "who": "limao",
+   "tone": "sarcastic",
+   "text": "Calma. Ceia significa geladeira lotada."
+  },
+  {
+   "who": "vo",
+   "tone": "curious",
+   "text": "Hum... vou ter que abrir espaço nessa geladeira."
+  },
+  {
+   "who": "pote",
+   "tone": "whispers",
+   "text": "Abrir espaço... tirando quem?"
+  },
+  {
+   "event": "door",
+   "dur": 1.6
+  },
+  {
+   "who": "ovo",
+   "tone": "shouts",
+   "text": "Ela colou uma lista na porta!"
+  },
+  {
+   "who": "limao",
+   "tone": "nervous",
+   "text": "O primeiro nome da lista é..."
+  }
+ ],
+ "thesis": [
+  "A VÓ AVISOU QUE",
+  "A CEIA É AQUI:"
+ ],
+ "cast": {
+  "pote": {
+   "at": "top_l"
+  },
+  "garrafa": {
+   "at": "top_r"
+  },
+  "tomate": {
+   "at": "mid_l"
+  },
+  "ovo": {
+   "at": "mid_c"
+  },
+  "limao": {
+   "at": "mid_r"
+  },
+  "vo": {
+   "at": "cozinha:c"
+  }
+ },
+ "card": {
+  "title": "CEIA DA VÓ",
+  "sub": "quem sai da geladeira:",
+  "items": [
+   "",
+   "????",
+   "????"
+  ],
+  "hide_first": true
+ },
+ "rendered_with": "cartoon/episode_fridge.py (hand-directed test approved by the owner 11/12/2026)"
+}

@@ -1,0 +1,78 @@
+name: episode2d
+
+# Geladeira da Vó production render, style A v2 (owner approved 11/12/2026):
+# voices (ElevenLabs v3, cast.json) -> cartoon/render2d.py -> release asset <slug>_2d.mp4 (+ a frame grid for QA).
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode JSON path"
+        default: "cartoon/episodes/ep25-neto-olhando.json"
+      release:
+        description: "release tag (normally the slug)"
+        default: ""
+      reuse_audio:
+        description: "true = reuse timeline/mix already in the release (no new TTS)"
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg libcairo2 fontconfig
+          pip install -q cairocffi numpy requests
+          mkdir -p ~/.fonts && cp cartoon/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null
+          fc-list | grep -i "comic relief" | head -2
+      - name: Voices
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ep="${{ github.event.inputs.episode }}"
+          slug=$(python -c "import json;print(json.load(open('$ep'))['slug'])")
+          tag="${{ github.event.inputs.release }}"; [ -z "$tag" ] && tag="$slug"
+          echo "SLUG=$slug" >> "$GITHUB_ENV"; echo "TAG=$tag" >> "$GITHUB_ENV"
+          mkdir -p aud
+          if [ "${{ github.event.inputs.reuse_audio }}" = "true" ]; then
+            gh release download "$tag" -p "${slug}_timeline.json" -p "${slug}_mix.wav" -p "${slug}_voices.txt" -D aud
+          else
+            python cartoon/voices.py "$ep" aud
+          fi
+          cat aud/${slug}_voices.txt
+          for i in 1 2 3 4 5; do
+            (gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "Geladeira da Vó 2D episode") && \
+            gh release upload "$tag" aud/${slug}_timeline.json aud/${slug}_mix.wav aud/${slug}_voices.txt --clobber && break
+            sleep 15
+          done
+      - name: Render
+        run: |
+          mkdir -p out
+          python cartoon/render2d.py "${{ github.event.inputs.episode }}" aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav out/${SLUG}_2d.mp4 2>&1 | tail -40
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/${SLUG}_2d.mp4); echo "duration $dur"
+          ffmpeg -loglevel error -y -i out/${SLUG}_2d.mp4 -vf "fps=1/2,scale=180:-1,tile=8x3" -frames:v 1 out/${SLUG}_grid.jpg
+      - name: Upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3 4 5; do
+            gh release upload "$TAG" out/${SLUG}_2d.mp4 out/${SLUG}_grid.jpg --clobber && break
+            sleep 15
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: episode
+          path: |
+            out/*
+            aud/*

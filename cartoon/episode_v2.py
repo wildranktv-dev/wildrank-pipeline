@@ -380,7 +380,7 @@ def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA
         g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0.2, 0.15, 0.1, 0.22)
         c.set_source(g); c.paint()
         y0 = 160
-        if t < 6.2:
+        if t < 6.2 and thesis and thesis[0]:
             c.set_source_rgba(*D.PAPER, 0.85); c.rectangle(0, 95, W, 150); c.fill()
             text(c, thesis[0], W / 2, 150, 46, D.INK)
             text(c, thesis[1], W / 2, 205, 46, (0.6, 0.14, 0.12))

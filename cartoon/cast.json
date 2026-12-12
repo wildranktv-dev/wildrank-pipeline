@@ -87,64 +87,36 @@
  "banana": {
   "tone": "dramatically",
   "speed_min": 1.08,
-  "recast": {
-   "gender": "female",
-   "age": "young",
-   "search": "Expressive"
-  }
+  "voice_name": "BR Evelin Perdomo - Smooth and Ex"
  },
  "maca": {
   "tone": "sarcastic",
   "speed_min": 1.06,
-  "recast": {
-   "gender": "female",
-   "age": "middle_aged",
-   "search": "Funny"
-  }
+  "voice_name": "BR Larissa - Vibrant and Playful"
  },
  "abacaxi": {
   "tone": "curious",
   "speed_min": 1.02,
-  "recast": {
-   "gender": "male",
-   "age": "old",
-   "search": "Funny"
-  }
+  "voice_name": "BR Sergio - Friendly and Encourag"
  },
  "controle": {
   "tone": "mischievously",
   "speed_min": 1.05,
-  "recast": {
-   "gender": "male",
-   "age": "middle_aged",
-   "search": "Funny"
-  }
+  "voice_name": "BR Joe - Confident Idiot"
  },
  "almofada": {
   "tone": "whispers",
   "speed_min": 1.04,
-  "recast": {
-   "gender": "female",
-   "age": "middle_aged",
-   "search": "Sweet"
-  }
+  "voice_name": "BR Gabby - Calming, Smooth and So"
  },
  "pilha": {
   "tone": "excited",
   "speed_min": 1.08,
-  "recast": {
-   "gender": "male",
-   "age": "young",
-   "search": "Energetic"
-  }
+  "voice_name": "BR Weverton - Youthful, Energetic"
  },
  "neto": {
   "tone": "excited",
   "speed_min": 1.06,
-  "recast": {
-   "gender": "female",
-   "age": "young",
-   "search": "Cute"
-  }
+  "voice_name": "BR Serena - Cute, Relaxed"
  }
 }

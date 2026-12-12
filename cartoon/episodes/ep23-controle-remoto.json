@@ -1,0 +1,142 @@
+{
+ "slug": "ep23-controle-remoto",
+ "title": "POV: na casa da vó, quem manda é o controle remoto",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "sala",
+ "star": "controle",
+ "thesis": [
+  "NA CASA DA VÓ,",
+  "QUEM MANDA É ELE:"
+ ],
+ "characters": {
+  "controle": {
+   "br": {
+    "gender": "male",
+    "age": "middle_aged"
+   },
+   "pitch": 0.98,
+   "speed": 1.06
+  },
+  "almofada": {
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "pitch": 1.02,
+   "speed": 1.05
+  },
+  "pilha": {
+   "br": {
+    "gender": "male",
+    "age": "young"
+   },
+   "pitch": 1.12,
+   "speed": 1.1
+  },
+  "neto": {
+   "br": {
+    "gender": "female",
+    "age": "young"
+   },
+   "pitch": 1.18,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "controle",
+   "tone": "mischievously",
+   "text": "Controle da vó. Embrulhado no plástico desde 2009."
+  },
+  {
+   "who": "almofada",
+   "tone": "whispers",
+   "text": "Relaxa, chefe. Ninguém te acha aqui embaixo."
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "VÓ! Cadê o controle? Quero ver desenho!"
+  },
+  {
+   "who": "controle",
+   "tone": "nervous, whispers",
+   "text": "Almofada... segura firme."
+  },
+  {
+   "event": "lift",
+   "dur": 1.2
+  },
+  {
+   "who": "controle",
+   "tone": "screaming",
+   "text": "AAAAH! Fui descoberto!"
+  },
+  {
+   "who": "controle",
+   "tone": "shouts, panicking",
+   "text": "Pilha! Plano B!"
+  },
+  {
+   "who": "pilha",
+   "tone": "shouts, dramatically",
+   "text": "Vai, chefe! Eu me sacrifico!"
+  },
+  {
+   "event": "fall",
+   "dur": 1.4
+  },
+  {
+   "who": "neto",
+   "tone": "disappointed",
+   "text": "Vó... quebrou."
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Quebrou nada. Me dá aqui."
+  },
+  {
+   "event": "tap",
+   "dur": 1.4
+  },
+  {
+   "who": "controle",
+   "tone": "laughs, mischievously",
+   "text": "Ai... só ela sabe me ligar."
+  },
+  {
+   "who": "neto",
+   "tone": "curious",
+   "text": "Por que ele só funciona com você?"
+  },
+  {
+   "who": "vo",
+   "tone": "mischievously",
+   "text": "Porque ele sabe quem paga a pilha."
+  }
+ ],
+ "cast": {
+  "almofada": {
+   "at": "sofa_l"
+  },
+  "controle": {
+   "at": "sofa_c"
+  },
+  "pilha": {
+   "at": "sofa_r"
+  },
+  "neto": {
+   "at": "floor_l"
+  },
+  "vo": {
+   "at": "floor_r"
+  }
+ },
+ "rendered_with": "cartoon/episode_v2.py (hand-directed test approved by the owner 11/12/2026)"
+}

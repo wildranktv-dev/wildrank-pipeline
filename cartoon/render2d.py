@@ -1,0 +1,505 @@
+#!/usr/bin/env python3
+"""Geladeira da Vó production renderer, style A v2 (approved by the owner 11/12/2026).
+
+Episode JSON + voices (timeline/mix from voices.py) -> vertical video with one camera per line, sets built in
+depth, v2 characters (cartoon/design_b.py), lip-sync from the voice, squash and stretch, effects and sound design.
+
+    python cartoon/render2d.py <episode.json> <timeline.json> <mix.wav> <out.mp4>
+
+Shot direction ("decupagem") is automatic and can be overridden per line with "shot" (see cartoon/SHOTS.md).
+"""
+import json
+import math
+import sys
+import wave
+from pathlib import Path
+
+import cairocffi as cairo
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).parent))
+import design_b as D  # noqa: E402
+import episode_v2 as E  # noqa: E402
+import episode_fridge as FR  # noqa: E402
+import scene_test as ST  # noqa: E402
+from scene_test import Cam, lerp, ease  # noqa: E402
+
+W, H, F, SR = E.W, E.H, 900.0, E.SR
+TARGET_Y = 760          # where the subject's face lands on screen (captions live on top)
+HUMANS = {"vo", "neto"}
+
+# ---------------------------------------------------------------- moods
+# universal moods -> each character's own drawn expressions
+MOODS = {
+    "ovo": dict(neutral="happy", happy="happy", excited="happy", sad="whisper", scared="panic", shout="panic", sneaky="whisper",
+                sarcastic="whisper", nervous="panic", dramatic="panic", love="happy"),
+    "pote": dict(neutral="proud", happy="proud", excited="proud", sad="busted", scared="busted", shout="busted", sneaky="sneaky",
+                 sarcastic="sneaky", nervous="busted", dramatic="busted", love="proud"),
+    "limao": dict(neutral="sarcastic", happy="sarcastic", excited="sarcastic", sad="nervous", scared="scared", shout="scared",
+                  sneaky="sarcastic", sarcastic="sarcastic", nervous="nervous", dramatic="scared", love="sarcastic"),
+    "tomate": dict(neutral="excited", happy="excited", excited="excited", sad="scared", scared="scared", shout="shout",
+                   sneaky="excited", sarcastic="excited", nervous="scared", dramatic="shout", love="excited"),
+    "garrafa": dict(neutral="proud", happy="proud", excited="dramatic", sad="dramatic", scared="scared", shout="scared",
+                    sneaky="proud", sarcastic="proud", nervous="scared", dramatic="dramatic", love="proud"),
+    "controle": dict(neutral="smug", happy="smug", excited="smug", sad="nervous", scared="scream", shout="scream", sneaky="smug",
+                     sarcastic="smug", nervous="nervous", dramatic="scream", love="love", dead="dead"),
+    "almofada": dict(neutral="whisper", happy="happy", excited="happy", sad="whisper", scared="gasp", shout="gasp", sneaky="whisper",
+                     sarcastic="whisper", nervous="gasp", dramatic="gasp", love="happy"),
+    "pilha": dict(neutral="heroic", happy="heroic", excited="heroic", sad="fallen", scared="panic", shout="panic", sneaky="heroic",
+                  sarcastic="heroic", nervous="panic", dramatic="heroic", love="heroic", dead="fallen"),
+    "vo": dict(neutral="sly", happy="laugh", excited="laugh", sad="stern", scared="stern", shout="stern", sneaky="sly",
+               sarcastic="sly", nervous="stern", dramatic="stern", love="laugh"),
+    "neto": dict(neutral="sly", happy="sly", excited="shout", sad="sad", scared="shout", shout="shout", sneaky="sly",
+                 sarcastic="sly", nervous="sad", dramatic="shout", love="sly"),
+}
+TONE_MOOD = [("shout", "shout"), ("scream", "shout"), ("panick", "shout"), ("offended", "shout"), ("gasp", "scared"),
+             ("nervous", "nervous"), ("whisper", "sneaky"), ("mischiev", "sneaky"), ("sarcas", "sarcastic"), ("sigh", "sad"),
+             ("disappoint", "sad"), ("cry", "sad"), ("dramatic", "dramatic"), ("laugh", "happy"), ("cheerful", "happy"),
+             ("excited", "excited"), ("curious", "neutral")]
+INTENSE = ("shout", "scream", "panick", "gasp", "offended")
+
+
+def mood_of(tone):
+    t = (tone or "").lower()
+    for k, m in TONE_MOOD:
+        if k in t:
+            return m
+    return "neutral"
+
+
+def expr(name, mood):
+    m = MOODS.get(name, {})
+    return m.get(mood) or m.get("neutral") or mood
+
+
+# ---------------------------------------------------------------- character sizes (measured once from the drawings)
+_HPX = {}
+
+
+def hpx(name):
+    """Drawn height in px at s=1 (bounding box of the character at its neutral mood)."""
+    if name not in _HPX:
+        S = cairo.ImageSurface(cairo.FORMAT_A8, 900, 1300)
+        c = cairo.Context(S)
+        E.FN[name](c, 450, 1200, 1.0, expr(name, "neutral"), 1)
+        a = np.frombuffer(S.get_data(), np.uint8).reshape(1300, S.get_stride())[:, :900]
+        ys = np.where(a.max(axis=1) > 40)[0]
+        _HPX[name] = float(1200 - ys.min()) if len(ys) else 300.0
+    return _HPX[name]
+
+
+SIZE = {"vo": 0.75, "neto": 0.72, "controle": 0.5, "garrafa": 0.5, "pilha": 0.36}
+
+
+def size_of(name, cast):
+    return cast.get(name, {}).get("size", SIZE.get(name, 0.47))
+
+
+def world_h(name, size):
+    return hpx(name) * E.K * size
+
+
+# ---------------------------------------------------------------- scenes and places
+SCENES = {
+    "fridge": {"places": {"top_l": (-0.55, FR.TOP, FR.ZC), "top_c": (0.0, FR.TOP, FR.ZC), "top_r": (0.55, FR.TOP, FR.ZC),
+                          "mid_l": (-0.72, FR.MID, FR.ZC), "mid_c": (0.08, FR.MID, FR.ZC), "mid_r": (0.8, FR.MID, FR.ZC),
+                          "bot_l": (-0.6, 0.0, FR.ZC), "bot_c": (0.0, 0.0, FR.ZC), "bot_r": (0.6, 0.0, FR.ZC)},
+               "order": ["mid_c", "mid_r", "mid_l", "top_l", "top_r", "bot_l", "bot_r", "top_c", "bot_c"],
+               "wide": (0.0, 1.45, -0.3, 630), "zmax": FR.FRONT - 0.15},
+    "sala": {"places": {"sofa_l": (-0.55, 0.45, 6.05), "sofa_c": (0.25, 0.45, 6.2), "sofa_r": (0.95, 0.45, 6.05),
+                        "floor_l": (-0.75, 0.0, 4.3), "floor_c": (0.0, 0.0, 4.6), "floor_r": (1.0, 0.0, 5.0), "back": (-1.5, 0.0, 7.2)},
+             "order": ["sofa_c", "sofa_l", "sofa_r", "floor_l", "floor_r", "floor_c", "back"],
+             "wide": (0.0, 0.62, 0.6, 790), "zmax": 99},
+    "cozinha": {"places": {"c": (1.0, 0.0, 7.6), "l": (-0.3, 0.0, 7.2), "r": (2.0, 0.0, 8.2), "front": (0.6, 0.0, 6.0)},
+                "order": ["c", "l", "r", "front"], "wide": (1.0, 1.3, 3.0, 640), "zmax": 99},
+}
+
+
+def layout(ep):
+    """Place every character of the episode: cast[name].at, else the scene's next free place. Humans who are
+    not placed in the main scene live in the kitchen (cut to them when they speak)."""
+    scene = ep.get("scene", "fridge")
+    if scene not in SCENES:
+        scene = "fridge"
+    cast = {k: dict(v) for k, v in ep.get("cast", {}).items()}
+    names = list(ep.get("characters", {}).keys())
+    used = {v.get("at") for v in cast.values()}
+    for n in names:
+        if n not in E.FN:
+            continue
+        cast.setdefault(n, {})
+        if cast[n].get("at"):
+            continue
+        if n in HUMANS and scene == "fridge":
+            cast[n]["at"] = "cozinha:c" if "cozinha:c" not in used else "cozinha:l"
+        else:
+            free = [p for p in SCENES[scene]["order"] if p not in used]
+            cast[n]["at"] = free[0] if free else SCENES[scene]["order"][0]
+        used.add(cast[n]["at"])
+    for n, v in cast.items():
+        at = v["at"]
+        sc, pl = (at.split(":", 1) if ":" in at else (scene, at))
+        v["scene"], v["pos"] = sc, SCENES[sc]["places"][pl]
+    return scene, cast
+
+
+# ---------------------------------------------------------------- automatic shot direction
+def direct(ep, tl):
+    """One shot per timeline item (line or event). A line's "shot" dict overrides any field."""
+    scene, cast = layout(ep)
+    shots, open_ = [], False
+    prev_speaker = None
+    src = ep.get("lines", [])
+    for i, it in enumerate(tl):
+        if i < len(src):  # tone and shot hints come from the episode script (the timeline drops the tone)
+            it = dict(src[i], **it)
+        s = {"i": i, "t0": 0.0 if i == 0 else it["start"] - 0.1, "scene": scene, "fx": [], "react": {}, "anim": {}}
+        if it.get("event"):
+            ev = it["event"]
+            if ev == "door":
+                open_ = True
+                s.update(cam="pov", move="still", fx=["door"])
+                if not it.get("stay_open"):
+                    s["closes"] = True
+            elif ev == "close":
+                open_ = False
+                s.update(cam="wide", move="still", fx=["dark"])
+            else:
+                tgt = it.get("target")
+                s.update(cam="medium" if tgt else "group", on=tgt, move="push", fx=["whoosh"])
+                if ev == "turn":
+                    s["react"] = {n: "scared" for n in cast}
+                    s["look"] = tgt
+        else:
+            who, mood = it["who"], mood_of(it.get("tone", ""))
+            s.update(on=who, mood=mood)
+            home = cast.get(who, {}).get("scene", scene)
+            intense = any(k in (it.get("tone") or "").lower() for k in INTENSE)
+            if who in HUMANS and home != scene:
+                if scene == "fridge" and open_:
+                    s.update(cam="pov", move="still", fx=["door_open"])
+                else:
+                    s.update(scene=home, cam="medium" if len(shots) % 2 else "close", move="push")
+            elif i == 0:
+                s.update(cam="wide", move="push")
+            elif intense:
+                s.update(cam="xclose", move="still", fx=["shake"])
+            elif mood == "dramatic":
+                s.update(cam="low", move="push", fx=["rays"])
+            elif mood == "sneaky":
+                s.update(cam="close", move="push")
+            elif prev_speaker and prev_speaker != who and len(shots) % 3 == 2 and cast.get(prev_speaker, {}).get("scene") == home:
+                s.update(cam="two", on2=prev_speaker, move="pan")
+            else:
+                s.update(cam=["close", "medium", "high"][len(shots) % 3], move=["push", "pull", "push"][len(shots) % 3])
+            if mood in ("excited", "happy") and who not in HUMANS:
+                s["anim"] = {who: "jump"}
+                if mood == "excited":
+                    s["fx"] = s["fx"] + ["confetti"]
+            if scene == "fridge" and open_:
+                s["fx"] = s["fx"] + ["light"]
+            prev_speaker = who
+        s.update(it.get("shot", {}))  # manual override from the episode JSON
+        if s.get("closes"):
+            open_ = False
+        shots.append(s)
+    return scene, cast, shots
+
+
+# ---------------------------------------------------------------- cameras
+def frame_cam(s, cast, u):
+    sc = SCENES[s["scene"]]
+    kind, mv = s.get("cam", "close"), s.get("move", "still")
+    k_mv = {"push": lerp(1.12, 0.9, ease(u)), "pull": lerp(0.9, 1.12, ease(u)), "still": lerp(1.02, 0.98, u)}.get(mv, 1.0)
+    if kind in ("wide", "group", "pov") or not s.get("on") or s.get("on") not in cast:
+        X, Y, Z0, HZ = sc["wide"]
+        if kind == "group" and s.get("scene") == "fridge":
+            Z0 = 0.5
+        if kind == "group" and s.get("scene") == "sala":
+            Z0 = 1.6
+        z0 = Z0 + (1 - k_mv) * 3.0
+        return Cam(X + (0.15 * (u - 0.5) if mv == "pan" else 0), Y, HZ, z0)
+    a = cast[s["on"]]
+    X, Y, Z = a["pos"]
+    hw = world_h(s["on"], size_of(s["on"], cast))
+    human = s["on"] in HUMANS
+    fy = Y + hw * (0.8 if human else 0.55)
+    if human:
+        fy = Y + hw * 0.78
+        d = hw * {"close": 0.6, "medium": 0.95, "xclose": 0.42, "low": 0.75, "high": 0.8, "two": 0.9}.get(kind, 0.6)
+    else:
+        d = hw * 3.4 * {"close": 1.0, "medium": 1.8, "xclose": 0.62, "low": 0.95, "high": 1.3, "two": 1.0}.get(kind, 1.0)
+    cx = X
+    if kind == "two" and s.get("on2") in cast:
+        X2 = cast[s["on2"]]["pos"][0]
+        cx = (X + X2) / 2
+        d = max(d, (abs(X - X2) / 2 + 0.35) / 0.38)
+    d *= k_mv
+    if mv == "pan":
+        cx += 0.12 * (u - 0.5) * d
+    z0 = min(Z - d, sc["zmax"])
+    d = Z - z0
+    h = fy + {"low": -0.2 * d, "high": 0.3 * d}.get(kind, 0.0)
+    hz = TARGET_Y - F * (h - fy) / d
+    return Cam(cx, h, hz, z0)
+
+
+# ---------------------------------------------------------------- per-frame shot builder
+def build(ep, tl):
+    scene, cast, shots = direct(ep, tl)
+    total_end = tl[-1]["end"]
+    out = []
+    for j, s in enumerate(shots):
+        t_next = shots[j + 1]["t0"] if j + 1 < len(shots) else total_end + 2.0
+
+        def fn(t, u, s=s, t_next=t_next):
+            sc = s["scene"]
+            cam = frame_cam(s, cast, u)
+            acts = []
+            for n, a in cast.items():
+                if a["scene"] != sc or n not in E.FN:
+                    continue
+                X, Y, Z = a["pos"]
+                mood = s.get("react", {}).get(n) or (s.get("mood") if n == s.get("on") else a.get("idle", "neutral"))
+                anim = s.get("anim", {}).get(n)
+                dy, lean, rot = 0.0, 0.0, 0.0
+                if anim == "jump":
+                    dy = abs(math.sin(t * 7)) * 0.12
+                elif anim == "shake":
+                    lean = 0.06 * math.sin(t * 40)
+                elif anim == "fall":
+                    rot = 1.4 * ease(min(1.0, u * 2))
+                elif anim == "run_in":
+                    q = ease(min(1.0, u * 2.2))
+                    X = lerp(X + 1.4 * (1 if X >= 0 else -1), X, q)
+                    dy = abs(math.sin(t * 16)) * 0.05 * (q < 1)
+                if s.get("look") and n != s["look"] and n in cast and s["look"] in cast:
+                    lean = 0.07 * (1 if cast[s["look"]]["pos"][0] > X else -1)
+                acts.append({"n": n, "X": X, "Y": Y + dy, "Z": Z, "size": size_of(n, cast), "expr": expr(n, mood),
+                             "lean": lean + 0.015 * math.sin(t * 2.2 + X), "rot": rot, "extra": {"gy": Y}})
+            ex = {"kitchen": sc == "cozinha", "sala": sc == "sala", "scene": sc, "fxl": s.get("fx", []), "u": u}
+            fx = s.get("fx", [])
+            if "shake" in fx:
+                ex["shake"] = 10
+            if "rays" in fx and s.get("on") in cast:
+                X, Y, Z = cast[s["on"]]["pos"]
+                ex["rays_at"] = (X, Y + world_h(s["on"], size_of(s["on"], cast)) * 0.6, Z)
+            posts = []
+            if sc == "fridge":
+                posts.append(lambda c, t, b, cam=cam: FR.draw_trims(c, cam, 900 + 11 * b))
+            if "phone" in fx and s.get("on") in cast:
+                posts.append(lambda c, t, b, cam=cam, a=cast[s["on"]], n=s["on"]: phone(c, t, b, cam, a, size_of(n, cast)))
+            if "confetti" in fx:
+                posts.append(lambda c, t, b: FR.confetti_post(c, t))
+            if "door" in fx or "door_open" in fx:
+                who = s.get("on") if s.get("on") in HUMANS else "vo"
+                rise = ease(min(1.0, u * 2.5)) if "door" in fx else 1.0
+                if s.get("closes"):
+                    rise *= 1 - ease(max(0.0, (u - 0.85) / 0.15))
+                mood = s.get("mood", "neutral") if s.get("on") in HUMANS else "neutral"
+                posts.append(lambda c, t, b, rise=rise, who=who, mood=mood: pov_face(c, t, b, who, mood, rise))
+                for a in acts:
+                    a["expr"] = expr(a["n"], "scared")
+            elif "light" in fx:
+                posts.append(lambda c, t, b: warm(c, 0.35))
+            if "dark" in fx:
+                posts.append(lambda c, t, b, u=u: dark(c, 0.75 * math.sin(math.pi * min(1.0, u))))
+            if posts:
+                ex["post"] = lambda c, t, b, posts=posts: [p(c, t, b) for p in posts]
+            return cam, acts, ex
+        out.append((s["t0"], fn))
+    # closing card / "CONTINUA..." for cliffhangers
+    card = ep.get("card")
+    if card or ep.get("ending") == "gancho":
+        out.append((total_end + 0.25, card_shot(card or {}, out[-1][1])))
+    return scene, cast, shots, out
+
+
+def pov_face(c, t, boil, who, mood, rise):
+    g = cairo.RadialGradient(W / 2, H * 0.9, 0, W / 2, H * 0.9, H * 0.9)
+    g.add_color_stop_rgba(0, 1, 0.95, 0.75, 0.75 * rise); g.add_color_stop_rgba(1, 1, 0.95, 0.75, 0.25 * rise)
+    c.set_source(g); c.paint()
+    s = 1.75 if who == "vo" else 2.0
+    yb = H + 820 * s / 1.75 - 640 * rise * s / 1.75
+    D.TALK = None
+    E.FN[who](c, W / 2, yb, s, expr(who, mood), 61 + boil)
+
+
+def phone(c, t, boil, cam, a, size):
+    X, Y, Z = a["pos"]
+    x, yb = cam.p(X, Y, Z); s = cam.scale(Z) * E.K * size
+    hx, hy = x + 175 * s, yb - 470 * s
+    D.shape(c, D.smooth([(hx - 18 * s, hy - 60 * s), (hx + 22 * s, hy - 66 * s), (hx + 30 * s, hy + 70 * s), (hx - 10 * s, hy + 76 * s)], 4), (0.82, 0.25, 0.22), 3, 31 + boil)
+    cord = [(hx + 10 * s + 18 * s * math.sin(k * 1.3 + t * 2), hy + 76 * s + k * 26 * s) for k in range(16)]
+    D.line(c, D.smooth(cord, 4, False), 2.5, 33 + boil)
+    D.noodle_arm(c, x + 70 * s, yb - 330 * s, hx, hy + 30 * s, 40 * s, 35 + boil, lw=4, fingers=4)
+
+
+def warm(c, a):
+    c.set_source_rgba(1, 0.92, 0.7, a * 0.4); c.paint()
+
+
+def dark(c, a):
+    c.set_source_rgba(0.05, 0.05, 0.1, max(0.0, a)); c.paint()
+
+
+def card_shot(card, last):
+    def shot(t, u):
+        def draw(c, t, boil):
+            c.identity_matrix()
+            if card.get("items"):
+                c.set_source_rgb(0.95, 0.94, 0.9); c.paint()
+                D.graphite(c, [(0, 0), (W, 0), (W, H), (0, H)], 5 + boil, dark=0.25, side=(1, 0.3), dense=0.6)
+                c.save(); zoom = 1 + 0.06 * u
+                c.translate(W / 2, H / 2); c.scale(zoom, zoom); c.rotate(-0.04); c.translate(-W / 2, -H / 2)
+                D.shape(c, [(150, 360), (575, 350), (585, 930), (140, 945)], (1, 0.99, 0.94), 4, 7 + boil)
+                for k in range(9):
+                    D.line(c, [(170, 520 + k * 46), (560, 515 + k * 46)], 1.2, 20 + k, (0.6, 0.7, 0.85), 0.3)
+                for tx, ty, rot in ((300, 360, -0.2), (430, 352, 0.25)):
+                    c.save(); c.translate(tx, ty); c.rotate(rot)
+                    c.set_source_rgba(0.95, 0.9, 0.6, 0.85); c.rectangle(-45, -14, 90, 28); c.fill(); c.restore()
+                E.text(c, card.get("title", ""), 362, 450, 48, (0.6, 0.14, 0.12))
+                E.text(c, card.get("sub", ""), 362, 500, 30, D.INK)
+                for k, it in enumerate(card["items"]):
+                    E.text(c, f"{k + 1}. {it}", 200, 575 + k * 70, 40, D.INK if k == 0 else (0.4, 0.38, 0.36), center=False)
+                if card.get("hide_first", True):
+                    E.heart(c, 400, 560, 80, (0.86, 0.3, 0.36), 50 + boil)
+                c.restore()
+            else:
+                c.set_source_rgba(0.05, 0.04, 0.04, 0.55 * min(1.0, u * 3)); c.paint()
+            if u > 0.2:
+                E.text(c, card.get("text", "CONTINUA..."), W / 2, 1110, 62, (0.95, 0.85, 0.3) if not card.get("items") else (0.6, 0.14, 0.12))
+        if card.get("items"):
+            return Cam(0, 1.4, 500, 0), [], {"overlay": draw, "nocap": True}
+        cam, acts, ex = last(t, 1.0)
+        ex = dict(ex, overlay=draw, nocap=True)
+        return cam, acts, ex
+    return shot
+
+
+# ---------------------------------------------------------------- set dispatch
+def room(c, cam, t, seed, ex, t0):
+    sc = ex.get("scene", "fridge")
+    if sc == "cozinha":
+        ST.draw_set(c, cam, seed)
+    elif sc == "sala":
+        E.draw_room(c, cam, t, seed)
+    else:
+        FR.draw_fridge(c, cam, t, seed, ex, t0)
+    if ex.get("rays_at"):
+        x, y = cam.p(*ex["rays_at"])
+        for k in range(18):
+            a = k * 2 * math.pi / 18 + t * 0.6
+            D.line(c, [(x + 130 * math.cos(a), y + 130 * math.sin(a)), (x + 520 * math.cos(a), y + 520 * math.sin(a))], 3, 60 + k, (0.85, 0.65, 0.3), 0.6)
+
+
+# ---------------------------------------------------------------- sound design (generic)
+def make_sfx(ep, scene, shots):
+    def sfx(path, tl, total):
+        n = int((total + 0.5) * SR)
+        out = np.zeros(n, np.float32)
+        rng = np.random.default_rng(3)
+        tt = np.arange(n) / SR
+        lp = lambda x, k: np.convolve(x, np.ones(k) / k, mode="same")  # noqa: E731
+
+        def add(t0, sig, g=1.0):
+            s0 = int(t0 * SR); e = min(n, s0 + len(sig))
+            if 0 <= s0 < n:
+                out[s0:e] += g * sig[: e - s0]
+
+        def env(L, a, d):
+            x = np.arange(L) / SR
+            return np.minimum(1, x / a) * np.exp(-x / d)
+
+        def tone_(f, L):
+            return np.sin(2 * np.pi * f * np.arange(L) / SR)
+
+        # ambience per shot: fridge hum / living-room clock / kitchen room tone
+        amb = np.zeros(n, np.float32)
+        hum = 0.02 * np.sin(2 * np.pi * 55 * tt) + 0.012 * np.sin(2 * np.pi * 110 * tt) + 0.006 * lp(rng.standard_normal(n), 30)
+        room_ = 0.004 * lp(rng.standard_normal(n), 40) + 0.004 * np.sin(2 * np.pi * 60 * tt)
+        bounds = [s["t0"] for s in shots] + [total]
+        for j, s in enumerate(shots):
+            a, b = int(bounds[j] * SR), min(n, int(bounds[j + 1] * SR))
+            amb[a:b] = (hum if s["scene"] == "fridge" else room_)[a:b]
+        out += amb
+        if scene == "sala" or any(s["scene"] == "sala" for s in shots):
+            for k in range(int(total)):
+                L = int(0.04 * SR)
+                add(k + 0.05, (tone_(2400 if k % 2 else 1900, L) * env(L, 0.0005, 0.006)).astype(np.float32), 0.1)
+        for j, s in enumerate(shots):
+            t0, t1 = bounds[j], bounds[j + 1]
+            fx = s.get("fx", [])
+            if j:
+                L = int(0.3 * SR)
+                add(max(0, t0 - 0.12), (lp(rng.standard_normal(L), 14) * np.sin(np.linspace(0, np.pi, L)) ** 2).astype(np.float32), 0.1)
+            if "jump" in s.get("anim", {}).values():
+                for k in range(int((t1 - t0) / 0.45)):
+                    L = int(0.22 * SR); f = np.linspace(220, 520, L)
+                    add(t0 + 0.1 + k * 0.45, (np.sin(2 * np.pi * np.cumsum(f) / SR) * env(L, 0.003, 0.09)).astype(np.float32), 0.2)
+            if "run_in" in s.get("anim", {}).values():
+                for k in range(8):
+                    L = int(0.06 * SR)
+                    add(t0 + 0.1 + k * 0.15, (tone_(900, L) * env(L, 0.0005, 0.01)).astype(np.float32), 0.25)
+            if "rays" in fx:
+                for k, f in enumerate((1568, 2093, 2637, 3136)):
+                    L = int(0.25 * SR)
+                    add(t0 + 0.05 + k * 0.07, (tone_(f, L) * env(L, 0.002, 0.08)).astype(np.float32), 0.08)
+            if "shake" in fx:
+                L = int(0.25 * SR)
+                add(t0, (tone_(70, L) * env(L, 0.002, 0.08) + lp(rng.standard_normal(L), 4) * env(L, 0.001, 0.02) * 0.4).astype(np.float32), 0.45)
+            if "door" in fx:
+                L = int(0.15 * SR)
+                add(t0, (lp(rng.standard_normal(L), 3) * env(L, 0.001, 0.03)).astype(np.float32), 0.6)
+                L = int(1.4 * SR)
+                add(t0 + 0.05, (sum(tone_(f, L) for f in (233, 247, 370)) / 3 * env(L, 0.01, 0.6)).astype(np.float32), 0.2)
+                if s.get("closes"):
+                    L = int(0.2 * SR)
+                    add(t1 - 0.3, (tone_(80, L) * env(L, 0.002, 0.05)).astype(np.float32), 0.5)
+            if "dark" in fx:
+                L = int(0.2 * SR)
+                add(t0, (tone_(80, L) * env(L, 0.002, 0.05) + lp(rng.standard_normal(L), 4) * env(L, 0.001, 0.02) * 0.4).astype(np.float32), 0.5)
+            if "whoosh" in fx:
+                L = int(0.5 * SR)
+                add(t0, (lp(rng.standard_normal(L), 10) * np.sin(np.linspace(0, np.pi, L)) ** 2).astype(np.float32), 0.4)
+            if "heart" in fx:
+                for k in range(int((t1 - t0) / 0.6)):
+                    for dt, g in ((0, 0.5), (0.18, 0.35)):
+                        L = int(0.15 * SR)
+                        add(t0 + k * 0.6 + dt, (tone_(55, L) * env(L, 0.003, 0.05)).astype(np.float32), g)
+        end = tl[-1]["end"]
+        ending = ep.get("ending", "")
+        if ending == "gancho":
+            for k, (f, d) in enumerate(((147, 0.25), (139, 0.25), (110, 1.2))):
+                L = int(d * 1.3 * SR)
+                sig = (tone_(f, L) + 0.5 * tone_(f * 2, L) + 0.3 * tone_(f * 3, L)) * env(L, 0.01, d)
+                add(end + 0.25 + k * 0.35, (sig / 1.8).astype(np.float32), 0.3)
+        elif ending in ("final_feliz", "inversao_papeis", "revelacao", "loop"):
+            for k, f in enumerate((523, 659, 784, 1046)):
+                L = int(0.3 * SR)
+                add(end + 0.15 + k * 0.12, (tone_(f, L) * env(L, 0.005, 0.12)).astype(np.float32), 0.12)
+        elif ending in ("plano_falha", "confissao"):
+            for k, f in enumerate((392, 370, 349, 330)):  # sad trombone-ish
+                L = int((0.3 if k < 3 else 0.9) * SR)
+                add(end + 0.15 + k * 0.32, (np.sign(tone_(f, L)) * 0.3 * env(L, 0.02, 0.25 if k < 3 else 0.6)).astype(np.float32), 0.12)
+        out = np.clip(out, -1, 1)
+        with wave.open(str(path), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+            w.writeframes((out * 32767).astype(np.int16).tobytes())
+    return sfx
+
+
+def main(ep_path, tl_path, mix, out):
+    ep = json.loads(Path(ep_path).read_text())
+    tl = json.loads(Path(tl_path).read_text())
+    scene, cast, shots, built = build(ep, tl)
+    for s in shots:
+        print(f"{s['t0']:6.2f}  {s['scene']:7s} {s.get('cam', ''):7s} {s.get('on') or '':9s} {s.get('move', ''):5s} {','.join(s.get('fx', []))}")
+
+    tail = 2.4 if (ep.get("card") or ep.get("ending") == "gancho") else 1.4
+    E.main(tl_path, mix, out, room=room, shotfn=lambda _tl: built, sfxfn=make_sfx(ep, scene, shots),
+           thesis=tuple(ep.get("thesis", ["", ""])[:2]), tail=tail, hz_shift=0)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:5])
