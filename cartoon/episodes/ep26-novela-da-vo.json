@@ -1,0 +1,138 @@
+{
+ "slug": "ep26-novela-da-vo",
+ "title": "POV: a TV da vó fica ligada na novela pra ninguém",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "sala",
+ "star": "controle",
+ "thesis": [
+  "A TV DA VÓ FICA LIGADA",
+  "PRA NINGUÉM:"
+ ],
+ "cast": {
+  "almofada": {
+   "at": "sofa_l"
+  },
+  "controle": {
+   "at": "sofa_c"
+  },
+  "pilha": {
+   "at": "sofa_r"
+  },
+  "neto": {
+   "at": "floor_l"
+  },
+  "vo": {
+   "at": "cozinha:c"
+  }
+ },
+ "lines": [
+  {
+   "who": "almofada",
+   "tone": "gasps, whispers",
+   "text": "Alerta! O neto quer trocar a novela da vó!"
+  },
+  {
+   "who": "controle",
+   "tone": "nervous",
+   "text": "Ninguém troca a novela da vó. É LEI nessa sala!"
+  },
+  {
+   "who": "neto",
+   "tone": "mischievously",
+   "text": "A vó tá na cozinha treinando a ceia. Ninguém tá vendo."
+  },
+  {
+   "event": "tap",
+   "dur": 1.1,
+   "shot": {
+    "on": "controle",
+    "cam": "close",
+    "fx": [
+     "whoosh"
+    ],
+    "react": {
+     "controle": "scared"
+    }
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "shouts, panicking",
+   "text": "Trocou pro DESENHO! Pilha, plano B!"
+  },
+  {
+   "who": "pilha",
+   "tone": "shouts, dramatically",
+   "text": "Eu me desligo! Sem pilha, ninguém troca mais nada!"
+  },
+  {
+   "event": "fall",
+   "dur": 1.3,
+   "shot": {
+    "on": "pilha",
+    "anim": {
+     "pilha": "fall"
+    },
+    "react": {
+     "controle": "scared"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "Valeu, Pilha! Agora fica no desenho pra sempre!"
+  },
+  {
+   "who": "controle",
+   "tone": "crying, shouts",
+   "text": "NÃÃÃO! O plano B travou no desenho!"
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, offended",
+   "text": "Quem mexeu na minha NOVELA?! Eu tô ouvindo daqui!",
+   "shot": {
+    "cam": "xclose",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "nervous, whispers",
+   "text": "Pilha... volta. Volta AGORA.",
+   "shot": {
+    "cam": "two",
+    "on2": "pilha",
+    "react": {
+     "pilha": "dead"
+    }
+   }
+  }
+ ],
+ "characters": {
+  "almofada": {
+   "pitch": 1.02,
+   "speed": 1.05
+  },
+  "controle": {
+   "pitch": 0.98,
+   "speed": 1.06
+  },
+  "pilha": {
+   "pitch": 1.12,
+   "speed": 1.1
+  },
+  "neto": {
+   "pitch": 1.18,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ }
+}

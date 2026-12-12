@@ -1,0 +1,135 @@
+{
+ "slug": "ep28-leva-um-pouquinho",
+ "title": "POV: a vó falou pra visita \"leva um pouquinho\"",
+ "arc": "avulso",
+ "ending": "virada_interna",
+ "scene": "fridge",
+ "star": "pote",
+ "thesis": [
+  "TODA VÓ FALA ISSO",
+  "PRA VISITA:"
+ ],
+ "cast": {
+  "pote": {
+   "at": "mid_c"
+  },
+  "ovo": {
+   "at": "mid_l"
+  },
+  "limao": {
+   "at": "mid_r"
+  },
+  "tomate": {
+   "at": "top_l"
+  },
+  "vo": {
+   "at": "cozinha:c"
+  },
+  "neto": {
+   "at": "cozinha:l"
+  }
+ },
+ "lines": [
+  {
+   "who": "pote",
+   "tone": "shouts, panicking",
+   "text": "SOCORRO! A vó falou \"leva um pouquinho\"!"
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps",
+   "text": "A frase proibida! Pote que sai com visita não volta!"
+  },
+  {
+   "who": "limao",
+   "tone": "sarcastic",
+   "text": "Você sabe bem. Você É o pote da vizinha."
+  },
+  {
+   "who": "tomate",
+   "tone": "crying, dramatically",
+   "text": "Adeus, Pote! Manda notícia!"
+  },
+  {
+   "event": "door",
+   "dur": 1.2,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Leva o feijão, minha filha! O pote depois você devolve."
+  },
+  {
+   "who": "pote",
+   "tone": "crying, shouts",
+   "text": "DEPOIS QUANDO?! NINGUÉM DEVOLVE!"
+  },
+  {
+   "who": "neto",
+   "tone": "excited",
+   "text": "Vó! A tia trouxe o pote dela!"
+  },
+  {
+   "who": "vo",
+   "tone": "laughs",
+   "text": "Então passa o feijão pra lá!"
+  },
+  {
+   "event": "close",
+   "dur": 1.0
+  },
+  {
+   "who": "pote",
+   "tone": "laughs, excited",
+   "text": "EU FIQUEI! Eu fiquei!",
+   "shot": {
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "whispers, sarcastic",
+   "text": "Ficou. Vazio. Sem feijão."
+  },
+  {
+   "who": "pote",
+   "tone": "gasps",
+   "text": "Então agora eu sou... SORVETE?!",
+   "shot": {
+    "cam": "xclose",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ],
+ "characters": {
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  },
+  "tomate": {
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.18,
+   "speed": 1.08
+  }
+ }
+}

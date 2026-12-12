@@ -1,0 +1,129 @@
+{
+ "slug": "ep27-ceia-parte2",
+ "title": "POV: a lista de quem sai da geladeira | A Ceia da Vó, parte 2",
+ "arc": "ceia-da-vo",
+ "part": 2,
+ "ending": "revelacao",
+ "scene": "fridge",
+ "star": "garrafa",
+ "thesis": [
+  "A VÓ COLOU A LISTA",
+  "DE QUEM SAI:"
+ ],
+ "cast": {
+  "pote": {
+   "at": "top_l"
+  },
+  "garrafa": {
+   "at": "top_r"
+  },
+  "tomate": {
+   "at": "mid_l"
+  },
+  "ovo": {
+   "at": "mid_c"
+  },
+  "limao": {
+   "at": "mid_r"
+  }
+ },
+ "lines": [
+  {
+   "who": "tomate",
+   "tone": "shouts, offended",
+   "text": "Lista de quem SAI?! Eu sou o molho!"
+  },
+  {
+   "who": "ovo",
+   "tone": "nervous",
+   "text": "E eu sou do bolo da ceia!"
+  },
+  {
+   "who": "pote",
+   "tone": "mischievously",
+   "text": "Pote de sorvete ninguém tira. Vai que é sorvete."
+  },
+  {
+   "who": "garrafa",
+   "tone": "laughs, dramatically",
+   "text": "Coitados. Tô guardado desde o ano passado. Eu SOU o Natal!"
+  },
+  {
+   "who": "limao",
+   "tone": "whispers",
+   "text": "Psiu! Pela fresta dá pra ler a lista."
+  },
+  {
+   "who": "limao",
+   "tone": "gasps",
+   "text": "Primeiro nome... SUCO DE UVA.",
+   "shot": {
+    "cam": "xclose",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "garrafa": "scared"
+    }
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "crying, shouts",
+   "text": "EUUU?! Eu esperei um ANO INTEIRO!"
+  },
+  {
+   "who": "tomate",
+   "tone": "sarcastic",
+   "text": "Ué. Você não era o Natal?"
+  },
+  {
+   "who": "limao",
+   "tone": "nervous",
+   "text": "Calma... tem um asterisco do lado do seu nome."
+  },
+  {
+   "who": "garrafa",
+   "tone": "gasps, crying",
+   "text": "ASTERISCO?! O que isso quer dizer, vó?!",
+   "shot": {
+    "cam": "low",
+    "fx": [
+     "rays"
+    ]
+   }
+  }
+ ],
+ "card": {
+  "title": "CEIA DA VÓ",
+  "sub": "quem sai da geladeira:",
+  "items": [
+   "SUCO DE UVA *",
+   "????",
+   "????"
+  ],
+  "hide_first": false
+ },
+ "characters": {
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "tomate": {
+   "pitch": 1.08,
+   "speed": 1.08
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  }
+ }
+}
