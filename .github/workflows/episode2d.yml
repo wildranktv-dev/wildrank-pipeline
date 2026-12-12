@@ -14,6 +14,9 @@ on:
       reuse_audio:
         description: "true = reuse timeline/mix already in the release (no new TTS)"
         default: "false"
+      audio_from:
+        description: "optional <tag>/<slug> whose timeline/mix to reuse (e.g. teste-2d/teste4-controle)"
+        default: ""
 
 permissions:
   contents: write
@@ -44,7 +47,12 @@ jobs:
           tag="${{ github.event.inputs.release }}"; [ -z "$tag" ] && tag="$slug"
           echo "SLUG=$slug" >> "$GITHUB_ENV"; echo "TAG=$tag" >> "$GITHUB_ENV"
           mkdir -p aud
-          if [ "${{ github.event.inputs.reuse_audio }}" = "true" ]; then
+          af="${{ github.event.inputs.audio_from }}"
+          if [ -n "$af" ]; then
+            gh release download "${af%%/*}" -p "${af#*/}_timeline.json" -p "${af#*/}_mix.wav" -D aud
+            mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json; mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav
+            echo "audio reused from $af" > aud/${slug}_voices.txt
+          elif [ "${{ github.event.inputs.reuse_audio }}" = "true" ]; then
             gh release download "$tag" -p "${slug}_timeline.json" -p "${slug}_mix.wav" -p "${slug}_voices.txt" -D aud
           else
             python cartoon/voices.py "$ep" aud
@@ -58,7 +66,13 @@ jobs:
       - name: Render
         run: |
           mkdir -p out
-          python cartoon/render2d.py "${{ github.event.inputs.episode }}" aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav out/${SLUG}_2d.mp4 2>&1 | tail -40
+          ep="${{ github.event.inputs.episode }}"
+          custom=$(python -c "import json;print(json.load(open('$ep')).get('renderer',''))")
+          if [ -n "$custom" ]; then
+            python "$custom" aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav out/${SLUG}_2d.mp4 2>&1 | tail -20
+          else
+            python cartoon/render2d.py "$ep" aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav out/${SLUG}_2d.mp4 2>&1 | tail -40
+          fi
           dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/${SLUG}_2d.mp4); echo "duration $dur"
           ffmpeg -loglevel error -y -i out/${SLUG}_2d.mp4 -vf "fps=1/2,scale=180:-1,tile=8x3" -frames:v 1 out/${SLUG}_grid.jpg
       - name: Upload

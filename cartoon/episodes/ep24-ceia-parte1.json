@@ -122,5 +122,5 @@
   ],
   "hide_first": true
  },
- "rendered_with": "cartoon/episode_fridge.py (hand-directed test approved by the owner 11/12/2026)"
+ "renderer": "cartoon/episode_fridge.py"
 }

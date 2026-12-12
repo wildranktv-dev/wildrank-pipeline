@@ -138,5 +138,5 @@
    "at": "floor_r"
   }
  },
- "rendered_with": "cartoon/episode_v2.py (hand-directed test approved by the owner 11/12/2026)"
+ "renderer": "cartoon/episode_v2.py"
 }
