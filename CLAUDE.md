@@ -161,8 +161,8 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 ## Owner, 10/12/2026: every voice has a body, new places, decisions from the numbers
 - Every new character with a voice gets a drawing on screen (v2 drawing in design_b.py, checked on a PNG sheet before the
   render). No more voice-only characters (the new ice cream of ep13 and the caipira eggs of ep14 were voice-only: build
-  them the next time they appear). Only exception: the Vó, who stays off screen by design (at most her hand/apron at
-  the door) unless the owner decides otherwise.
+  them the next time they appear). The vó and the neto appear on screen too (owner, 11/12/2026: people may appear;
+  v2 drawings `vo` and `neto`).
 - Stories are NOT limited to the fridge interior. Build new environments in render2d.py (`"scene"` in the episode
   JSON): kitchen counter/pia, freezer, the fruit bowl, the feira bag, the lunch box, the fridge of ANOTHER grandma
   (rival/visiting fridge), the Christmas table, a dream sequence (a character dreams: soft color grade, floating set).
@@ -200,7 +200,7 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
   "generic, repetitive or template-based" content. `cartoon/STORY_BIBLE.md` is now the series bible: read it before
   writing any episode; it wins over older habits in this file.
 - Daily chapter: every day the 18:00 episode is the next chapter of the running arc (topics-geladeira.md, Arc 1 "A Ceia
-  da Vó" 15–24/12, then Arc 2 "A Geladeira Nova"); 12:00 and 21:00 may be standalone but carry a subplot or callback.
+  da Vó" 12–24/12, then Arc 2 "A Geladeira Nova"); 12:00 and 21:00 may be standalone but carry a subplot or callback.
   Characters remember earlier episodes. Each chapter resolves a small conflict AND opens a new question.
 - Every episode JSON declares "arc" (slug or "avulso"), "part" (arc chapters), "ending" (type from the bible), "scene",
   and gives every spoken line a "tone" (acting direction for Eleven v3: excited, whispers, shouts, sarcastic, nervous,
@@ -213,8 +213,7 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
   same ending type as either of the last 2, never the same star as either of the last 2, door beat not 4 in a row.
 - New arc characters (Peru, Pavê) get a v2 drawing in design_b.py before their chapter, per the 10/12 rule.
 - Owner, 11/12/2026 (later): the series covers the whole house of the vó, not only the fridge (fruit bowl, cupboard,
-  sink, living room, garden), each with a fixed cast; the neto is a recurring off-face character (hand/sleeve only, like
-  the vó). Every episode needs a clear twist and one strong emotional beat (shouting, real disappointment, crying,
+  sink, living room, garden), each with a fixed cast; the neto is a recurring character drawn on screen, like the vó. Every episode needs a clear twist and one strong emotional beat (shouting, real disappointment, crying,
   victory laugh before the fall); use up to two tags per line ("shouts, offended"), CAPS on the word that explodes,
   stretched vowels on screams. Visual style A (hand-drawn) with one shot per line is the approved direction.
 - Owner, 11/12/2026 (night): approved the 2D v2 test episodes ("Pode seguir assim! Tudo novo segue nesse estilo
