@@ -153,6 +153,8 @@ def direct(ep, tl):
     for i, it in enumerate(tl):
         if i < len(src):  # tone and shot hints come from the episode script (the timeline drops the tone)
             it = dict(src[i], **it)
+            if "shot" in src[i] or "shot" in it:  # the script's current shot wins over a stale one in a reused timeline
+                it["shot"] = src[i].get("shot", {})
         s = {"i": i, "t0": 0.0 if i == 0 else it["start"] - 0.1, "scene": scene, "fx": [], "react": {}, "anim": {}}
         if it.get("event"):
             ev = it["event"]
