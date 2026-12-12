@@ -147,7 +147,23 @@ def brow(c, x, y, w, ang, thick, seed, color=INK):
     path(c, wob(top + bot[::-1], 0.5, seed)); c.set_source_rgb(*color); c.fill()
 
 
+TALK = None  # set by the episode renderer: mouth openness 0..1 of the character being drawn while it speaks
+
+
 def mouth(c, x, y, w, kind, seed, lw=4.5, open_=1.0):
+    if TALK is not None and TALK > 0.12 and kind != "scream":
+        k = min(1.0, TALK)
+        pts = smooth([(x - w * (0.3 + 0.1 * k), y), (x, y - w * 0.08), (x + w * (0.32 + 0.1 * k), y + w * 0.02),
+                      (x + w * 0.12, y + w * (0.12 + 0.45 * k)), (x - w * 0.18, y + w * (0.1 + 0.42 * k))], 6)
+        shape(c, pts, (0.2, 0.08, 0.07), lw, seed)
+        if k > 0.45:
+            c.save(); path(c, pts); c.clip()
+            c.set_source_rgb(0.85, 0.42, 0.42); c.arc(x, y + w * (0.12 + 0.45 * k), w * 0.22, 0, 7); c.fill()
+            c.set_source_rgb(1, 0.99, 0.95); c.rectangle(x - w, y - w * 0.2, 2 * w, w * 0.16); c.fill()
+            c.restore(); line(c, pts, lw, seed, closed=True)
+        return
+    if TALK is not None and kind == "scream":
+        open_ = 0.55 + 0.55 * min(1.0, TALK)
     if kind == "smirk":
         line(c, smooth([(x - w * 0.5, y - w * 0.02), (x - w * 0.1, y + w * 0.12), (x + w * 0.35, y + w * 0.02), (x + w * 0.55, y - w * 0.16)], 6, False), lw, seed)
         line(c, [(x + w * 0.5, y - w * 0.2), (x + w * 0.6, y - w * 0.1)], lw * 0.7, seed + 1)  # dimple
@@ -212,7 +228,7 @@ SK = (0.93, 0.8, 0.68)
 def controle(c, x, yb, s, expr, seed):
     """The boss remote: tall, slightly bent, frog eyes on top, shaggy moustache, plastic wrap + tape."""
     h, w = 330 * s, 118 * s
-    lean = {"smug": -14, "scream": 0, "love": 18}[expr] * s
+    lean = {"smug": -14, "scream": 0, "love": 18, "nervous": -6, "dead": 24}[expr] * s
     stretch = 1.18 if expr == "scream" else 1.0
     top = yb - h * stretch
     body = smooth([(x - w * 0.46, yb), (x - w * 0.5, yb - h * 0.5 * stretch), (x - w * 0.44, top + 20 * s), (x - w * 0.1, top),
@@ -255,6 +271,24 @@ def controle(c, x, yb, s, expr, seed):
         mouth(c, fx, fy + 26 * s, 74 * s, "scream", seed + 34, open_=1.0)
         noodle_arm(c, x - w * 0.5, yb - h * 0.55, fx - 70 * s, fy + 30 * s, -30 * s, seed + 1)
         noodle_arm(c, x + w * 0.5, yb - h * 0.55, fx + 74 * s, fy + 26 * s, 30 * s, seed + 2)
+    elif expr == "nervous":
+        eye(c, fx - 30 * s, fy - 26 * s, 32 * s, (-0.8, 0.1), 0.2, -0.1, skin=skin, seed=seed + 30, pupil=0.2)
+        eye(c, fx + 30 * s, fy - 28 * s, 34 * s, (-0.8, 0.1), 0.2, 0.1, skin=skin, seed=seed + 31, pupil=0.2)
+        brow(c, fx - 32 * s, fy - 70 * s, 50 * s, -0.4, 8 * s, seed + 32); brow(c, fx + 32 * s, fy - 74 * s, 50 * s, 0.4, 8 * s, seed + 33)
+        line(c, [(fx - 30 * s, fy + 50 * s), (fx - 15 * s, fy + 42 * s), (fx, fy + 50 * s), (fx + 15 * s, fy + 42 * s), (fx + 30 * s, fy + 50 * s)], 4.5, seed + 34)
+        for k in range(2):
+            shape(c, [(fx + 72 * s, fy - 60 * s + k * 34 * s), (fx + 82 * s, fy - 38 * s + k * 34 * s), (fx + 72 * s, fy - 30 * s + k * 34 * s), (fx + 62 * s, fy - 38 * s + k * 34 * s)], (0.62, 0.8, 0.95), 2, seed + 35 + k)
+        noodle_arm(c, x - w * 0.45, yb - h * 0.45, x - w * 0.8, yb - h * 0.25, -20 * s, seed + 1)
+        noodle_arm(c, x + w * 0.48, yb - h * 0.45, fx + 30 * s, fy + 60 * s, 30 * s, seed + 2)
+    elif expr == "dead":
+        for side in (-1, 1):
+            ex = fx + side * 30 * s
+            line(c, [(ex - 16 * s, fy - 40 * s), (ex + 16 * s, fy - 8 * s)], 6, seed + 30 + side)
+            line(c, [(ex - 16 * s, fy - 8 * s), (ex + 16 * s, fy - 40 * s)], 6, seed + 32 + side)
+        line(c, smooth([(fx - 30 * s, fy + 52 * s), (fx, fy + 44 * s), (fx + 30 * s, fy + 54 * s)], 5, False), 4, seed + 34)
+        shape(c, D_tongue(fx + 12 * s, fy + 52 * s, s), (0.85, 0.42, 0.42), 2.5, seed + 36)
+        noodle_arm(c, x - w * 0.45, yb - h * 0.45, x - w * 0.75, yb - h * 0.1, -10 * s, seed + 1)
+        noodle_arm(c, x + w * 0.48, yb - h * 0.45, x + w * 0.78, yb - h * 0.08, 10 * s, seed + 2)
     else:  # love
         eye(c, fx - 28 * s, fy - 22 * s, 30 * s, (0.2, -0.3), 0.62, 0.05, skin=skin, seed=seed + 30)
         eye(c, fx + 28 * s, fy - 24 * s, 31 * s, (0.2, -0.3), 0.6, -0.05, skin=skin, seed=seed + 31)
@@ -265,7 +299,7 @@ def controle(c, x, yb, s, expr, seed):
         noodle_arm(c, x - w * 0.48, yb - h * 0.45, fx - 20 * s, fy + 92 * s, -40 * s, seed + 1)
         noodle_arm(c, x + w * 0.48, yb - h * 0.45, fx + 20 * s, fy + 94 * s, 40 * s, seed + 2)
     # shaggy boss moustache (over the mouth top)
-    if expr != "scream":
+    if expr not in ("scream", "dead"):
         my = fy + 30 * s
         for side in (-1, 1):
             m = shaggy(fx + side * 24 * s, my, 30 * s, 13 * s, seed + 40 + side, spikes=10, jag=0.28)
@@ -286,6 +320,84 @@ def curls(c, cx, cy, rx, ry, seed, n=16, col=(0.88, 0.87, 0.85), a0=math.pi * 0.
     for k in range(7):
         px, py = cx + r.uniform(-rx * 0.5, rx * 0.5), cy + r.uniform(-ry * 0.4, ry * 0.1)
         line(c, ell(px, py, rx * 0.12, rx * 0.1, 10, 0.5, 5.2), 1.5, seed + 60 + k, (0.6, 0.6, 0.6))
+
+
+def D_tongue(x, y, s):
+    return smooth([(x - 10 * s, y), (x + 10 * s, y), (x + 9 * s, y + 18 * s), (x, y + 24 * s), (x - 9 * s, y + 18 * s)], 4)
+
+
+def almofada(c, x, yb, s, expr, seed):
+    """The Almofada (crochet cushion): squishy, sleepy-eyed accomplice of the Controle."""
+    w, h = 250 * s, 190 * s
+    sq = {"whisper": 0.0, "gasp": -0.12, "happy": 0.06}[expr]
+    w2, h2 = w * (1 + sq), h * (1 - sq)
+    top = yb - h2
+    body = smooth([(x - w2 * 0.5, yb - h2 * 0.1), (x - w2 * 0.56, top + h2 * 0.45), (x - w2 * 0.48, top + h2 * 0.05), (x, top + h2 * 0.12),
+                   (x + w2 * 0.48, top + h2 * 0.03), (x + w2 * 0.56, top + h2 * 0.45), (x + w2 * 0.5, yb - h2 * 0.08), (x, yb)], 6)
+    shape(c, body, (0.9, 0.62, 0.6), 5.5 * s ** 0.5, seed)
+    for k in range(9):  # crochet flowers
+        a = k * 2 * math.pi / 9
+        line(c, ell(x + w2 * 0.3 * math.cos(a), top + h2 * 0.58 + h2 * 0.26 * math.sin(a), 12 * s, 11 * s, 14), 2, seed + 2 + k, (0.6, 0.35, 0.35), 0.3)
+    graphite(c, body, seed + 1, dark=0.45, side=(1, 0.7))
+    for corner in ((-1, -1), (1, -1), (-1, 1), (1, 1)):  # tassels
+        cx, cy = x + corner[0] * w2 * 0.5, (top + h2 * 0.06) if corner[1] < 0 else (yb - h2 * 0.08)
+        for k in range(4):
+            line(c, [(cx, cy), (cx + corner[0] * (14 + k * 4) * s, cy + corner[1] * (10 + k * 5) * s)], 2.2, seed + 20 + k)
+    fx, fy = x, top + h2 * 0.42
+    skin = (0.9, 0.62, 0.6)
+    if expr == "whisper":
+        eye(c, fx - 30 * s, fy, 27 * s, (0.7, 0.2), 0.55, 0.1, skin=skin, seed=seed + 30)
+        eye(c, fx + 28 * s, fy - 2 * s, 28 * s, (0.7, 0.2), 0.58, -0.1, skin=skin, seed=seed + 31)
+        mouth(c, fx + 6 * s, fy + 44 * s, 42 * s, "smirk", seed + 34)
+    elif expr == "gasp":
+        eye(c, fx - 32 * s, fy - 6 * s, 32 * s, (0, 0), 0.0, skin=skin, seed=seed + 30, pupil=0.16)
+        eye(c, fx + 32 * s, fy - 8 * s, 34 * s, (0, 0), 0.0, skin=skin, seed=seed + 31, pupil=0.16)
+        mouth(c, fx, fy + 40 * s, 40 * s, "scream", seed + 34, open_=0.5)
+    else:
+        eye(c, fx - 30 * s, fy, 27 * s, (0, -0.2), 0.65, -0.05, skin=skin, seed=seed + 30)
+        eye(c, fx + 30 * s, fy, 27 * s, (0, -0.2), 0.65, 0.05, skin=skin, seed=seed + 31)
+        mouth(c, fx, fy + 42 * s, 48 * s, "grin", seed + 34)
+    c.set_source_rgba(0.85, 0.35, 0.4, 0.3); c.arc(fx - 58 * s, fy + 24 * s, 14 * s, 0, 7); c.fill(); c.arc(fx + 58 * s, fy + 22 * s, 14 * s, 0, 7); c.fill()
+
+
+def pilha(c, x, yb, s, expr, seed):
+    """The Pilha (AA battery): small, loyal, heroic; copper top like a helmet."""
+    h, w = 230 * s, 86 * s
+    lean = {"heroic": -10, "panic": 0, "fallen": 0}[expr] * s
+    top = yb - h
+    body = smooth([(x - w * 0.5, yb), (x - w * 0.52, top + h * 0.3), (x - w * 0.46, top + 22 * s), (x + w * 0.46, top + 22 * s),
+                   (x + w * 0.52, top + h * 0.3), (x + w * 0.5, yb)], 4)
+    body = bend_pts(body, x, top, yb, lean)
+    shape(c, body, (0.22, 0.21, 0.23), 5 * s ** 0.5, seed)
+    graphite(c, body, seed + 1, dark=0.6, side=(1, 0.5))
+    capb = smooth([(x - w * 0.5 + lean, top + h * 0.32), (x - w * 0.48 + lean, top + 20 * s), (x + w * 0.48 + lean, top + 20 * s), (x + w * 0.5 + lean, top + h * 0.32)], 3)
+    shape(c, capb, (0.88, 0.56, 0.25), 4.5, seed + 2)
+    shape(c, smooth([(x - w * 0.18 + lean, top + 22 * s), (x - w * 0.16 + lean, top), (x + w * 0.16 + lean, top), (x + w * 0.18 + lean, top + 22 * s)], 3), (0.78, 0.76, 0.74), 3.5, seed + 3)
+    c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(34 * s)
+    c.move_to(x - 9 * s + lean, top + h * 0.24); c.set_source_rgb(*INK); c.show_text("+")
+    fx, fy = x + lean * 0.5, top + h * 0.55
+    face = ell(fx, fy + 6 * s, 36 * s, 44 * s, 24)
+    shape(c, face, (0.94, 0.92, 0.86), 3, seed + 4)
+    sk = (0.94, 0.92, 0.86)
+    if expr == "heroic":
+        eye(c, fx - 15 * s, fy - 6 * s, 15 * s, (0.3, -0.2), 0.35, -0.2, skin=sk, seed=seed + 30, lw=3)
+        eye(c, fx + 16 * s, fy - 7 * s, 16 * s, (0.3, -0.2), 0.35, 0.2, skin=sk, seed=seed + 31, lw=3)
+        brow(c, fx - 15 * s, fy - 28 * s, 22 * s, 0.4, 5 * s, seed + 32); brow(c, fx + 16 * s, fy - 29 * s, 22 * s, -0.4, 5 * s, seed + 33)
+        mouth(c, fx, fy + 22 * s, 24 * s, "grin", seed + 34, lw=3)
+        noodle_arm(c, x - w * 0.5, yb - h * 0.4, x - w * 1.0, yb - h * 0.85, -20 * s, seed + 5, fingers=4)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.4, x + w * 0.9, yb - h * 0.3, 20 * s, seed + 6)
+    elif expr == "panic":
+        eye(c, fx - 15 * s, fy - 8 * s, 17 * s, (0, 0), 0.0, skin=sk, seed=seed + 30, lw=3, pupil=0.15)
+        eye(c, fx + 16 * s, fy - 9 * s, 18 * s, (0, 0), 0.0, skin=sk, seed=seed + 31, lw=3, pupil=0.15)
+        mouth(c, fx, fy + 18 * s, 24 * s, "scream", seed + 34, lw=3, open_=0.45)
+        noodle_arm(c, x - w * 0.5, yb - h * 0.4, x - w * 0.9, yb - h * 0.9, -20 * s, seed + 5, splay=1.4)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.4, x + w * 0.9, yb - h * 0.9, 20 * s, seed + 6, splay=1.4)
+    else:  # fallen: dizzy
+        for side in (-1, 1):
+            line(c, ell(fx + side * 15 * s, fy - 6 * s, 12 * s, 12 * s, 16, 0, 5.5), 3, seed + 30 + side)
+        mouth(c, fx, fy + 24 * s, 22 * s, "sad", seed + 34, lw=3)
+        noodle_arm(c, x - w * 0.5, yb - h * 0.4, x - w * 0.85, yb - h * 0.1, -10 * s, seed + 5)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.4, x + w * 0.85, yb - h * 0.12, 10 * s, seed + 6)
 
 
 def vo(c, x, yb, s, expr, seed):
