@@ -122,33 +122,34 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 
 # Geladeira da Vó — second channel (replaces Setup Rank since 07/12/2026), Portuguese (Brazil)
 Same YouTube channel as the old Setup Rank (ID UC0yBf_m6h0EnOBoijVSM2Lg), Metricool brand/blogId 8422245, timezone
-America/Sao_Paulo. Owner, 07/12/2026: Setup Rank no longer exists; the channel is now "Geladeira da Vó": short 3D comedy
+America/Sao_Paulo. Owner, 07/12/2026: Setup Rank no longer exists; the channel is now "Geladeira da Vó": short comedy (2D hand-drawn style since 12/12; 3D before)
 episodes (POV format) where the food in grandma's fridge talks. Family humor that makes kids AND adults laugh. Strategy and
 market research: `cartoon/STRATEGY.md`. Old peripheral videos are to be made private (owner's decision); the old Setup Rank
 rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 ## How an episode is made
 1. Topic: next unchecked line in `topics-geladeira.md` (vary situations; seasonal ones on their date).
-2. Script `cartoon/episodes/<slug>.json` following `cartoon/episodes/ep4-geladeira-da-vo.json`: 30–45 s, 8–14 lines,
-   POV title, `banner`, `star` (the character the punchline lands on), cast from the builder library in
-   `cartoon/fridge3d.py` (`BUILDERS`: limao, pote, ovo, garrafa, tomate, pudim, manteiga) plus off-screen voices (vó).
-   Events: `{"event": "door", "dur": 2.2}` (door opens, light floods, everyone freezes), `"stay_open": true`,
-   `{"event": "turn", "target": <name>}` (everyone turns to the guilty one). A new character = a new builder function in
-   fridge3d.py (primitives + `face()` + `arms()`), tested locally with `pip install bpy` at 270x480 / 6 samples before pushing.
+2. Script `cartoon/episodes/<slug>.json` (owner, 11/12/2026: ALL new episodes in the 2D style A v2; read
+   `cartoon/SHOTS.md` and `cartoon/STORY_BIBLE.md` first; references: ep23-controle-remoto, ep24-ceia-parte1,
+   ep25-neto-olhando): 30–45 s, 8–14 lines, POV title, `thesis` (2 short on-screen lines), `star`, `ending`, `arc`,
+   `scene` (fridge / sala / cozinha), `cast` places, a `tone` on every line, optional `"shot"` overrides and `card`.
+   Cast = the v2 drawings in `cartoon/design_b.py` (ovo, pote, limao, tomate, garrafa, controle, almofada, pilha, vo,
+   neto). A new character = a new v2 drawing in design_b.py + `render2d.MOODS` entry, checked on a PNG sheet first.
 3. Humor rules (owner): clean, NO sexual or double-meaning jokes, no violence, no alcohol, no brands, no real people,
    nobody humiliated for who they are. Jokes from everyday Brazilian family life (vó, conta de luz, comida esquecida,
    visita, feira, Natal), recurring catchphrases ("Eu sou feijão!"), a twist in the last line, first line = hook.
    Original ideas only: never copy another channel's episode, characters or catchphrases.
-4. Render: dispatch workflow `episode3d.yml` (inputs episode, release=<slug>): voices (ElevenLabs; Brazilian voices from
-   the shared library when the key has "Voices: write", otherwise the premade fallbacks), 12 parallel Blender parts,
-   finish (captions, banner, SFX) → release asset `<slug>_3d.mp4`. ~60–90 min. If a part times out, re-render only that
-   frame range with `episode3d-patch.yml` (prev_run, first, last). Never pay TTS twice: reuse_audio=true for re-renders.
-5. QA (mandatory): frame grid of the MP4 (one frame every 2 s): characters visible, faces readable, captions not cut,
-   no frame with broken geometry/black frames, audio present, length ≤ 60 s.
+4. Render: dispatch workflow `episode2d.yml` (inputs episode, release=<slug>): voices (ElevenLabs v3, cast.json) +
+   `cartoon/render2d.py` (automatic one-shot-per-line direction, sets in depth, lip-sync, SFX) → release assets
+   `<slug>_2d.mp4` and `<slug>_grid.jpg`. ~5–8 min. Never pay TTS twice: reuse_audio=true for re-renders. The 3D
+   pipeline (episode3d.yml, fridge3d.py) is retired for new episodes.
+5. QA (mandatory): look at `<slug>_grid.jpg` and a few full-size frames: the speaker is on screen in every line (or
+   the POV face / kitchen cut for vó and neto), nothing cut off, captions whole, no empty or black frames, audio
+   present, length ≤ 60 s. Fix a bad shot with a `"shot"` override and re-render with reuse_audio=true.
 6. Publish via Metricool createScheduledPost: type short, privacy public, category COMEDY, madeForKids false (the
    channel targets the whole family, with adult everyday-life humor; it is NOT a kids-directed channel — keep scripts
    that way), title = the POV title (with " | <Arc>, parte N" for arc chapters) + " #shorts", text with 2–3 hashtags (#geladeiradavo #humor #shorts) and the line
-   "Personagens e animação 3D originais; vozes geradas por IA." First comment = a question to the audience.
+   "Personagens e animação originais; vozes geradas por IA." First comment = a question to the audience.
    Slots (owner, 09/12/2026: same cadence the channel had as Setup Rank): 3 episodes per day at 12:00, 18:00 and 21:00,
    every day; fill the next free slots in order, never two Shorts in one slot. A daily production run renders 3 episodes
    (dispatch all 3 renders at once). Retired Setup Rank Shorts stay as Metricool drafts in some of these slots: drafts
@@ -158,11 +159,11 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 7. Log the episode in `topics-geladeira.md` (date) and in JOURNEY.md / metrics like the other channel.
 
 ## Owner, 10/12/2026: every voice has a body, new places, decisions from the numbers
-- Every new character with a voice gets a 3D model on screen (new builder in fridge3d.py, tested locally before the
+- Every new character with a voice gets a drawing on screen (v2 drawing in design_b.py, checked on a PNG sheet before the
   render). No more voice-only characters (the new ice cream of ep13 and the caipira eggs of ep14 were voice-only: build
   them the next time they appear). Only exception: the Vó, who stays off screen by design (at most her hand/apron at
   the door) unless the owner decides otherwise.
-- Stories are NOT limited to the fridge interior. Build new environments in the 3D script (`"scene"` in the episode
+- Stories are NOT limited to the fridge interior. Build new environments in render2d.py (`"scene"` in the episode
   JSON): kitchen counter/pia, freezer, the fruit bowl, the feira bag, the lunch box, the fridge of ANOTHER grandma
   (rival/visiting fridge), the Christmas table, a dream sequence (a character dreams: soft color grade, floating set).
   Each new scene is built once, tested at 270x480 / 6 samples, then reused. Aim for at least 1 of every 3 episodes in
@@ -210,12 +211,15 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 - Before dispatching a render run `python cartoon/variety_check.py cartoon/episodes/<slug>.json`; on FAIL rewrite the
   script (never render a FAIL). Rationed devices: vó-verdict ending ≤ 1 in 4, catchphrase ≤ 1 in 5 episodes, never the
   same ending type as either of the last 2, never the same star as either of the last 2, door beat not 4 in a row.
-- New arc characters (Peru, Pavê) get a 3D builder before their chapter, per the 10/12 rule.
+- New arc characters (Peru, Pavê) get a v2 drawing in design_b.py before their chapter, per the 10/12 rule.
 - Owner, 11/12/2026 (later): the series covers the whole house of the vó, not only the fridge (fruit bowl, cupboard,
   sink, living room, garden), each with a fixed cast; the neto is a recurring off-face character (hand/sleeve only, like
   the vó). Every episode needs a clear twist and one strong emotional beat (shouting, real disappointment, crying,
   victory laugh before the fall); use up to two tags per line ("shouts, offended"), CAPS on the word that explodes,
-  stretched vowels on screams. Visual style A (hand-drawn) with one shot per line is the approved direction;
-  renderer `cartoon/sketch2d.py` (shots in the episode JSON). The production switch from 3D to sketch2d happens only
-  after the owner approves the test videos.
+  stretched vowels on screams. Visual style A (hand-drawn) with one shot per line is the approved direction.
+- Owner, 11/12/2026 (night): approved the 2D v2 test episodes ("Pode seguir assim! Tudo novo segue nesse estilo
+  agora") and asked to start at once. From 12/12 every new episode is 2D v2 (render2d.py / episode2d.yml). 3D
+  episodes already scheduled in a slot are replaced when a 2D episode is ready for that slot: set the 3D post to
+  draft (never delete it) and schedule the 2D one in the same slot. Arc 1 "A Ceia da Vó" started 12/12 (13 chapters,
+  finale 24/12).
 

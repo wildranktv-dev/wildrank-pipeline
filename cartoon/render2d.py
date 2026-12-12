@@ -158,7 +158,8 @@ def direct(ep, tl):
             ev = it["event"]
             if ev == "door":
                 open_ = True
-                s.update(cam="pov", move="still", fx=["door"])
+                nxt = [l.get("who") for l in src[i + 1:] if l.get("who") in HUMANS]
+                s.update(cam="pov", move="still", fx=["door"], pov_who=it.get("who") or (nxt[0] if nxt else "vo"))
                 if not it.get("stay_open"):
                     s["closes"] = True
             elif ev == "close":
@@ -292,7 +293,7 @@ def build(ep, tl):
             if "confetti" in fx:
                 posts.append(lambda c, t, b: FR.confetti_post(c, t))
             if "door" in fx or "door_open" in fx:
-                who = s.get("on") if s.get("on") in HUMANS else "vo"
+                who = s.get("on") if s.get("on") in HUMANS else s.get("pov_who", "vo")
                 rise = ease(min(1.0, u * 2.5)) if "door" in fx else 1.0
                 if s.get("closes"):
                     rise *= 1 - ease(max(0.0, (u - 0.85) / 0.15))

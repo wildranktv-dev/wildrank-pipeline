@@ -13,20 +13,24 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] POV: o abacaxi coroa acha que ninguém tem coragem de descascar ele (falsa vitória e queda; final: plano_falha)
 - [ ] POV: o pote de açúcar do armário que, na verdade, é sal (núcleo armário; final: confissao)
 - [ ] POV: a esponja da pia que a vó não troca desde 2019 (núcleo pia; final: inversao_papeis)
-- [ ] POV: o controle remoto da vó com fita adesiva (núcleo sala; o neto tenta usar; final: loop)
+- [x] POV: o controle remoto da vó com fita adesiva (ep23-controle-remoto; 12/12 12:00; núcleo sala, 1º episódio no estilo 2D v2; final: revelacao)
 
 ### Arco 1 — A Ceia da Vó (capítulo das 18:00, um por dia; título: "POV: ... | A Ceia da Vó, parte N")
-- [ ] parte 1 (15/12) — O aviso: a ceia vai ser aqui e vai precisar de espaço (final: gancho)
-- [ ] parte 2 (16/12) — A lista de quem sai da geladeira (final: revelacao)
-- [ ] parte 3 (17/12) — O amigo secreto: o Limão tirou ele mesmo; alguém tirou o Peru (final: gancho)
-- [ ] parte 4 (18/12) — Chegou o Peru (personagem e modelo 3D novos) (final: inversao_papeis)
-- [ ] parte 5 (19/12) — Pudim vs. Peru (final: plano_falha)
-- [ ] parte 6 (20/12) — O Pavê, cansado do "é pavê ou é pra comer?" (personagem e modelo 3D novos) (final: loop)
-- [ ] parte 7 (21/12) — As luzes de Natal e o medo do escuro do Ovo (final: final_feliz)
-- [ ] parte 8 (22/12) — Operação Refri: guardado pro Natal desde o ano passado (ep8) (final: gancho)
-- [ ] parte 9 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (ep21) (final: confissao)
-- [ ] parte 10 (24/12) — A Ceia (final: final_feliz)
-
+> 11/12/2026 (dono): a produção passou para o estilo 2D v2 e o arco começa já em 12/12 (era 15/12). Foi de 10 para
+> 13 capítulos para terminar na véspera, 24/12; os 3 capítulos novos estão marcados (novo).
+- [x] parte 1 (12/12) — O aviso: a ceia vai ser aqui e vai precisar de espaço (ep24-ceia-parte1; final: gancho)
+- [ ] parte 2 (13/12) — A lista de quem sai da geladeira (final: revelacao)
+- [ ] parte 3 (14/12) — (novo) Operação Esconderijo: o primeiro da lista tenta se esconder atrás do pudim (final: plano_falha)
+- [ ] parte 4 (15/12) — O amigo secreto: o Limão tirou ele mesmo; alguém tirou o Peru (final: gancho)
+- [ ] parte 5 (16/12) — Chegou o Peru (personagem novo, desenho v2) (final: inversao_papeis)
+- [ ] parte 6 (17/12) — Pudim vs. Peru (final: plano_falha)
+- [ ] parte 7 (18/12) — (novo) O Ovo espião na cozinha ouve o cardápio da ceia (final: revelacao)
+- [ ] parte 8 (19/12) — O Pavê, cansado do "é pavê ou é pra comer?" (personagem novo, desenho v2) (final: loop)
+- [ ] parte 9 (20/12) — As luzes de Natal e o medo do escuro do Ovo (final: final_feliz)
+- [ ] parte 10 (21/12) — (novo) A tia ligou: vem mais gente! A geladeira entra em pânico (final: gancho)
+- [ ] parte 11 (22/12) — Operação Suco de Uva: guardado pro Natal desde o ano passado (final: gancho)
+- [ ] parte 12 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (final: confissao)
+- [ ] parte 13 (24/12) — A Ceia (final: final_feliz)
 ### Avulsos (12:00 e 21:00; cada um com uma subtrama ou callback do arco)
 
 > 10/12/2026 (dados do Studio): o ep4 "3 da manhã" fez 5,3 mil em 48 h, 4x os outros. Hipótese: verdade universal da
@@ -63,7 +67,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: a geladeira fez amigo secreto (virou o Arco 1, parte 3)
 - [ ] POV: o gelo do congelador fez greve (a forminha de gelo vazia; a culpa é de quem bebeu e não encheu)
 - [ ] POV: a gelatina chegou e não para de tremer (o Ovo finalmente acha alguém mais nervoso que ele)
-- [ ] POV: o neto abriu a geladeira e ficou só olhando (todo mundo faz pose pra ser escolhido; ele fecha sem pegar nada)
+- [x] POV: o neto abriu a geladeira e ficou só olhando (ep25-neto-olhando; 12/12 21:00; estilo 2D v2; final: loop)
 - [ ] POV: a vó ganhou uma geladeira nova (vira o Arco 2 "A Geladeira Nova", capítulos diários de 25/12 a 06/01)
 > 09/12/2026: ep14–16 ocupam 12/12 12:00/18:00/21:00. Pulei o Natal (publicar perto de 20–24/12) e o pote de margarina
 > (mesma premissa do ep13 "sorvete novo", 3 dias antes; fica para a semana que vem).
