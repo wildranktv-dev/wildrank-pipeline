@@ -402,3 +402,35 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   todo render; toda fala com "tone" (tags do Eleven v3), velocidade mínima por personagem, 3 vozes trocadas.
 - Medir (a partir de 15/12): velocidade e % assistido dos capítulos vs avulsos; views da parte N+1 / parte N
   (retenção entre capítulos); inscritos por mil views antes/depois (base ~2/1.000).
+
+## Geladeira da Vó — 2026-12-12 (daily run: ep26–28 for 13/12, 1st run in 2D v2)
+- Sources: metrics/geladeira_views.csv (hourly public counts), geladeira_analytics.csv (API, 4 episodes so far, 2-3 day
+  lag), Metricool YTEV01. No new Studio rows (viewed vs swiped stays at the 10/12 reading).
+- **The plateau is the finding.** Every 3D episode stops at ~1.0–1.4k views and adds almost nothing after ~24 h:
+  faxina 1,350 (27 h) → 1,359 (39 h); pudim 1,169 (24 h) → 1,378 (33 h); acabou a luz 1,068 (24 h) → 1,069 (30 h);
+  tomate 1,421 (45 h) → 1,424 (57 h); sorvete 1,292 (42 h) → 1,304 (54 h); limão 1,100 (51 h) → 1,101. Only ep4
+  "3 da manhã" left the test pool (5,876). So the feed decides in the first hours and "views at 24 h" ≈ final views.
+  Velocity index vs the plateau median (~1,300): ep4 4.5, tomate 1.1, sorvete 1.0, faxina 1.0, limão 0.85 (all ≥ 48 h
+  or flat); pudim/luz not yet 48 h but flat at 1.06/0.82.
+- Young episodes (not judged, < 48 h): ep8 "refri do fundo se achou" 1,825 in 15 h (already above every plateau but
+  ep4), ep12 "tampa do refri aberta" 1,372 in 6 h (fastest start ever, 225/h), ep11 dieta 995 in 9 h. Both fast ones
+  are Refri/Garrafa premises → hypothesis to check on 14/12.
+- What separates ep4/ep5 (top) from ep13/ep9 (bottom) in the API: engaged views / views 0.48 and 0.47 vs 0.38 and
+  0.34; average % viewed is high for all (73–119%); subs per 1,000 views 2.1 / 2.9 vs 1.8 / 2.1 (flat). Engaged views /
+  views tracks Studio's "viewed vs swiped" (ep4 67%, ep5 62%, ep13 39%, ep9 36%) → **metric change: use engaged/views
+  from the API as the daily first-second proxy (target ≥ 0.50)**; Chrome/Studio is only a confirmation now.
+- Channel: subscribers 28 (11/12) → 36 (12/12, Metricool), ~2 per 1,000 views, unchanged.
+- 2D v2 vs 3D: no 2D episode public yet (ep23 goes live 12/12 12:00); first read 14/12 at 24 h, verdict 15/12 at 48 h.
+- Experiments: `exp: abertura` episodes ep20–22 are 3D posts that will be replaced by 2D before 14/12, so the
+  experiment moves to the 2D episodes (ep24–28 all open on an alarm/shout in the first 2 s; ep23 opens on a statement
+  = the control). `exp: curto` likewise: no ≤ 300-character 2D episode yet; schedule one in the 14/12 batch.
+- Decision (13/12 batch): only the first-hours push matters, so every line 1 is an alarm or a shout from the star's
+  conflict (ep26 "Alerta! O neto quer trocar a novela da vó!", ep27 "Lista de quem SAI?!", ep28 "SOCORRO! A vó falou
+  'leva um pouquinho'!"); premises stay on universal Brazilian-house truths (TV ligada pra ninguém, "leva um
+  pouquinho, depois devolve o pote"); the Garrafa (Refri/Suco de Uva) gets the arc chapter as the star, testing the
+  Refri hypothesis inside the novela. Arc chapter 2 ends on a new question (the asterisk) to measure part-2/part-1 views.
+- Production/QA ep26–28 (all passed after one re-render with reuse_audio, no new TTS): lengths 43.3 s, 37.1 s,
+  45.4 s; audio −16/−17 dB mean. Line 1 was a tiny speaker in the automatic wide shot on all three → line 1 now gets a
+  close override on the speaker (rule for every episode: the first frame must show who is shouting). Bug fixed in
+  render2d.py: with reuse_audio the old timeline's "shot" won over the script's edited one (ep27's last line stayed a
+  wide "low" shot); the script now wins. Published: 13/12 12:00 ep26, 18:00 ep27, 21:00 ep28; 3D ep17/18/19 → drafts.

@@ -19,7 +19,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > 11/12/2026 (dono): a produção passou para o estilo 2D v2 e o arco começa já em 12/12 (era 15/12). Foi de 10 para
 > 13 capítulos para terminar na véspera, 24/12; os 3 capítulos novos estão marcados (novo).
 - [x] parte 1 (12/12) — O aviso: a ceia vai ser aqui e vai precisar de espaço (ep24-ceia-parte1; final: gancho)
-- [ ] parte 2 (13/12) — A lista de quem sai da geladeira (final: revelacao)
+- [x] parte 2 (13/12) — A lista de quem sai da geladeira (ep27-ceia-parte2; 13/12 18:00; final: revelacao — o 1º nome é o SUCO DE UVA, com um asterisco: pagar o asterisco na parte 11 "Operação Suco de Uva" ou na 13)
 - [ ] parte 3 (14/12) — (novo) Operação Esconderijo: o primeiro da lista tenta se esconder atrás do pudim (final: plano_falha)
 - [ ] parte 4 (15/12) — O amigo secreto: o Limão tirou ele mesmo; alguém tirou o Peru (final: gancho)
 - [ ] parte 5 (16/12) — Chegou o Peru (personagem novo, desenho v2) (final: inversao_papeis)
@@ -32,6 +32,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] parte 12 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (final: confissao)
 - [ ] parte 13 (24/12) — A Ceia (final: final_feliz)
 ### Avulsos (12:00 e 21:00; cada um com uma subtrama ou callback do arco)
+- [x] POV: a TV da vó fica ligada na novela pra ninguém (ep26-novela-da-vo; 13/12 12:00; sala; callback ep23 "plano B" + vó treinando a ceia; final: plano_falha; exp: abertura)
+- [x] POV: a vó falou pra visita "leva um pouquinho" (ep28-leva-um-pouquinho; 13/12 21:00; callback ep21 o Pote é da vizinha + "devolve na ceia"; final: virada_interna; exp: abertura)
+- [ ] POV: o neto pediu a senha do wi-fi e a vó respondeu com a história da família (sala; curto ≤ 300 caracteres; exp: curto)
+- [ ] POV: a vó escondeu os biscoitos no pote de costura (núcleo armário/sala; verdade universal; final: revelacao)
 
 > 10/12/2026 (dados do Studio): o ep4 "3 da manhã" fez 5,3 mil em 48 h, 4x os outros. Hipótese: verdade universal da
 > casa brasileira + começo já na ação + elenco reagindo junto + título com momento concreto. Os primeiros temas abaixo
@@ -79,3 +83,4 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > 11/12/2026: ep20–22 ocupam 14/12 12:00/18:00/21:00. Sem dados novos por episódio (Metricool atrasado, sem Studio novo);
 > mantida a regra da 1ª fala com alarme e as verdades universais. 1º cenário novo (forno) existe: daqui em diante
 > pelo menos 1 de cada 3 episódios fora da geladeira. Natal fica para 20–24/12.
+> 12/12/2026: ep26–28 (2D v2) ocupam 13/12 12:00/18:00/21:00. Os 3D ep17 (panela), ep18 (ímã) e ep19 (limão coach) de 13/12 viraram rascunho: substituídos pelo 2D.

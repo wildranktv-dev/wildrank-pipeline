@@ -264,3 +264,15 @@ kangaroo); University of Manchester / Cambridge / AAAS press releases.
   ou feito por modelo com pouca variação.
 - ElevenLabs v3: tags de áudio ([excited], [whispers], [laughs]...) dirigem a emoção; estabilidade mais baixa = mais
   expressivo.
+
+## 2026-12-12 — Geladeira da Vó: varredura diária
+- Comida falante em 2026: três subgêneros (explicador, fruta educativa, drama seriado de fruta); episódios de 30–60 s
+  com gancho em 0–3 s, virada no meio e final em aberto nas séries; partes de drama passam de 1 mi e as que estouram
+  passam de 30 mi em dias (aituber.app, blog de quem vende gerador: números não verificados).
+- Formato "a comida grita com você" (Know Your Meme): a comida reclama em 2ª pessoa de como é guardada e dá uma dica
+  real; arroz 14 mi em 1 mês, morango 8,8 mi em 2 semanas (jan/2026); paródias com atores fizeram 2,3–2,6 mi em 2–3 dias.
+  Lição: a bronca direta no 1º segundo segura o feed. Adotar só a energia (bronca/alarme na 1ª fala), nunca dica de
+  saúde ou de conservação que não seja verdade, nem copiar personagens.
+- Brasil: novelas verticais seguem em alta (Globo/SBT, microdramas de 1–3 min, "A Vida Secreta do Meu Marido
+  Bilionário" passou de 500 mi de views segundo O Liberal, out/2026). Adotar: pergunta aberta no fim de cada capítulo
+  (o asterisco da parte 2). Evitar: romance adulto, cliffhanger que o capítulo seguinte não paga.

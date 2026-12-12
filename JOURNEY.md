@@ -272,6 +272,16 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Aprendizado a medir: o estilo novo segura mais a atenção que o 3D? Comparar índice de velocidade e % assistido dos
   episódios de 12/12 em diante com os 3D, com 48 h de dados.
 
+### 12/12/2026 — Geladeira da Vó: 1º lote diário no 2D, capítulo 2 da novela
+- Lote de 13/12, todo no desenho 2D: 12:00 ep26 "a TV da vó fica ligada na novela pra ninguém" (sala), 18:00 ep27
+  "A Ceia da Vó, parte 2" (o 1º nome da lista é o Suco de Uva, com um asterisco misterioso), 21:00 ep28 "a vó falou
+  pra visita 'leva um pouquinho'". Os 3D de 13/12 (panela, ímã, limão coach) viraram rascunho.
+- Números: todo episódio 3D trava em ~1,0–1,4 mil views em menos de 24 h; só o "3 da manhã" saiu disso (5,9 mil).
+  O que separa os bons é o 1º segundo: views engajadas/views 0,47–0,48 nos dois melhores contra 0,34–0,38 nos
+  piores. Inscritos 28 → 36 (~2 por mil views).
+- Aprendizado: o feed decide nas primeiras horas; a 1ª fala tem que ser alarme ou grito, e a métrica diária do 1º
+  segundo passa a ser views engajadas/views (API), sem depender do Chrome.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
