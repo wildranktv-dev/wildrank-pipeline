@@ -629,6 +629,154 @@ def pote(c, x, yb, s, expr, seed):
             shape(c, [(fx + 80 * s, fy - 50 * s + k * 26 * s), (fx + 90 * s, fy - 30 * s + k * 26 * s), (fx + 80 * s, fy - 22 * s + k * 26 * s), (fx + 70 * s, fy - 30 * s + k * 26 * s)], (0.62, 0.8, 0.95), 2, seed + 11 + k)
 
 
+def face(c, fx, fy, s, mood, skin, seed, er=28):
+    """Shared v2 face kit for the fridge cast: eyes + brows + mouth for one mood."""
+    if mood in ("sarcastic", "smug"):
+        eye(c, fx - er, fy, er, (0.5, 0.1), 0.58, 0.12, skin=skin, seed=seed)
+        eye(c, fx + er * 1.05, fy - 3 * s, er * 1.05, (0.5, 0.1), 0.5, -0.12, skin=skin, seed=seed + 1)
+        brow(c, fx - er, fy - er * 1.35, er * 1.2, 0.15, 6 * s, seed + 2); brow(c, fx + er * 1.05, fy - er * 1.75, er * 1.2, -0.35, 6 * s, seed + 3)
+        mouth(c, fx + 6 * s, fy + er * 1.6, er * 1.5, "smirk", seed + 4)
+    elif mood in ("nervous", "scared"):
+        eye(c, fx - er, fy - 4 * s, er * 1.1, (-0.6, 0.2), 0.0, skin=skin, seed=seed, pupil=0.16)
+        eye(c, fx + er * 1.1, fy - 6 * s, er * 1.18, (-0.6, 0.2), 0.0, skin=skin, seed=seed + 1, pupil=0.16)
+        brow(c, fx - er, fy - er * 1.6, er * 1.1, -0.45, 6 * s, seed + 2); brow(c, fx + er * 1.1, fy - er * 1.7, er * 1.1, 0.45, 6 * s, seed + 3)
+        if mood == "scared":
+            mouth(c, fx, fy + er * 1.6, er * 1.3, "scream", seed + 4, open_=0.55)
+        else:
+            k = er * 1.1
+            line(c, [(fx - k, fy + er * 1.7), (fx - k / 2, fy + er * 1.45), (fx, fy + er * 1.7), (fx + k / 2, fy + er * 1.45), (fx + k, fy + er * 1.7)], 4.5, seed + 4)
+        for k in range(2):
+            shape(c, [(fx + er * 2.3, fy - er * 1.4 + k * er), (fx + er * 2.6, fy - er * 0.7 + k * er), (fx + er * 2.3, fy - er * 0.45 + k * er), (fx + er * 2.0, fy - er * 0.7 + k * er)], (0.62, 0.8, 0.95), 2, seed + 5 + k)
+    elif mood in ("excited", "happy"):
+        eye(c, fx - er, fy, er, (0.1, -0.3), 0.08, skin=skin, seed=seed, pupil=0.3)
+        eye(c, fx + er, fy - 2 * s, er * 1.05, (0.1, -0.3), 0.08, skin=skin, seed=seed + 1, pupil=0.3)
+        brow(c, fx - er, fy - er * 1.6, er * 1.1, 0.3, 6 * s, seed + 2); brow(c, fx + er, fy - er * 1.7, er * 1.1, -0.3, 6 * s, seed + 3)
+        mouth(c, fx, fy + er * 1.5, er * 1.8, "grin", seed + 4)
+    elif mood == "shout":
+        eye(c, fx - er, fy - 6 * s, er * 1.15, (0, 0), 0.0, skin=skin, seed=seed, pupil=0.12)
+        eye(c, fx + er * 1.15, fy - 8 * s, er * 1.25, (0, 0), 0.0, skin=skin, seed=seed + 1, pupil=0.12)
+        brow(c, fx - er, fy - er * 1.75, er * 1.2, -0.55, 7 * s, seed + 2); brow(c, fx + er * 1.15, fy - er * 1.9, er * 1.2, 0.55, 7 * s, seed + 3)
+        mouth(c, fx, fy + er * 1.7, er * 1.6, "scream", seed + 4, open_=1.0)
+    elif mood == "dramatic":
+        eye(c, fx - er, fy, er, (0, -0.8), 0.45, -0.15, skin=skin, seed=seed)
+        eye(c, fx + er, fy - 2 * s, er, (0, -0.8), 0.45, 0.15, skin=skin, seed=seed + 1)
+        brow(c, fx - er, fy - er * 1.4, er * 1.1, -0.35, 6 * s, seed + 2); brow(c, fx + er, fy - er * 1.4, er * 1.1, 0.35, 6 * s, seed + 3)
+        mouth(c, fx, fy + er * 1.6, er * 1.2, "talk", seed + 4)
+        for k in range(2):  # tears of emotion
+            shape(c, D_tear(fx + (k * 2 - 1) * er * 1.2, fy + er * 1.1, s), (0.62, 0.8, 0.95), 2, seed + 5 + k)
+    else:  # sad / whisper fallback
+        eye(c, fx - er, fy, er, (-0.6, 0.3), 0.45, 0.2, skin=skin, seed=seed)
+        eye(c, fx + er, fy, er, (-0.6, 0.3), 0.45, -0.2, skin=skin, seed=seed + 1)
+        mouth(c, fx, fy + er * 1.6, er * 1.2, "sad", seed + 4)
+
+
+def D_tear(x, y, s):
+    return smooth([(x, y), (x + 8 * s, y + 18 * s), (x, y + 26 * s), (x - 8 * s, y + 18 * s)], 4)
+
+
+def limao(c, x, yb, s, expr, seed):
+    """The Limão: lime, the cynic of the fridge. Pointy ends, pore texture, a leaf like a hair tuft, lazy lids."""
+    h, w = 190 * s, 170 * s
+    lean = {"sarcastic": -10, "nervous": 6, "scared": 0}[expr] * s
+    body = smooth([(x, yb), (x - w * 0.42, yb - h * 0.12), (x - w * 0.56, yb - h * 0.48), (x - w * 0.42, yb - h * 0.84), (x - w * 0.08, yb - h * 0.98),
+                   (x + w * 0.08, yb - h * 1.08), (x + w * 0.2, yb - h * 0.97), (x + w * 0.5, yb - h * 0.8), (x + w * 0.56, yb - h * 0.42), (x + w * 0.4, yb - h * 0.1)], 6)
+    body = bend_pts(body, x, yb - h, yb, lean)
+    col = (0.55, 0.78, 0.3)
+    shape(c, body, col, 5.5 * s ** 0.5, seed)
+    r = random.Random(seed)
+    for _ in range(26):  # pores
+        px, py = x + r.uniform(-0.4, 0.4) * w, yb - r.uniform(0.1, 0.9) * h
+        c.set_source_rgba(0.3, 0.45, 0.15, 0.35); c.arc(px, py, 1.6 * s + 1, 0, 7); c.fill()
+    graphite(c, body, seed + 1, dark=0.5, side=(1, 0.6))
+    tx, ty = x + w * 0.1 + lean, yb - h * 1.06
+    leaf = smooth([(tx, ty), (tx + 30 * s, ty - 34 * s), (tx + 70 * s, ty - 40 * s), (tx + 40 * s, ty - 8 * s)], 5)
+    shape(c, leaf, (0.36, 0.6, 0.25), 3.5, seed + 2)
+    line(c, [(tx, ty), (tx + 55 * s, ty - 32 * s)], 2, seed + 3)
+    fx, fy = x + lean * 0.7, yb - h * 0.58
+    face(c, fx, fy, s, expr, col, seed + 10, er=27 * s)
+    if expr == "sarcastic":  # arms crossed
+        noodle_arm(c, x - w * 0.5, yb - h * 0.3, x + w * 0.2, yb - h * 0.12, 10 * s, seed + 20, fingers=0)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.3, x - w * 0.18, yb - h * 0.16, -10 * s, seed + 21, fingers=0)
+    elif expr == "nervous":
+        noodle_arm(c, x - w * 0.5, yb - h * 0.4, fx - 10 * s, fy + 62 * s, -30 * s, seed + 20)
+        noodle_arm(c, x + w * 0.52, yb - h * 0.4, fx + 18 * s, fy + 64 * s, 30 * s, seed + 21)
+    else:
+        noodle_arm(c, x - w * 0.5, yb - h * 0.45, x - w * 0.85, yb - h * 1.0, -25 * s, seed + 20, splay=1.4)
+        noodle_arm(c, x + w * 0.52, yb - h * 0.45, x + w * 0.85, yb - h * 1.0, 25 * s, seed + 21, splay=1.4)
+
+
+def tomate(c, x, yb, s, expr, seed):
+    """The Tomate: party-lover, squat and lumpy, star-shaped green crown, freckles, always bouncing."""
+    h, w = 175 * s, 215 * s
+    sq = {"excited": -0.08, "shout": -0.04, "scared": 0.06}[expr]
+    w2, h2 = w * (1 - sq), h * (1 + sq)
+    pts = []
+    for k in range(40):
+        a = 2 * math.pi * k / 40
+        bump = 1 + 0.05 * math.cos(5 * a)
+        pts.append((x + w2 * 0.5 * bump * math.cos(a), yb - h2 * 0.5 - h2 * 0.5 * bump * math.sin(a)))
+    col = (0.86, 0.26, 0.2)
+    shape(c, pts, col, 5.5 * s ** 0.5, seed)
+    graphite(c, pts, seed + 1, dark=0.55, side=(1, 0.7))
+    c.set_source_rgba(1, 1, 1, 0.5); c.arc(x - w2 * 0.25, yb - h2 * 0.8, 12 * s, 0, 7); c.fill()
+    cx, cy = x, yb - h2 * 0.98
+    star = []
+    for k in range(10):
+        a = -math.pi / 2 + k * math.pi / 5
+        rr = (46 if k % 2 == 0 else 14) * s
+        star.append((cx + rr * math.cos(a) * 1.3, cy + rr * math.sin(a) * 0.45 + 6 * s))
+    shape(c, star, (0.35, 0.6, 0.25), 3, seed + 2)
+    line(c, [(cx, cy), (cx + 6 * s, cy - 26 * s)], 4, seed + 3)
+    fx, fy = x, yb - h2 * 0.55
+    face(c, fx, fy, s, expr, col, seed + 10, er=27 * s)
+    for k in range(3):
+        for side in (-1, 1):
+            c.set_source_rgba(0.55, 0.12, 0.1, 0.6); c.arc(fx + side * (62 + k * 9) * s, fy + (26 + (k % 2) * 8) * s, 2.4 * s + 0.8, 0, 7); c.fill()
+    if expr == "excited":
+        noodle_arm(c, x - w2 * 0.48, yb - h2 * 0.5, x - w2 * 0.85, yb - h2 * 1.15, -25 * s, seed + 20, splay=1.4)
+        noodle_arm(c, x + w2 * 0.48, yb - h2 * 0.5, x + w2 * 0.85, yb - h2 * 1.15, 25 * s, seed + 21, splay=1.4)
+    elif expr == "shout":
+        noodle_arm(c, x - w2 * 0.48, yb - h2 * 0.5, fx - 70 * s, fy + 40 * s, -20 * s, seed + 20)
+        noodle_arm(c, x + w2 * 0.48, yb - h2 * 0.5, x + w2 * 0.9, yb - h2 * 0.9, 25 * s, seed + 21)
+    else:
+        noodle_arm(c, x - w2 * 0.48, yb - h2 * 0.5, fx - 40 * s, fy + 50 * s, -25 * s, seed + 20)
+        noodle_arm(c, x + w2 * 0.48, yb - h2 * 0.5, fx + 40 * s, fy + 50 * s, 25 * s, seed + 21)
+
+
+def garrafa(c, x, yb, s, expr, seed):
+    """The Garrafa (grape juice saved for Christmas): tall, dark glass, red bow, a diva; theatrical gestures."""
+    h, w = 330 * s, 110 * s
+    lean = {"dramatic": -8, "proud": 10, "scared": 0}[expr] * s
+    body = smooth([(x - w * 0.5, yb), (x - w * 0.52, yb - h * 0.55), (x - w * 0.22, yb - h * 0.72), (x - w * 0.17, yb - h * 0.95),
+                   (x + w * 0.17, yb - h * 0.95), (x + w * 0.22, yb - h * 0.72), (x + w * 0.52, yb - h * 0.55), (x + w * 0.5, yb)], 5)
+    body = bend_pts(body, x, yb - h, yb, lean)
+    col = (0.38, 0.17, 0.36)
+    shape(c, body, col, 5.5 * s ** 0.5, seed)
+    graphite(c, body, seed + 1, dark=0.6, side=(1, 0.5))
+    line(c, [(x - w * 0.36, yb - h * 0.08), (x - w * 0.38, yb - h * 0.5)], 4, seed + 2, (1, 1, 1), 0.4)
+    capx = x + lean
+    shape(c, [(capx - w * 0.2, yb - h * 0.95), (capx + w * 0.2, yb - h * 0.95), (capx + w * 0.2, yb - h * 1.02), (capx - w * 0.2, yb - h * 1.02)], (0.85, 0.72, 0.35), 3, seed + 3)
+    lab = [(x - w * 0.47, yb - h * 0.05), (x + w * 0.47, yb - h * 0.05), (x + w * 0.49, yb - h * 0.24), (x - w * 0.49, yb - h * 0.24)]
+    shape(c, lab, (0.95, 0.9, 0.78), 3, seed + 4)
+    c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(30 * s)
+    e = c.text_extents("UVA"); c.move_to(x - e[4] / 2, yb - h * 0.11); c.set_source_rgb(0.45, 0.15, 0.35); c.show_text("UVA")
+    bx, by = x + lean * 0.6, yb - h * 0.75
+    for side in (-1, 1):
+        shape(c, smooth([(bx, by), (bx + side * 34 * s, by - 20 * s), (bx + side * 38 * s, by + 14 * s)], 4), (0.85, 0.2, 0.22), 3, seed + 5 + side)
+    shape(c, ell(bx, by, 9 * s, 9 * s, 12), (0.85, 0.2, 0.22), 3, seed + 8)
+    fx, fy = x + lean * 0.5, yb - h * 0.5
+    face(c, fx, fy - 4 * s, s * 0.85, {"proud": "smug"}.get(expr, expr), col, seed + 10, er=24 * s)
+    if expr == "dramatic":  # back of the hand on the forehead
+        noodle_arm(c, x - w * 0.5, yb - h * 0.4, fx - 8 * s, fy - 52 * s, -40 * s, seed + 20)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.4, x + w * 1.1, yb - h * 0.55, 30 * s, seed + 21, splay=1.3)
+    elif expr == "proud":
+        noodle_arm(c, x - w * 0.5, yb - h * 0.4, x - w * 0.6, yb - h * 0.2, -30 * s, seed + 20, fingers=0)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.4, x + w * 0.62, yb - h * 0.2, 30 * s, seed + 21, fingers=0)
+    else:
+        noodle_arm(c, x - w * 0.5, yb - h * 0.4, x - w * 1.0, yb - h * 0.75, -25 * s, seed + 20, splay=1.4)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.4, x + w * 1.0, yb - h * 0.75, 25 * s, seed + 21, splay=1.4)
+
+
 # ---------------------------------------------------------------- sheet
 def paper(c, W, H):
     c.set_source_rgb(*PAPER); c.paint()

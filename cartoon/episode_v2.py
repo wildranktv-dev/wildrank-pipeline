@@ -21,8 +21,10 @@ from scene_test import Cam, shadow, lerp, ease  # noqa: E402
 
 W, H, FPS, SR = 720, 1280, 24, 44100
 K = 1 / 300.0 * 1.1
-FN = {"controle": D.controle, "almofada": D.almofada, "pilha": D.pilha, "neto": D.neto, "vo": D.vo}
-NAMES = {"controle": "CONTROLE", "almofada": "ALMOFADA", "pilha": "PILHA", "neto": "NETO", "vo": "VÓ"}
+FN = {"controle": D.controle, "almofada": D.almofada, "pilha": D.pilha, "neto": D.neto, "vo": D.vo,
+      "ovo": D.ovo, "pote": D.pote, "limao": D.limao, "tomate": D.tomate, "garrafa": D.garrafa}
+NAMES = {"controle": "CONTROLE", "almofada": "ALMOFADA", "pilha": "PILHA", "neto": "NETO", "vo": "VÓ",
+         "ovo": "OVO", "pote": "POTE", "limao": "LIMÃO", "tomate": "TOMATE", "garrafa": "GARRAFA"}
 WALL = 8.5
 
 
@@ -300,13 +302,14 @@ def wrap(c, s, size, maxw):
     return out + [cur]
 
 
-def main(tl_path, mix, out):
+def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA DA VÓ,", "QUEM MANDA É ELE:"), tail=1.6, hz_shift=190):
+    room = room or (lambda c, cam, t, seed, ex, t0: draw_room(c, cam, t, seed, tv_on=1.0 if ex.get("tv") and t > t0 + 0.2 else 0.0))
     tl = json.loads(Path(tl_path).read_text())
-    total = tl[-1]["end"] + 1.6
+    total = tl[-1]["end"] + tail
     env = envelope(mix)
-    sh = shots(tl)
+    sh = (shotfn or shots)(tl)
     fx = Path(out).with_suffix(".sfx.wav")
-    sfx(fx, tl, total)
+    (sfxfn or sfx)(fx, tl, total)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS),
                            "-i", "-", "-i", str(mix), "-i", str(fx), "-filter_complex",
                            "[1:a]apad=pad_dur=3[v];[v][2:a]amix=inputs=2:duration=longest:normalize=0[a]",
@@ -322,7 +325,7 @@ def main(tl_path, mix, out):
         t0 = sh[i][0]; t1 = sh[i + 1][0] if i + 1 < len(sh) else total
         u = (t - t0) / max(0.1, t1 - t0)
         cam, acts, ex = sh[i][1](t, u)
-        cam.hz += 190  # subjects in the middle/lower part of the vertical frame, captions on top
+        cam.hz += hz_shift  # subjects in the middle/lower part of the vertical frame, captions on top
         cur = next((g for g in lines if g["start"] - 0.05 <= t <= g["end"] + 0.05), None)
         speaker = cur["who"] if cur else None
         e = float(env[fi]) if fi < len(env) else 0.0
@@ -332,7 +335,7 @@ def main(tl_path, mix, out):
         c.identity_matrix()
         c.translate(random.uniform(-shake, shake), random.uniform(-shake, shake))
         c.set_source_rgb(*D.PAPER); c.paint()
-        draw_room(c, cam, t, 700 + 11 * boil, tv_on=1.0 if ex.get("tv") and t > t0 + 0.2 else 0.0)
+        room(c, cam, t, 700 + 11 * boil, ex, t0)
         if ex.get("rays"):
             a0 = acts[0]; x, y = cam.p(a0["X"], a0["Y"] + 0.35, a0["Z"])
             for k in range(16):
@@ -341,8 +344,12 @@ def main(tl_path, mix, out):
         for a in sorted(acts, key=lambda q: -q["Z"]):
             if a["Z"] - cam.z0 < 0.35:
                 continue
-            if a["Y"] < 0.05:
-                shadow(c, cam, a["X"], a["Z"], 0.45 * a["size"] * (2.2 if a["n"] in ("vo", "neto") else 1.0))
+            gy = a["extra"].get("gy", 0.0 if a["Y"] < 0.05 else None)
+            if gy is not None:
+                sx_, sy_ = cam.p(a["X"], gy, a["Z"]); rs = cam.scale(a["Z"]) * 0.45 * a["size"] * (2.2 if a["n"] in ("vo", "neto") else 1.0)
+                c.save(); c.translate(sx_, sy_); c.scale(1, 0.22)
+                g_ = cairo.RadialGradient(0, 0, 0, 0, 0, rs); g_.add_color_stop_rgba(0, 0.1, 0.07, 0.05, 0.35); g_.add_color_stop_rgba(1, 0.1, 0.07, 0.05, 0)
+                c.set_source(g_); c.arc(0, 0, rs, 0, 7); c.fill(); c.restore()
             x, yb = cam.p(a["X"], a["Y"], a["Z"])
             s = cam.scale(a["Z"]) * K * a["size"]
             D.TALK = min(1.0, e * 1.15) if a["n"] == speaker else None
@@ -355,6 +362,8 @@ def main(tl_path, mix, out):
             D.TALK = None
             if a["extra"].get("held"):
                 held_hand(c, x - 10 * s, yb - 40 * s, s * 1.4, 90 + boil)
+        if ex.get("post"):
+            ex["post"](c, t, boil)
         if ex.get("flag"):
             x, y = cam.p(ex["flagpos"][0] + 0.25, 0, ex["flagpos"][1])
             sc = cam.scale(ex["flagpos"][1]) / 300
@@ -373,10 +382,12 @@ def main(tl_path, mix, out):
         y0 = 160
         if t < 6.2:
             c.set_source_rgba(*D.PAPER, 0.85); c.rectangle(0, 95, W, 150); c.fill()
-            text(c, "NA CASA DA VÓ,", W / 2, 150, 46, D.INK)
-            text(c, "QUEM MANDA É ELE:", W / 2, 205, 46, (0.6, 0.14, 0.12))
+            text(c, thesis[0], W / 2, 150, 46, D.INK)
+            text(c, thesis[1], W / 2, 205, 46, (0.6, 0.14, 0.12))
             y0 = 290
-        if cur:
+        if ex.get("overlay"):
+            ex["overlay"](c, t, boil)
+        if cur and not ex.get("nocap"):
             on = speaker in [a["n"] for a in acts]
             txt = cur["text"] if on else f"{NAMES.get(speaker, speaker)}: {cur['text']}"
             col = (0.6, 0.14, 0.12) if speaker == "vo" else (0.2, 0.3, 0.55)
