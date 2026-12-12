@@ -33,7 +33,14 @@
   {
    "who": "pote",
    "tone": "shouts, panicking",
-   "text": "SOCORRO! A vó falou \"leva um pouquinho\"!"
+   "text": "SOCORRO! A vó falou \"leva um pouquinho\"!",
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "fx": [
+     "shake"
+    ]
+   }
   },
   {
    "who": "ovo",
@@ -43,7 +50,12 @@
   {
    "who": "limao",
    "tone": "sarcastic",
-   "text": "Você sabe bem. Você É o pote da vizinha."
+   "text": "Você sabe bem. Você É o pote da vizinha.",
+   "shot": {
+    "cam": "two",
+    "on": "limao",
+    "on2": "pote"
+   }
   },
   {
    "who": "tomate",

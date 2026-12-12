@@ -31,7 +31,14 @@
   {
    "who": "tomate",
    "tone": "shouts, offended",
-   "text": "Lista de quem SAI?! Eu sou o molho!"
+   "text": "Lista de quem SAI?! Eu sou o molho!",
+   "shot": {
+    "cam": "close",
+    "on": "tomate",
+    "fx": [
+     "shake"
+    ]
+   }
   },
   {
    "who": "ovo",
@@ -80,16 +87,22 @@
   {
    "who": "limao",
    "tone": "nervous",
-   "text": "Calma... tem um asterisco do lado do seu nome."
+   "text": "Calma... tem um asterisco do lado do seu nome.",
+   "shot": {
+    "cam": "close",
+    "on": "limao",
+    "move": "push"
+   }
   },
   {
    "who": "garrafa",
    "tone": "gasps, crying",
    "text": "ASTERISCO?! O que isso quer dizer, vó?!",
    "shot": {
-    "cam": "low",
+    "cam": "xclose",
+    "on": "garrafa",
     "fx": [
-     "rays"
+     "shake"
     ]
    }
   }

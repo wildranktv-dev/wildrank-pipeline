@@ -30,12 +30,24 @@
   {
    "who": "almofada",
    "tone": "gasps, whispers",
-   "text": "Alerta! O neto quer trocar a novela da vó!"
+   "text": "Alerta! O neto quer trocar a novela da vó!",
+   "shot": {
+    "cam": "close",
+    "on": "almofada",
+    "move": "push",
+    "react": {
+     "controle": "scared"
+    }
+   }
   },
   {
    "who": "controle",
    "tone": "nervous",
-   "text": "Ninguém troca a novela da vó. É LEI nessa sala!"
+   "text": "Ninguém troca a novela da vó. É LEI nessa sala!",
+   "shot": {
+    "cam": "medium",
+    "on": "controle"
+   }
   },
   {
    "who": "neto",
