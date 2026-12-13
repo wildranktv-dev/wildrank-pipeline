@@ -17,11 +17,25 @@ import sys
 import time
 from pathlib import Path
 
+import subprocess
+
 import requests
 
 KEY = os.environ["ELEVENLABS_API_KEY"]
+EXCLUDE = set()
 HDR = {"xi-api-key": KEY}
 API = "https://api.elevenlabs.io/v1"
+
+
+def variants(f, specs, results, base):
+    """Extra versions of the same take (no extra TTS cost): e.g. higher and brighter for a shrill kid voice.
+    rubberband keeps the voice clear (asetrate made voices sound muffled)."""
+    for k, v in enumerate(specs):
+        g = f.with_name(f.stem + "abcdefg"[k + 1] + ".mp3")
+        af = f"rubberband=pitch={v['pitch']}:formant=preserved:transients=crisp,treble=g={v.get('treble', 4)}:f=3500,loudnorm=I=-16"
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(f), "-af", af, "-b:a", "160k", str(g)])
+        if r.returncode == 0:
+            results.append(dict(base, opt=f"{base['opt']}{'abcdefg'[k + 1]}", variant=v["name"], file=g.name))
 
 
 def search(q, taken):
@@ -31,7 +45,7 @@ def search(q, taken):
     if not r.ok:
         print("search failed", q, r.status_code, r.text[:200]); return None
     for v in r.json().get("voices", []):
-        if v["voice_id"] in taken or (v.get("accent") or "").lower() not in ("brazilian", "", "brazil", "pt-br", "brasileiro"):
+        if v["voice_id"] in taken or v.get("name", "").split(" - ")[0] in EXCLUDE or (v.get("accent") or "").lower() not in ("brazilian", "", "brazil", "pt-br", "brasileiro"):
             continue
         return v
     return None
@@ -47,6 +61,7 @@ def tts(voice_id, text, out):
 
 def main(cfg_path, out_dir):
     cfg = json.loads(Path(cfg_path).read_text())
+    EXCLUDE.update(cfg.get("exclude", []))
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     mine = requests.get(f"{API}/voices", headers=HDR, timeout=60).json().get("voices", [])
     by_name = {v["name"]: v["voice_id"] for v in mine}
@@ -78,9 +93,11 @@ def main(cfg_path, out_dir):
             ok = tts(vid, line, f)
             requests.delete(f"{API}/voices/{vid}", headers=HDR, timeout=60)
             if ok:
-                results.append({"who": who, "opt": n, "source": "biblioteca", "name": v["name"], "accent": v.get("accent"),
-                                "description": (v.get("description") or "")[:160], "public_owner_id": v["public_owner_id"],
-                                "shared_voice_id": v["voice_id"], "file": f.name, "query": q})
+                base = {"who": who, "opt": n, "source": "biblioteca", "name": v["name"], "accent": v.get("accent"),
+                        "description": (v.get("description") or "")[:160], "public_owner_id": v["public_owner_id"],
+                        "shared_voice_id": v["voice_id"], "file": f.name, "query": q}
+                results.append(base)
+                variants(f, ch.get("variants", []), results, base)
             time.sleep(0.5)
         for desc in ch.get("design", []):
             text = line if len(line) >= 100 else (line + " ") * (100 // max(1, len(line)) + 1)

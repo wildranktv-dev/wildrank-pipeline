@@ -1,0 +1,16 @@
+{"note": "Casting 2 (owner, 13/12/2026 00:48): neto e neta com voz ESTRIDENTE e CHATA (irritante de propósito, como criança birrenta de desenho). Cada voz aparece natural e em duas versões mais agudas/estridentes (mesma gravação, sem custo extra).",
+ "exclude": ["Yasmin Alves", "Nandinha", "Carla", "Serena"],
+ "characters": [
+  {"who": "neto", "max": 6,
+   "line": "[whining] Vóóóó... VÓÓÓÓ! [shouts] Tô com FOME! Não tem NADA pra comer nessa casa! [whining] Vóóóó! Vóóóó! VÓÓÓÓ!",
+   "variants": [{"name": "mais aguda (estridente)", "pitch": 1.19, "treble": 5}, {"name": "bem aguda (bem chata)", "pitch": 1.33, "treble": 6}],
+   "library": [{"search": "estridente"}, {"search": "irritante"}, {"search": "annoying"}, {"search": "whiny"}, {"search": "shrill"},
+               {"search": "high pitched"}, {"search": "nasal"}, {"search": "cartoon"}, {"search": "kid"}, {"search": "child"},
+               {"search": "animated", "age": "young"}, {"search": "funny", "age": "young", "gender": "male"}]},
+  {"who": "neta", "max": 6,
+   "line": "[mischievously] Vó, eu gravei TUDO! [laughs] Quem comeu o pudim foi ELE! [shouts] Tá no vídeo, ó! Ó! Ó! Ó! [laughs] Vou postar!",
+   "variants": [{"name": "mais aguda (estridente)", "pitch": 1.15, "treble": 5}, {"name": "bem aguda (bem chata)", "pitch": 1.26, "treble": 6}],
+   "library": [{"search": "estridente"}, {"search": "irritante"}, {"search": "annoying"}, {"search": "shrill"}, {"search": "squeaky"},
+               {"search": "high pitched"}, {"search": "nasal"}, {"search": "cartoon", "gender": "female"}, {"search": "girl"},
+               {"search": "playful", "age": "young", "gender": "female"}, {"search": "funny", "age": "young", "gender": "female"}]}
+ ]}

@@ -14,12 +14,15 @@ import cairocffi as cairo
 sys.path.insert(0, str(Path(__file__).parent))
 import design_b as B  # noqa: E402
 import design_c as C  # noqa: E402
+import design_cast as K  # noqa: E402
+
+_NETA = next(fn for name, _, fn in K.cast_list() if name == "Neta")
 
 W, H = 720, 1280
-DRAW = {"neto": (C.neto3, "happy", 0.9), "celular": (C.celular, "hyper", 1.2), "vo": (B.vo, "laugh", 0.62),
+DRAW = {"neto": (C.neto3, "shout", 0.9), "neta": (lambda c, x, yb, s, e, seed: _NETA(c, x, yb, s, seed), "", 1.0), "celular": (C.celular, "hyper", 1.2), "vo": (B.vo, "laugh", 0.62),
         "tomate": (B.tomate, "excited", 1.5), "limao": (B.limao, "sarcastic", 1.5), "garrafa": (B.garrafa, "dramatic", 1.2),
         "pote": (B.pote, "sneaky", 1.3), "controle": (B.controle, "smug", 1.0), "ovo": (B.ovo, "panic", 1.6)}
-NOMES = {"neto": "NETO", "celular": "CELULAR", "vo": "VÓ", "tomate": "TOMATE", "limao": "LIMÃO", "garrafa": "GARRAFA",
+NOMES = {"neta": "NETA", "neto": "NETO", "celular": "CELULAR", "vo": "VÓ", "tomate": "TOMATE", "limao": "LIMÃO", "garrafa": "GARRAFA",
          "pote": "POTE", "controle": "CONTROLE", "ovo": "OVO (referência)"}
 
 
@@ -45,6 +48,8 @@ def card(item, line, png):
     opt = "OVO: voz de referência" if who == "ovo" else f"opção {item['opt']}"
     B.label(c, opt, W / 2, 185, 52, B.INK)
     src = {"atual": "a voz de hoje", "biblioteca": "biblioteca: " + item["name"][:28], "criada": "voz criada com sotaque"}[item["source"]]
+    if item.get("variant"):
+        src = item["variant"]
     B.label(c, src, W / 2, 240, 28, (0.3, 0.3, 0.3))
     clean = " ".join(p.split("]")[-1] for p in line.split("[")).strip()
     for k, ln in enumerate(wrap(c, clean, 30, W - 90)[:5]):
@@ -57,8 +62,8 @@ def main(d, cfg_path, out):
     items = json.loads((d / "casting.json").read_text())
     lines = {c["who"]: c["line"] for c in json.loads(Path(cfg_path).read_text())["characters"]}
     order = [c["who"] for c in json.loads(Path(cfg_path).read_text())["characters"]]
-    order = ["ovo"] + [w for w in order if w != "ovo"]
-    items.sort(key=lambda it: (order.index(it["who"]) if it["who"] in order else 99, it["opt"]))
+    order = (["ovo"] if "ovo" in order else []) + [w for w in order if w != "ovo"]
+    items.sort(key=lambda it: (order.index(it["who"]) if it["who"] in order else 99, str(it["opt"]).zfill(3)))
     parts = []
     for i, it in enumerate(items):
         png = d / f"card_{i}.png"; card(it, lines.get(it["who"], ""), str(png))
