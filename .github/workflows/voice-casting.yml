@@ -1,0 +1,51 @@
+name: voice-casting
+
+# Casting test of new voices (owner, 13/12/2026): candidates per character say the same funny line;
+# release "casting-vozes" gets casting_vozes.mp4 (one card per option), the mp3s and casting.json.
+on:
+  workflow_dispatch:
+    inputs:
+      config:
+        default: "cartoon/casting.json"
+      release:
+        default: "casting-vozes"
+
+permissions:
+  contents: write
+
+jobs:
+  cast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg libcairo2 fontconfig
+          pip install -q cairocffi numpy requests
+          mkdir -p ~/.fonts && cp cartoon/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - name: Casting
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python cartoon/voice_casting.py "${{ github.event.inputs.config }}" cast
+          python cartoon/casting_video.py cast "${{ github.event.inputs.config }}" cast/casting_vozes.mp4
+      - name: Upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${{ github.event.inputs.release }}"
+          for i in 1 2 3 4 5; do
+            (gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "Teste de vozes") && \
+            gh release upload "$tag" cast/casting_vozes.mp4 cast/casting.json cast/*.mp3 --clobber && break
+            sleep 15
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: casting
+          path: cast/
