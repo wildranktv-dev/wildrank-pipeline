@@ -172,5 +172,29 @@
   "date": "2026-12-12",
   "channel": "Geladeira da Vó",
   "change": "1º lote diário no desenho 2D (ep26–28) substitui os 3D de 13/12; métrica do 1º segundo passa a ser views engajadas/views (API)"
+ },
+ {
+  "n": 28,
+  "date": "2026-12-13",
+  "channel": "Geladeira da Vó",
+  "change": "Personagem novo (Lata de biscoito, cozinha) e 1º episódio curto (≤ 300 caracteres); avulsos focam em verdades da casa fora da geladeira"
+ },
+ {
+  "n": 29,
+  "date": "2026-12-13",
+  "channel": "Geladeira da Vó",
+  "change": "Vozes da vó e do Pote apagadas pelo teste de vozes: teste corrigido e restauração automática das vozes fixas no render"
+ },
+ {
+  "n": 30,
+  "date": "2026-12-13",
+  "channel": "Wild Rank",
+  "change": "Revisão semanal: teste das 21:00 encerrado (3 Shorts/dia ficam); A vs B vira prioridade nos longos (Leão vs Tigre = 58% das horas de longos)"
+ },
+ {
+  "n": 31,
+  "date": "2026-12-13",
+  "channel": "Geladeira da Vó",
+  "change": "Revisão semanal: padrão confirmado — verdade universal da casa num objeto reconhecível (top 3: 3 da manhã, controle remoto, refri do fundo); avulsos priorizam esse tipo"
  }
 ]

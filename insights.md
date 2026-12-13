@@ -460,3 +460,54 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   (two asterisks). Experiments: `exp: abertura` stays open (every 2D episode opens on a shout; ep23, the control that
   opens on a statement, is the best so far → the shout alone is not what drives the start; read again at 48 h);
   `exp: curto` starts with ep29.
+
+## Both channels — 2026-12-13 weekly growth review (Metricool lags 2–3 days; Geladeira public counts 13/12 09:42 BRT)
+### Wild Rank
+- 14 days (Metricool): 36 Shorts = 21,759 views; 6 long videos = 894 views and 27.5 watch hours (best-jumpers and the
+  lion-vs-tiger Shorts are not in Metricool yet). Subscribers 23 (18 on 12/12, 15 on 07/12) → ~1.0 per 1,000 views.
+  Last Studio read is 10/12 14:20 → **Studio refresh due** (viewed vs swiped of every Short since 09/12, CTR of
+  lion vs tiger / fastest / best-jumpers).
+- **Long videos — format decides.** Lion vs Tiger (A vs B): 444 views and 959 watch minutes (16.0 h) in ~4 days =
+  58% of ALL long-form watch time of the channel; the 5 rankings/myth list videos have 23–162 views each after 6–16 days
+  (0.73–3.0 min per view). With the best CTR (3.9% vs 1.4–2.8%, Studio 10/12) this is the clearest signal we have:
+  head-to-head with real data is the long-form format that gets clicked and watched. Monetization is watch hours, so
+  this drives the topic order (decision below).
+- **Shorts:** top third (≥ 72 h) unchanged: hippo 150° 1,555, piranha 30x 1,401, elephant trunk 0 bones 1,384, trap-jaw
+  ant 145 mph 1,357 — physical force numbers. New ones (all old long-segment narration that opens "Number N: ...")
+  are weak in Metricool: goldfish 18, chameleon 13, bees 32, owl 41, camel 54, ostrich 69, hummingbird 25, elephant 3 L/s
+  165 (2–4 days old in lagged data, so not final under the 72 h rule, but every one of them is below the ~1,000 the
+  bites Shorts had at the same age). Likely cause: myth framing ("X is wrong", "Not 3 seconds") without a physical-power
+  payoff + the "Number N" list opening. The fix already exists (short_text from best-jumpers on); `exp: short-text`
+  can only start on 19/12 because the lion-vs-tiger Shorts fill the slots until 18/12.
+- **21:00 slot test (01–15/12) — CLOSED: keep 3 Shorts/day at 12:00, 18:00, 21:00.** Raw medians (Shorts ≥ 72 h with a
+  known slot): 21:00 512 (n=5) vs 18:00 1,050 (n=10) vs 12:00 252 (n=3), but the 21:00 slot mostly got the
+  superpowers/endurance Shorts. Same series, different slot: superpowers 21:00 median 349 (frog 157, mole-rat 185, eel
+  770, gecko 512) vs 18:00 179 (tardigrade 254, axolotl 104); bites 21:00 alligator 1,198 vs 18:00 median 1,150. The
+  views did not "fall clearly" at 21:00 (CLAUDE.md criterion), so the third slot stays. Geladeira da Vó agrees: 21:00
+  episodes (sorvete 1,314, luz 1,228, tampa do refri 1,579) sit at the channel median.
+- **Decisions (13/12):** (1) topics.md: NEW "Orca vs Great White" goes first (Mon 14/12 run; real, sourced events:
+  orcas killing white sharks in South Africa, white sharks leaving the Farallones) → tiny-giants (Wed) → superheroes
+  (Fri 18/12, date-locked) → loudest → NEW "Hippo vs Crocodile". From now on at least 1 of every 2 long videos is a
+  head-to-head with real data (was "1 in 3 head-to-head or myth"; the myth list had the weakest long: 23 views). (2) shorts-queue.md reordered: best-jumpers Shorts
+  (short_text, open on the number) before the 2 remaining lion-vs-tiger history Shorts, flea last (needs re-render);
+  retired Setup Rank lines archived. (3) Queue math for the owner: 3 long videos × ~10 Shorts = ~30 Shorts/week vs 21
+  slots → the queue grows ~9/week; with short_text it is the newest Shorts that are strongest, so newer Shorts should
+  jump older long-segment ones (CLAUDE.md step 6 wording updated). (4) No change to scheduled posts.
+
+### Geladeira da Vó
+- 13 episodes public, ~24.0k views; subscribers 43 (Metricool 13/12; 2 before the relaunch) → ~1.7 per 1,000 views.
+  Retention (API, 7 episodes): average % viewed 65–126%; engaged/views 0.34–0.48 (target ≥ 0.50, none reaches it).
+- Velocity (views at ~24 h ≈ final views, the 3D plateau): top third = ep4 "3 da manhã" 5,891 (index ~4.5), ep23
+  "controle remoto" 2,832 at 21.6 h (2D, young), ep8 "refri do fundo se achou" 2,108 (1.6); bottom third = dieta 1,028,
+  limão escolhido 1,109, acabou a luz 1,228.
+- **`exp: verdade-universal` — CLOSED (confirmed, n = 3 vs 3):** all three top episodes are a universal truth of the
+  Brazilian grandma's house carried by an object everyone recognizes (geladeira de madrugada, controle embrulhado,
+  refri guardado pra visita); all three bottom ones are an event or one character's wish (dieta, limão quer ser
+  escolhido, falta de luz). Applied: playbook + avulsos reordered (sacola de sacolas, gaveta de tampas, forminha de gelo
+  vazia, pote de açúcar que é sal...).
+- 2D v2 vs 3D at the same age (not judged before 48 h): ~12.6 h median 2D 1,469 (controle 2,568, ceia p1 1,469, neto
+  1,246) vs 3D 1,284 (refri do fundo 1,284, tampa 1,412, dieta 998). 2D is at least as good; the 2D outlier is again the
+  universal-truth object. Verdict on ep23–25 at 48 h tonight (daily run 14/12).
+- Still open: `exp: abertura` (all 2D open with a shout; ep23, the statement control, is the best → the shout alone is
+  not the driver; read ep26–28 at 48 h on 15/12), `exp: curto` (ep29 goes live 14/12 12:00).
+- 21:00 slot: same as Wild Rank — no evidence against it; keep 3/day.

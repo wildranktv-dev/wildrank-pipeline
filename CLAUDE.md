@@ -52,9 +52,10 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
    Mon/Wed/Fri, Setup Rank Tue/Thu; production runs start ~10:45 so render + QA fit), i.e. before the evening peak.
    Shorts: BOTH channels = 3 Shorts per day at 12:00, 18:00 and 21:00, every day (no clash with the 16:00 long video).
    The weekly growth review may move these times only with evidence from our own analytics. Fill every free slot of the next 7 days (check getScheduledPosts), queue
-   first (oldest first), best Shorts first, mix products/categories within a day when possible, never two Shorts in the
-   same slot and never a Short at the same time as a long video. The 21:00 slot is a 2-week test from 01/12 on both channels:
-   compare views per Short before/after in insights.md and drop back to 2/day if they fall clearly. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
+   first (in the order of shorts-queue.md, top first; the weekly review may reorder it by evidence — 13/12/2026: Shorts
+   with `short_text` go ahead of older long-segment cuts), best Shorts first, mix products/categories within a day when possible, never two Shorts in the
+   same slot and never a Short at the same time as a long video. The 21:00 slot test (01–15/12) was closed by the weekly
+   review on 13/12/2026: no clear drop at 21:00 once the series is held constant (insights.md), so 3/day stays on both channels. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
    slots in later runs, oldest first. Remove a Short from the queue once scheduled.
 7. Subtitles and pt-BR title: automatic. The `localize` workflow (every 30 min) finds the published video by its exact
    title, uploads `<slug>_pt.srt` / `<slug>_en.srt` and sets the pt-BR title/description via the YouTube API. Keep the
@@ -105,7 +106,9 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
   without `short_text` a Short falls back to the long segment (which opens with "Number N: ..." and loses the feed).
 - Wild Rank long videos: CTR is the bottleneck (1.4–3.9%); "A vs B" (lion vs tiger) had the best CTR and watch time per
   day → at least 1 of every 3 long videos is a head-to-head or myth/fact-check, and every thumbnail shows one clear
-  subject + ≤ 4 words.
+  subject + ≤ 4 words. Weekly review 13/12/2026: lion vs tiger = 444 views / 16 h in ~4 days, 58% of all long-form
+  watch time, vs 23–162 views for every list video → at least 1 of every 2 long videos is now a head-to-head (A vs B)
+  with real data (myth lists don't count: the myth video was the weakest long, 23 views).
 - Wild Rank series playlists + related video (10/12/2026): every job belongs to a public series playlist listed in
   `playlists.json` (slug -> playlist title; add the new slug in the production run, reuse an existing series title
   when the topic fits, e.g. a new "A vs B" goes to "Animal Face-Offs (A vs B)"). The localize workflow adds the long

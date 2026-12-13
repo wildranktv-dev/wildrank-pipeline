@@ -25,3 +25,5 @@ date,time,channel,source,subscribers,views_28d,watch_hours_28d,long_videos,short
 2026-12-11,11:30,geladeiradavo,metricool,28,,,0,,Wild Rank run: analysis only; per-episode data still only ep4 in Metricool
 2026-12-12,05:30,geladeiradavo,metricool,36,,,0,,"daily run; ep26-28 (2D v2) for 13/12 12:00/18:00/21:00, 3D ep17-19 set to draft; 3D episodes plateau at 1.0-1.4k views within 24 h"
 2026-12-13,04:55,geladeiradavo,metricool,43,,,0,,"daily run; ep29-31 (2D) for 14/12, 3D ep20-22 set to draft; cast voices (vó, pote) restored after the casting test deleted them; 2D ep23 +50% vs best 3D at the same age"
+2026-12-13,10:45,wildrank,metricool,23,,27.5,7,,"weekly review; 14-day Metricool: 36 Shorts 21,759 views, 6 long 894 views / 27.5 h (lion vs tiger 444 views / 16.0 h = 58% of long-form watch time); subscribers 18 -> 23 on 13/12; 21:00 test closed (keep 3/day)"
+2026-12-13,10:45,geladeiradavo,public-count,43,,,0,13,"weekly review; 13 episodes public, ~24.0k views (public counts 13/12 09:42); subscribers 43 (Metricool) = ~1.7 per 1,000 views; 2D at ~12.6 h median 1,469 vs 3D 1,284 (not judged before 48 h)"

@@ -52,6 +52,16 @@ do not raise the median, they only widen the spread (more hits AND more flops): 
   wins; abstract endurance records underperform even with a number. Setup Rank: the product category (mouse) mattered
   more than the number in the title so far.
 
+## Confirmed by our own numbers (weekly review 13/12/2026)
+- Wild Rank long videos: a head-to-head with real data ("Lion vs Tiger: 10 Rounds of Real Data (Who Wins?)") made 444
+  views / 16 h in ~4 days (58% of all long-form watch time) vs 23–162 views for every list video, with the best CTR
+  (3.9%). The honest version is the one that works: real measured traits round by round, estimates called estimates,
+  "who wins" answered with the data, no staged-fight imagery, no gore. At least 1 of every 2 long videos is A vs B.
+- Geladeira da Vó: the episodes that leave the test pool are a universal truth of the Brazilian grandma's house carried
+  by an object everyone recognizes (3 da manhã, controle embrulhado no plástico, refri guardado pra visita); a single
+  character's wish or a one-off event as the premise stays at the plateau. Premise first, then the opening line.
+- Both: a third daily Short slot (21:00) did not lower views per Short once the series is held constant (2-week test).
+
 ## Monetization guardrail
 YouTube's July 2026 clarification of "inauthentic content" demonetizes generic/repetitive/template content,
 unsatisfying or off-putting content, and AI personas on sensitive topics. Vary formats (ranking, vs, myth vs truth,

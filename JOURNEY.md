@@ -17,7 +17,7 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 | Marco | Wild Rank | Setup Rank |
 |---|---|---|
 | 1º vídeo publicado | 27/11/2026 | 28/11/2026 |
-| 1º Short com 1.000 views | 29/11/2026 (besouro, 1.208 em 01/12); 6 Shorts acima de 1.000 em 04/12 | — |
+| 1º Short com 1.000 views | 29/11/2026 (besouro, 1.208 em 01/12); 6 Shorts acima de 1.000 em 04/12 | Geladeira da Vó: entre 08 e 10/12/2026 (ep4 "3 da manhã", no ar 08/12 18:00; 5,3 mil em 10/12) |
 | 100 inscritos | — | — |
 | 1.000 inscritos | — | — |
 | 1.000 h de longos | — | — |
@@ -296,6 +296,19 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Aprendizado: o que separa o topo é a verdade universal da casa num objeto que todo mundo reconhece, não o lugar
   nem o grito inicial; por isso os dois avulsos de 14/12 são objetos da casa fora da geladeira.
 
+### 13/12/2026 — 2ª revisão semanal: o formato "versus" e a verdade da casa da vó
+- Números: Wild Rank 23 inscritos (15 há uma semana); 14 dias no Metricool = 21.759 views em 36 Shorts e 894 views /
+  27,5 h em 6 longos. O Leão vs Tigre sozinho fez 444 views e 16 h em ~4 dias: 58% de todas as horas de longos do
+  canal; nenhum vídeo-lista passou de 162. Geladeira da Vó: 13 episódios, ~24 mil views, 43 inscritos (~1,7 por mil
+  views); topo = "3 da manhã" 5.891, "controle remoto" 2.832 em 21 h (2D), "refri do fundo" 2.108.
+- Decisões: teste das 21:00 encerrado (com a série igual, as 21:00 não rendem menos: 3 Shorts por dia ficam nos dois
+  canais); no Wild Rank pelo menos 1 de cada 2 longos vira "A vs B" com dados reais, começando por Orca vs Tubarão-branco
+  na segunda (14/12); fila de Shorts reordenada para os Shorts com narração própria (abrem no número) saírem antes;
+  na Geladeira o experimento "verdade universal" foi fechado e confirmado e os avulsos foram reordenados com 4 temas
+  novos (gaveta de tampas, pano de prato no ombro, capa do sofá, garrafa térmica).
+- Aprendizado: nos longos, o formato decide o clique e o tempo assistido; nos Shorts da Geladeira, a premissa (uma
+  verdade que toda família reconhece) decide mais que o grito do começo ou o estilo do desenho.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
@@ -306,3 +319,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
    até 8 s; nada de falso positivo.
 5. Medir sempre: diagnóstico de cada vídeo fraco, revisão semanal com mercado, mudanças registradas e comparadas.
 6. Repetir o que funciona nos nossos números e cortar o que não funciona.
+7. Vídeo longo: "A vs B" com dados reais rende várias vezes mais clique e horas assistidas que a lista "Top 10"
+   (comprovado em 13/12/2026: Leão vs Tigre = 58% das horas de longos do Wild Rank); pelo menos 1 de cada 2 longos.
+8. Shorts de humor: a premissa vencedora é uma verdade universal da casa contada por um objeto que todo mundo
+   reconhece (comprovado em 13/12/2026 na Geladeira da Vó, 3 melhores x 3 piores).
+9. Um 3º horário diário de Shorts (21:00) não derruba a média por Short (teste de 2 semanas, 01–13/12/2026).

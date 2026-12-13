@@ -248,5 +248,35 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; ep26-28 (2D v2) for 13/12 12:00/18:00/21:00, 3D ep17-19 set to draft; 3D episodes plateau at 1.0-1.4k views within 24 h"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "04:55",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 43,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep29-31 (2D) for 14/12, 3D ep20-22 set to draft; cast voices (vó, pote) restored after the casting test deleted them; 2D ep23 +50% vs best 3D at the same age"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "10:45",
+  "channel": "Wild Rank",
+  "source": "metricool",
+  "subscribers": 23,
+  "views_28d": null,
+  "watch_hours_28d": 27.5,
+  "notes": "weekly review; 14-day Metricool: 36 Shorts 21,759 views, 6 long 894 views / 27.5 h (lion vs tiger 444 views / 16.0 h = 58% of long-form watch time); subscribers 18 -> 23 on 13/12; 21:00 test closed (keep 3/day)"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "10:45",
+  "channel": "Geladeira da Vó",
+  "source": "public-count",
+  "subscribers": 43,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "weekly review; 13 episodes public, ~24.0k views (public counts 13/12 09:42); subscribers 43 (Metricool) = ~1.7 per 1,000 views; 2D at ~12.6 h median 1,469 vs 3D 1,284 (not judged before 48 h)"
  }
 ]

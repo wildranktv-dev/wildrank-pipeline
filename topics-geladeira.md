@@ -7,12 +7,28 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > capítulo diário às 18:00 de um arco + 2 avulsos ligados por subtramas. Regras e arcos em cartoon/STORY_BIBLE.md;
 > rodar `python cartoon/variety_check.py <episódio>` antes de cada render.
 
+> 13/12/2026 (revisão semanal): `exp: verdade-universal` FECHADO e confirmado (n = 3 x 3). Os 3 episódios do topo
+> (3 da manhã 5.891, controle remoto 2.832 em 21,6 h, refri do fundo 2.108) são uma verdade universal da casa da vó
+> num objeto que todo mundo reconhece; os 3 de baixo (dieta, limão escolhido, acabou a luz) são um evento ou um desejo
+> de um personagem. Por isso os avulsos abaixo foram reordenados: primeiro os objetos-verdade (marcados "verdade").
+> 4 temas novos (originais) com o mesmo padrão. Experimentos abertos: `exp: abertura` (ler ep26–28 em 15/12) e
+> `exp: curto` (ep29, 14/12).
+
+### Avulsos priorizados pela revisão de 13/12 (verdade universal + objeto reconhecível; 12:00 e 21:00)
+- [ ] POV: a sacola de sacolas atrás da porta da cozinha (verdade; cenário bancada; curto)
+- [ ] POV: a gaveta de tampas que não fecha nenhum pote (verdade; novo; cozinha; final sugerido: revelacao — o pote da vizinha tem tampa ali)
+- [ ] POV: o gelo do congelador fez greve (verdade: a forminha vazia que quem bebeu não encheu)
+- [ ] POV: o pote de açúcar do armário que, na verdade, é sal (verdade; núcleo armário; final: confissao)
+- [ ] POV: o pano de prato no ombro da vó, que serve pra tudo (verdade; novo; cozinha; personagem novo Pano, desenho v2)
+- [ ] POV: a capa de plástico do sofá que ninguém pode tirar (verdade; novo; sala; callback do Controle embrulhado)
+- [ ] POV: a garrafa térmica de café da vó que nunca está vazia (verdade; novo; cozinha; personagem novo Garrafa Térmica, desenho v2)
+- [ ] POV: a esponja da pia que a vó não troca desde 2019 (verdade; núcleo pia; final: inversao_papeis)
+- [ ] POV: a vó fez a lista do mercado (verdade; ninguém da geladeira foi lembrado... ou foi?)
+
 ### Fruteira e outros núcleos da casa (avulsos 12:00/21:00; universo ampliado pelo dono em 11/12/2026)
 - [ ] POV: o neto chegou e a banana tem certeza que é a preferida (teste 3 pronto: cartoon/tests/teste3-fruteira.json)
 - [ ] POV: a maçã descobriu que a vó só compra ela pra enfeitar a mesa (decepção; final: revelacao)
 - [ ] POV: o abacaxi coroa acha que ninguém tem coragem de descascar ele (falsa vitória e queda; final: plano_falha)
-- [ ] POV: o pote de açúcar do armário que, na verdade, é sal (núcleo armário; final: confissao)
-- [ ] POV: a esponja da pia que a vó não troca desde 2019 (núcleo pia; final: inversao_papeis)
 - [x] POV: o controle remoto da vó com fita adesiva (ep23-controle-remoto; 12/12 12:00; núcleo sala, 1º episódio no estilo 2D v2; final: revelacao)
 
 ### Arco 1 — A Ceia da Vó (capítulo das 18:00, um por dia; título: "POV: ... | A Ceia da Vó, parte N")
@@ -45,7 +61,6 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: o pote de margarina que guarda tudo, menos margarina (ep20-pote-margarina; 14/12 12:00; exp: verdade-universal + abertura; novo personagem Margarina)
 - [x] POV: o pote da vizinha que nunca foi devolvido (ep21-pote-vizinha; 14/12 18:00; exp: curto 268 caracteres + abertura; sem porta/vó)
 - [x] POV: a vó guardou o pão dentro do forno desligado (ep22-pao-forno; 14/12 21:00; exp: abertura; 1º cenário novo: forno; novo personagem Pão)
-- [ ] POV: a sacola de sacolas atrás da porta da cozinha (exp: verdade-universal; cenário novo bancada; curto)
 - [ ] POV: as formas da vó moram no forno e alguém quer assar um bolo (cenário forno reaproveitado; Pão e Panela voltam; mudança de casa das formas)
 - [ ] POV: o Ovo sonhou que virou bolo de aniversário (cenário de sonho; formato sem a vó)
 - [ ] POV: a geladeira da vó visitou a geladeira da outra vó (cenário: geladeira rival da vizinha)
@@ -66,12 +81,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: a vó guardou a panela de pressão na geladeira (ep17-panela-pressao; 13/12 12:00; 1º episódio da Panela, novo builder)
 - [x] POV: a geladeira ganhou um ímã novo (ep18-ima-novo; 13/12 18:00; sem porta/vó, reviravolta pelo Ovo)
 - [x] POV: o limão virou coach de autoestima (ep19-limao-coach; 13/12 21:00; sem porta/vó)
-- [ ] POV: a vó fez a lista do mercado (ninguém da geladeira foi lembrado... ou foi?)
 - [ ] POV: Ano Novo na geladeira, as promessas de cada um (publicar até 31/12)
 - [ ] POV: o pote de requeijão virou copo (o novo primo do Pote; sem a vó no final: a reviravolta vem do próprio copo)
 - [ ] POV: o Ovo tem medo do escuro (a luz só acende quando abre a porta; formato sem a vó)
 - [x] POV: a geladeira fez amigo secreto (virou o Arco 1, parte 3)
-- [ ] POV: o gelo do congelador fez greve (a forminha de gelo vazia; a culpa é de quem bebeu e não encheu)
 - [ ] POV: a gelatina chegou e não para de tremer (o Ovo finalmente acha alguém mais nervoso que ele)
 - [x] POV: o neto abriu a geladeira e ficou só olhando (ep25-neto-olhando; 12/12 21:00; estilo 2D v2; final: loop)
 - [ ] POV: a vó ganhou uma geladeira nova (vira o Arco 2 "A Geladeira Nova", capítulos diários de 25/12 a 06/01)

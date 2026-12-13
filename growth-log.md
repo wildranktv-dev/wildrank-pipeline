@@ -1,5 +1,26 @@
 # Growth log — every change made by the weekly growth review (newest first)
 
+## 2026-12-13 — weekly review
+- 21:00 Short slot test (01–15/12) CLOSED, both channels keep 3 Shorts/day (12:00, 18:00, 21:00). CLAUDE.md step 6
+  updated. Reason: with the series held constant, 21:00 is not weaker (Wild Rank superpowers 21:00 median 349 vs 18:00
+  179; bites 21:00 1,198 vs 18:00 1,150; Geladeira 21:00 at the channel median). Raw medians are confounded by content.
+- Wild Rank long-video rule: at least 1 of every 2 long videos is a head-to-head with real data (was 1 in 3 "vs or
+  myth"). CLAUDE.md "Both channels" updated. Reason: lion vs tiger 444 views / 16 h in ~4 days = 58% of the channel's
+  long-form watch time; the myth list was the weakest long (23 views).
+- topics.md: NEW orca-vs-great-white first (Mon 14/12), NEW hippo-vs-crocodile after superheroes; tiny-giants stays
+  next. Reason: A vs B evidence above + documented real interactions (sourceable, honest).
+- shorts-queue.md: best-jumpers Shorts (short_text) moved ahead of the 2 lion-vs-tiger history Shorts; flea Short last
+  (needs re-render); 9 retired Setup Rank Shorts archived (never to be scheduled). CLAUDE.md step 6: queue order =
+  top of shorts-queue.md, weekly review may reorder by evidence. Reason: every Short published 09–11/12 with the old
+  "Number N" long-segment narration is weak (13–165 views in lagged Metricool data) and `exp: short-text` could not
+  start before 19/12 anyway.
+- topics-geladeira.md: `exp: verdade-universal` closed (confirmed, top 3 vs bottom 3); new priority block of 9 avulsos
+  (5 moved up, 4 NEW original: gaveta de tampas, pano de prato no ombro, capa de plástico do sofá, garrafa térmica).
+  Reason: the 3 fastest episodes are all universal-truth objects.
+- engagement-playbook.md: new "Confirmed by our own numbers" section (A vs B, universal-truth object, 21:00).
+- Scheduled posts: NO changes (Wild Rank scheduled to 18/12, Geladeira to 14/12 by the daily run; nothing broken).
+- Posting times: no change beyond closing the test.
+
 ## 2026-12-07 — weekly review (re-run on Monday; the Sunday 06/12 firing failed at start with "access denied")
 - insights.md: weekly numbers, views/hour ranking, new hypothesis "physical-power numbers beat endurance records" (Wild
   Rank Shorts, 13 vs 2), Setup Rank "category beats title" (mouse Shorts 116–136 vs others 27–50), 21:00 mid-test read,

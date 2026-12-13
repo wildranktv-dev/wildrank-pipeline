@@ -287,3 +287,33 @@ kangaroo); University of Manchester / Cambridge / AAAS press releases.
   esconderijo falha e o asterisco vira dois). Evitar: romance adulto, gancho que não é pago.
 - Nos nossos números, o desenho 2D na sala (controle remoto) largou 50% acima do melhor 3D na mesma idade: verdade
   universal da casa + objeto reconhecível parece pesar mais que o formato. Testar de novo hoje (wi-fi, lata).
+
+## 2026-12-13 — weekly growth review (both channels)
+Sources: vidIQ "How Does the YouTube Shorts Algorithm Work in 2026?" (vidiq.com/blog/post/youtube-shorts-algorithm);
+Tubefilter 03/08/2026 on the Metricool 2026 YouTube Study (799,718 videos); AIR Media-Tech "Do YouTube Shorts help your
+long-form videos? Data from 18,000 channels"; anijam.ai "YouTube Shorts Trends December 2026"; vidIQ Top 100 Pets &
+Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your Meme / NBC / Yahoo on the "100 men vs
+1 gorilla" debate (2025). Competitor view counts on YouTube itself were not reachable from this run.
+- Shorts distribution (vidIQ 2026): seed audience first, wider push only if that group engages; "viewed vs swiped" is
+  the Studio metric for the opening; only ENGAGED views count for YPP/revenue; a 35-billion-view study finds ~13 s and
+  ~60 s Shorts perform best. → Matches our data (viewed % separates our Wild Rank Shorts; Geladeira engaged/views is the
+  daily proxy). Adopt: keep measuring engaged/views; `exp: short-length` should test ~15 s vs ~55 s, not 30 vs 55.
+- Shorts → long (AIR, 18k channels, correlational, vendor data): Related Video field + a verbal pointer raised
+  Short-to-long conversion from ~0.04% to ~0.5% (claimed); best mix 25–40% Shorts by upload count; open-loop Shorts
+  that answer part of a question. → Our Wild Rank mix is ~90% Shorts and conversion is near zero (21.8k Shorts views →
+  894 long views). Adopt: Related video on every Short (owner/Chrome), short_text ending that points to the full
+  comparison when true. Avoid: teasing something the long video doesn't deliver.
+- Long-form (Metricool 2026 study): long-form views +76% YoY but watch time +11% and engagement −45%; viewers leave
+  sooner, 2–4 long videos/week is the sweet spot (we do 3). → Packaging and the first 30 s matter more than length.
+- Animal niche: the biggest pets/animals channels (vidIQ Dec 2026: Wildlife Animals 379 8.1M, Hope Wild 7.3M, Aaron's
+  Animals 8.6M) are mostly footage/vlog-style, not sourced rankings; "who would win" debates (100 men vs 1 gorilla)
+  keep producing mainstream coverage and expert explainers → demand for honest "A vs B with data" is real and our own
+  lion vs tiger numbers confirm it. Adopt: orca vs great white (documented real events) next, hippo vs crocodile later.
+  Avoid: hypothetical fights presented as fact, staged-fight thumbnails, gore.
+- Talking food/objects (Brazil): the AI "alimentos e objetos falantes" trend (Veo-made foods giving home tips) is big
+  but criticised for unsourced health tips and "desinformação simpática" (O Imparcial). → Our edge stays: written
+  stories, a fixed cast, no tips presented as fact. December trend lists (anijam) show meme/animatic formats at 15–30 s
+  and story explainers at 50–60 s; nothing specific to talking food this month.
+- Brazil family humor: "casa da vó" relatable bits ("regras da casa da vó") keep appearing as Shorts from many small
+  channels → the universal-truth premise is the market's shared language; we use our own objects and situations, never
+  another channel's bit or wording.
