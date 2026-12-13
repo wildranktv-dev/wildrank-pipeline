@@ -1,0 +1,11 @@
+{"note": "Casting 2b: neta (só vozes femininas jovens), estridente e chata, com versões mais agudas.",
+ "exclude": ["Michele", "Cirilo", "Gil Martins", "Yasmin Alves", "Nandinha", "Serena"],
+ "characters": [
+  {"who": "neta", "max": 6,
+   "line": "[mischievously] Vó, eu gravei TUDO! [laughs] Quem comeu o pudim foi ELE! [shouts] Tá no vídeo, ó! Ó! Ó! Ó! [laughs] Vou postar!",
+   "variants": [{"name": "mais aguda (estridente)", "pitch": 1.15, "treble": 5}, {"name": "bem aguda (bem chata)", "pitch": 1.26, "treble": 6}],
+   "library": [{"search": "playful", "gender": "female", "age": "young"}, {"search": "energetic", "gender": "female", "age": "young"},
+               {"search": "cartoon", "gender": "female"}, {"search": "fun", "gender": "female", "age": "young"},
+               {"search": "animated", "gender": "female"}, {"search": "teen", "gender": "female"}, {"search": "child", "gender": "female"},
+               {"search": "vibrant", "gender": "female", "age": "young"}, {"gender": "female", "age": "young"}]}
+ ]}
