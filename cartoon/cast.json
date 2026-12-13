@@ -118,5 +118,14 @@
   "tone": "excited",
   "speed_min": 1.06,
   "voice_name": "BR Serena - Cute, Relaxed"
+ },
+ "lata": {
+  "tone": "dramatically",
+  "speed_min": 1.06,
+  "recast": {
+   "gender": "female",
+   "age": "middle_aged",
+   "search": "Dramatic"
+  }
  }
 }

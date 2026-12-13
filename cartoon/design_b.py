@@ -777,6 +777,53 @@ def garrafa(c, x, yb, s, expr, seed):
         noodle_arm(c, x + w * 0.5, yb - h * 0.4, x + w * 1.0, yb - h * 0.75, 25 * s, seed + 21, splay=1.4)
 
 
+def lata(c, x, yb, s, expr, seed):
+    """The Lata (round blue cookie tin that has held the vó's sewing kit for 20 years): squat, tired, melodramatic.
+    The lid is her hat: it pops up when she shouts or is happy. No brand, only drawn swirls."""
+    h, w = 200 * s, 260 * s
+    lean = {"sad": -6, "happy": 8, "shout": 0, "dramatic": -10}.get(expr, 0) * s
+    col = (0.24, 0.4, 0.7)
+    body = smooth([(x - w * 0.5, yb - h * 0.08), (x - w * 0.52, yb - h * 0.85), (x + w * 0.52, yb - h * 0.85), (x + w * 0.5, yb - h * 0.08),
+                   (x, yb)], 3)
+    body = bend_pts(body, x, yb - h, yb, lean)
+    shape(c, body, col, 5.5 * s ** 0.5, seed)
+    graphite(c, body, seed + 1, dark=0.5, side=(1, 0.6))
+    # white swirl band near the bottom (generic, no brand)
+    for k in range(7):
+        bx = x - w * 0.39 + k * w * 0.13 + lean * 0.2
+        line(c, ell(bx, yb - h * 0.15, 11 * s, 7 * s, 16, 0.3, 5.8), 2.4, seed + 3 + k, (0.95, 0.95, 1.0), 0.3)
+    # the lid: pops up on shout/happy, tilted when dramatic
+    lift = {"shout": 44, "happy": 26, "scared": 18}.get(expr, 0) * s
+    tilt = {"dramatic": 0.16, "sad": -0.06, "shout": -0.12}.get(expr, 0.0)
+    lx, ly = x + lean, yb - h * 0.85 - lift
+    lid = smooth([(lx - w * 0.57, ly + 14 * s + tilt * w * 0.5), (lx - w * 0.55, ly - 16 * s + tilt * w * 0.5),
+                  (lx + w * 0.55, ly - 16 * s - tilt * w * 0.5), (lx + w * 0.57, ly + 14 * s - tilt * w * 0.5)], 3)
+    shape(c, lid, (0.17, 0.3, 0.58), 5, seed + 12)
+    graphite(c, lid, seed + 13, dark=0.5, side=(1, 0.8))
+    if lift > 0:  # what peeks out under the lid: a thread spool and a button (sewing kit) or cookies when happy
+        if expr == "happy":
+            for k in range(3):
+                shape(c, ell(x - 50 * s + k * 50 * s, yb - h * 0.86 - 6 * s, 22 * s, 10 * s, 18), (0.86, 0.66, 0.38), 2.5, seed + 15 + k)
+        else:
+            shape(c, [(x - 60 * s, yb - h * 0.86), (x - 60 * s, yb - h * 0.86 - 26 * s), (x - 30 * s, yb - h * 0.86 - 26 * s),
+                      (x - 30 * s, yb - h * 0.86)], (0.85, 0.3, 0.3), 2.5, seed + 15)
+            shape(c, ell(x + 40 * s, yb - h * 0.86 - 8 * s, 14 * s, 8 * s, 14), (0.95, 0.85, 0.4), 2.5, seed + 16)
+    fx, fy = x + lean * 0.6, yb - h * 0.66
+    face(c, fx, fy, s, expr, col, seed + 20, er=24 * s)
+    if expr == "dramatic":  # back of the hand on the forehead
+        noodle_arm(c, x - w * 0.5, yb - h * 0.45, fx - 20 * s, fy - 46 * s, -40 * s, seed + 30)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.45, x + w * 0.85, yb - h * 0.7, 30 * s, seed + 31, splay=1.3)
+    elif expr in ("shout", "scared", "happy"):
+        noodle_arm(c, x - w * 0.5, yb - h * 0.45, x - w * 0.8, yb - h * 1.15, -30 * s, seed + 30, splay=1.4)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.45, x + w * 0.8, yb - h * 1.15, 30 * s, seed + 31, splay=1.4)
+    elif expr == "nervous":
+        noodle_arm(c, x - w * 0.5, yb - h * 0.45, fx - 16 * s, fy + 58 * s, -30 * s, seed + 30)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.45, fx + 22 * s, fy + 58 * s, 30 * s, seed + 31)
+    else:  # sad / sarcastic: arms hanging
+        noodle_arm(c, x - w * 0.5, yb - h * 0.45, x - w * 0.66, yb - h * 0.08, -20 * s, seed + 30)
+        noodle_arm(c, x + w * 0.5, yb - h * 0.45, x + w * 0.66, yb - h * 0.08, 20 * s, seed + 31)
+
+
 # ---------------------------------------------------------------- sheet
 def paper(c, W, H):
     c.set_source_rgb(*PAPER); c.paint()

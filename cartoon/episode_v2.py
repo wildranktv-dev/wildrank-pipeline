@@ -22,9 +22,9 @@ from scene_test import Cam, shadow, lerp, ease  # noqa: E402
 W, H, FPS, SR = 720, 1280, 24, 44100
 K = 1 / 300.0 * 1.1
 FN = {"controle": D.controle, "almofada": D.almofada, "pilha": D.pilha, "neto": D.neto, "vo": D.vo,
-      "ovo": D.ovo, "pote": D.pote, "limao": D.limao, "tomate": D.tomate, "garrafa": D.garrafa}
+      "ovo": D.ovo, "pote": D.pote, "limao": D.limao, "tomate": D.tomate, "garrafa": D.garrafa, "lata": D.lata}
 NAMES = {"controle": "CONTROLE", "almofada": "ALMOFADA", "pilha": "PILHA", "neto": "NETO", "vo": "VÓ",
-         "ovo": "OVO", "pote": "POTE", "limao": "LIMÃO", "tomate": "TOMATE", "garrafa": "GARRAFA"}
+         "ovo": "OVO", "pote": "POTE", "limao": "LIMÃO", "tomate": "TOMATE", "garrafa": "GARRAFA", "lata": "LATA"}
 WALL = 8.5
 
 

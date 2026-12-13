@@ -1,0 +1,118 @@
+{
+ "slug": "ep29-senha-wifi",
+ "title": "POV: pedi a senha do wi-fi pra vó",
+ "arc": "avulso",
+ "ending": "inversao_papeis",
+ "scene": "sala",
+ "star": "neto",
+ "exp": "curto",
+ "thesis": [
+  "PEDIR A SENHA DO WI-FI",
+  "PRA VÓ É ASSIM:"
+ ],
+ "cast": {
+  "neto": {
+   "at": "floor_l"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "almofada": {
+   "at": "sofa_l"
+  },
+  "controle": {
+   "at": "sofa_c"
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, desperate",
+   "text": "VÓ! A senha do wi-fi! É URGENTE!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "dramatically",
+   "text": "É o nome do meu primeiro amor e o ano que conheci ele."
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, shouts",
+   "text": "PRIMEIRO AMOR?! Não era o vô?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "almofada": "scared"
+    }
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "whispers, mischievously",
+   "text": "Psiu! A senha tá atrás de mim, embaixo da fita."
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "PIPOCA1974! Conectou!",
+   "shot": {
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs",
+   "text": "Pipoca era meu cachorrinho! Conto tudo na ceia."
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, curious",
+   "text": "Não, vó! Conta AGORA!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "sighs, sarcastic",
+   "text": "Fugiu da história... e agora PEDE a história.",
+   "shot": {
+    "cam": "two",
+    "on": "almofada",
+    "on2": "neto"
+   }
+  }
+ ],
+ "characters": {
+  "neto": {
+   "pitch": 1.18,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "almofada": {
+   "pitch": 1.02,
+   "speed": 1.05
+  },
+  "controle": {
+   "pitch": 0.98,
+   "speed": 1.06
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "slug": "ep31-lata-biscoito",
+ "title": "POV: a lata de biscoito da vó",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "lata",
+ "thesis": [
+  "TODA LATA DE BISCOITO",
+  "DA VÓ ESCONDE ISSO:"
+ ],
+ "cast": {
+  "lata": {
+   "at": "c"
+  },
+  "neto": {
+   "at": "l"
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "ACHEI! A lata de biscoito da vó!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "lata",
+   "tone": "nervous, whispers",
+   "text": "Menino... não cria expectativa."
+  },
+  {
+   "who": "neto",
+   "tone": "sarcastic",
+   "text": "Eu sei. Tem linha e agulha."
+  },
+  {
+   "who": "lata",
+   "tone": "sighs, dramatically",
+   "text": "Vinte anos de botão. Ninguém mais me abre feliz."
+  },
+  {
+   "who": "neto",
+   "tone": "mischievously",
+   "text": "Nem vou abrir. Tchau, lata de costura."
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Isso... ninguém abre a lata de costura."
+  },
+  {
+   "who": "lata",
+   "tone": "gasps",
+   "text": "Peraí... por que eu tô tão PESADA hoje?",
+   "shot": {
+    "cam": "xclose",
+    "on": "lata",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "lata",
+   "tone": "shouts, excited",
+   "text": "TEM BISCOITO EM MIM! BISCOITO DE VERDADE!",
+   "shot": {
+    "cam": "low",
+    "on": "lata",
+    "fx": [
+     "confetti",
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, mischievously",
+   "text": "Shhh! É o biscoito da ceia. Esconderijo perfeito."
+  },
+  {
+   "who": "lata",
+   "tone": "crying, laughs",
+   "text": "Vinte anos... e eu voltei a ser lata de biscoito!",
+   "shot": {
+    "cam": "close",
+    "on": "lata",
+    "move": "push"
+   }
+  }
+ ],
+ "characters": {
+  "lata": {
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   },
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "neto": {
+   "pitch": 1.18,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ }
+}

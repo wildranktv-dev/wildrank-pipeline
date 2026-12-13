@@ -50,6 +50,8 @@ MOODS = {
                   sarcastic="heroic", nervous="panic", dramatic="heroic", love="heroic", dead="fallen"),
     "vo": dict(neutral="sly", happy="laugh", excited="laugh", sad="stern", scared="stern", shout="stern", sneaky="sly",
                sarcastic="sly", nervous="stern", dramatic="stern", love="laugh"),
+    "lata": dict(neutral="sad", happy="happy", excited="happy", sad="sad", scared="scared", shout="shout", sneaky="sarcastic",
+                 sarcastic="sarcastic", nervous="nervous", dramatic="dramatic", love="happy", dead="sad"),
     "neto": dict(neutral="sly", happy="sly", excited="shout", sad="sad", scared="shout", shout="shout", sneaky="sly",
                  sarcastic="sly", nervous="sad", dramatic="shout", love="sly"),
 }
