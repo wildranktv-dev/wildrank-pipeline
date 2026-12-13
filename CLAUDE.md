@@ -6,6 +6,10 @@
 > rendered by `duel.yml` (cartoon/duel2d.py) -> release <slug> with `<slug>_en.mp4`; publish as a Short (FILM_ANIMATION,
 > not made for kids, sources + "Characters and animation are original; voices are AI-generated." in the description).
 > Every duel is a new matchup with its own script and jokes (no template reuse). Next promised: Honey Badger vs Cobra.
+> Owner, 13/12/2026: every duel also has a PORTUGUESE AUDIO TRACK (`<slug>_pt_audio.m4a`, made by duel.yml with
+> cartoon/dub_pt.py, same character voices). YouTube's API cannot add audio tracks: once the Short is live, add it in
+> Studio (video > Idiomas > Adicionar idioma: Português (Brasil) > Dobragem/áudio > carregar ficheiro) whenever a session
+> has Claude in Chrome; otherwise list the pending ones in the report.
 
 Git: before committing, run `git config user.name "daathos-diogenes"` and `git config user.email "diogenes.lopes@daathos.com.br"` (commits are authored by the owner's account).
 
