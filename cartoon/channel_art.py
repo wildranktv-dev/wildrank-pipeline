@@ -57,12 +57,17 @@ def banner(out):
 
 
 def avatar(out):
+    """Profile picture (owner, 13/12/2026: "algo da vó"): the vó's face, big, on a warm checkered kitchen tile."""
     W = 800
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, W); c = cairo.Context(s)
-    c.set_source_rgb(0.98, 0.84, 0.3); c.paint()
-    B.paper(c, W, W)
-    c.set_source_rgba(0.98, 0.8, 0.25, 0.55); c.arc(W / 2, W / 2, W / 2, 0, 7); c.fill()
-    B.ovo(c, W / 2, 690, 2.4, "panic", 11)
+    c.set_source_rgb(0.98, 0.86, 0.4); c.paint()
+    c.set_source_rgba(0.86, 0.3, 0.3, 0.18)
+    for i in range(0, W, 100):
+        for j in range(0, W, 100):
+            if (i // 100 + j // 100) % 2 == 0:
+                c.rectangle(i, j, 100, 100)
+    c.fill()
+    B.vo(c, W / 2, 1250, 1.68, "laugh", 21)
     s.write_to_png(out)
 
 
