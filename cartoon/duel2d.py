@@ -25,7 +25,7 @@ from scene_test import Cam, lerp, ease  # noqa: E402
 
 W, H, SR = E.W, E.H, E.SR
 E.FN.update({"hoot": DU.owl, "zip": DU.gecko})
-E.NAMES.update({"hoot": "PROF. HOOT", "zip": "ZIP"})
+E.NAMES.update({"hoot": "PROF. HOOT", "zip": "ZIP", "croc": "CROCODILO", "hippo": "HIPOPÓTAMO"})
 HOOT, ZIP = (-0.55, 0.0, 4.0), (0.62, 0.0, 4.0)
 
 
@@ -95,7 +95,7 @@ def card_bars(c, title, rows, u, seed):
             text(c, val, 80 + max(w, 6) + 10 if w < W - 380 else W - 230, y + 90, 36, D.INK, center=False)
 
 
-def build_shots(tl):
+def build_shots_v1(tl):
     S = lambda i, f=0.0: tl[i]["start"] + f * (tl[i]["end"] - tl[i]["start"])  # noqa: E731
     out = []
 
@@ -172,6 +172,129 @@ def build_shots(tl):
     return out
 
 
+def snail(c, x, y, s, seed):
+    D.shape(c, D.smooth([(x - 60 * s, y), (x + 70 * s, y), (x + 90 * s, y - 25 * s), (x + 75 * s, y - 30 * s), (x + 60 * s, y - 10 * s), (x - 50 * s, y - 10 * s)], 4), (0.75, 0.85, 0.55), 2.4, seed)
+    D.shape(c, D.ell(x, y - 45 * s, 42 * s, 40 * s, 24), (0.85, 0.6, 0.35), 2.6, seed + 1)
+    D.line(c, [(x + 40 * s * math.cos(a) * (1 - a / 14), y - 45 * s + 38 * s * math.sin(a) * (1 - a / 14)) for a in [k * 0.35 for k in range(36)]], 2, seed + 2)
+    for k in (0, 1):
+        D.line(c, [(x + 80 * s, y - 25 * s), (x + (85 + 12 * k) * s, y - 55 * s)], 2, seed + 3 + k)
+        c.set_source_rgb(*D.INK); c.arc(x + (85 + 12 * k) * s, y - 57 * s, 4 * s, 0, 7); c.fill()
+
+
+def build_shots(tl):
+    """v2 (owner: 'precisa ter um ar de humor'): running gag (Zip always bets on the loser), talking fighters,
+    reveal gag (camera pulls back from the croc to the giant hippo), roar, crying announcer."""
+    if len(tl) < 13:
+        return build_shots_v1(tl)
+    S = lambda i, f=0.0: tl[i]["start"] + f * (tl[i]["end"] - tl[i]["start"])  # noqa: E731
+    talking = lambda i, t: tl[i]["start"] <= t <= tl[i]["end"] and (t * 7) % 1 < 0.55  # noqa: E731
+    out = []
+
+    def hosts(moods):
+        return [{"n": "hoot", "X": HOOT[0], "Y": 0, "Z": HOOT[2], "size": 0.95, "expr": moods[0], "lean": 0, "rot": 0, "extra": {}},
+                {"n": "zip", "X": ZIP[0], "Y": 0, "Z": ZIP[2], "size": 1.0, "expr": moods[1], "lean": 0, "rot": 0, "extra": {}}]
+
+    def studio_shot(cam_fn, moods, extra=None):
+        def fn(t, u):
+            cam = cam_fn(u)
+            ex = {"room": "studio", "post": lambda c, t_, b, cam=cam: desk(c, cam, 700 + b)}
+            ex.update(extra or {})
+            return cam, hosts(moods), ex
+        return fn
+
+    wide = lambda u: Cam(0.05, 1.05, 600, lerp(1.2, 1.7, ease(u)))  # noqa: E731
+    close_h = lambda u: Cam(HOOT[0] + 0.05, 1.05, 640, lerp(2.4, 2.6, u))  # noqa: E731
+    close_z = lambda u: Cam(ZIP[0] - 0.05, 1.0, 650, lerp(2.3, 2.6, u))  # noqa: E731
+    xclose_z = lambda u: Cam(ZIP[0], 1.15, 600, 2.95)  # noqa: E731
+
+    def cut(draw):
+        def fn(t, u):
+            return Cam(0, 1, 640, 0), [], {"room": "cut", "draw": draw}
+        return fn
+
+    out.append((0.0, studio_shot(wide, ("neutral", "excited"), {"overlay": lambda c, t, b: title_vs(c, t)})))
+
+    def snail_gag(c, t, b):  # inset: "last week" the snail Zip bet on, still walking
+        c.set_source_rgba(0.98, 0.95, 0.85, 0.95); c.rectangle(380, 330, 300, 230); c.fill()
+        D.line(c, [(380, 330), (680, 330), (680, 560), (380, 560)], 3, 90 + b, closed=True)
+        text(c, "semana passada", 530, 370, 26, (0.6, 0.14, 0.12))
+        snail(c, 470 + 8 * math.sin(t), 520, 0.9, 91 + b)
+        D.line(c, [(640, 530), (640, 420)], 3, 92 + b)
+        D.shape(c, [(640, 420), (675, 432), (640, 444)], (0.85, 0.2, 0.2), 2, 93 + b)
+    out.append((S(1), studio_shot(close_h, ("sad", "excited"), {"overlay": snail_gag})))
+
+    def croc_brag(c, t, u, b):
+        river(c, t, u, 40 + b)
+        DU.croc(c, 230, 1000, 1.2, "snap" if talking(2, t) else "smug", 41 + b)
+        if u > 0.45:
+            card_bars(c, "MORDIDA", [("Crocodilo", "~3.700 psi", 0.92, (0.42, 0.62, 0.32))], (u - 0.45) / 0.55, 42 + b)
+    out.append((S(2), cut(croc_brag)))
+    out.append((S(3), studio_shot(xclose_z, ("neutral", "happy"), {"shake": 7})))
+    out.append((S(4), studio_shot(close_h, ("sarcastic", "excited"))))
+
+    def reveal(c, t, u, b):  # starts on the croc... pulls back: the hippo is HUGE behind it
+        river(c, t, u, 50 + b)
+        z = lerp(2.2, 1.0, ease(min(1.0, u * 1.6)))
+        c.save(); c.translate(W * 0.62, 1080); c.scale(z, z); c.translate(-W * 0.62, -1080)
+        DU.hippo(c, 260, 1060, 1.35, "win" if talking(5, t) else "calm", 51 + b)
+        DU.croc(c, 380, 1160, 0.55, "scared", 52 + b)
+        c.restore()
+    out.append((S(5, -0.4) if False else tl[5]["start"] - 0.2, cut(reveal)))
+
+    def weight(c, t, u, b):
+        river(c, t, u, 55 + b)
+        DU.hippo(c, 260, 1060, 1.35, "calm", 56 + b)
+        DU.croc(c, 380, 1160, 0.55, "scared", 57 + b)
+        card_bars(c, "PESO", [("Hipopótamo (macho grande)", "+3.000 kg", 0.95, (0.62, 0.55, 0.62)), ("Crocodilo-do-nilo", "~750 kg", 0.23, (0.42, 0.62, 0.32))], u, 58 + b)
+    out.append((S(6), cut(weight)))
+    out.append((S(7), studio_shot(xclose_z, ("neutral", "shout"), {"shake": 9})))
+
+    def croc_scared(c, t, u, b):
+        river(c, t, u, 60 + b)
+        DU.croc(c, 140, 1000, 1.3, "scared", 61 + b)
+        if talking(8, t):
+            D.line(c, [(560, 900), (600, 880)], 3, 62 + b)
+    out.append((S(8), cut(croc_scared)))
+    out.append((S(9), studio_shot(close_h, ("curious", "nervous"))))
+
+    def roar(c, t, u, b):
+        river(c, t, u, 70 + b)
+        z = 1 + 0.35 * ease(u)
+        sh = 14 * math.sin(t * 60) * (1 - u)
+        c.save(); c.translate(W / 2 + sh, 980); c.scale(z, z); c.translate(-W / 2, -980)
+        DU.hippo(c, 230, 1050, 1.25, "yawn", 71 + b)
+        c.restore()
+        text(c, "ROOOAR!", W / 2, 420, 90, (0.6, 0.14, 0.12))
+    out.append((tl[10]["start"], cut(roar)))
+
+    def zip_cry(c, t, b):
+        C_tears(c, t, b)
+    out.append((S(11), studio_shot(xclose_z, ("neutral", "nervous"), {"shake": 6, "overlay": zip_cry})))
+
+    def winner(c, t, b):
+        c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(60, 330, W - 120, 220); c.fill()
+        text(c, "VENCEDOR: HIPOPÓTAMO", W / 2, 410, 38, (0.6, 0.14, 0.12))
+        text(c, "PERDEDOR: o lanche do Zip", W / 2, 490, 34, D.INK)
+        FR.confetti_post(c, t)
+    out.append((S(12), studio_shot(wide, ("curious", "nervous"), {"overlay": winner})))
+    out.append((tl[-1]["end"] + 0.25, studio_shot(lambda u: Cam(0.05, 1.05, 600, lerp(1.5, 1.9, u)), ("sarcastic", "excited"),
+                                                   {"overlay": lambda c, t, b: next_card2(c, t)})))
+    return out
+
+
+def C_tears(c, t, b):
+    import design_c as DC
+    for side in (-1, 1):
+        DC.tears(c, W / 2 + side * 250, 560, 1.6, side, t, 95 + b)
+
+
+def next_card2(c, t):
+    c.set_source_rgba(0.98, 0.95, 0.85, 0.93); c.rectangle(0, 330, W, 210); c.fill()
+    text(c, "PRÓXIMO DUELO:", W / 2, 390, 40, (0.6, 0.14, 0.12))
+    text(c, "TEXUGO-DO-MEL vs NAJA", W / 2, 450, 46, D.INK)
+    text(c, "(o Zip já apostou na naja)", W / 2, 505, 32, (0.35, 0.33, 0.3))
+
+
 def title_vs(c, t):
     if t > 3.2:
         return
@@ -200,8 +323,8 @@ def sfx_fn(tl):
         n = int((total + 0.5) * SR)
         out = np.zeros(n, np.float32)
         rng = np.random.default_rng(7)
-        spoken = [(it["start"], it["end"]) for it in tl]
-        out += MU.bed(total + 0.5, spoken, tl[-1]["start"] - 0.25)[:n]
+        spoken = [(it["start"], it["end"]) for it in tl if it.get("who")]
+        out += MU.bed(total + 0.5, spoken, spoken[-1][0] - 0.25)[:n]
 
         def add(t0, sig, g):
             s0 = int(t0 * SR); e = min(n, s0 + len(sig))
@@ -210,12 +333,19 @@ def sfx_fn(tl):
         for i in range(1, len(tl)):
             L = int(0.3 * SR)
             add(max(0, tl[i]["start"] - 0.15), (lp(rng.standard_normal(L), 14) * np.sin(np.linspace(0, np.pi, L)) ** 2).astype(np.float32), 0.12)
+        v2 = len(tl) >= 13
         for k in range(3):  # jaw snaps
             L = int(0.12 * SR)
             add(tl[2]["start"] + 0.6 + k * 0.5, (lp(rng.standard_normal(L), 2) * np.exp(-np.arange(L) / SR / 0.02)).astype(np.float32), 0.5)
         L = int(0.4 * SR)
-        add(tl[4]["start"] + 0.3, (np.sin(2 * np.pi * 60 * np.arange(L) / SR) * np.exp(-np.arange(L) / SR / 0.12)).astype(np.float32), 0.6)
-        add(tl[9]["start"], MU.jingle("final_feliz"), 0.4)
+        add(tl[5 if v2 else 4]["start"] + 0.1, (np.sin(2 * np.pi * 60 * np.arange(L) / SR) * np.exp(-np.arange(L) / SR / 0.12)).astype(np.float32), 0.6)
+        if v2:  # the roar: low growl + noise, then a sad trombone for Zip's lunch
+            L = int(1.3 * SR); tt = np.arange(L) / SR
+            growl = (np.sin(2 * np.pi * (70 + 20 * np.sin(2 * np.pi * 9 * tt)) * tt) * 0.7 + lp(rng.standard_normal(L), 12) * 0.6) * np.minimum(1, tt / 0.05) * np.exp(-tt / 0.9)
+            add(tl[10]["start"] + 0.05, growl.astype(np.float32), 0.8)
+            add(tl[11]["end"] + 0.05, MU.jingle("plano_falha"), 0.45)
+        else:
+            add(tl[9]["start"], MU.jingle("final_feliz"), 0.4)
         add(tl[-1]["end"] + 0.3, MU.jingle("loop"), 0.5)
         out[:] = np.clip(out, -1, 1)
         with wave.open(str(path), "wb") as w:
