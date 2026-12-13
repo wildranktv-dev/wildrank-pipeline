@@ -20,7 +20,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > 13 capítulos para terminar na véspera, 24/12; os 3 capítulos novos estão marcados (novo).
 - [x] parte 1 (12/12) — O aviso: a ceia vai ser aqui e vai precisar de espaço (ep24-ceia-parte1; final: gancho)
 - [x] parte 2 (13/12) — A lista de quem sai da geladeira (ep27-ceia-parte2; 13/12 18:00; final: revelacao — o 1º nome é o SUCO DE UVA, com um asterisco: pagar o asterisco na parte 11 "Operação Suco de Uva" ou na 13)
-- [ ] parte 3 (14/12) — (novo) Operação Esconderijo: o primeiro da lista tenta se esconder atrás do pudim (final: plano_falha)
+- [x] parte 3 (14/12) — Operação Esconderijo: o Suco de Uva se esconde atrás do Pote (o Pudim ainda não tem desenho v2); a vó pega o Pote pro feijão e acha o Suco: agora são DOIS asteriscos (ep30-ceia-parte3; 14/12 18:00; final: plano_falha; pagar os asteriscos na parte 11 ou 13)
 - [ ] parte 4 (15/12) — O amigo secreto: o Limão tirou ele mesmo; alguém tirou o Peru (final: gancho)
 - [ ] parte 5 (16/12) — Chegou o Peru (personagem novo, desenho v2) (final: inversao_papeis)
 - [ ] parte 6 (17/12) — Pudim vs. Peru (final: plano_falha)
@@ -34,8 +34,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 ### Avulsos (12:00 e 21:00; cada um com uma subtrama ou callback do arco)
 - [x] POV: a TV da vó fica ligada na novela pra ninguém (ep26-novela-da-vo; 13/12 12:00; sala; callback ep23 "plano B" + vó treinando a ceia; final: plano_falha; exp: abertura)
 - [x] POV: a vó falou pra visita "leva um pouquinho" (ep28-leva-um-pouquinho; 13/12 21:00; callback ep21 o Pote é da vizinha + "devolve na ceia"; final: virada_interna; exp: abertura)
-- [ ] POV: o neto pediu a senha do wi-fi e a vó respondeu com a história da família (sala; curto ≤ 300 caracteres; exp: curto)
-- [ ] POV: a vó escondeu os biscoitos no pote de costura (núcleo armário/sala; verdade universal; final: revelacao)
+- [x] POV: o neto pediu a senha do wi-fi e a vó respondeu com a história da família (ep29-senha-wifi; 14/12 12:00; sala; 297 caracteres; exp: curto; callback ep23 fita do controle + "conto na ceia"; final: inversao_papeis)
+- [x] POV: a lata de biscoito da vó que guarda costura (ep31-lata-biscoito; 14/12 21:00; cozinha; novo personagem Lata, desenho v2, voz BR Bia; a vó escondeu ali o biscoito da ceia; final: revelacao; exp: verdade-universal)
+- [ ] POV: a Lata de costura conta ao Pote que ela também "não é o que parece" (os dois disfarçados da casa; callback ep31/ep28)
+- [ ] POV: o Pudim ganha desenho v2 e descobre que perdeu o lugar de estrela da ceia (prepara a parte 6 Pudim vs. Peru)
 
 > 10/12/2026 (dados do Studio): o ep4 "3 da manhã" fez 5,3 mil em 48 h, 4x os outros. Hipótese: verdade universal da
 > casa brasileira + começo já na ação + elenco reagindo junto + título com momento concreto. Os primeiros temas abaixo
@@ -84,3 +86,4 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > mantida a regra da 1ª fala com alarme e as verdades universais. 1º cenário novo (forno) existe: daqui em diante
 > pelo menos 1 de cada 3 episódios fora da geladeira. Natal fica para 20–24/12.
 > 12/12/2026: ep26–28 (2D v2) ocupam 13/12 12:00/18:00/21:00. Os 3D ep17 (panela), ep18 (ímã) e ep19 (limão coach) de 13/12 viraram rascunho: substituídos pelo 2D.
+> 13/12/2026: ep29–31 (2D v2) ocupam 14/12 12:00/18:00/21:00. Os 3D ep20 (margarina), ep21 (pote da vizinha) e ep22 (pão no forno) de 14/12 viraram rascunho: substituídos pelo 2D. 2 de 3 episódios fora da geladeira (sala, cozinha).

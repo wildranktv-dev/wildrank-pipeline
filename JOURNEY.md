@@ -282,6 +282,20 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Aprendizado: o feed decide nas primeiras horas; a 1ª fala tem que ser alarme ou grito, e a métrica diária do 1º
   segundo passa a ser views engajadas/views (API), sem depender do Chrome.
 
+### 13/12/2026 — Geladeira da Vó: capítulo 3 e a Lata de biscoito
+- Lote de 14/12, todo em 2D: 12:00 ep29 "pedi a senha do wi-fi pra vó" (sala, 1º episódio curto: 297 caracteres),
+  18:00 ep30 "A Ceia da Vó, parte 3" (o Suco de Uva se esconde atrás do Pote, a vó acha ele e o asterisco vira dois),
+  21:00 ep31 "a lata de biscoito da vó" (cozinha, personagem novo: a Lata que guarda costura há 20 anos; desta vez tem o
+  biscoito da ceia escondido). Os 3D de 14/12 (margarina, pote da vizinha, pão no forno) viraram rascunho.
+- Problema achado e corrigido: o teste de vozes da madrugada apagou da conta as vozes da vó e do Pote (o teste
+  adicionava e removia vozes da biblioteca e acertou as que já usamos). O 1º render saiu com voz errada; corrigi o
+  teste para nunca apagar voz nossa, o render passou a restaurar sozinho uma voz fixa que sumir, e os 3 episódios
+  foram re-gravados com as vozes certas.
+- Números: inscritos 36 → 43 no 1º dia com 2D no ar. Na mesma idade (~8,5 h), o 2D do controle remoto (sala) tinha
+  2.124 views contra 1.397 do melhor 3D; os outros 2D ficaram no nível dos melhores 3D. Veredito só com 48 h.
+- Aprendizado: o que separa o topo é a verdade universal da casa num objeto que todo mundo reconhece, não o lugar
+  nem o grito inicial; por isso os dois avulsos de 14/12 são objetos da casa fora da geladeira.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
