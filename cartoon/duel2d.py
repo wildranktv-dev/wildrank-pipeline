@@ -29,7 +29,18 @@ E.NAMES.update({"hoot": "PROF. HOOT", "zip": "ZIP", "croc": "CROCODILO", "hippo"
 HOOT, ZIP = (-0.55, 0.0, 4.0), (0.62, 0.0, 4.0)
 
 
+LANG = "pt"  # on-screen text language: "pt" for the owner's preview, "en" for the channel
+EN = {"VENCEDOR": "WINNER", "HIPOPÓTAMO": "HIPPO", "CROCODILO": "CROCODILE", "semana passada": "last week",
+      "VENCEDOR: HIPOPÓTAMO": "WINNER: HIPPO", "PERDEDOR: o lanche do Zip": "LOSER: Zip's lunch", "PRÓXIMO DUELO:": "NEXT DUEL:",
+      "TEXUGO-DO-MEL vs NAJA": "HONEY BADGER vs COBRA", "(o Zip já apostou na naja)": "(Zip already bet on the cobra)",
+      "FORÇA DA MORDIDA": "BITE FORCE", "MORDIDA": "BITE", "PESO": "WEIGHT", "Crocodilo": "Crocodile", "Hipopótamo": "Hippo",
+      "Hipopótamo (macho grande)": "Hippo (big male)", "Crocodilo-do-nilo": "Nile crocodile", "+3.000 kg": "3,000+ kg",
+      "~3.700 psi": "~3,700 psi", "~1.800 psi": "~1,800 psi", "até ~750 kg": "up to ~750 kg"}
+
+
 def text(c, s, x, y, size, col, center=True):
+    if LANG == "en":
+        s = EN.get(s, s)
     E.text(c, s, x, y, size, col, center)
 
 
@@ -45,7 +56,7 @@ def studio(c, cam, t, seed):
     D.shape(c, [(sx, sy), (ex_, sy), (ex_, ey), (sx, ey)], (0.95, 0.85, 0.35), 4, seed)
     sc = cam.scale(7) / 300
     c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
-    text(c, "WILD RANK", (sx + ex_) / 2, sy + (ey - sy) * 0.45, 120 * sc, (0.6, 0.14, 0.12))
+    text(c, "HOOT & ZIP", (sx + ex_) / 2, sy + (ey - sy) * 0.45, 120 * sc, (0.6, 0.14, 0.12))
     text(c, "WHO WOULD WIN?", (sx + ex_) / 2, sy + (ey - sy) * 0.85, 60 * sc, D.INK)
     # floor
     yf = cam.p(0, 0, 7)[1]
@@ -354,12 +365,16 @@ def sfx_fn(tl):
     return sfx
 
 
-def main(ep_path, tl_path, mix, out):
+def main(ep_path, tl_path, mix, out, lang="pt"):
+    global LANG
+    LANG = lang
     ep = json.loads(Path(ep_path).read_text())
     tl = json.loads(Path(tl_path).read_text())
-    # Portuguese captions over the English voices (like Wild Rank's PT subtitles)
-    for it, src in zip([x for x in tl if x.get("who")], [l for l in ep["lines"] if l.get("who")]):
-        it["text"] = src.get("text_pt", it["text"])
+    if lang == "pt":  # owner's preview: Portuguese captions over the English voices
+        for it, src in zip([x for x in tl if x.get("who")], [l for l in ep["lines"] if l.get("who")]):
+            it["text"] = src.get("text_pt", it["text"])
+    else:  # channel version: English captions, English names
+        E.NAMES.update({"croc": "CROCODILE", "hippo": "HIPPO"})
     tl2 = Path(out).with_suffix(".tl.json"); tl2.write_text(json.dumps(tl, ensure_ascii=False))
     shots = build_shots(tl)
     wrapped = []
@@ -369,8 +384,8 @@ def main(ep_path, tl_path, mix, out):
             ex["_u"] = u
             return cam, acts, ex
         wrapped.append((t0, w))
-    E.main(str(tl2), mix, out, room=room, shotfn=lambda _tl: wrapped, sfxfn=sfx_fn(tl), thesis=("", ""), tail=3.0, hz_shift=0, handle="@WildRank_TV")
+    E.main(str(tl2), mix, out, room=room, shotfn=lambda _tl: wrapped, sfxfn=sfx_fn(tl), thesis=("", ""), tail=3.0, hz_shift=0, handle="@WildRank_TV" if LANG == "pt" else "Hoot & Zip")
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:6])
