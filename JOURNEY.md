@@ -29,6 +29,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 
 ## Linha do tempo
 
+- **13/12/2026 (noite) — Wild Rank vira Hoot & Zip.** Dono aprovou a simulação do formato 2 (duelo animado com humor): nome, capa, foto e descrição trocados no Studio (o @WildRank_TV fica por enquanto). Produção do formato antigo (ranking com footage) pausada; vídeos antigos seguem públicos até o pedido de monetização. Ep. 1 "Hippo vs Crocodile: Who Would Win?" (54 s, legendas em inglês, fontes na descrição) agendado para 14/12 16:00. Aprendizado: o duelo A vs B foi o único formato do canal com tração (leão vs tigre), então a série nova nasce dele.
+
 ### 27/11/2026 — início
 - Plano: nicho de rankings de animais (inglês) com narração por IA, roteiro pesquisado, imagens licenciadas. Pipeline
   no GitHub Actions (render) + Metricool (publicação) + tarefas agendadas do Claude (produção seg/qua/sex).

@@ -1,5 +1,12 @@
 # Wild Rank pipeline — rules for every production run
 
+> Owner, 13/12/2026: the Wild Rank channel is now **Hoot & Zip** (animated 2D duel show: Prof. Hoot the owl + Zip the gecko,
+> real animal facts with sources, humor, English narration). The old ranking/footage production is PAUSED (its scheduled
+> task is disabled); the rules below for footage jobs stay only for reference. Duel episodes: `cartoon/duels/<slug>.json`,
+> rendered by `duel.yml` (cartoon/duel2d.py) -> release <slug> with `<slug>_en.mp4`; publish as a Short (FILM_ANIMATION,
+> not made for kids, sources + "Characters and animation are original; voices are AI-generated." in the description).
+> Every duel is a new matchup with its own script and jokes (no template reuse). Next promised: Honey Badger vs Cobra.
+
 Git: before committing, run `git config user.name "daathos-diogenes"` and `git config user.email "diogenes.lopes@daathos.com.br"` (commits are authored by the owner's account).
 
 Owner communication: ALWAYS write every message, report and answer to the owner in Brazilian Portuguese (scripts/titles of Wild Rank stay in English).
