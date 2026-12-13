@@ -1,0 +1,9 @@
+{"note": "Casting 3 (owner, 13/12/2026 15:41): voz nova para o Pote de Sorvete (com feijão), diferente da neta.",
+ "exclude": ["Keren", "Lucao", "Gaucha", "Bianca", "Zozo", "Sergio", "Yasmin Alves", "Nandinha", "Carla", "Serena", "Raquel", "Larissa", "Evelin Perdomo"],
+ "characters": [
+  {"who": "pote", "max": 6,
+   "line": "[whispers] Psiu... todo mundo me abre achando que é sorvete. [mischievously] Surpresa! É FEIJÃO! [laughs] Toda vez cai, toda vez!",
+   "library": [{"search": "mischievous"}, {"search": "sneaky"}, {"search": "raspy"}, {"search": "comic"}, {"search": "engraçado"},
+               {"search": "cartoon", "gender": "male"}, {"search": "funny", "gender": "male", "age": "young"}, {"search": "funny", "gender": "female", "age": "middle_aged"},
+               {"search": "character"}, {"search": "playful", "gender": "male"}]}
+ ]}

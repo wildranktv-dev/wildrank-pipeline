@@ -21,7 +21,7 @@ _NETA = next(fn for name, _, fn in K.cast_list() if name == "Neta")
 W, H = 720, 1280
 DRAW = {"neto": (C.neto3, "shout", 0.9), "neta": (lambda c, x, yb, s, e, seed: _NETA(c, x, yb, s, seed), "", 1.0), "celular": (C.celular, "hyper", 1.2), "vo": (B.vo, "laugh", 0.62),
         "tomate": (B.tomate, "excited", 1.5), "limao": (B.limao, "sarcastic", 1.5), "garrafa": (B.garrafa, "dramatic", 1.2),
-        "pote": (B.pote, "sneaky", 1.3), "controle": (B.controle, "smug", 1.0), "ovo": (B.ovo, "panic", 1.6)}
+        "pote": (lambda c, x, yb, s, e, seed: K.pote_sorvete(c, x, yb, s, seed), "", 1.1), "controle": (B.controle, "smug", 1.0), "ovo": (B.ovo, "panic", 1.6)}
 NOMES = {"neta": "NETA", "neto": "NETO", "celular": "CELULAR", "vo": "VÓ", "tomate": "TOMATE", "limao": "LIMÃO", "garrafa": "GARRAFA",
          "pote": "POTE", "controle": "CONTROLE", "ovo": "OVO (referência)"}
 
