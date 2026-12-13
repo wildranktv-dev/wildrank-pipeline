@@ -375,8 +375,18 @@ def main(ep_path, tl_path, mix, out, lang="pt"):
             it["text"] = src.get("text_pt", it["text"])
     else:  # channel version: English captions, English names
         E.NAMES.update({"croc": "CROCODILE", "hippo": "HIPPO"})
+    E.NAMES.update(ep.get("names_" + lang, {}))  # per-episode caption names, e.g. {"badger": "HONEY BADGER"}
+    # Per-episode direction (Hoot & Zip daily runs): "module": "cartoon/duels/<slug>.py" defines
+    # build_shots(tl, K) -> [(t0, fn)] and optionally sfx(tl, K) -> sfx writer; K is this module (studio, desk,
+    # river, card_bars, text, hosts helpers, EN dict...). Without it, the hippo-vs-croc episode 1 direction is used.
+    mod = None
+    if ep.get("module"):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("duel_ep", ep["module"])
+        mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    K = sys.modules[__name__]
     tl2 = Path(out).with_suffix(".tl.json"); tl2.write_text(json.dumps(tl, ensure_ascii=False))
-    shots = build_shots(tl)
+    shots = mod.build_shots(tl, K) if mod else build_shots(tl)
     wrapped = []
     for i, (t0, fn) in enumerate(shots):
         def w(t, u, fn=fn):
@@ -384,7 +394,7 @@ def main(ep_path, tl_path, mix, out, lang="pt"):
             ex["_u"] = u
             return cam, acts, ex
         wrapped.append((t0, w))
-    E.main(str(tl2), mix, out, room=room, shotfn=lambda _tl: wrapped, sfxfn=sfx_fn(tl), thesis=("", ""), tail=3.0, hz_shift=0, handle="@WildRank_TV" if LANG == "pt" else "Hoot & Zip")
+    E.main(str(tl2), mix, out, room=room, shotfn=lambda _tl: wrapped, sfxfn=(mod.sfx(tl, K) if mod and hasattr(mod, "sfx") else sfx_fn(tl)), thesis=("", ""), tail=3.0, hz_shift=0, handle="@WildRank_TV" if LANG == "pt" else "Hoot & Zip")
 
 
 if __name__ == "__main__":
