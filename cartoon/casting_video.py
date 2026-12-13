@@ -61,7 +61,7 @@ def main(d, cfg_path, out):
     items.sort(key=lambda it: (order.index(it["who"]) if it["who"] in order else 99, it["opt"]))
     parts = []
     for i, it in enumerate(items):
-        png = d / f"card_{i}.png"; card(it, lines.get(it["who"], ""), png)
+        png = d / f"card_{i}.png"; card(it, lines.get(it["who"], ""), str(png))
         part = d / f"part_{i}.mp4"
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-i", str(png), "-i", str(d / it["file"]),
                         "-filter_complex", "[1:a]aresample=44100,apad=pad_dur=0.8[a]", "-map", "0:v", "-map", "[a]", "-shortest",
