@@ -119,7 +119,14 @@ def shaggy(cx, cy, rx, ry, seed, spikes=22, jag=0.22, a0=0.0, a1=2 * math.pi):
 def eye(c, x, y, r, look=(0, 0), lid=0.35, lid_tilt=0.0, bag=True, skin=(0.9, 0.85, 0.75), seed=0, lw=4.5, pupil=0.27):
     """Bulging eye: white sphere, small pupil, heavy upper lid (filled with skin) and a bag line."""
     shape(c, ell(x, y, r, r * 1.05, 36), (1, 1, 0.98), lw, seed, amp=0.5)
+    # owner, 13/12/2026: every eye must show its black dot. Heavy lids are capped and the pupil is pushed just
+    # below the lid line, so a sleepy / laughing eye never looks empty.
+    lid = min(lid, 0.64)
     px, py = x + look[0] * r * 0.5, y + look[1] * r * 0.45
+    if lid > 0.02:
+        y_lid = y - r + 2 * r * lid + abs(lid_tilt) * r
+        py = max(py, min(y_lid + r * pupil * 0.95, y + r * 0.82))
+        px = x + (px - x) * max(0.0, 1 - (py - y) / r) ** 0.5
     c.set_source_rgb(*INK); c.arc(px, py, r * pupil, 0, 7); c.fill()
     c.set_source_rgb(1, 1, 1); c.arc(px + r * pupil * 0.35, py - r * pupil * 0.35, r * pupil * 0.3, 0, 7); c.fill()
     if lid > 0.02:
