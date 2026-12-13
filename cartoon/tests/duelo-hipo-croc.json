@@ -1,0 +1,16 @@
+{"slug": "duelo-hipo-croc", "title": "Hippo vs Nile Crocodile: who actually wins?", "language": "en", "arc": "teste", "ending": "revelacao",
+ "note": "Simulação da opção 2 do Wild Rank (dono, 13/12/2026): desenho próprio com dois apresentadores fixos, duelo com dados reais. Fontes: Field & Stream e Science Focus (mordida 1.800 psi do hipopótamo; ~3.700 psi medidos em crocodilo), strangeanimals.info (pesos).",
+ "characters": {"zip": {"voice_id": "IKne3meq5aSn9XLyUdCD", "speed": 1.05}, "hoot": {"voice_id": "JBFqnCBsd6RMkjVDRZzb", "speed": 1.0}},
+ "lines": [
+  {"who": "zip", "tone": "excited", "text": "Tonight! Two TONS of attitude versus the strongest bite on the planet!", "text_pt": "Hoje! Duas TONELADAS de atitude contra a mordida mais forte do planeta!"},
+  {"who": "hoot", "tone": "curious", "text": "Hippo versus Nile crocodile. Same river. Same bad mood.", "text_pt": "Hipopótamo contra crocodilo-do-nilo. Mesmo rio. Mesmo mau humor."},
+  {"who": "zip", "tone": "shouts", "text": "Crocodile bites were measured at around THREE THOUSAND seven hundred psi! That crushes bone!", "text_pt": "Mediram a mordida do crocodilo em uns TRÊS MIL e setecentos psi! Isso esmaga osso!"},
+  {"who": "hoot", "tone": "sarcastic", "text": "Lovely. Now look at what it's trying to bite.", "text_pt": "Que lindo. Agora olha o que ele está tentando morder."},
+  {"who": "hoot", "tone": "dramatically", "text": "A big male hippo can weigh over three tonnes. The crocodile? Usually under seven hundred and fifty kilos.", "text_pt": "Um hipopótamo macho grande passa de três toneladas. O crocodilo? Normalmente menos de setecentos e cinquenta quilos."},
+  {"who": "zip", "tone": "gasps", "text": "That's a CAR versus a slightly angry suitcase!", "text_pt": "É um CARRO contra uma mala levemente irritada!"},
+  {"who": "hoot", "tone": "mischievously", "text": "And the hippo bites at about eighteen hundred psi, with tusks. Its mouth opens wide enough to fit... you, Zip.", "text_pt": "E o hipopótamo morde com uns mil e oitocentos psi, com presas. A boca abre o suficiente pra caber... você, Zip."},
+  {"who": "zip", "tone": "nervous", "text": "Cool. Cool cool cool. Not a fan.", "text_pt": "Legal. Legal legal legal. Não curti."},
+  {"who": "hoot", "tone": "curious", "text": "In filmed encounters in Africa, crocodiles usually back off. The ones that don't... lose.", "text_pt": "Nos encontros filmados na África, o crocodilo costuma recuar. Os que não recuam... perdem."},
+  {"who": "zip", "tone": "shouts", "text": "So the winner is... the HIPPOOOO!", "text_pt": "Então o vencedor é... o HIPOPÓTAAAMO!"},
+  {"who": "hoot", "tone": "sighs", "text": "Biologists have a technical term for this. It's called: don't swim there.", "text_pt": "Os biólogos têm um termo técnico pra isso. Chama: não nade aí."}
+ ]}

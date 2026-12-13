@@ -90,8 +90,11 @@ def clean(text):
     return re.sub(r"\s{2,}", " ", TAG.sub("", text)).strip()
 
 
+LANG = "pt"  # episode "language" (Wild Rank duel tests are in English)
+
+
 def tts(voice_id, text, out, stability=0.5):
-    for body in ({"text": text, "model_id": "eleven_v3", "language_code": "pt",
+    for body in ({"text": text, "model_id": "eleven_v3", "language_code": LANG,
                   "voice_settings": {"stability": stability, "similarity_boost": 0.8}},
                  {"text": clean(text), "model_id": "eleven_multilingual_v2",
                   "voice_settings": {"stability": 0.3, "similarity_boost": 0.8, "style": 0.6}}):
@@ -128,6 +131,8 @@ def read(p):
 
 def main(ep_path, out_dir):
     ep = json.loads(Path(ep_path).read_text())
+    global LANG
+    LANG = ep.get("language", "pt")
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     work = out / f"_{ep['slug']}"; work.mkdir(exist_ok=True)
     mine = my_voices()
