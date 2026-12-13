@@ -430,6 +430,49 @@ def colher(c, x, yb, s, seed):
     noodle_arm(c, x + 12 * s, yb - 160 * s, x + 70 * s, yb - 110 * s, 20 * s, seed + 7, lw=LW, fingers=0)
 
 
+def pote_sorvete(c, x, yb, s, seed, mood="sarcastic"):
+    """The classic 2-litre ice-cream tub that lives in every Brazilian fridge holding beans: wider at the top,
+    napolitano-striped lid and band (chocolate / strawberry / cream), 'SORVETE 2L' printed on it, and a strip of
+    masking tape on the lid that says 'FEIJÃO'. The lid sits a bit open and a few beans peek out."""
+    wt, wb, h = 300 * s, 250 * s, 190 * s
+    top = yb - h
+    tub = [(x - wb / 2 + 8 * s, yb), (x - wb / 2, yb - 8 * s), (x - wt / 2, top + 14 * s), (x - wt / 2 + 10 * s, top), (x + wt / 2 - 10 * s, top),
+           (x + wt / 2, top + 14 * s), (x + wb / 2, yb - 8 * s), (x + wb / 2 - 8 * s, yb)]
+    shape(c, tub, (0.98, 0.97, 0.95), LW + 0.6, seed)
+    c.save(); B.path(c, tub); c.clip()
+    for k, col in enumerate(((0.45, 0.28, 0.18), (0.95, 0.62, 0.68), (0.98, 0.92, 0.75))):
+        c.set_source_rgb(*col); c.rectangle(x - wt, yb - h * 0.34 + k * h * 0.09, 2 * wt, h * 0.09); c.fill()
+    c.restore(); line(c, tub, LW + 0.6, seed, closed=True)
+    c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(22 * s)
+    e = c.text_extents("SORVETE 2L"); c.move_to(x - e[4] / 2, yb - 10 * s); c.set_source_rgb(0.75, 0.2, 0.25); c.show_text("SORVETE 2L")
+    C.soft(c, tub, (0.3, 0.25, 0.2), 0.12)
+    face(c, x, yb - h * 0.66, s, mood, (0.98, 0.97, 0.95), seed + 20, er=24 * s)
+    for k, dx in enumerate((-60, -20, 30)):  # beans peeking under the lid
+        shape(c, ell(x + dx * s, top - 6 * s, 16 * s, 11 * s, 14), (0.42, 0.25, 0.18), 2, seed + 5 + k)
+    c.save(); c.translate(x - wt / 2, top); c.rotate(-0.12)  # lid, a bit open
+    lid = [(-8 * s, 0), (wt + 16 * s, 0), (wt + 12 * s, -30 * s), (-4 * s, -30 * s)]
+    shape(c, lid, (0.45, 0.28, 0.18), LW, seed + 9)
+    for k, col in enumerate(((0.95, 0.62, 0.68), (0.98, 0.92, 0.75))):
+        c.set_source_rgb(*col); c.rectangle((wt + 8 * s) * (k + 1) / 3, -28 * s, (wt + 8 * s) / 3, 26 * s); c.fill()
+    line(c, lid, LW, seed + 9, closed=True)
+    c.translate(wt * 0.55, -16 * s); c.rotate(-0.08)
+    c.set_source_rgba(0.95, 0.9, 0.7, 0.97); c.rectangle(-70 * s, -16 * s, 140 * s, 30 * s); c.fill()
+    c.set_font_size(24 * s); e = c.text_extents("FEIJÃO"); c.move_to(-e[4] / 2, 7 * s); c.set_source_rgb(0.25, 0.2, 0.2); c.show_text("FEIJÃO")
+    c.restore()
+    noodle_arm(c, x - wb / 2 - 10 * s, yb - h * 0.45, x - wb / 2 - 60 * s, yb - h * 0.05, -20 * s, seed + 30, lw=LW, fingers=4)
+    noodle_arm(c, x + wb / 2 + 10 * s, yb - h * 0.45, x + wb / 2 + 70 * s, yb - h * 0.75, 25 * s, seed + 31, lw=LW, fingers=4)
+
+
+def picole(c, x, yb, s, seed):
+    """Picolé forgotten at the back of the freezer: frosty, wooden stick for legs."""
+    line(c, [(x, yb), (x, yb - 90 * s)], 22 * s + 4, seed, (0.88, 0.75, 0.55))
+    line(c, [(x, yb), (x, yb - 90 * s)], 2, seed + 1)
+    obj(c, x, yb - 80 * s, s, dict(kind="box", w=150, h=230, col=(0.95, 0.55, 0.6), mood="nervous", face=0.55, er=22, arms="hips",
+                                   tex=dots((1, 1, 1), 14, 5, 0.6)), seed + 2)
+    for k in range(5):
+        line(c, [(x - 70 * s + k * 35 * s, yb - 310 * s), (x - 62 * s + k * 35 * s, yb - 330 * s)], 3, seed + 10 + k, (0.85, 0.92, 1.0))
+
+
 def peru(c, x, yb, s, seed):
     """Roast turkey: plump golden body on a platter, two drumsticks up like arms with paper frills."""
     shape(c, ell(x, yb - 8 * s, 190 * s, 26 * s, 36), (0.96, 0.96, 0.95), 2.6, seed)
@@ -467,7 +510,7 @@ def cast_list():
         ("Gato", "julga todo mundo do alto da geladeira", cat),
         # GELADEIRA
         ("Ovo", "medroso, exagerado e o mais animado da casa", old_b(B.ovo, "panic", 0.95)),
-        ("Pote (de sorvete com feijão)", "ninguém sabe o que tem dentro, nem ele", old_b(B.pote, "sneaky", 0.75)),
+        ("Pote de Sorvete (com feijão)", "todo mundo abre esperando sorvete; é feijão", pote_sorvete),
         ("Limão", "o azedo: estraga a empolgação de todo mundo", old_b(B.limao, "sarcastic", 0.95)),
         ("Tomate", "festeiro, quer ir pra toda receita", old_b(B.tomate, "excited", 0.95)),
         ("Suco de Uva", "a diva guardada pro Natal desde o ano passado", old_b(B.garrafa, "dramatic", 0.75)),
@@ -479,8 +522,7 @@ def cast_list():
         ("Pote de Margarina", "faz 3 anos que não vê margarina; hoje guarda feijão", O(kind="pot", w=230, h=140, col=(0.98, 0.86, 0.35), mood="sarcastic", face=0.62, er=20, legs=30,
                                                                                        top=lid_top((0.95, 0.75, 0.25)), post=label_band("FEIJÃO?", (1, 1, 1), y0=0.06, y1=0.24))),
         ("Melancia", "grande demais pra caber em qualquer prateleira", O(kind="oval", w=320, h=230, col=(0.32, 0.6, 0.3), mood="sad", face=0.55, er=28, legs=30, tex=stripes_v((0.18, 0.4, 0.18), 7))),
-        ("Sorvete", "o pote que todo mundo abre esperando sorvete", O(kind="pot", w=210, h=180, col=(0.97, 0.97, 0.98), mood="excited", face=0.64, er=22, legs=30,
-                                                                top=lid_top((0.45, 0.65, 0.9)), post=label_band("SORVETE", (0.45, 0.65, 0.9), (1, 1, 1), 0.05, 0.22))),
+        ("Picolé", "esquecido no fundo do congelador desde o verão passado", picole),
         ("Ovos Caipiras", "o trio chique da feira, se acha melhor que o Ovo", lambda c, x, yb, s, seed: [obj(c, x + dx * s, yb, s * 0.8, dict(kind="oval", w=120, h=160, col=(0.85, 0.65, 0.45), mood="sarcastic", face=0.55, er=18, arms="none", legs=25), seed + i) for i, dx in enumerate((-110, 0, 110))]),
         ("Leite", "caixinha nervosa: vive com medo de passar do prazo", O(kind="carton", w=150, h=260, col=(0.97, 0.97, 0.98), mood="nervous", face=0.6, er=22, legs=30, post=label_band("LEITE", (0.45, 0.6, 0.85), (1, 1, 1), 0.12, 0.3))),
         ("Queijo", "cheio de buraco na história, mente mal", O(kind="wedge", w=240, h=160, col=(0.98, 0.84, 0.4), mood="sly", face=0.45, er=22, legs=30, tex=dots((0.85, 0.65, 0.2), 7, 9, 0.7))),
