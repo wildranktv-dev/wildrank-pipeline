@@ -1,7 +1,8 @@
 name: duel
 
 # Hoot & Zip (ex Wild Rank) animated duel episodes (owner, 13/12/2026): voices (or reuse) + cartoon/duel2d.py
-# -> release <slug>: <slug>_en.mp4 (channel version, English captions) and <slug>_grid.jpg.
+# -> release <slug>: <slug>_en.mp4 (channel version, English captions), <slug>_grid.jpg, <slug>_pt_audio.m4a (Portuguese
+# audio track for YouTube's multi-language audio, same character voices) and <slug>_pt_preview.mp4.
 on:
   workflow_dispatch:
     inputs:
@@ -52,12 +53,18 @@ jobs:
           mkdir -p out
           python cartoon/duel2d.py "${{ github.event.inputs.episode }}" aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav out/${SLUG}_en.mp4 en | tail -3
           ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -vf "fps=1/2,scale=180:-1,tile=8x4" -frames:v 1 out/${SLUG}_grid.jpg
+      - name: Portuguese audio track
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python cartoon/dub_pt.py "${{ github.event.inputs.episode }}" aud/${SLUG}_timeline.json out/${SLUG}_en.sfx.wav out/${SLUG}_en.mp4 out/${SLUG}_pt_audio.m4a aud/pt
+          ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -i out/${SLUG}_pt_audio.m4a -map 0:v -map 1:a -c copy out/${SLUG}_pt_preview.mp4
       - name: Upload
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for i in 1 2 3 4 5; do
             (gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Hoot & Zip duel") && \
-            gh release upload "$TAG" out/${SLUG}_en.mp4 out/${SLUG}_grid.jpg aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav --clobber && break
+            gh release upload "$TAG" out/${SLUG}_en.mp4 out/${SLUG}_grid.jpg out/${SLUG}_pt_audio.m4a out/${SLUG}_pt_preview.mp4 aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav --clobber && break
             sleep 15
           done
