@@ -302,7 +302,7 @@ def wrap(c, s, size, maxw):
     return out + [cur]
 
 
-def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA DA VÓ,", "QUEM MANDA É ELE:"), tail=1.6, hz_shift=190):
+def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA DA VÓ,", "QUEM MANDA É ELE:"), tail=1.6, hz_shift=190, handle="@geladeiradavo"):
     room = room or (lambda c, cam, t, seed, ex, t0: draw_room(c, cam, t, seed, tv_on=1.0 if ex.get("tv") and t > t0 + 0.2 else 0.0))
     tl = json.loads(Path(tl_path).read_text())
     total = tl[-1]["end"] + tail
@@ -396,7 +396,7 @@ def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA
             for j, ln in enumerate(ls):
                 text(c, ln, W / 2, y0 + j * 44, 34, col)
         c.select_font_face("Comic Relief"); c.set_font_size(18); c.set_source_rgba(0.4, 0.35, 0.3, 0.8)
-        c.move_to(W - 200, 60); c.show_text("@geladeiradavo")
+        c.move_to(W - 30 - c.text_extents(handle)[4], 60); c.show_text(handle)
         ff.stdin.write(bytes(surf.get_data()))
     ff.stdin.close(); ff.wait()
     print("done", out, f"{total:.1f}s", len(sh), "shots")
