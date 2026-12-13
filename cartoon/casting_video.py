@@ -44,22 +44,24 @@ def card(item, line, png):
     who = item["who"]
     fn, ex, sc = DRAW.get(who, (B.ovo, "happy", 1.5))
     fn(c, W / 2, 900, sc, ex, 5)
-    B.label(c, NOMES.get(who, who.upper()), W / 2, 110, 64, (0.6, 0.14, 0.12))
-    opt = "OVO: voz de referência" if who == "ovo" else f"opção {item['opt']}"
-    B.label(c, opt, W / 2, 185, 52, B.INK)
-    src = {"atual": "a voz de hoje", "biblioteca": "biblioteca: " + item["name"][:28], "criada": "voz criada com sotaque"}[item["source"]]
-    if item.get("variant"):
-        src = item["variant"]
-    B.label(c, src, W / 2, 240, 28, (0.3, 0.3, 0.3))
+    B.label(c, NOMES.get(who, who.upper()), W / 2, 100, 60, (0.6, 0.14, 0.12))
+    opt = str(item["opt"]).upper()
+    B.label(c, "VOZ ATUAL" if item["source"] == "atual" else f"VOZ {opt}", W / 2, 215, 110, B.INK)
+    base = opt.rstrip("BC")
+    kind = {"": "natural", "B": "versão mais aguda", "C": "versão bem aguda e chata"}[opt[len(base):]]
+    sub = "a voz de hoje" if item["source"] == "atual" else f"voz {base} · {kind}"
+    B.label(c, sub, W / 2, 275, 34, (0.3, 0.3, 0.3))
     clean = " ".join(p.split("]")[-1] for p in line.split("[")).strip()
     for k, ln in enumerate(wrap(c, clean, 30, W - 90)[:5]):
         B.label(c, ln, W / 2, 1000 + k * 40, 30, (0.2, 0.3, 0.55))
     surf.write_to_png(png)
 
 
-def main(d, cfg_path, out):
+def main(d, cfg_path, out, only=None):
     d = Path(d)
     items = json.loads((d / "casting.json").read_text())
+    if only:
+        items = [it for it in items if it["who"] == only]
     lines = {c["who"]: c["line"] for c in json.loads(Path(cfg_path).read_text())["characters"]}
     order = [c["who"] for c in json.loads(Path(cfg_path).read_text())["characters"]]
     order = (["ovo"] if "ovo" in order else []) + [w for w in order if w != "ovo"]
@@ -79,4 +81,4 @@ def main(d, cfg_path, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
