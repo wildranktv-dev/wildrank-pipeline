@@ -1,0 +1,19 @@
+{"slug": "duelo-hipo-croc-v2", "title": "Hippo vs Nile Crocodile: who actually wins?", "language": "en", "arc": "teste", "ending": "loop",
+ "note": "Simulação v2 da opção 2 do Wild Rank (dono, 13/12/2026: 'precisa ter um ar de humor'): piada recorrente (o Zip sempre aposta no perdedor), animais com fala, reviravolta. Dados: hipopótamo herbívoro; mordida do crocodilo ~3.700 psi medida; hipopótamo macho grande > 3 t; crocodilo-do-nilo até ~750 kg.",
+ "characters": {"zip": {"voice_id": "IKne3meq5aSn9XLyUdCD", "speed": 1.05}, "hoot": {"voice_id": "JBFqnCBsd6RMkjVDRZzb", "speed": 1.0},
+                "croc": {"voice_id": "N2lVS1w4EtoT3dr4eOWO", "speed": 1.0}, "hippo": {"voice_id": "pNInz6obpgDQGcFmaJgB", "speed": 0.9}},
+ "lines": [
+  {"who": "zip", "tone": "excited, shouts", "text": "Welcome to WHO WOULD WIN! I'm Zip, and I bet my lunch money on the CROCODILE!", "text_pt": "Bem-vindos ao QUEM VENCE! Eu sou o Zip, e apostei o dinheiro do lanche no CROCODILO!"},
+  {"who": "hoot", "tone": "sighs", "text": "You also bet on the snail last week. The snail is still walking.", "text_pt": "Semana passada você apostou no caracol. O caracol ainda está andando."},
+  {"who": "croc", "tone": "mischievously", "text": "Three thousand seven hundred psi, baby. One of the strongest bites ever measured.", "text_pt": "Três mil e setecentos psi, querido. Uma das mordidas mais fortes já medidas."},
+  {"who": "zip", "tone": "excited", "text": "THAT'S MY BOY!", "text_pt": "ESSE É O MEU GAROTO!"},
+  {"who": "hoot", "tone": "sarcastic", "text": "Lovely. Now meet his opponent.", "text_pt": "Que lindo. Agora conheça o adversário."},
+  {"who": "hippo", "tone": "cheerfully", "text": "...Hi.", "text_pt": "...Oi."},
+  {"who": "hoot", "tone": "dramatically", "text": "Over three tonnes. The crocodile? Maybe seven hundred and fifty kilos.", "text_pt": "Mais de três toneladas. O crocodilo? Talvez setecentos e cinquenta quilos."},
+  {"who": "zip", "tone": "gasps", "text": "That's a TRUCK versus a very angry handbag!", "text_pt": "É um CAMINHÃO contra uma bolsa muito brava!"},
+  {"who": "croc", "tone": "nervous", "text": "Uh... is it too late to become a vegetarian?", "text_pt": "Hã... ainda dá tempo de virar vegetariano?"},
+  {"who": "hoot", "tone": "curious", "text": "Funny. The hippo IS a vegetarian. It just bites like this.", "text_pt": "Engraçado. O hipopótamo É vegetariano. Ele só morde assim."},
+  {"event": "roar", "dur": 1.4},
+  {"who": "zip", "tone": "crying", "text": "My LUNCH MONEYYY!", "text_pt": "Meu DINHEIRO DO LANCHEEE!"},
+  {"who": "hoot", "tone": "laughs", "text": "Winner: the hippo. Loser: Zip's lunch. Again.", "text_pt": "Vencedor: o hipopótamo. Perdedor: o lanche do Zip. De novo."}
+ ]}
