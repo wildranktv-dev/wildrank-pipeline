@@ -36,7 +36,12 @@
   {
    "who": "lata",
    "tone": "nervous, whispers",
-   "text": "Menino... não cria expectativa."
+   "text": "Menino... não cria expectativa.",
+   "shot": {
+    "cam": "close",
+    "on": "lata",
+    "move": "push"
+   }
   },
   {
    "who": "neto",
@@ -95,7 +100,11 @@
    "shot": {
     "cam": "close",
     "on": "lata",
-    "move": "push"
+    "move": "push",
+    "mood": "happy",
+    "fx": [
+     "confetti"
+    ]
    }
   }
  ],

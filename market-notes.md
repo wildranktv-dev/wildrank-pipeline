@@ -276,3 +276,14 @@ kangaroo); University of Manchester / Cambridge / AAAS press releases.
 - Brasil: novelas verticais seguem em alta (Globo/SBT, microdramas de 1–3 min, "A Vida Secreta do Meu Marido
   Bilionário" passou de 500 mi de views segundo O Liberal, out/2026). Adotar: pergunta aberta no fim de cada capítulo
   (o asterisco da parte 2). Evitar: romance adulto, cliffhanger que o capítulo seguinte não paga.
+
+## 2026-12-13 — Geladeira da Vó: varredura diária
+- "AI food yelling at you" (Know Your Meme): objeto/comida que reclama de como é guardado/usado, em tom de bronca, segue
+  rendendo paródias (2,6 mi em 2 dias). Adotar: a reclamação do objeto sobre o uso que a casa faz dele (a lata de
+  biscoito que só guarda costura há 20 anos) e a 1ª fala já em conflito. Evitar: dica de conservação/saúde inventada,
+  visual de IA realista, copiar falas.
+- Brasil: microdramas verticais (1–3 min, reviravoltas constantes) seguem como aposta de Globo, Kwai e YouTube (Meio &
+  Mensagem, 11/2025; Fast Company Brasil). Adotar: cada capítulo paga a pergunta anterior e abre outra (parte 3: o
+  esconderijo falha e o asterisco vira dois). Evitar: romance adulto, gancho que não é pago.
+- Nos nossos números, o desenho 2D na sala (controle remoto) largou 50% acima do melhor 3D na mesma idade: verdade
+  universal da casa + objeto reconhecível parece pesar mais que o formato. Testar de novo hoje (wi-fi, lata).

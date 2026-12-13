@@ -53,6 +53,23 @@ def find_br(crit, taken):
     return None
 
 
+def restore_voice(cc):
+    """Find the cast voice in the shared library (by its shared id, else by name) and add it back with its pinned name."""
+    want_id = cc.get("shared_voice_id")
+    base = cc["voice_name"].removeprefix("BR ").split(" - ")[0]
+    try:
+        r = requests.get(f"{API}/shared-voices", headers=HDR, timeout=60,
+                         params={"search": base, "language": "pt", "page_size": 50})
+        r.raise_for_status()
+    except Exception as e:  # noqa: BLE001
+        print("shared voice search failed:", e); return None
+    for v in r.json().get("voices", []):
+        if (want_id and v.get("voice_id") == want_id) or (not want_id and f"BR {v.get('name', '')[:30]}" == cc["voice_name"]):
+            vid, name = add_shared(v)
+            return (vid, name) if vid else None
+    return None
+
+
 def add_shared(v):
     name = f"BR {v.get('name', 'voz')[:30]}"
     r = requests.post(f"{API}/voices/add/{v['public_owner_id']}/{v['voice_id']}", headers=HDR,
@@ -116,6 +133,15 @@ def main(ep_path, out_dir):
     # voices are reserved so a new character never takes a recurring character's voice
     cast_file = Path(__file__).with_name("cast.json")
     CAST = json.loads(cast_file.read_text()) if cast_file.exists() else {}
+    for n in ep["characters"]:  # a pinned cast voice missing from the account (e.g. deleted by a casting test) is re-added
+        cc = CAST.get(n, {})
+        if cc.get("voice_name") and cc["voice_name"] not in by_name:
+            got = restore_voice(cc)
+            if got:
+                by_name[got[1]] = by_name[cc["voice_name"]] = got[0]
+                print(f"restored missing cast voice for {n}: {got[1]}")
+            else:
+                print(f"WARNING: cast voice for {n} ({cc['voice_name']}) is missing and could not be restored")
     taken |= {by_name[v[k]] for v in CAST.values() for k in ("voice_name", "old_voice_name") if v.get(k) in by_name}
     for n, c in ep["characters"].items():
         vid = label = None

@@ -60,7 +60,15 @@
   {
    "who": "controle",
    "tone": "whispers, mischievously",
-   "text": "Psiu! A senha tá atrás de mim, embaixo da fita."
+   "text": "Psiu! A senha tá atrás de mim, embaixo da fita.",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "move": "push",
+    "react": {
+     "neto": "sneaky"
+    }
+   }
   },
   {
    "who": "neto",
@@ -75,7 +83,11 @@
   {
    "who": "vo",
    "tone": "laughs",
-   "text": "Pipoca era meu cachorrinho! Conto tudo na ceia."
+   "text": "Pipoca era meu cachorrinho! Conto tudo na ceia.",
+   "shot": {
+    "cam": "medium",
+    "on": "vo"
+   }
   },
   {
    "who": "neto",

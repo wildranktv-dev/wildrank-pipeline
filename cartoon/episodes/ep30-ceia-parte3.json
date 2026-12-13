@@ -43,7 +43,11 @@
   {
    "who": "ovo",
    "tone": "nervous",
-   "text": "Atrás do Pote! Pote de sorvete ninguém mexe!"
+   "text": "Atrás do Pote! Pote de sorvete ninguém mexe!",
+   "shot": {
+    "cam": "close",
+    "on": "ovo"
+   }
   },
   {
    "who": "pote",

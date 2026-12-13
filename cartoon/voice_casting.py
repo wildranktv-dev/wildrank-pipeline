@@ -65,7 +65,7 @@ def main(cfg_path, out_dir):
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     mine = requests.get(f"{API}/voices", headers=HDR, timeout=60).json().get("voices", [])
     by_name = {v["name"]: v["voice_id"] for v in mine}
-    results, taken = [], set()
+    results, taken = [], {v["voice_id"] for v in mine}  # never audition (and then delete) a voice we already own
     for ch in cfg["characters"]:
         who, line = ch["who"], ch["line"]
         n = 0
@@ -91,7 +91,8 @@ def main(cfg_path, out_dir):
             n += 1
             f = out / f"{who}_{n}.mp3"
             ok = tts(vid, line, f)
-            requests.delete(f"{API}/voices/{vid}", headers=HDR, timeout=60)
+            if vid not in by_name.values():  # only remove the temporary copy, never a cast voice
+                requests.delete(f"{API}/voices/{vid}", headers=HDR, timeout=60)
             if ok:
                 base = {"who": who, "opt": n, "source": "biblioteca", "name": v["name"], "accent": v.get("accent"),
                         "description": (v.get("description") or "")[:160], "public_owner_id": v["public_owner_id"],

@@ -434,3 +434,29 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   close override on the speaker (rule for every episode: the first frame must show who is shouting). Bug fixed in
   render2d.py: with reuse_audio the old timeline's "shot" won over the script's edited one (ep27's last line stayed a
   wide "low" shot); the script now wins. Published: 13/12 12:00 ep26, 18:00 ep27, 21:00 ep28; 3D ep17/18/19 → drafts.
+
+## Geladeira da Vó — 2026-12-13 (daily run: ep29–31 for 14/12)
+- Sources: metrics/geladeira_views.csv (hourly public counts, read 13/12 ~05:45 UTC), geladeira_analytics.csv (API, 7
+  episodes, 2–3 day lag), Metricool YTEV01 (subscribers 36 → 43 on 12/12, the first day with 2D episodes live). No new
+  Studio rows: "viewed vs swiped" stays at the 10/12 reading; engaged views / views is the daily proxy.
+- Per episode (API): engaged/views ep4 3 da manhã 0.48, tomate 0.47, pudim 0.41, faxina 0.38, sorvete 0.38, limão 0.35,
+  acabou a luz 0.34 (target ≥ 0.50: none reaches it). Subs per 1,000 views: luz 5.6, tomate 2.8, faxina 2.2, pudim 2.0,
+  ep4 1.9, limão 1.9, sorvete 1.8 (channel ~2/1,000, flat). Average % viewed 65–126% for all (not a separator).
+- Velocity index (vs the ~1,300 plateau): 48 h faxina 1.05, pudim 1.04, luz 0.90; 24 h refri do fundo 1.64, tampa do
+  refri 1.30, dieta 0.80.
+- 2D v2 vs 3D, same age (NOT judged, all < 48 h): at ~8.5 h ep23 controle remoto (2D, sala) 2,124 views vs the best 3D
+  at the same age 1,397 (tampa do refri) and 1,242 (refri do fundo); ep24 Ceia parte 1 (2D) 1,427; at ~5.7 h ep25 neto
+  olhando (2D) 1,226 vs 916–1,281 for the 3D. First signal: 2D is not worse, and the one outlier (+50%) is the episode
+  set outside the fridge on a house object everyone recognizes. Verdict at 48 h (14/12 night).
+- Top third (ep4 3 da manhã, ep8 refri do fundo, ep23 controle — young) shares: a universal truth of the Brazilian
+  grandma's house carried by an object (geladeira de madrugada, refri guardado pra visita, controle embrulhado no
+  plástico) and a status conflict (who is the boss / who gets served). Bottom third (dieta, acabou a luz, limão
+  escolhido, sorvete novo) shares: an event or a single character's wish as the premise.
+- Decision (14/12 batch): both standalones are universal-truth objects outside the fridge — 12:00 "pedi a senha do
+  wi-fi pra vó" (sala, callback to the Controle's tape, `exp: curto` 297 characters, the first short 2D episode) and
+  21:00 "a lata de biscoito da vó" (cozinha, new character Lata — the cookie tin that holds the sewing kit, the most
+  shared Brazilian grandma truth; twist: this time it really holds the Christmas cookies, hidden for the ceia).
+  18:00 Ceia parte 3 keeps the Garrafa as star (Refri premises were the fastest 3D starts) and ends on a new question
+  (two asterisks). Experiments: `exp: abertura` stays open (every 2D episode opens on a shout; ep23, the control that
+  opens on a statement, is the best so far → the shout alone is not what drives the start; read again at 48 h);
+  `exp: curto` starts with ep29.

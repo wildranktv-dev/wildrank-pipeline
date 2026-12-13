@@ -12,7 +12,8 @@
  "pote": {
   "voice_name": "BR Keren - Sweet, Vibrant and Rhy",
   "tone": "mischievously",
-  "speed_min": 1.05
+  "speed_min": 1.05,
+  "shared_voice_id": "33B4UnXyTNbgLmdEDh5P"
  },
  "ovo": {
   "voice_name": "BR Borges - Slow, Calm and Confid",
@@ -22,7 +23,8 @@
  "vo": {
   "voice_name": "BR Edna - Warm, Motherly and Calm",
   "tone": "cheerfully",
-  "speed_min": 1.0
+  "speed_min": 1.0,
+  "shared_voice_id": "FrCDCQwye0euHmliGxP9"
  },
  "garrafa": {
   "voice_name": "BR Will - Deep, Smooth and Affect",
@@ -120,12 +122,8 @@
   "voice_name": "BR Serena - Cute, Relaxed"
  },
  "lata": {
+  "voice_name": "BR Bia - Versatile & Expressive",
   "tone": "dramatically",
-  "speed_min": 1.06,
-  "recast": {
-   "gender": "female",
-   "age": "middle_aged",
-   "search": "Dramatic"
-  }
+  "speed_min": 1.06
  }
 }
