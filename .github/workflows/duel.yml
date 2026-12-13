@@ -44,7 +44,7 @@ jobs:
           af="${{ github.event.inputs.audio_from }}"
           if [ -n "$af" ]; then
             gh release download "${af%%/*}" -p "${af#*/}_timeline.json" -p "${af#*/}_mix.wav" -D aud
-            [ "${af#*/}" != "$slug" ] && mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json && mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav
+            if [ "${af#*/}" != "$slug" ]; then mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json; mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav; fi
           else
             python cartoon/voices.py "$ep" aud
           fi
