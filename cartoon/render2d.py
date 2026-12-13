@@ -19,6 +19,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 import design_b as D  # noqa: E402
+import music2d as MU  # noqa: E402
 import episode_v2 as E  # noqa: E402
 import episode_fridge as FR  # noqa: E402
 import scene_test as ST  # noqa: E402
@@ -248,73 +249,88 @@ def frame_cam(s, cast, u):
 
 
 # ---------------------------------------------------------------- per-frame shot builder
+def build_one(ep, cast, s, j, shots, total_end):
+    t_next = shots[j + 1]["t0"] if j + 1 < len(shots) else total_end + 2.0
+
+    def fn(t, u, s=s, t_next=t_next):
+        sc = s["scene"]
+        cam = frame_cam(s, cast, u)
+        acts = []
+        for n, a in cast.items():
+            if a["scene"] != sc or n not in E.FN:
+                continue
+            X, Y, Z = a["pos"]
+            mood = s.get("react", {}).get(n) or (s.get("mood") if n == s.get("on") else a.get("idle", "neutral"))
+            anim = s.get("anim", {}).get(n)
+            dy, lean, rot = 0.0, 0.0, 0.0
+            if anim == "jump":
+                dy = abs(math.sin(t * 7)) * 0.12
+            elif anim == "shake":
+                lean = 0.06 * math.sin(t * 40)
+            elif anim == "fall":
+                rot = 1.4 * ease(min(1.0, u * 2))
+            elif anim == "run_in":
+                q = ease(min(1.0, u * 2.2))
+                X = lerp(X + 1.4 * (1 if X >= 0 else -1), X, q)
+                dy = abs(math.sin(t * 16)) * 0.05 * (q < 1)
+            if s.get("look") and n != s["look"] and n in cast and s["look"] in cast:
+                lean = 0.07 * (1 if cast[s["look"]]["pos"][0] > X else -1)
+            acts.append({"n": n, "X": X, "Y": Y + dy, "Z": Z, "size": size_of(n, cast), "expr": expr(n, mood),
+                         "lean": lean + 0.015 * math.sin(t * 2.2 + X), "rot": rot, "extra": {"gy": Y}})
+        ex = {"kitchen": sc == "cozinha", "sala": sc == "sala", "scene": sc, "fxl": s.get("fx", []), "u": u}
+        fx = s.get("fx", [])
+        if "shake" in fx:
+            ex["shake"] = 10
+        if "rays" in fx and s.get("on") in cast:
+            X, Y, Z = cast[s["on"]]["pos"]
+            ex["rays_at"] = (X, Y + world_h(s["on"], size_of(s["on"], cast)) * 0.6, Z)
+        posts = []
+        if sc == "fridge":
+            posts.append(lambda c, t, b, cam=cam: FR.draw_trims(c, cam, 900 + 11 * b))
+        if "phone" in fx and s.get("on") in cast:
+            posts.append(lambda c, t, b, cam=cam, a=cast[s["on"]], n=s["on"]: phone(c, t, b, cam, a, size_of(n, cast)))
+        if "confetti" in fx:
+            posts.append(lambda c, t, b: FR.confetti_post(c, t))
+        if "door" in fx or "door_open" in fx:
+            who = s.get("on") if s.get("on") in HUMANS else s.get("pov_who", "vo")
+            rise = ease(min(1.0, u * 2.5)) if "door" in fx else 1.0
+            if s.get("closes"):
+                rise *= 1 - ease(max(0.0, (u - 0.85) / 0.15))
+            mood = s.get("mood", "neutral") if s.get("on") in HUMANS else "neutral"
+            posts.append(lambda c, t, b, rise=rise, who=who, mood=mood: pov_face(c, t, b, who, mood, rise))
+            for a in acts:
+                a["expr"] = expr(a["n"], "scared")
+        elif "light" in fx:
+            posts.append(lambda c, t, b: warm(c, 0.35))
+        if "dark" in fx:
+            posts.append(lambda c, t, b, u=u: dark(c, 0.75 * math.sin(math.pi * min(1.0, u))))
+        if posts:
+            ex["post"] = lambda c, t, b, posts=posts: [p(c, t, b) for p in posts]
+        return cam, acts, ex
+    return fn
+
+
 def build(ep, tl):
     scene, cast, shots = direct(ep, tl)
     total_end = tl[-1]["end"]
     out = []
     for j, s in enumerate(shots):
-        t_next = shots[j + 1]["t0"] if j + 1 < len(shots) else total_end + 2.0
-
-        def fn(t, u, s=s, t_next=t_next):
-            sc = s["scene"]
-            cam = frame_cam(s, cast, u)
-            acts = []
-            for n, a in cast.items():
-                if a["scene"] != sc or n not in E.FN:
-                    continue
-                X, Y, Z = a["pos"]
-                mood = s.get("react", {}).get(n) or (s.get("mood") if n == s.get("on") else a.get("idle", "neutral"))
-                anim = s.get("anim", {}).get(n)
-                dy, lean, rot = 0.0, 0.0, 0.0
-                if anim == "jump":
-                    dy = abs(math.sin(t * 7)) * 0.12
-                elif anim == "shake":
-                    lean = 0.06 * math.sin(t * 40)
-                elif anim == "fall":
-                    rot = 1.4 * ease(min(1.0, u * 2))
-                elif anim == "run_in":
-                    q = ease(min(1.0, u * 2.2))
-                    X = lerp(X + 1.4 * (1 if X >= 0 else -1), X, q)
-                    dy = abs(math.sin(t * 16)) * 0.05 * (q < 1)
-                if s.get("look") and n != s["look"] and n in cast and s["look"] in cast:
-                    lean = 0.07 * (1 if cast[s["look"]]["pos"][0] > X else -1)
-                acts.append({"n": n, "X": X, "Y": Y + dy, "Z": Z, "size": size_of(n, cast), "expr": expr(n, mood),
-                             "lean": lean + 0.015 * math.sin(t * 2.2 + X), "rot": rot, "extra": {"gy": Y}})
-            ex = {"kitchen": sc == "cozinha", "sala": sc == "sala", "scene": sc, "fxl": s.get("fx", []), "u": u}
-            fx = s.get("fx", [])
-            if "shake" in fx:
-                ex["shake"] = 10
-            if "rays" in fx and s.get("on") in cast:
-                X, Y, Z = cast[s["on"]]["pos"]
-                ex["rays_at"] = (X, Y + world_h(s["on"], size_of(s["on"], cast)) * 0.6, Z)
-            posts = []
-            if sc == "fridge":
-                posts.append(lambda c, t, b, cam=cam: FR.draw_trims(c, cam, 900 + 11 * b))
-            if "phone" in fx and s.get("on") in cast:
-                posts.append(lambda c, t, b, cam=cam, a=cast[s["on"]], n=s["on"]: phone(c, t, b, cam, a, size_of(n, cast)))
-            if "confetti" in fx:
-                posts.append(lambda c, t, b: FR.confetti_post(c, t))
-            if "door" in fx or "door_open" in fx:
-                who = s.get("on") if s.get("on") in HUMANS else s.get("pov_who", "vo")
-                rise = ease(min(1.0, u * 2.5)) if "door" in fx else 1.0
-                if s.get("closes"):
-                    rise *= 1 - ease(max(0.0, (u - 0.85) / 0.15))
-                mood = s.get("mood", "neutral") if s.get("on") in HUMANS else "neutral"
-                posts.append(lambda c, t, b, rise=rise, who=who, mood=mood: pov_face(c, t, b, who, mood, rise))
-                for a in acts:
-                    a["expr"] = expr(a["n"], "scared")
-            elif "light" in fx:
-                posts.append(lambda c, t, b: warm(c, 0.35))
-            if "dark" in fx:
-                posts.append(lambda c, t, b, u=u: dark(c, 0.75 * math.sin(math.pi * min(1.0, u))))
-            if posts:
-                ex["post"] = lambda c, t, b, posts=posts: [p(c, t, b) for p in posts]
-            return cam, acts, ex
-        out.append((s["t0"], fn))
+        out.append((s["t0"], build_one(ep, cast, s, j, shots, total_end)))
+    # the "button": after the punchline, a reaction shot while the ending jingle plays
+    star = ep.get("star") if ep.get("star") in cast else None
+    if star and cast[star]["scene"] in SCENES:
+        bmood = {"plano_falha": "sad", "confissao": "sad", "gancho": "scared", "loop": "shout"}.get(ep.get("ending"), "happy")
+        bs = {"i": len(shots), "t0": total_end + 0.25, "scene": cast[star]["scene"], "cam": "xclose" if bmood != "happy" else "close",
+              "on": star, "mood": bmood, "move": "push", "fx": ["confetti"] if bmood == "happy" else [],
+              "react": {n: ("happy" if bmood == "happy" else "scared") for n in cast if n != star},
+              "anim": {star: "jump"} if bmood == "happy" else ({star: "shake"} if bmood in ("shout", "scared") else {})}
+        shots.append(bs)
+        sub = build_one(ep, cast, bs, len(shots) - 1, shots, total_end)
+        out.append((bs["t0"], sub))
     # closing card / "CONTINUA..." for cliffhangers
     card = ep.get("card")
     if card or ep.get("ending") == "gancho":
-        out.append((total_end + 0.25, card_shot(card or {}, out[-1][1])))
+        out.append((total_end + (1.5 if star else 0.25), card_shot(card or {}, out[-1][1])))
     return scene, cast, shots, out
 
 
@@ -472,19 +488,13 @@ def make_sfx(ep, scene, shots):
                         add(t0 + k * 0.6 + dt, (tone_(55, L) * env(L, 0.003, 0.05)).astype(np.float32), g)
         end = tl[-1]["end"]
         ending = ep.get("ending", "")
-        if ending == "gancho":
-            for k, (f, d) in enumerate(((147, 0.25), (139, 0.25), (110, 1.2))):
-                L = int(d * 1.3 * SR)
-                sig = (tone_(f, L) + 0.5 * tone_(f * 2, L) + 0.3 * tone_(f * 3, L)) * env(L, 0.01, d)
-                add(end + 0.25 + k * 0.35, (sig / 1.8).astype(np.float32), 0.3)
-        elif ending in ("final_feliz", "inversao_papeis", "revelacao", "loop"):
-            for k, f in enumerate((523, 659, 784, 1046)):
-                L = int(0.3 * SR)
-                add(end + 0.15 + k * 0.12, (tone_(f, L) * env(L, 0.005, 0.12)).astype(np.float32), 0.12)
-        elif ending in ("plano_falha", "confissao"):
-            for k, f in enumerate((392, 370, 349, 330)):  # sad trombone-ish
-                L = int((0.3 if k < 3 else 0.9) * SR)
-                add(end + 0.15 + k * 0.32, (np.sign(tone_(f, L)) * 0.3 * env(L, 0.02, 0.25 if k < 3 else 0.6)).astype(np.float32), 0.12)
+        # music bed under the dialogue; it stops right before the punchline (the last spoken line)
+        spoken = [(it["start"], it["end"]) for it in tl if it.get("who")]
+        stop = spoken[-1][0] - 0.25 if spoken else end
+        if ep.get("music", True):
+            out[:] += MU.bed(total + 0.5, spoken, stop)[:n]
+        # ending jingle on the "button" (reaction) after the punchline
+        add(end + 0.3, MU.jingle(ending), 0.55)
         out = np.clip(out, -1, 1)
         with wave.open(str(path), "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
@@ -499,7 +509,7 @@ def main(ep_path, tl_path, mix, out):
     for s in shots:
         print(f"{s['t0']:6.2f}  {s['scene']:7s} {s.get('cam', ''):7s} {s.get('on') or '':9s} {s.get('move', ''):5s} {','.join(s.get('fx', []))}")
 
-    tail = 2.4 if (ep.get("card") or ep.get("ending") == "gancho") else 1.4
+    tail = 3.6 if (ep.get("card") or ep.get("ending") == "gancho") else 3.0
     E.main(tl_path, mix, out, room=room, shotfn=lambda _tl: built, sfxfn=make_sfx(ep, scene, shots),
            thesis=tuple(ep.get("thesis", ["", ""])[:2]), tail=tail, hz_shift=0)
 

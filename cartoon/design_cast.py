@@ -1,0 +1,587 @@
+#!/usr/bin/env python3
+"""Geladeira da Vó — full cast proposal for the owner's approval (owner, 13/12/2026: "crie a neta e outros
+personagens, pelo menos 50, inclusive os que já existem, e aí eu falo qual precisa mudar").
+
+Style v3 (studied from the reference channel): thin clean ink line, flat muted colours with at most one soft shadow,
+big bulging eyes with heavy lids, extreme mouths, noodle arms, stick legs. Every character has a number, a name and
+a one-line personality (the comedy engine), so the owner can answer "muda o 7 e o 23".
+
+    python cartoon/design_cast.py <out_dir>   -> elenco_1.png ... elenco_4.png
+"""
+import math
+import random
+import sys
+from pathlib import Path
+
+import cairocffi as cairo
+
+sys.path.insert(0, str(Path(__file__).parent))
+import design_b as B  # noqa: E402
+import design_c as C  # noqa: E402
+from design_b import INK, SK, ell, line, shape, smooth, eye, mouth, noodle_arm, label, paper, face  # noqa: E402
+
+LW = 3.2
+
+
+# ---------------------------------------------------------------- generic object character
+def body_pts(kind, x, yb, w, h):
+    top = yb - h
+    if kind == "oval":
+        return ell(x, yb - h / 2, w / 2, h / 2, 40)
+    if kind == "round":
+        return [(x + w / 2 * (1 + 0.04 * math.cos(5 * a)) * math.cos(a), yb - h / 2 - h / 2 * (1 + 0.04 * math.cos(5 * a)) * math.sin(a))
+                for a in [2 * math.pi * k / 40 for k in range(40)]]
+    if kind == "box":
+        r = min(w, h) * 0.12
+        return smooth([(x - w / 2, yb), (x - w / 2, top + r), (x - w / 2 + r, top), (x + w / 2 - r, top), (x + w / 2, top + r), (x + w / 2, yb)], 3)
+    if kind == "carton":
+        return [(x - w / 2, yb), (x - w / 2, top + h * 0.22), (x, top), (x + w / 2, top + h * 0.22), (x + w / 2, yb)]
+    if kind == "bottle":
+        return smooth([(x - w / 2, yb), (x - w * 0.52, yb - h * 0.55), (x - w * 0.2, yb - h * 0.75), (x - w * 0.16, top),
+                       (x + w * 0.16, top), (x + w * 0.2, yb - h * 0.75), (x + w * 0.52, yb - h * 0.55), (x + w / 2, yb)], 5)
+    if kind == "jar":
+        return smooth([(x - w / 2, yb), (x - w * 0.55, yb - h * 0.5), (x - w / 2, top + h * 0.1), (x + w / 2, top + h * 0.1),
+                       (x + w * 0.55, yb - h * 0.5), (x + w / 2, yb)], 4)
+    if kind == "pot":  # cooking pot / cylinder
+        return smooth([(x - w / 2, yb), (x - w / 2, top + h * 0.1), (x + w / 2, top + h * 0.1), (x + w / 2, yb)], 2)
+    if kind == "drop":  # onion / garlic / teardrop
+        return smooth([(x, top), (x + w * 0.18, top + h * 0.25), (x + w / 2, yb - h * 0.35), (x + w * 0.35, yb - h * 0.05), (x, yb),
+                       (x - w * 0.35, yb - h * 0.05), (x - w / 2, yb - h * 0.35), (x - w * 0.18, top + h * 0.25)], 6)
+    if kind == "cone":  # carrot
+        return smooth([(x - w / 2, top), (x + w / 2, top), (x + w * 0.08, yb), (x - w * 0.08, yb)], 4)
+    if kind == "wedge":  # cheese
+        return [(x - w / 2, yb), (x - w / 2, top + h * 0.35), (x + w / 2, top), (x + w / 2, yb)]
+    if kind == "sack":
+        return smooth([(x - w / 2, yb), (x - w * 0.55, yb - h * 0.6), (x - w * 0.3, top + h * 0.12), (x - w * 0.15, top), (x, top + h * 0.1),
+                       (x + w * 0.15, top), (x + w * 0.3, top + h * 0.12), (x + w * 0.55, yb - h * 0.6), (x + w / 2, yb)], 5)
+    if kind == "bean":
+        return smooth([(x - w / 2, yb - h * 0.2), (x - w * 0.45, top + h * 0.15), (x, top), (x + w * 0.45, top + h * 0.15), (x + w / 2, yb - h * 0.2),
+                       (x + w * 0.2, yb), (x, yb - h * 0.12), (x - w * 0.2, yb)], 6)
+    if kind == "dome":  # pudim / pavê / panetone
+        return smooth([(x - w / 2, yb), (x - w * 0.46, top + h * 0.2), (x - w * 0.25, top), (x + w * 0.25, top), (x + w * 0.46, top + h * 0.2), (x + w / 2, yb)], 5)
+    if kind == "screen":
+        return [(x - w / 2, yb - h * 0.12), (x - w / 2, top), (x + w / 2, top), (x + w / 2, yb - h * 0.12)]
+    return ell(x, yb - h / 2, w / 2, h / 2, 40)
+
+
+def obj(c, x, yb, s, spec, seed):
+    """spec: kind, w, h, col, mood, face (fy fraction), er, pre(c,x,yb,w,h,s), post(c,x,yb,w,h,s), legs, arms ('up','down','hips','wave')"""
+    w, h = spec["w"] * s, spec["h"] * s
+    lean = spec.get("lean", 0.0)
+    c.save(); c.translate(x, yb); c.rotate(lean); c.translate(-x, -yb)
+    leg = spec.get("legs", 0.0) * s
+    yb2 = yb - leg
+    if leg:
+        for side in (-1, 1):
+            lx = x + side * w * 0.18
+            line(c, [(lx, yb2 - 4 * s), (lx + side * 4 * s, yb - 10 * s)], LW, seed + 70 + side)
+            shape(c, smooth([(lx - 14 * s + side * 6 * s, yb), (lx - 14 * s + side * 6 * s, yb - 12 * s), (lx + side * 26 * s, yb - 14 * s), (lx + side * 28 * s, yb)], 4),
+                  spec.get("shoe", (0.3, 0.25, 0.22)), 2.4, seed + 72 + side)
+    if spec.get("under"):
+        spec["under"](c, x, yb2, w, h, s, seed)
+    pts = body_pts(spec["kind"], x, yb2, w, h)
+    shape(c, pts, spec["col"], LW + 0.6, seed)
+    if spec.get("tex"):
+        spec["tex"](c, x, yb2, w, h, s, seed, pts)
+    C.soft(c, pts, spec.get("shade", (0.3, 0.2, 0.15)), 0.16)
+    if spec.get("post"):
+        spec["post"](c, x, yb2, w, h, s, seed)
+    fy = yb2 - h * spec.get("face", 0.55)
+    er = spec.get("er", 26) * s
+    face(c, x + spec.get("fx", 0) * s, fy, s, spec.get("mood", "excited"), spec.get("skin", spec["col"]), seed + 20, er=er)
+    arms = spec.get("arms", "down")
+    ay = yb2 - h * spec.get("arm_y", 0.42)
+    aw = w * spec.get("arm_x", 0.5)
+    if arms == "up":
+        noodle_arm(c, x - aw, ay, x - aw - 60 * s, ay - 90 * s, -25 * s, seed + 30, lw=LW, fingers=4, splay=1.4)
+        noodle_arm(c, x + aw, ay, x + aw + 60 * s, ay - 90 * s, 25 * s, seed + 31, lw=LW, fingers=4, splay=1.4)
+    elif arms == "hips":
+        noodle_arm(c, x - aw, ay, x - aw - 30 * s, ay + 30 * s, -30 * s, seed + 30, lw=LW, fingers=0)
+        noodle_arm(c, x + aw, ay, x + aw + 30 * s, ay + 30 * s, 30 * s, seed + 31, lw=LW, fingers=0)
+    elif arms == "wave":
+        noodle_arm(c, x - aw, ay, x - aw - 45 * s, ay + 50 * s, -15 * s, seed + 30, lw=LW, fingers=4)
+        noodle_arm(c, x + aw, ay, x + aw + 50 * s, ay - 80 * s, 30 * s, seed + 31, lw=LW, fingers=4, splay=1.3)
+    elif arms != "none":
+        noodle_arm(c, x - aw, ay, x - aw - 35 * s, ay + 60 * s, -12 * s, seed + 30, lw=LW, fingers=4)
+        noodle_arm(c, x + aw, ay, x + aw + 35 * s, ay + 60 * s, 12 * s, seed + 31, lw=LW, fingers=4)
+    if spec.get("top"):
+        spec["top"](c, x, yb2, w, h, s, seed)
+    c.restore()
+
+
+# ---------------------------------------------------------------- generic human (v3 proportions)
+def human(c, x, yb, s, spec, seed):
+    """spec: age kid|adult|old, skin, hair (curly|bun|pigtails|bald|long|short|ponytail|bob), hair_col, glasses,
+    mustache, beard, top_col, bottom ('shorts'|'pants'|'skirt'|'dress'), bottom_col, apron, mood, extra(c,...)"""
+    age = spec.get("age", "adult")
+    hr = {"kid": 140, "adult": 120, "old": 118}[age] * s
+    body_h = {"kid": 300, "adult": 430, "old": 400}[age] * s
+    hx, hy = x, yb - body_h - hr * 0.8
+    skin = spec.get("skin", SK)
+    lean = spec.get("lean", 0.0)
+    c.save(); c.translate(x, yb); c.rotate(lean); c.translate(-x, -yb)
+    leg_h = body_h * 0.4
+    bw = {"kid": 62, "adult": 78, "old": 82}[age] * s * spec.get("wide", 1.0)
+    bottom = spec.get("bottom", "pants")
+    for side in (-1, 1):  # legs + shoes
+        lx = x + side * bw * 0.42
+        if bottom in ("pants",):
+            shape(c, [(lx - 16 * s, yb - leg_h), (lx + 16 * s, yb - leg_h), (lx + 15 * s, yb - 22 * s), (lx - 15 * s, yb - 22 * s)], spec.get("bottom_col", (0.35, 0.42, 0.6)), LW, seed + side)
+        else:
+            line(c, [(lx, yb - leg_h), (lx + side * 4 * s, yb - 22 * s)], LW, seed + side)
+        shape(c, smooth([(lx - 20 * s + side * 6 * s, yb), (lx - 20 * s + side * 6 * s, yb - 24 * s), (lx + side * 8 * s + 10 * s, yb - 28 * s), (lx + side * 36 * s, yb - 12 * s), (lx + side * 36 * s, yb)], 5),
+              spec.get("shoe", (0.95, 0.95, 0.93)), LW, seed + 3 + side)
+    torso_top = yb - body_h
+    if bottom == "dress":
+        dress = smooth([(x - bw * 1.25, yb - leg_h * 0.7), (x - bw * 0.9, torso_top + body_h * 0.1), (x - bw * 0.5, torso_top), (x + bw * 0.5, torso_top),
+                        (x + bw * 0.9, torso_top + body_h * 0.1), (x + bw * 1.25, yb - leg_h * 0.7)], 5)
+        shape(c, dress, spec.get("top_col", (0.5, 0.6, 0.85)), LW, seed + 8)
+        r = random.Random(seed)
+        for _ in range(int(18 * spec.get("dots", 1))):
+            px, py = x + r.uniform(-0.9, 0.9) * bw, torso_top + r.uniform(0.15, 0.9) * (body_h - leg_h * 0.7)
+            c.set_source_rgba(1, 1, 1, 0.8); c.arc(px, py, 4 * s, 0, 7); c.fill()
+        C.soft(c, dress, (0.2, 0.2, 0.4), 0.15)
+    else:
+        bot = [(x - bw, yb - leg_h), (x - bw * 1.02, yb - leg_h - body_h * 0.22), (x + bw * 1.02, yb - leg_h - body_h * 0.22), (x + bw, yb - leg_h)]
+        if bottom == "skirt":
+            bot = [(x - bw * 1.35, yb - leg_h * 0.7), (x - bw, yb - leg_h - body_h * 0.22), (x + bw, yb - leg_h - body_h * 0.22), (x + bw * 1.35, yb - leg_h * 0.7)]
+        shape(c, smooth(bot, 3), spec.get("bottom_col", (0.35, 0.42, 0.6)), LW, seed + 8)
+        torso = smooth([(x - bw, yb - leg_h - body_h * 0.18), (x - bw * 1.08, torso_top + body_h * 0.18), (x - bw * 0.5, torso_top), (x + bw * 0.5, torso_top),
+                        (x + bw * 1.08, torso_top + body_h * 0.18), (x + bw, yb - leg_h - body_h * 0.18)], 5)
+        shape(c, torso, spec.get("top_col", (0.98, 0.8, 0.32)), LW, seed + 9)
+        if spec.get("stripes"):
+            c.save(); B.path(c, torso); c.clip()
+            for k in range(8):
+                c.set_source_rgba(1, 1, 1, 0.75); c.rectangle(x - 2 * bw, torso_top + k * 26 * s, 4 * bw, 10 * s); c.fill()
+            c.restore(); line(c, torso, LW, seed + 9, closed=True)
+        C.soft(c, torso, (0.4, 0.3, 0.1), 0.15)
+    if spec.get("apron"):
+        ap = smooth([(x - bw * 0.7, yb - leg_h * 0.9), (x - bw * 0.62, torso_top + body_h * 0.32), (x + bw * 0.62, torso_top + body_h * 0.32), (x + bw * 0.7, yb - leg_h * 0.9)], 3)
+        shape(c, ap, (0.97, 0.95, 0.88), LW, seed + 10)
+        shape(c, ell(x + bw * 0.25, yb - leg_h * 1.4, bw * 0.2, bw * 0.16, 16), (0.85, 0.45, 0.45), 2, seed + 11)
+    # arms by mood
+    mood = spec.get("mood", "neutral")
+    sh = torso_top + body_h * 0.08
+    pose = spec.get("arms", {"shout": "up", "happy": "up"}.get(mood, "down"))
+    if pose == "up":
+        noodle_arm(c, x - bw, sh, x - bw - 110 * s, sh - 120 * s, -30 * s, seed + 12, lw=LW, fingers=4, splay=1.4)
+        noodle_arm(c, x + bw, sh, x + bw + 110 * s, sh - 120 * s, 30 * s, seed + 13, lw=LW, fingers=4, splay=1.4)
+    elif pose == "hips":
+        noodle_arm(c, x - bw, sh, x - bw * 1.05, sh + body_h * 0.32, -60 * s, seed + 12, lw=LW, fingers=0)
+        noodle_arm(c, x + bw, sh, x + bw * 1.05, sh + body_h * 0.32, 60 * s, seed + 13, lw=LW, fingers=0)
+    elif pose == "phone":
+        noodle_arm(c, x - bw, sh, x - bw * 1.1, sh + body_h * 0.4, -10 * s, seed + 12, lw=LW, fingers=4)
+        noodle_arm(c, x + bw, sh, hx + hr * 0.95, hy + hr * 0.2, 40 * s, seed + 13, lw=LW, fingers=4)
+        shape(c, [(hx + hr * 0.85, hy - hr * 0.2), (hx + hr * 1.12, hy - hr * 0.22), (hx + hr * 1.14, hy + hr * 0.35), (hx + hr * 0.87, hy + hr * 0.37)], (0.2, 0.22, 0.26), 2.4, seed + 14)
+    else:
+        noodle_arm(c, x - bw, sh, x - bw * 1.15, sh + body_h * 0.42, -10 * s, seed + 12, lw=LW, fingers=4)
+        noodle_arm(c, x + bw, sh, x + bw * 1.15, sh + body_h * 0.42, 10 * s, seed + 13, lw=LW, fingers=4)
+    # head
+    head = smooth([(hx - hr, hy + hr * 0.05), (hx - hr * 0.86, hy - hr * 0.62), (hx, hy - hr * 0.95), (hx + hr * 0.86, hy - hr * 0.62),
+                   (hx + hr, hy + hr * 0.05), (hx + hr * 0.8, hy + hr * 0.7), (hx, hy + hr * 0.92), (hx - hr * 0.8, hy + hr * 0.7)], 6)
+    hair = spec.get("hair", "short"); hc = spec.get("hair_col", (0.3, 0.2, 0.14))
+    if hair in ("long", "pigtails", "bob"):  # hair behind the head
+        if hair == "long":
+            shape(c, smooth([(hx - hr * 1.1, hy + hr * 1.3), (hx - hr * 1.2, hy - hr * 0.5), (hx, hy - hr * 1.15), (hx + hr * 1.2, hy - hr * 0.5), (hx + hr * 1.1, hy + hr * 1.3)], 5), hc, LW, seed + 15)
+        if hair == "bob":
+            shape(c, smooth([(hx - hr * 1.15, hy + hr * 0.75), (hx - hr * 1.2, hy - hr * 0.4), (hx, hy - hr * 1.12), (hx + hr * 1.2, hy - hr * 0.4), (hx + hr * 1.15, hy + hr * 0.75)], 5), hc, LW, seed + 15)
+        if hair == "pigtails":
+            for side in (-1, 1):
+                shape(c, C.curly_mass(hx + side * hr * 1.25, hy + hr * 0.1, hr * 0.42, hr * 0.5, seed + 16 + side), hc, LW, seed + 16 + side)
+                shape(c, ell(hx + side * hr * 0.98, hy - hr * 0.2, hr * 0.12, hr * 0.1, 12), spec.get("bow", (0.92, 0.4, 0.55)), 2, seed + 18 + side)
+    for side in (-1, 1):  # ears
+        shape(c, ell(hx + side * hr * 1.0, hy + hr * 0.15, hr * 0.13, hr * 0.18, 16), skin, LW, seed + 19 + side)
+    shape(c, head, skin, LW + 0.6, seed + 21)
+    C.soft(c, head, (0.6, 0.35, 0.25), 0.12)
+    if hair == "curly":
+        shape(c, C.curly_mass(hx, hy - hr * 0.42, hr * 1.0, hr * 0.62, seed + 22), hc, LW, seed + 22)
+    elif hair == "bun":  # vó-style grey curls + bun
+        B.curls(c, hx, hy - hr * 0.55, hr * 0.95, hr * 0.5, seed + 22, n=14, col=hc)
+        shape(c, ell(hx, hy - hr * 1.05, hr * 0.32, hr * 0.26, 20), hc, LW, seed + 23)
+    elif hair == "bald":
+        for side in (-1, 1):
+            shape(c, C.curly_mass(hx + side * hr * 0.82, hy - hr * 0.1, hr * 0.28, hr * 0.32, seed + 22 + side), hc, LW, seed + 24 + side)
+        line(c, ell(hx - hr * 0.3, hy - hr * 0.7, hr * 0.15, hr * 0.06, 10, 3.6, 5.8), 2, seed + 26, (1, 1, 1), 0.3)
+    elif hair in ("short", "ponytail"):
+        cap = smooth([(hx - hr * 1.0, hy - hr * 0.05), (hx - hr * 0.92, hy - hr * 0.7), (hx, hy - hr * 1.05), (hx + hr * 0.92, hy - hr * 0.7), (hx + hr * 1.0, hy - hr * 0.05),
+                      (hx + hr * 0.8, hy - hr * 0.5), (hx + hr * 0.2, hy - hr * 0.55), (hx - hr * 0.5, hy - hr * 0.42), (hx - hr * 0.8, hy - hr * 0.5)], 5)
+        shape(c, cap, hc, LW, seed + 22)
+        if hair == "ponytail":
+            shape(c, smooth([(hx + hr * 0.7, hy - hr * 0.8), (hx + hr * 1.45, hy - hr * 0.6), (hx + hr * 1.6, hy + hr * 0.2), (hx + hr * 1.2, hy - hr * 0.2), (hx + hr * 0.9, hy - hr * 0.5)], 5), hc, LW, seed + 23)
+            shape(c, ell(hx + hr * 0.85, hy - hr * 0.72, hr * 0.12, hr * 0.12, 12), spec.get("bow", (0.92, 0.4, 0.55)), 2, seed + 24)
+    elif hair in ("long", "bob", "pigtails"):
+        fringe = smooth([(hx - hr * 0.98, hy - hr * 0.1), (hx - hr * 0.9, hy - hr * 0.75), (hx, hy - hr * 1.08), (hx + hr * 0.9, hy - hr * 0.75), (hx + hr * 0.98, hy - hr * 0.1),
+                         (hx + hr * 0.6, hy - hr * 0.45), (hx, hy - hr * 0.5), (hx - hr * 0.6, hy - hr * 0.45)], 5)
+        shape(c, fringe, hc, LW, seed + 22)
+    for side in (-1, 1):  # cheeks
+        c.set_source_rgba(0.9, 0.45, 0.42, 0.32); c.arc(hx + side * hr * 0.55, hy + hr * 0.38, hr * 0.13, 0, 7); c.fill()
+    ex, er, ey = hr * 0.74, hr * 0.32, hy + hr * 0.02
+    look = spec.get("look", (0, 0.1))
+    if mood == "shout":
+        for side in (-1, 1):
+            eye(c, hx + side * ex * 1.05, ey - hr * 0.2, er * 1.05, (0, 0), 0.0, bag=False, skin=skin, seed=seed + 30 + side, lw=LW, pupil=0.13)
+        mouth(c, hx, hy + hr * 0.42, hr * 0.95, "scream", seed + 34, lw=LW, open_=0.85)
+    else:
+        lid = {"neutral": 0.5, "sly": 0.58, "happy": 0.12, "sad": 0.5, "bored": 0.64, "gossip": 0.45}.get(mood, 0.45)
+        for side in (-1, 1):
+            eye(c, hx + side * ex, ey, er, look, lid, side * (0.12 if mood == "sly" else 0.0), bag=age == "old", skin=skin, seed=seed + 30 + side, lw=LW, pupil=0.22)
+        kind = {"happy": "grin", "sad": "sad", "sly": "smirk", "gossip": "talk", "bored": "sad"}.get(mood, "smirk")
+        mouth(c, hx + (hr * 0.08 if kind == "smirk" else 0), hy + hr * 0.5, hr * (0.8 if kind == "grin" else 0.5), kind, seed + 34, lw=LW)
+    if spec.get("glasses"):
+        for side in (-1, 1):
+            line(c, ell(hx + side * ex, ey, er * 1.18, er * 1.15, 24), 2.6, seed + 40 + side)
+        line(c, [(hx - ex + er * 1.1, ey - er * 0.2), (hx + ex - er * 1.1, ey - er * 0.2)], 2.6, seed + 43)
+    if spec.get("mustache"):
+        shape(c, smooth([(hx - hr * 0.42, hy + hr * 0.42), (hx - hr * 0.2, hy + hr * 0.28), (hx, hy + hr * 0.34), (hx + hr * 0.2, hy + hr * 0.28), (hx + hr * 0.42, hy + hr * 0.42),
+                         (hx + hr * 0.2, hy + hr * 0.4), (hx, hy + hr * 0.44), (hx - hr * 0.2, hy + hr * 0.4)], 4), spec.get("mustache_col", hc), 2.4, seed + 44)
+    if spec.get("beard"):
+        line(c, [(hx + hr * k * 0.12, hy + hr * (0.62 + 0.04 * (k % 2))) for k in range(-5, 6)], 2, seed + 45, (0.3, 0.25, 0.2), 0.3)
+    line(c, smooth([(hx - hr * 0.04, hy + hr * 0.2), (hx + hr * 0.05, hy + hr * 0.27), (hx - hr * 0.02, hy + hr * 0.31)], 3, False), 2.2, seed + 46)
+    if spec.get("extra"):
+        spec["extra"](c, x, yb, s, hx, hy, hr, seed)
+    c.restore()
+
+
+# ---------------------------------------------------------------- details
+def dots(col, n=20, r=2.2, a=0.5):
+    def f(c, x, yb, w, h, s, seed, pts):
+        c.save(); B.path(c, pts); c.clip()
+        rr = random.Random(seed)
+        for _ in range(n):
+            c.set_source_rgba(*col, a); c.arc(x + rr.uniform(-0.5, 0.5) * w, yb - rr.uniform(0.05, 0.95) * h, r * s + 0.8, 0, 7); c.fill()
+        c.restore()
+    return f
+
+
+def stripes_v(col, n=6, a=0.4):
+    def f(c, x, yb, w, h, s, seed, pts):
+        c.save(); B.path(c, pts); c.clip()
+        for k in range(n):
+            xx = x - w / 2 + (k + 0.5) * w / n
+            line(c, [(xx, yb - h * 1.05), (xx + 4 * s, yb + 5)], 7 * s, seed + k, col, 0.4)
+        c.restore()
+    return f
+
+
+def leaf_top(col=(0.36, 0.6, 0.25), n=3, size=1.0):
+    def f(c, x, yb, w, h, s, seed):
+        for k in range(n):
+            a = -math.pi / 2 + (k - (n - 1) / 2) * 0.45
+            tx, ty = x, yb - h + 6 * s
+            ex_, ey_ = tx + 70 * size * s * math.cos(a), ty + 70 * size * s * math.sin(a)
+            shape(c, smooth([(tx, ty), (tx + (ex_ - tx) * 0.5 - 14 * s, ty + (ey_ - ty) * 0.5), (ex_, ey_), (tx + (ex_ - tx) * 0.5 + 14 * s, ty + (ey_ - ty) * 0.5)], 4), col, 2.6, seed + 50 + k)
+    return f
+
+
+def label_band(text, band_col, txt_col=(0.2, 0.2, 0.2), y0=0.18, y1=0.42):
+    def f(c, x, yb, w, h, s, seed):
+        pts = [(x - w * 0.5, yb - h * y0), (x + w * 0.5, yb - h * y0), (x + w * 0.5, yb - h * y1), (x - w * 0.5, yb - h * y1)]
+        shape(c, pts, band_col, 2.4, seed + 60)
+        c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(min(30 * s, w * 0.28))
+        e = c.text_extents(text); c.move_to(x - e[4] / 2, yb - h * (y0 + y1) / 2 + e[3] / 2); c.set_source_rgb(*txt_col); c.show_text(text)
+    return f
+
+
+def lid_top(col, hfrac=0.12, wfrac=1.08):
+    def f(c, x, yb, w, h, s, seed):
+        shape(c, [(x - w * wfrac / 2, yb - h * (1 - hfrac) + 4 * s), (x + w * wfrac / 2, yb - h * (1 - hfrac) + 4 * s), (x + w * wfrac / 2, yb - h - 4 * s), (x - w * wfrac / 2, yb - h - 4 * s)], col, 2.8, seed + 61)
+    return f
+
+
+def combine(*fs):
+    def f(*a):
+        for g in fs:
+            g(*a)
+    return f
+
+
+def handles(col=(0.25, 0.25, 0.27)):
+    def f(c, x, yb, w, h, s, seed):
+        for side in (-1, 1):
+            shape(c, ell(x + side * w * 0.58, yb - h * 0.7, 18 * s, 10 * s, 14), col, 2.4, seed + 62 + side)
+    return f
+
+
+def steam(c, x, y, s, seed):
+    for k in range(3):
+        line(c, smooth([(x + (k - 1) * 22 * s, y), (x + (k - 1) * 22 * s + 10 * s, y - 25 * s), (x + (k - 1) * 22 * s - 8 * s, y - 50 * s), (x + (k - 1) * 22 * s + 6 * s, y - 75 * s)], 4, False), 2.4, seed + k, (0.6, 0.6, 0.65), 0.4)
+
+
+# ---------------------------------------------------------------- the cast (number, name, personality, drawer)
+def O(**k):
+    return lambda c, x, yb, s, seed: obj(c, x, yb, s, k, seed)
+
+
+def Hm(**k):
+    return lambda c, x, yb, s, seed: human(c, x, yb, s, k, seed)
+
+
+def old_b(fn, expr, scale=1.0):
+    return lambda c, x, yb, s, seed: fn(c, x, yb, s * scale, expr, seed)
+
+
+GREY = (0.86, 0.86, 0.84)
+
+
+def dog(c, x, yb, s, seed):
+    col = (0.84, 0.6, 0.35)
+    for k, lx in enumerate((-70, -30, 40, 80)):
+        line(c, [(x + lx * s, yb - 70 * s), (x + lx * s, yb - 6 * s)], 9 * s, seed + k, col)
+        line(c, [(x + lx * s, yb - 70 * s), (x + lx * s, yb - 6 * s)], 2, seed + 10 + k)
+    body = ell(x, yb - 110 * s, 120 * s, 60 * s, 40)
+    shape(c, body, col, LW + 0.4, seed + 20); C.soft(c, body, (0.4, 0.25, 0.1))
+    line(c, smooth([(x - 115 * s, yb - 120 * s), (x - 150 * s, yb - 170 * s), (x - 140 * s, yb - 200 * s)], 4, False), 6 * s + 2, seed + 21)
+    hx, hy = x + 110 * s, yb - 200 * s
+    head = ell(hx, hy, 80 * s, 70 * s, 40)
+    for side in (-1, 1):
+        shape(c, smooth([(hx + side * 50 * s, hy - 50 * s), (hx + side * 95 * s, hy - 20 * s), (hx + side * 85 * s, hy + 50 * s), (hx + side * 55 * s, hy + 10 * s)], 4), (0.6, 0.4, 0.22), LW, seed + 22 + side)
+    shape(c, head, col, LW + 0.4, seed + 24)
+    shape(c, ell(hx, hy + 30 * s, 40 * s, 28 * s, 24), (0.95, 0.85, 0.7), 2.4, seed + 25)
+    shape(c, ell(hx, hy + 14 * s, 14 * s, 10 * s, 14), INK, 2, seed + 26)
+    shape(c, smooth([(hx + 6 * s, hy + 46 * s), (hx + 26 * s, hy + 50 * s), (hx + 22 * s, hy + 84 * s), (hx + 8 * s, hy + 80 * s)], 4), (0.9, 0.45, 0.5), 2, seed + 27)
+    for side in (-1, 1):
+        eye(c, hx + side * 42 * s, hy - 18 * s, 24 * s, (0, -0.3), 0.15, bag=False, skin=col, seed=seed + 28 + side, lw=LW, pupil=0.3)
+
+
+def cat(c, x, yb, s, seed):
+    col = (0.55, 0.56, 0.6)
+    body = smooth([(x - 70 * s, yb), (x - 80 * s, yb - 120 * s), (x - 40 * s, yb - 170 * s), (x + 40 * s, yb - 170 * s), (x + 80 * s, yb - 120 * s), (x + 70 * s, yb)], 5)
+    line(c, smooth([(x + 70 * s, yb - 20 * s), (x + 150 * s, yb - 40 * s), (x + 160 * s, yb - 130 * s), (x + 130 * s, yb - 170 * s)], 4, False), 12 * s + 2, seed, col)
+    shape(c, body, col, LW + 0.4, seed + 1); C.soft(c, body, (0.1, 0.1, 0.2))
+    for k in range(3):
+        line(c, [(x - 60 * s, yb - (60 + 30 * k) * s), (x - 30 * s, yb - (64 + 30 * k) * s)], 3, seed + 2 + k, (0.35, 0.36, 0.4))
+    hx, hy = x, yb - 230 * s
+    head = smooth([(hx - 85 * s, hy + 30 * s), (hx - 90 * s, hy - 60 * s), (hx - 60 * s, hy - 40 * s), (hx, hy - 50 * s), (hx + 60 * s, hy - 40 * s), (hx + 90 * s, hy - 60 * s),
+                   (hx + 85 * s, hy + 30 * s), (hx, hy + 60 * s)], 5)
+    shape(c, head, col, LW + 0.4, seed + 5)
+    for side in (-1, 1):
+        eye(c, hx + side * 40 * s, hy - 5 * s, 26 * s, (0.6, 0), 0.6, side * 0.1, bag=False, skin=col, seed=seed + 6 + side, lw=LW, pupil=0.18)
+        for k in range(3):
+            line(c, [(hx + side * 30 * s, hy + 30 * s), (hx + side * 95 * s, hy + (18 + 10 * k) * s)], 1.6, seed + 9 + k)
+    shape(c, ell(hx, hy + 22 * s, 8 * s, 6 * s, 12), (0.9, 0.5, 0.55), 2, seed + 12)
+    mouth(c, hx + 6 * s, hy + 40 * s, 30 * s, "smirk", seed + 13, lw=LW)
+
+
+def neto3_d(expr):
+    return lambda c, x, yb, s, seed: C.neto3(c, x, yb, s * 0.85, expr, seed)
+
+
+def celular_d(expr):
+    return lambda c, x, yb, s, seed: C.celular(c, x, yb, s * 0.8, expr, seed)
+
+
+def tablet(c, x, yb, s, seed):
+    obj(c, x, yb, s, dict(kind="screen", w=300, h=230, col=(0.25, 0.26, 0.3), mood="sarcastic", face=0.5, er=30, skin=(0.75, 0.88, 0.95), legs=40, arms="hips",
+                          post=lambda c, x, yb, w, h, s, seed: shape(c, [(x - w * 0.44, yb - h * 0.2), (x + w * 0.44, yb - h * 0.2), (x + w * 0.44, yb - h * 0.94), (x - w * 0.44, yb - h * 0.94)], (0.75, 0.88, 0.95), 2, seed + 3)), seed)
+
+
+def charger(c, x, yb, s, seed):
+    line(c, smooth([(x - 120 * s, yb - 10 * s), (x - 70 * s, yb - 60 * s), (x - 10 * s, yb - 20 * s), (x + 30 * s, yb - 90 * s), (x + 10 * s, yb - 150 * s)], 6, False), 9 * s + 2, seed, (0.95, 0.95, 0.95))
+    line(c, smooth([(x - 120 * s, yb - 10 * s), (x - 70 * s, yb - 60 * s), (x - 10 * s, yb - 20 * s), (x + 30 * s, yb - 90 * s), (x + 10 * s, yb - 150 * s)], 6, False), 2, seed + 1)
+    obj(c, x + 10 * s, yb - 140 * s, s, dict(kind="box", w=110, h=120, col=(0.96, 0.96, 0.95), mood="nervous", face=0.5, er=22, arms="up", arm_y=0.5,
+                                             top=lambda c, x, yb, w, h, s, seed: [line(c, [(x + d * s, yb - h), (x + d * s, yb - h - 34 * s)], 6 * s + 1, seed + d) for d in (-20, 20)]), seed + 5)
+
+
+def tv(c, x, yb, s, seed):
+    def ant(c, x, yb, w, h, s, seed):
+        for side in (-1, 1):
+            line(c, [(x, yb - h), (x + side * 70 * s, yb - h - 90 * s)], 3, seed + side)
+            shape(c, ell(x + side * 70 * s, yb - h - 90 * s, 7 * s, 7 * s, 10), (0.8, 0.3, 0.3), 2, seed + 3 + side)
+
+    def scr(c, x, yb, w, h, s, seed):
+        shape(c, smooth([(x - w * 0.42, yb - h * 0.12), (x - w * 0.44, yb - h * 0.88), (x + w * 0.24, yb - h * 0.88), (x + w * 0.22, yb - h * 0.12)], 3), (0.78, 0.86, 0.82), 2.4, seed + 5)
+        for k in range(2):
+            shape(c, ell(x + w * 0.36, yb - h * (0.68 - k * 0.3), 14 * s, 14 * s, 12), (0.85, 0.75, 0.5), 2, seed + 6 + k)
+    obj(c, x, yb, s, dict(kind="box", w=300, h=230, col=(0.6, 0.43, 0.3), mood="sarcastic", face=0.52, fx=-30, er=30, skin=(0.78, 0.86, 0.82), legs=45, arms="hips",
+                          post=scr, top=ant), seed)
+
+
+def fan(c, x, yb, s, seed):
+    line(c, [(x, yb - 20 * s), (x, yb - 230 * s)], 8 * s + 2, seed, (0.85, 0.85, 0.88))
+    shape(c, ell(x, yb - 10 * s, 70 * s, 16 * s, 20), (0.85, 0.85, 0.88), 2.4, seed + 1)
+    cx, cy = x, yb - 330 * s
+    for k in range(3):
+        a = k * 2 * math.pi / 3 + 0.4
+        shape(c, smooth([(cx, cy), (cx + 120 * s * math.cos(a - 0.35), cy + 120 * s * math.sin(a - 0.35)), (cx + 135 * s * math.cos(a), cy + 135 * s * math.sin(a)),
+                         (cx + 120 * s * math.cos(a + 0.35), cy + 120 * s * math.sin(a + 0.35))], 4), (0.55, 0.75, 0.9), 2.4, seed + 2 + k)
+    line(c, ell(cx, cy, 150 * s, 150 * s, 40), 2, seed + 6, (0.5, 0.5, 0.55))
+    shape(c, ell(cx, cy, 62 * s, 62 * s, 30), (0.95, 0.95, 0.96), LW, seed + 7)
+    face(c, cx, cy - 6 * s, s * 0.8, "shout", (0.95, 0.95, 0.96), seed + 8, er=18 * s)
+    for k in range(3):
+        line(c, [(cx - 190 * s, cy - 60 * s + k * 50 * s), (cx - 250 * s, cy - 60 * s + k * 50 * s)], 2, seed + 10 + k, (0.5, 0.6, 0.7))
+
+
+def chinelo(c, x, yb, s, seed):
+    sole = smooth([(x - 150 * s, yb - 10 * s), (x - 140 * s, yb - 70 * s), (x + 100 * s, yb - 80 * s), (x + 160 * s, yb - 40 * s), (x + 150 * s, yb)], 5)
+    shape(c, sole, (0.3, 0.45, 0.75), LW + 0.4, seed)
+    line(c, smooth([(x - 20 * s, yb - 70 * s), (x + 20 * s, yb - 150 * s), (x + 80 * s, yb - 74 * s)], 4, False), 12 * s + 2, seed + 1, (0.95, 0.95, 0.95))
+    face(c, x - 60 * s, yb - 120 * s, s, "sarcastic", (0.3, 0.45, 0.75), seed + 3, er=24 * s)
+    noodle_arm(c, x - 140 * s, yb - 60 * s, x - 200 * s, yb - 130 * s, -20 * s, seed + 5, lw=LW, fingers=4)
+    noodle_arm(c, x + 140 * s, yb - 60 * s, x + 200 * s, yb - 150 * s, 20 * s, seed + 6, lw=LW, fingers=4, splay=1.3)
+
+
+def colher(c, x, yb, s, seed):
+    line(c, [(x, yb), (x, yb - 210 * s)], 24 * s + 4, seed, (0.78, 0.58, 0.38))
+    line(c, [(x - 12 * s, yb), (x - 12 * s, yb - 210 * s)], 2, seed + 1); line(c, [(x + 12 * s, yb), (x + 12 * s, yb - 210 * s)], 2, seed + 2)
+    head = ell(x, yb - 290 * s, 70 * s, 95 * s, 30)
+    shape(c, head, (0.78, 0.58, 0.38), LW + 0.4, seed + 3); C.soft(c, head, (0.4, 0.25, 0.1))
+    face(c, x, yb - 300 * s, s, "sarcastic", (0.78, 0.58, 0.38), seed + 4, er=24 * s)
+    noodle_arm(c, x - 12 * s, yb - 160 * s, x - 70 * s, yb - 110 * s, -20 * s, seed + 6, lw=LW, fingers=0)
+    noodle_arm(c, x + 12 * s, yb - 160 * s, x + 70 * s, yb - 110 * s, 20 * s, seed + 7, lw=LW, fingers=0)
+
+
+def peru(c, x, yb, s, seed):
+    """Roast turkey: plump golden body on a platter, two drumsticks up like arms with paper frills."""
+    shape(c, ell(x, yb - 8 * s, 190 * s, 26 * s, 36), (0.96, 0.96, 0.95), 2.6, seed)
+    col = (0.8, 0.5, 0.22)
+    body = smooth([(x - 160 * s, yb - 30 * s), (x - 170 * s, yb - 130 * s), (x - 90 * s, yb - 215 * s), (x + 90 * s, yb - 215 * s), (x + 170 * s, yb - 130 * s), (x + 160 * s, yb - 30 * s)], 6)
+    for side in (-1, 1):  # drumsticks raised like arms
+        bx, by = x + side * 120 * s, yb - 150 * s
+        tx, ty = x + side * 210 * s, yb - 300 * s
+        shape(c, smooth([(bx - 30 * s, by), (tx - 20 * s, ty + 10 * s), (tx + 20 * s, ty - 10 * s), (bx + 30 * s, by - 20 * s)], 4), (0.75, 0.45, 0.2), LW, seed + 2 + side)
+        for k in range(5):
+            a = -math.pi / 2 + (k - 2) * 0.35 + side * 0.6
+            line(c, [(tx, ty), (tx + 30 * s * math.cos(a), ty + 30 * s * math.sin(a))], 3, seed + 10 + k, (0.98, 0.98, 0.98))
+    shape(c, body, col, LW + 0.6, seed + 1)
+    C.soft(c, body, (0.4, 0.2, 0.05), 0.2)
+    for k in range(4):
+        line(c, smooth([(x - 120 * s + k * 70 * s, yb - 190 * s), (x - 100 * s + k * 70 * s, yb - 110 * s)], 3, False), 2, seed + 20 + k, (0.6, 0.35, 0.12), 0.4)
+    face(c, x, yb - 120 * s, s, "nervous", col, seed + 30, er=28 * s)
+
+
+def cast_list():
+    pal = dict(red=(0.86, 0.26, 0.2), green=(0.55, 0.78, 0.3), yellow=(0.98, 0.85, 0.35), cream=(0.97, 0.93, 0.8))
+    vo_cur = old_b(B.vo, "laugh", 0.62)
+    L = [
+        # FAMÍLIA
+        ("Vó", "a dona da casa: doce com a visita, general com a geladeira", vo_cur),
+        ("Neto (v3)", "8 anos, vive com 1% de bateria e 'não tem nada pra comer'", neto3_d("sly")),
+        ("Neta", "10 anos, esperta, grava 'vídeo' de tudo e entrega todo mundo", Hm(age="kid", hair="pigtails", hair_col=(0.18, 0.12, 0.1), top_col=(0.95, 0.55, 0.65), bottom="skirt", bottom_col=(0.45, 0.4, 0.75), mood="sly", skin=(0.8, 0.6, 0.45))),
+        ("Vô", "dorme no sofá 'só descansando o olho', ronca na novela", Hm(age="old", hair="bald", hair_col=GREY, glasses=True, mustache=True, mustache_col=(0.9, 0.9, 0.88), top_col=(0.6, 0.75, 0.6), bottom_col=(0.5, 0.42, 0.35), mood="bored", wide=1.2)),
+        ("Mãe", "chega cansada e pergunta 'quem deixou isso aqui?'", Hm(age="adult", hair="bob", hair_col=(0.25, 0.15, 0.1), top_col=(0.4, 0.62, 0.8), bottom_col=(0.3, 0.3, 0.38), mood="neutral", arms="hips")),
+        ("Pai", "jura que sabe consertar tudo e chama o técnico depois", Hm(age="adult", hair="short", hair_col=(0.2, 0.15, 0.12), beard=True, top_col=(0.85, 0.45, 0.3), bottom_col=(0.35, 0.4, 0.55), mood="happy", wide=1.15, skin=(0.78, 0.58, 0.44))),
+        ("Tia Fofoqueira", "sabe da vida da rua inteira e conta 'só pra você'", Hm(age="adult", hair="long", hair_col=(0.75, 0.35, 0.2), top_col=(0.7, 0.4, 0.75), bottom="dress", mood="gossip", arms="phone", dots=0.6)),
+        ("Vizinha", "aparece pra pedir 'um pouquinho de açúcar' e o pote nunca volta", Hm(age="old", hair="short", hair_col=(0.55, 0.45, 0.55), glasses=True, top_col=(0.95, 0.75, 0.5), bottom="dress", mood="sly", dots=0.4)),
+        # BICHOS
+        ("Caramelo", "o vira-lata da casa: fiscal oficial de tudo que cai da mesa", dog),
+        ("Gato", "julga todo mundo do alto da geladeira", cat),
+        # GELADEIRA
+        ("Ovo", "medroso, exagerado e o mais animado da casa", old_b(B.ovo, "panic", 0.95)),
+        ("Pote (de sorvete com feijão)", "ninguém sabe o que tem dentro, nem ele", old_b(B.pote, "sneaky", 0.75)),
+        ("Limão", "o azedo: estraga a empolgação de todo mundo", old_b(B.limao, "sarcastic", 0.95)),
+        ("Tomate", "festeiro, quer ir pra toda receita", old_b(B.tomate, "excited", 0.95)),
+        ("Suco de Uva", "a diva guardada pro Natal desde o ano passado", old_b(B.garrafa, "dramatic", 0.75)),
+        ("Pudim", "a estrela da festa, morre de medo da faca", O(kind="dome", w=230, h=150, col=(0.97, 0.82, 0.45), mood="nervous", face=0.45, er=24, arms="up",
+                                                             under=lambda c, x, yb, w, h, s, seed: shape(c, ell(x, yb, w * 0.7, 22 * s, 30), (0.96, 0.96, 0.95), 2.4, seed + 1),
+                                                             top=lambda c, x, yb, w, h, s, seed: shape(c, smooth([(x - w * 0.27, yb - h + 2 * s), (x + w * 0.27, yb - h + 2 * s), (x + w * 0.2, yb - h * 0.75), (x + w * 0.05, yb - h * 0.82), (x - w * 0.1, yb - h * 0.6), (x - w * 0.22, yb - h * 0.8)], 4), (0.6, 0.32, 0.12), 2.4, seed + 2))),
+        ("Manteiga", "derrete de vergonha com qualquer elogio", O(kind="box", w=220, h=120, col=(0.98, 0.9, 0.55), mood="excited", face=0.5, er=20, legs=30, arms="wave",
+                                                             top=lambda c, x, yb, w, h, s, seed: shape(c, ell(x + w * 0.3, yb - h - 2 * s, 30 * s, 10 * s, 14), (0.98, 0.9, 0.55), 2, seed + 3))),
+        ("Pote de Margarina", "faz 3 anos que não vê margarina; hoje guarda feijão", O(kind="pot", w=230, h=140, col=(0.98, 0.86, 0.35), mood="sarcastic", face=0.62, er=20, legs=30,
+                                                                                       top=lid_top((0.95, 0.75, 0.25)), post=label_band("FEIJÃO?", (1, 1, 1), y0=0.06, y1=0.24))),
+        ("Melancia", "grande demais pra caber em qualquer prateleira", O(kind="oval", w=320, h=230, col=(0.32, 0.6, 0.3), mood="sad", face=0.55, er=28, legs=30, tex=stripes_v((0.18, 0.4, 0.18), 7))),
+        ("Sorvete", "o pote que todo mundo abre esperando sorvete", O(kind="pot", w=210, h=180, col=(0.97, 0.97, 0.98), mood="excited", face=0.64, er=22, legs=30,
+                                                                top=lid_top((0.45, 0.65, 0.9)), post=label_band("SORVETE", (0.45, 0.65, 0.9), (1, 1, 1), 0.05, 0.22))),
+        ("Ovos Caipiras", "o trio chique da feira, se acha melhor que o Ovo", lambda c, x, yb, s, seed: [obj(c, x + dx * s, yb, s * 0.8, dict(kind="oval", w=120, h=160, col=(0.85, 0.65, 0.45), mood="sarcastic", face=0.55, er=18, arms="none", legs=25), seed + i) for i, dx in enumerate((-110, 0, 110))]),
+        ("Leite", "caixinha nervosa: vive com medo de passar do prazo", O(kind="carton", w=150, h=260, col=(0.97, 0.97, 0.98), mood="nervous", face=0.6, er=22, legs=30, post=label_band("LEITE", (0.45, 0.6, 0.85), (1, 1, 1), 0.12, 0.3))),
+        ("Queijo", "cheio de buraco na história, mente mal", O(kind="wedge", w=240, h=160, col=(0.98, 0.84, 0.4), mood="sly", face=0.45, er=22, legs=30, tex=dots((0.85, 0.65, 0.2), 7, 9, 0.7))),
+        ("Refri (sem marca)", "se acha o rei da festa; perde o gás rapidinho", O(kind="bottle", w=150, h=330, col=(0.35, 0.22, 0.15), mood="excited", face=0.5, er=22, skin=(0.35, 0.22, 0.15), legs=0,
+                                                                                    post=label_band("REFRI", (0.85, 0.25, 0.25), (1, 1, 1), 0.08, 0.24), top=lambda c, x, yb, w, h, s, seed: shape(c, ell(x, yb - h, 26 * s, 12 * s, 14), (0.85, 0.25, 0.25), 2.4, seed))),
+        ("Alface", "murcha no fim da semana e faz drama", O(kind="round", w=230, h=200, col=(0.6, 0.82, 0.45), mood="dramatic", face=0.5, er=22, legs=30, tex=stripes_v((0.4, 0.62, 0.3), 5, 0.3))),
+        ("Cenoura", "atleta da geladeira, faz polichinelo", O(kind="cone", w=120, h=280, col=(0.96, 0.55, 0.2), mood="excited", face=0.8, er=18, legs=30, arms="up", arm_y=0.7, arm_x=0.35, top=leaf_top(n=4))),
+        # FRUTEIRA
+        ("Banana", "acha que é a mais bonita da fruteira até pintar", O(kind="bean", w=260, h=170, col=(0.98, 0.88, 0.35), mood="excited", face=0.55, er=22, legs=30, tex=dots((0.5, 0.35, 0.15), 6, 4, 0.6))),
+        ("Maçã", "a certinha, que vai na lancheira todo dia", O(kind="round", w=200, h=190, col=(0.85, 0.2, 0.22), mood="sarcastic", face=0.5, er=22, legs=30, top=leaf_top(n=1))),
+        ("Abacaxi", "durão por fora, chorão por dentro", O(kind="oval", w=180, h=240, col=(0.95, 0.72, 0.25), mood="nervous", face=0.5, er=22, legs=30, tex=dots((0.6, 0.4, 0.1), 18, 4, 0.6), top=leaf_top(n=5, size=1.2))),
+        ("Laranja", "a mais 'suco' da casa: espreme todo mundo por fofoca", O(kind="round", w=200, h=200, col=(0.98, 0.6, 0.2), mood="sly", face=0.5, er=22, legs=30, tex=dots((0.8, 0.45, 0.1), 18, 2, 0.5), top=leaf_top(n=1, size=0.6))),
+        ("Uva-passa", "a mais odiada do arroz de Natal (e ela sabe)", O(kind="round", w=120, h=110, col=(0.38, 0.22, 0.3), mood="sad", face=0.5, er=16, legs=24, tex=stripes_v((0.25, 0.12, 0.2), 4, 0.4))),
+        # COZINHA
+        ("Panela de Pressão", "chia de raiva; quando apita, todo mundo corre", O(kind="pot", w=250, h=200, col=(0.75, 0.76, 0.78), mood="shout", face=0.5, er=24, legs=30, under=handles(),
+                                                                                    top=lambda c, x, yb, w, h, s, seed: (shape(c, ell(x, yb - h, w * 0.55, 18 * s, 24), (0.6, 0.6, 0.62), 2.4, seed), shape(c, [(x - 8 * s, yb - h - 10 * s), (x + 8 * s, yb - h - 10 * s), (x + 8 * s, yb - h - 40 * s), (x - 8 * s, yb - h - 40 * s)], (0.25, 0.25, 0.27), 2, seed + 1), steam(c, x, yb - h - 50 * s, s, seed + 2)))),
+        ("Colher de Pau", "a lenda: só de aparecer, a casa fica em silêncio", colher),
+        ("Chaleira", "assobia quando fica nervosa (sempre)", O(kind="round", w=230, h=180, col=(0.9, 0.4, 0.3), mood="nervous", face=0.5, er=22, legs=30,
+                                                         under=lambda c, x, yb, w, h, s, seed: shape(c, smooth([(x + w * 0.4, yb - h * 0.45), (x + w * 0.75, yb - h * 0.75), (x + w * 0.82, yb - h * 0.72), (x + w * 0.46, yb - h * 0.3)], 3), (0.9, 0.4, 0.3), 2.6, seed + 4),
+                                                         top=lambda c, x, yb, w, h, s, seed: (line(c, smooth([(x - w * 0.3, yb - h * 0.9), (x, yb - h * 1.25), (x + w * 0.3, yb - h * 0.9)], 4, False), 6 * s + 2, seed), steam(c, x + w * 0.8, yb - h * 0.85, s, seed + 3)))),
+        ("Garrafa Térmica", "café desde as 5h, sabe tudo que acontece na cozinha", O(kind="pot", w=150, h=300, col=(0.85, 0.3, 0.25), mood="sarcastic", face=0.6, er=22, legs=0,
+                                                                                    top=lambda c, x, yb, w, h, s, seed: shape(c, [(x - w * 0.4, yb - h * 0.92), (x + w * 0.4, yb - h * 0.92), (x + w * 0.3, yb - h - 30 * s), (x - w * 0.3, yb - h - 30 * s)], (0.25, 0.25, 0.27), 2.4, seed))),
+        ("Liquidificador", "fala alto, treme e acha que está sempre certo", O(kind="jar", w=170, h=270, col=(0.8, 0.9, 0.95), mood="shout", face=0.62, er=20, skin=(0.8, 0.9, 0.95), legs=0,
+                                                                                   under=lambda c, x, yb, w, h, s, seed: shape(c, [(x - w * 0.6, yb + 2), (x + w * 0.6, yb + 2), (x + w * 0.5, yb - 50 * s), (x - w * 0.5, yb - 50 * s)], (0.3, 0.3, 0.33), 2.4, seed),
+                                                                                   top=lid_top((0.3, 0.3, 0.33), 0.06, 0.95))),
+        ("Pão de Ontem", "duro, rabugento, jura que ainda está bom", O(kind="bean", w=240, h=140, col=(0.88, 0.65, 0.35), mood="sarcastic", face=0.55, er=20, legs=30,
+                                                                   tex=lambda c, x, yb, w, h, s, seed, pts: line(c, smooth([(x - w * 0.35, yb - h * 0.9), (x - w * 0.1, yb - h * 0.75), (x + w * 0.15, yb - h * 0.9), (x + w * 0.35, yb - h * 0.75)], 4, False), 2.4, seed))),
+        ("Cebola", "faz todo mundo chorar, e chora junto", O(kind="drop", w=200, h=230, col=(0.85, 0.65, 0.75), mood="dramatic", face=0.45, er=20, legs=30, tex=stripes_v((0.7, 0.45, 0.6), 5, 0.4))),
+        ("Arroz", "o veterano de todo almoço, odeia uva-passa", O(kind="sack", w=200, h=250, col=(0.96, 0.95, 0.9), mood="sarcastic", face=0.45, er=20, legs=24, post=label_band("ARROZ", (0.9, 0.8, 0.4), y0=0.12, y1=0.3))),
+        ("Feijão", "o grão que vive gritando 'Eu sou feijão!'", O(kind="bean", w=150, h=110, col=(0.42, 0.25, 0.18), mood="shout", face=0.55, er=18, legs=24, arms="up")),
+        # SALA / CASA
+        ("Controle Remoto", "o chefe da sala, embrulhado no plástico", old_b(B.controle, "smug", 0.62)),
+        ("Almofada", "cúmplice do Controle, esconde ele de todo mundo", old_b(B.almofada, "whisper", 0.85)),
+        ("Pilha", "a fiel escudeira, se sacrifica toda vez", old_b(B.pilha, "heroic", 0.9)),
+        ("TV de Tubo", "a anciã da sala: 'no meu tempo eu tinha 4 canais'", tv),
+        ("Ventilador", "grita no verão, ninguém entende o que ele diz", fan),
+        ("Chinelo da Vó", "a arma secreta; só aparece em emergência", chinelo),
+        # CRIANÇAS DE HOJE
+        ("Celular", "a bateria é o humor dele: 100% elétrico, 1% morrendo", celular_d("hyper")),
+        ("Tablet", "o irmão mais velho do Celular, viciado em desenho", tablet),
+        ("Carregador", "o mais procurado da casa: ninguém sabe onde está", charger),
+        # NATAL
+        ("Peru", "chegou pra ceia achando que era convidado", peru),
+        ("Pavê", "cansado do 'é pavê ou pacomê?' todo Natal", O(kind="box", w=260, h=170, col=(0.98, 0.92, 0.78), mood="sarcastic", face=0.45, er=22, legs=30, tex=stripes_v((0.6, 0.4, 0.25), 4, 0.25),
+                                                              top=lambda c, x, yb, w, h, s, seed: shape(c, smooth([(x - w / 2, yb - h), (x - w * 0.3, yb - h - 14 * s), (x, yb - h - 4 * s), (x + w * 0.3, yb - h - 16 * s), (x + w / 2, yb - h)], 4), (0.5, 0.3, 0.2), 2, seed))),
+        ("Panetone", "acha que tem fruta cristalizada demais (e tem)", O(kind="dome", w=220, h=230, col=(0.88, 0.62, 0.3), mood="excited", face=0.5, er=22, legs=30, tex=dots((0.85, 0.25, 0.2), 10, 6, 0.8),
+                                                                  under=lambda c, x, yb, w, h, s, seed: shape(c, [(x - w * 0.52, yb), (x + w * 0.52, yb), (x + w * 0.52, yb - h * 0.45), (x - w * 0.52, yb - h * 0.45)], (0.9, 0.85, 0.7), 2.4, seed))),
+        ("Farofa", "se mete em tudo, gruda em todo mundo", O(kind="pot", w=230, h=120, col=(0.93, 0.78, 0.45), mood="sly", face=0.5, er=20, legs=24, tex=dots((0.6, 0.4, 0.2), 30, 2.5, 0.7))),
+    ]
+    return L
+
+
+def fit_scale(fn, seed, target_h=430, max_w=310):
+    """Scale so every character fills about the same box on the sheet (they are drawn at different native sizes)."""
+    import numpy as np
+    S = cairo.ImageSurface(cairo.FORMAT_A8, 1600, 1600)
+    c = cairo.Context(S)
+    fn(c, 800, 1400, 1.0, seed)
+    a = np.frombuffer(S.get_data(), np.uint8).reshape(1600, S.get_stride())[:, :1600]
+    ys, xs = np.where(a > 40)
+    if not len(ys):
+        return 0.6
+    h, w = 1400 - ys.min(), xs.max() - xs.min()
+    return min(target_h / max(h, 1), max_w / max(w, 1))
+
+
+def sheets(out_dir):
+    out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
+    cast = cast_list()
+    per, cols = 14, 7
+    groups = [cast[i:i + per] for i in range(0, len(cast), per)]
+    files = []
+    n0 = 1
+    for gi, grp in enumerate(groups):
+        W_, H_ = 2450, 1500
+        surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W_, H_); c = cairo.Context(surf)
+        paper(c, W_, H_)
+        label(c, f"ELENCO GELADEIRA DA VÓ — folha {gi + 1}/{len(groups)}  (diga os números que precisa mudar)", W_ / 2, 50, 34, (0.6, 0.14, 0.12))
+        for k, (name, desc, fn) in enumerate(grp):
+            col, row = k % cols, k // cols
+            cx, base = 175 + col * 350, 560 + row * 700
+            sc = fit_scale(fn, 11 + n0 + k)
+            fn(c, cx, base, sc, 11 + n0 + k)
+            label(c, f"{n0 + k}. {name}", cx, base + 55, 26, (0.15, 0.15, 0.15))
+            words = desc.split(); lines_, cur = [], ""
+            c.select_font_face("Comic Relief"); c.set_font_size(19)
+            for w in words:
+                t = (cur + " " + w).strip()
+                if c.text_extents(t)[4] > 320 and cur:
+                    lines_.append(cur); cur = w
+                else:
+                    cur = t
+            lines_.append(cur)
+            for j, ln in enumerate(lines_[:3]):
+                label(c, ln, cx, base + 88 + j * 24, 19, (0.35, 0.33, 0.3))
+        f = out / f"elenco_{gi + 1}.png"
+        surf.write_to_png(str(f)); files.append(f)
+        n0 += len(grp)
+    print(len(cast), "personagens", [str(f) for f in files])
+    return files
+
+
+if __name__ == "__main__":
+    sheets(sys.argv[1] if len(sys.argv) > 1 else "/tmp/elenco")
