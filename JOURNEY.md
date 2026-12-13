@@ -309,6 +309,15 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Aprendizado: nos longos, o formato decide o clique e o tempo assistido; nos Shorts da Geladeira, a premissa (uma
   verdade que toda família reconhece) decide mais que o grito do começo ou o estilo do desenho.
 
+### 13/12/2026 — Geladeira da Vó: vozes escolhidas pelo dono, elenco proposto, capa e descrição novas
+- Teste de vozes com sotaques e versões mais agudas; o dono escolheu: neto voz 3B (estridente), neta 6C (bem aguda),
+  limão 4 (velho ranzinza), pote 4 (personagem de animação). A voz do menino deixou de ser abafada (subir o tom com
+  rubberband preservando formantes no lugar do asetrate).
+- Proposta de elenco com 53 personagens no estilo v3 (aguardando o dono dizer quais mudar); trilha leve sob os
+  diálogos que para antes da piada, close de reação e musiquinha no final.
+- Capa do canal e descrição trocadas no YouTube Studio (desenho 2D com a vó, o ovo, o pote, a neta, o tomate e o neto).
+- Primeiros números do 2D: controle remoto 2.568 views em 12 h; Ceia parte 1 1.322 em 6 h; neto 1.038 em 3 h.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
