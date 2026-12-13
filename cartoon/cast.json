@@ -13,10 +13,12 @@
   "approved": "13/12/2026: voz 4 do teste (velho ranzinza engraçado)"
  },
  "pote": {
-  "voice_name": "BR Keren - Sweet, Vibrant and Rhy",
+  "voice_name": "BR Zel - Anime Character",
   "tone": "mischievously",
   "speed_min": 1.05,
-  "shared_voice_id": "33B4UnXyTNbgLmdEDh5P"
+  "shared_voice_id": "O4zHchxaTYyyLhoM3tNt",
+  "old_voice_name": "BR Keren - Sweet, Vibrant and Rhy",
+  "approved": "13/12/2026: voz 4 do teste do Pote (Zel, personagem de animação)"
  },
  "ovo": {
   "voice_name": "BR Borges - Slow, Calm and Confid",
