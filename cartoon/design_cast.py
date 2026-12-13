@@ -321,6 +321,13 @@ def old_b(fn, expr, scale=1.0):
 
 
 GREY = (0.86, 0.86, 0.84)
+NETA = dict(age="kid", hair="pigtails", hair_col=(0.18, 0.12, 0.1), top_col=(0.95, 0.55, 0.65), bottom="skirt", bottom_col=(0.45, 0.4, 0.75),
+            skin=(0.8, 0.6, 0.45))
+
+
+def neta(c, x, yb, s, expr, seed):
+    """The neta as a production character (moods: neutral, sly, happy, sad, bored, gossip, shout)."""
+    human(c, x, yb, s * 0.85, dict(NETA, mood=expr), seed)
 
 
 def dog(c, x, yb, s, seed):
@@ -499,7 +506,7 @@ def cast_list():
         # FAMÍLIA
         ("Vó", "a dona da casa: doce com a visita, general com a geladeira", vo_cur),
         ("Neto (v3)", "8 anos, vive com 1% de bateria e 'não tem nada pra comer'", neto3_d("sly")),
-        ("Neta", "10 anos, esperta, grava 'vídeo' de tudo e entrega todo mundo", Hm(age="kid", hair="pigtails", hair_col=(0.18, 0.12, 0.1), top_col=(0.95, 0.55, 0.65), bottom="skirt", bottom_col=(0.45, 0.4, 0.75), mood="sly", skin=(0.8, 0.6, 0.45))),
+        ("Neta", "10 anos, esperta, grava 'vídeo' de tudo e entrega todo mundo", Hm(**NETA, mood="sly")),
         ("Vô", "dorme no sofá 'só descansando o olho', ronca na novela", Hm(age="old", hair="bald", hair_col=GREY, glasses=True, mustache=True, mustache_col=(0.9, 0.9, 0.88), top_col=(0.6, 0.75, 0.6), bottom_col=(0.5, 0.42, 0.35), mood="bored", wide=1.2)),
         ("Mãe", "chega cansada e pergunta 'quem deixou isso aqui?'", Hm(age="adult", hair="bob", hair_col=(0.25, 0.15, 0.1), top_col=(0.4, 0.62, 0.8), bottom_col=(0.3, 0.3, 0.38), mood="neutral", arms="hips")),
         ("Pai", "jura que sabe consertar tudo e chama o técnico depois", Hm(age="adult", hair="short", hair_col=(0.2, 0.15, 0.12), beard=True, top_col=(0.85, 0.45, 0.3), bottom_col=(0.35, 0.4, 0.55), mood="happy", wide=1.15, skin=(0.78, 0.58, 0.44))),

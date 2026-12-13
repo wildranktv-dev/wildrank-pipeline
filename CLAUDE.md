@@ -137,7 +137,10 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
    ep25-neto-olhando): 30–45 s, 8–14 lines, POV title, `thesis` (2 short on-screen lines), `star`, `ending`, `arc`,
    `scene` (fridge / sala / cozinha), `cast` places, a `tone` on every line, optional `"shot"` overrides and `card`.
    Cast = the v2 drawings in `cartoon/design_b.py` (ovo, pote, limao, tomate, garrafa, controle, almofada, pilha, vo,
-   neto). A new character = a new v2 drawing in design_b.py + `render2d.MOODS` entry, checked on a PNG sheet first.
+   neto) + `neta` (design_cast.py). Owner, 13/12/2026: voices chosen in the casting test — neto = voz 3B (shrill),
+   neta = voz 6C (very shrill), limão = voz 4 (grumpy old man); in cast.json with `pitch_rb`/`treble`. The full cast
+   proposal (`cartoon/design_cast.py`, 53 characters) and the neto v3 drawing await the owner's approval: until then
+   use only characters that already appeared, plus the neta. A new character = a new v2 drawing in design_b.py + `render2d.MOODS` entry, checked on a PNG sheet first.
 3. Humor rules (owner): clean, NO sexual or double-meaning jokes, no violence, no alcohol, no brands, no real people,
    nobody humiliated for who they are. Jokes from everyday Brazilian family life (vó, conta de luz, comida esquecida,
    visita, feira, Natal), recurring catchphrases ("Eu sou feijão!"), a twist in the last line, first line = hook.

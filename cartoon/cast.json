@@ -5,9 +5,12 @@
   "speed_min": 1.08
  },
  "limao": {
-  "voice_name": "BR Sergio - Deep, Resonant and Cl",
+  "voice_name": "BR Sergio - Friendly and Encourag",
   "tone": "sarcastic",
-  "speed_min": 1.05
+  "speed_min": 1.05,
+  "old_voice_name": "BR Sergio - Deep, Resonant and Cl",
+  "shared_voice_id": "RGbeQtiShYRDVCrd9b9w",
+  "approved": "13/12/2026: voz 4 do teste (velho ranzinza engraçado)"
  },
  "pote": {
   "voice_name": "BR Keren - Sweet, Vibrant and Rhy",
@@ -99,7 +102,12 @@
  "abacaxi": {
   "tone": "curious",
   "speed_min": 1.02,
-  "voice_name": "BR Sergio - Friendly and Encourag"
+  "old_voice_name": "BR Sergio - Friendly and Encourag",
+  "recast": {
+   "gender": "male",
+   "search": "Funny"
+  },
+  "note": "voz passou para o Limão em 13/12/2026; o Abacaxi ganha voz nova na próxima aparição"
  },
  "controle": {
   "tone": "mischievously",
@@ -119,11 +127,25 @@
  "neto": {
   "tone": "excited",
   "speed_min": 1.06,
-  "voice_name": "BR Serena - Cute, Relaxed"
+  "voice_name": "BR Zozo",
+  "old_voice_name": "BR Serena - Cute, Relaxed",
+  "shared_voice_id": "4dlXQwYXFHlCAUmQAu9j",
+  "pitch_rb": 1.19,
+  "treble": 5,
+  "approved": "13/12/2026: voz 3B do teste (Zozo, mais aguda e estridente)"
  },
  "lata": {
   "voice_name": "BR Bia - Versatile & Expressive",
   "tone": "dramatically",
   "speed_min": 1.06
+ },
+ "neta": {
+  "voice_name": "BR Keren - Sweet, Vibrant and Rhy",
+  "shared_voice_id": "33B4UnXyTNbgLmdEDh5P",
+  "pitch_rb": 1.26,
+  "treble": 6,
+  "tone": "mischievously",
+  "speed_min": 1.05,
+  "approved": "13/12/2026: voz 6C do teste (Keren, bem aguda e chata)"
  }
 }

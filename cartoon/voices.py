@@ -6,7 +6,7 @@ Usage: python cartoon/voices.py <episode.json> <out_dir>
 Writes <slug>_timeline.json, <slug>_mix.wav and <slug>_voices.txt to out_dir.
 Episode "lines" items: {"who": name, "text": ...} or {"event": "door", "dur": 1.8}.
 Character keys: "br": {"gender": "female"|"male", "age": "young"|"middle_aged"|"old"}, "voices": fallback names,
-"pitch", "speed".
+"pitch", "speed". cast.json "pitch_rb" + "treble" (formant-preserving pitch-up, brighter) override "pitch".
 Acting (owner, 11/12/2026: voices were flat, the Ovo's energy is the reference): every spoken line goes to Eleven v3 with
 an emotion tag. A line may carry "tone": "excited" (or inline tags like "[gasps] Não!" in its text); otherwise the
 character's default "tone" from cast.json is used. Tags are spoken as direction, never shown in captions. cast.json may
@@ -103,8 +103,13 @@ def tts(voice_id, text, out, stability=0.5):
     raise RuntimeError("TTS failed")
 
 
-def to_wav(src, dst, pitch, speed):
+def to_wav(src, dst, pitch, speed, rb_pitch=None, treble=None):
     chain = []
+    if rb_pitch:  # owner, 13/12/2026: shrill kid voices; rubberband keeps the voice clear (asetrate muffled it)
+        chain.append(f"rubberband=pitch={rb_pitch}:formant=preserved:transients=crisp")
+        if treble:
+            chain.append(f"treble=g={treble}:f=3500")
+        pitch = 1.0
     if abs(pitch - 1) > 0.01:
         chain.append(f"asetrate={int(SR * pitch)},aresample={SR}")
     tempo = speed / pitch
@@ -192,7 +197,7 @@ def main(ep_path, out_dir):
         inline = set(re.findall(r"\[([^\]]{1,30})\]", ln["text"]))
         stab = ln.get("stability", 0.0 if INTENSE & (set(tags) | inline) else cc.get("stability", 0.5))
         tts(c["_vid"], spoken, mp3, stab)
-        to_wav(mp3, wav, c.get("pitch", 1.0), max(c.get("speed", 1.0), cc.get("speed_min", 0)))
+        to_wav(mp3, wav, c.get("pitch", 1.0), max(c.get("speed", 1.0), cc.get("speed_min", 0)), cc.get("pitch_rb"), cc.get("treble"))
         a = read(wav)
         tl.append({"who": ln["who"], "text": clean(ln["text"]), "start": t, "end": t + len(a) / SR,
                    **{k: v for k, v in ln.items() if k not in ("who", "text", "tone", "stability")}})

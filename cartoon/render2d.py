@@ -20,6 +20,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).parent))
 import design_b as D  # noqa: E402
 import music2d as MU  # noqa: E402
+import design_cast as DC  # noqa: E402
 import episode_v2 as E  # noqa: E402
 import episode_fridge as FR  # noqa: E402
 import scene_test as ST  # noqa: E402
@@ -27,7 +28,9 @@ from scene_test import Cam, lerp, ease  # noqa: E402
 
 W, H, F, SR = E.W, E.H, 900.0, E.SR
 TARGET_Y = 760          # where the subject's face lands on screen (captions live on top)
-HUMANS = {"vo", "neto"}
+HUMANS = {"vo", "neto", "neta"}
+E.FN.setdefault("neta", DC.neta)
+E.NAMES.setdefault("neta", "NETA")
 
 # ---------------------------------------------------------------- moods
 # universal moods -> each character's own drawn expressions
@@ -52,6 +55,8 @@ MOODS = {
                sarcastic="sly", nervous="stern", dramatic="stern", love="laugh"),
     "lata": dict(neutral="sad", happy="happy", excited="happy", sad="sad", scared="scared", shout="shout", sneaky="sarcastic",
                  sarcastic="sarcastic", nervous="nervous", dramatic="dramatic", love="happy", dead="sad"),
+    "neta": dict(neutral="sly", happy="happy", excited="happy", sad="sad", scared="shout", shout="shout", sneaky="sly",
+                 sarcastic="sly", nervous="sad", dramatic="shout", love="happy"),
     "neto": dict(neutral="sly", happy="sly", excited="shout", sad="sad", scared="shout", shout="shout", sneaky="sly",
                  sarcastic="sly", nervous="sad", dramatic="shout", love="sly"),
 }
@@ -91,7 +96,7 @@ def hpx(name):
     return _HPX[name]
 
 
-SIZE = {"vo": 0.75, "neto": 0.72, "controle": 0.5, "garrafa": 0.5, "pilha": 0.36}
+SIZE = {"vo": 0.75, "neto": 0.72, "neta": 0.72, "controle": 0.5, "garrafa": 0.5, "pilha": 0.36}
 
 
 def size_of(name, cast):
