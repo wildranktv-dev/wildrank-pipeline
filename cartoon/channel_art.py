@@ -43,7 +43,7 @@ def banner(out):
     items = [
         (lambda c, x, yb: K.pote_sorvete(c, x, yb, 0.44, 3), 600),
         (lambda c, x, yb: B.ovo(c, x, yb, 0.7, "panic", 4), 735),
-        (lambda c, x, yb: B.vo(c, x, yb, 0.33, "laugh", 6), 860),
+        (lambda c, x, yb: B.vo(c, x, yb, 0.33, "sly", 6), 860),
         (lambda c, x, yb: K.neta(c, x, yb, 0.4, "happy", 8), 1700),
         (lambda c, x, yb: B.tomate(c, x, yb, 0.64, "excited", 9), 1830),
         (lambda c, x, yb: C.neto3(c, x, yb, 0.37, "shout", 7), 1965),
