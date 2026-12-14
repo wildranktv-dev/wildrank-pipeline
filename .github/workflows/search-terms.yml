@@ -22,6 +22,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           HZ_REFRESH_TOKEN: ${{ secrets.HZ_REFRESH_TOKEN }}
+          HZ_CLIENT_SECRET: ${{ secrets.HZ_CLIENT_SECRET }}
           GDV_CLIENT_ID: ${{ secrets.GDV_CLIENT_ID }}
           GDV_CLIENT_SECRET: ${{ secrets.GDV_CLIENT_SECRET }}
           GDV_REFRESH_TOKEN: ${{ secrets.GDV_REFRESH_TOKEN }}
