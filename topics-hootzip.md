@@ -21,9 +21,9 @@ Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT co
 - [x] hzp9 M'Baku → silverback gorilla, chest beat (16/12 12:00)
 - [x] hzp10 Human Torch → snapping shrimp, flashing bubble ≥ 5,000 K (16/12 18:00)
 - [x] hzp11 Shang-Chi → peacock mantis shrimp, punch that hits twice (16/12 21:00; promised next: Captain America, Zip bet on a frying pan)
-- [ ] Captain America (shield) → three-banded armadillo rolls into a ball
-- [ ] Mystique (shapeshifter) → cuttlefish (colour and texture change)
-- [ ] Mister Fantastic (stretching) → chameleon tongue (fires up to about twice body length)
+- [x] hzp12 Captain America → three-banded armadillo, complete ball (17/12 12:00)
+- [x] hzp13 Mystique → cuttlefish, ~200 colour cells/mm² and colour-blind (17/12 18:00)
+- [x] hzp14 Mister Fantastic → chameleon tongue 2.5x body, 264 g (17/12 21:00; promised next: Namor, Zip bet on a submarine)
 - [ ] Namor (king of the deep) → Cuvier's beaked whale (dive 2,992 m, 137 min; Schorr et al., PLoS ONE 2014)
 - [ ] Shuri (genius inventor) → New Caledonian crow making tools
 - [ ] Beast (strong genius) → orangutan (tool use) — check facts
