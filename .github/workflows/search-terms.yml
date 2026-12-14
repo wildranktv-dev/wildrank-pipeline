@@ -1,0 +1,36 @@
+name: search-terms
+
+# Daily: YouTube search terms + traffic sources of both channels -> metrics/search_terms.csv, metrics/traffic_sources.csv
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Read
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GDV_CLIENT_ID: ${{ secrets.GDV_CLIENT_ID }}
+          GDV_CLIENT_SECRET: ${{ secrets.GDV_CLIENT_SECRET }}
+          GDV_REFRESH_TOKEN: ${{ secrets.GDV_REFRESH_TOKEN }}
+        run: python metrics/search_terms.py
+      - name: Commit
+        run: |
+          git config user.name "daathos-diogenes"
+          git config user.email "diogenes.lopes@daathos.com.br"
+          git add metrics/search_terms.csv metrics/traffic_sources.csv 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Search terms + traffic sources snapshot [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
