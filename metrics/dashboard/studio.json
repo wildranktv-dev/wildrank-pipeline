@@ -278,5 +278,15 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "weekly review; 13 episodes public, ~24.0k views (public counts 13/12 09:42); subscribers 43 (Metricool) = ~1.7 per 1,000 views; 2D at ~12.6 h median 1,469 vs 3D 1,284 (not judged before 48 h)"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "05:00",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 61,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep32-34 (2D) for 15/12 (slots were empty, no 3D to replace); subscribers 43 -> 61 (+18, record day, novela breakout 8,782 views in 14 h); 2D median at 24 h 2,006 vs 3D ~1,270 and 2D keeps growing after 24 h"
  }
 ]
