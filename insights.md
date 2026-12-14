@@ -521,3 +521,9 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - Decisão: o alcance da Geladeira vem do feed de Shorts → a prioridade continua sendo o 1º segundo e a retenção. A busca
   entra nos vídeos longos/coletâneas (títulos com os termos reais: "geladeira da vó", "ceia de natal", nome do arco) e na
   página do canal (playlists por arco, porque quem chega por ela assiste 3x mais minutos por view).
+
+## 13/12/2026 — Decisões da pesquisa no YouTube Studio (Investigação + Alcance)
+- Hoot & Zip: fila de duelos reordenada pela demanda real (topics-hootzip.md). Shorts antigos: 44,4% continuaram a ver
+  (meta 55%) → no formato novo a 1ª fala já tem a aposta e o confronto. Longos: CTR 2,4% (meta 4%).
+- Geladeira: nossos 2 melhores episódios (3 da manhã, TV/novela) coincidem com os maiores temas do nicho → priorizar
+  verdades universais da casa. Experimento: título "Quando..." x "POV:" com o mesmo tipo de premissa (um avulso por vez).

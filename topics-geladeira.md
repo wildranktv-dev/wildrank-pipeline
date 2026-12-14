@@ -25,6 +25,15 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] POV: a esponja da pia que a vó não troca desde 2019 (verdade; núcleo pia; final: inversao_papeis)
 - [ ] POV: a vó fez a lista do mercado (verdade; ninguém da geladeira foi lembrado... ou foi?)
 
+### Da pesquisa do YouTube Studio em 13/12 (Investigação > valores atípicos no nicho; temas com demanda provada)
+- [ ] exp: título "Quando..." em vez de "POV:" num avulso (os maiores do nicho usam "Quando tem doce na geladeira" 14 mi,
+  "Quando você tá pegando algo pra comer às 3 da manhã" 10 mi, "Toda mãe vendo novela" 7,6 mi); mesmo tipo de premissa
+- [ ] O último pedaço (de pudim/pizza) que ninguém pega e todo mundo vigia (822 mil / 2,9 mi no nicho)
+- [ ] A caixa de leite VAZIA que alguém guardou de volta na geladeira (27 mil, mas é verdade universal e é a casa do Pote)
+- [ ] Como a geladeira é na casa da vó x na casa dos outros (6,8 mi "casa x casa dos outros")
+- [ ] O doce escondido no fundo da geladeira que o neto acha (14 mi "doce na geladeira")
+- [ ] O pai que economiza: "fecha essa geladeira!" (396 mil "pai economizando") — sem marca, sem conta real
+
 ### Fruteira e outros núcleos da casa (avulsos 12:00/21:00; universo ampliado pelo dono em 11/12/2026)
 - [ ] POV: o neto chegou e a banana tem certeza que é a preferida (teste 3 pronto: cartoon/tests/teste3-fruteira.json)
 - [ ] POV: a maçã descobriu que a vó só compra ela pra enfeitar a mesa (decepção; final: revelacao)

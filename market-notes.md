@@ -317,3 +317,19 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
 - Brazil family humor: "casa da vó" relatable bits ("regras da casa da vó") keep appearing as Shorts from many small
   channels → the universal-truth premise is the market's shared language; we use our own objects and situations, never
   another channel's bit or wording.
+
+
+## 13/12/2026 — YouTube Studio > Investigação (dados do próprio Studio, lidos pelo Chrome)
+- Hoot & Zip (busca "who would win animal"): demanda alta e constante em "A vs B: Who Would Win?"; os maiores são
+  gorila vs urso pardo (8,9 mi), urso polar vs hipopótamo (9,2 mi), onça vs jacaré (97 mi), rinoceronte vs hipopótamo
+  (7,2 mi). O humor funciona no nicho ("How different animals fight 😂" 140 mi). Fora do "vs": testes com objetos
+  ("Strongest Bite Force vs a Car Door" 61 mi) e "pior animal para encontrar" (12–14 mi). Adotar: fila topics-hootzip.md
+  por demanda; título "<A> vs <B>: Who Would Win?". Evitar: humano contra animal (violência), imagens reais de ataque.
+- Hoot & Zip, origem das views (Studio, 28 d): Shorts 93,4% feed, 4,3% pesquisa ("harpy eagle", "tasmanian devil");
+  vídeos longos: 48% navegação, 44% sugeridos, 1,1% pesquisa, CTR 2,4%, retenção aos 30 s do leão vs tigre 56%.
+  "Continuaram a ver" nos Shorts: 44,4% (meta 55%).
+- Geladeira (valores atípicos no nicho): os campeões são situações universais com título "Quando..." ou "Toda mãe...",
+  não "POV:" — "Quando tem doce na geladeira" 14 mi, "às 3 da manhã" 10 mi (nosso melhor episódio é o mesmo tema),
+  "Toda mãe vendo novela" 7,6 mi (nosso melhor começo, "TV da vó", é o mesmo tema), "casa x casa dos outros" 6,8 mi,
+  "o último pedaço" 0,8–2,9 mi. Adotar: temas desse tipo na fila e um teste de título "Quando...". Evitar: copiar falas,
+  personagens ou piadas desses canais (só a premissa universal, com nossos personagens).
