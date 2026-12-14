@@ -134,15 +134,66 @@ def hab_ocean(K):
     return fn
 
 
-HABS = {"seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea}
+
+def hab_cloudforest(K):
+    """Misty mountain forest by day (gorillas)."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.72, 0.82, 0.78); g.add_color_stop_rgb(1, 0.3, 0.45, 0.3)
+        c.set_source(g); c.paint()
+        for k in range(7):  # tree trunks + canopy
+            x = 40 + k * 110 + 20 * math.sin(k * 3)
+            D.line(c, [(x, K.H), (x + 10, 120)], 26, s + k, (0.32, 0.26, 0.2))
+            D.shape(c, D.ell(x, 160 + (k % 3) * 60, 110, 70, 24), (0.25 + 0.04 * (k % 3), 0.5, 0.28), 2.4, s + 10 + k)
+        for k in range(4):  # drifting mist
+            x = (k * 260 + t * 25) % (K.W + 400) - 200
+            c.set_source_rgba(1, 1, 1, 0.22); c.save(); c.translate(x, 500 + k * 150); c.scale(2.6, 0.5); c.arc(0, 0, 110, 0, 7); c.restore(); c.fill()
+        D.shape(c, [(0, 1080), (K.W, 1040), (K.W, K.H), (0, K.H)], (0.3, 0.5, 0.25), 3, s + 20)
+        for k in range(12):
+            D.shape(c, D.ell(30 + k * 62, 1070 - (k % 2) * 20, 50, 26, 14), (0.35, 0.62, 0.3), 2, s + 30 + k)
+    return fn
+
+
+def hab_savanna(K):
+    """Dry savanna by day (honey badger vs cobra)."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.55, 0.78, 0.95); g.add_color_stop_rgb(0.5, 0.98, 0.9, 0.7); g.add_color_stop_rgb(0.51, 0.85, 0.72, 0.42); g.add_color_stop_rgb(1, 0.72, 0.58, 0.32)
+        c.set_source(g); c.paint()
+        c.new_path(); c.set_source_rgba(1, 0.95, 0.6, 0.9); c.arc(140, 220, 70, 0, 7); c.fill()
+        for k in range(3):  # acacias
+            x = 120 + k * 260
+            D.line(c, [(x, 650), (x + 8, 560)], 8, s + k, (0.4, 0.32, 0.22))
+            D.shape(c, D.ell(x + 8, 550, 90, 24, 20), (0.5, 0.55, 0.28), 2, s + 5 + k)
+        for k in range(30):  # dry grass tufts
+            x, y = (k * 151) % K.W, 700 + (k * 233) % 560
+            for j in (-1, 0, 1):
+                D.line(c, [(x, y), (x + j * 12, y - 30)], 2.2, s + 10 + k + j, (0.6, 0.48, 0.25))
+    return fn
+
+
+def hab_reef(K):
+    """Coral reef (mantis shrimp)."""
+    base = hab_seafloor(K)
+
+    def fn(c, t, s):
+        base(c, t, s)
+        for k, (x, col) in enumerate(((70, (0.95, 0.45, 0.5)), (190, (0.98, 0.75, 0.3)), (600, (0.6, 0.45, 0.85)), (680, (0.95, 0.55, 0.4)))):
+            for j in range(4):
+                D.line(c, D.smooth([(x, 1000), (x + (j - 1.5) * 25, 900), (x + (j - 1.5) * 45, 800 - j * 20)], 3, False), 14, s + 10 * k + j, col)
+    return fn
+
+
+HABS = {"seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea,
+        "cloudforest": hab_cloudforest, "savanna": hab_savanna, "reef": hab_reef}
 
 
 def build(tl, K, CFG):
     """CFG: animal (key in tl 'who'), draw (DP function name), pos (x, yb, s), hab, title (2 lines), verdict (2 lines),
     next (2 lines), cards [{title, rows}], shots [one dict per timeline item, see the episode modules]."""
-    K.studio = studio(K)
+    if CFG.get("sign", "powers") == "powers":  # duels keep duel2d's WHO WOULD WIN? set
+        K.studio = studio(K)
     W, H = K.W, K.H
-    draw = getattr(DP, CFG["draw"])
+    lib = CFG.get("lib", DP)  # drawings module: design_powers (default) or design_duel for duels
+    draw = getattr(lib, CFG["draw"])
     hab = HABS[CFG["hab"]](K)
     HOOT, ZIP = K.HOOT, K.ZIP
     S = lambda i: tl[i]["start"]  # noqa: E731
@@ -180,6 +231,28 @@ def build(tl, K, CFG):
         if k == "cut":
             def drawfn(c, t, u, b, i=i, sp=sp):
                 hab(c, t, 40 + b)
+                if sp.get("actors"):  # several animals in one shot (duels): [{draw, pos, expr, state, who}]
+                    z = sp.get("zoom", 0.0)
+                    zx, zy = sp.get("zoom_at", (W / 2, 1100))
+                    if z:
+                        zz = 1 + z * ease(u)
+                        c.save(); c.translate(zx, zy); c.scale(zz, zz); c.translate(-zx, -zy)
+                    for a in sp["actors"]:
+                        ex_ = "talk" if a.get("who") and tl[i].get("who") == a["who"] and talking(i, t) else a.get("expr", "smug")
+                        kw = dict(a.get("state", {}))
+                        if a.get("t"):
+                            kw["t"] = t
+                        ax, ay, asz = a["pos"]
+                        if "move" in a:  # [dx, dy] over the shot
+                            ax += a["move"][0] * ease(u); ay += a["move"][1] * ease(u)
+                        getattr(lib, a["draw"])(c, ax, ay, asz, ex_, 50 + b + a.get("seed", 0), **kw)
+                    if z:
+                        c.restore()
+                    if sp.get("card") is not None and u > sp.get("card_at", 0.25):
+                        card(c, CFG["cards"][sp["card"]], (u - sp.get("card_at", 0.25)) / (1 - sp.get("card_at", 0.25)), 60 + b)
+                    if sp.get("fx") == "flash" and (t * 6) % 1 < 0.3:
+                        c.set_source_rgba(1, 1, 0.6, 0.25); c.paint()
+                    return
                 x, yb, s = sp.get("pos", CFG["pos"])
                 z = sp.get("zoom", 0.0)
                 if z:
@@ -192,7 +265,7 @@ def build(tl, K, CFG):
                 if "anim" in sp:  # a state that animates over the shot, e.g. {"clear": [0, 1]}
                     for key, (a, b2) in sp["anim"].items():
                         kw[key] = lerp(a, b2, ease(min(1.0, u * 1.4)))
-                if CFG["draw"] in ("eel", "octopus", "turtle"):
+                if CFG["draw"] in ("eel", "octopus", "turtle", "gorilla", "badger", "cobra"):
                     kw.setdefault("t", t)
                 draw(c, x, yb, s, expr, 50 + b, **kw)
                 if z:
@@ -213,6 +286,10 @@ def build(tl, K, CFG):
                     FR.confetti_post(c, t)
                 elif ov == "tears":
                     K.C_tears(c, t, b)
+                elif ov == "squeak":  # Zip's tiny chest beat: small, high-pitched "pip!" bubbles
+                    px, py = (150, 640) if (t * 5) % 1 < 0.5 else (570, 600)
+                    c.set_source_rgba(0.98, 0.95, 0.85, 0.95); c.save(); c.translate(px, py); c.scale(1.6, 1); c.arc(0, 0, 50, 0, 7); c.restore(); c.fill()
+                    K.text(c, "pip!", px, py + 14, 44, RED)
             ex = {"overlay": overlay} if ov else {}
             if sp.get("shake"):
                 ex["shake"] = sp["shake"]

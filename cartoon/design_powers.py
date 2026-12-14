@@ -256,6 +256,139 @@ def turtle(c, x, yb, s, expr, seed, field=False, t=0.0):
     _mouth(c, hx, hy + 25 * s, 45 * s, expr, seed + 26)
 
 
+def gorilla(c, x, yb, s, expr, seed, beat=False, t=0.0):
+    """Silverback gorilla (front view): near-black fur, silver saddle, crest on the head. beat=True: cupped hands on
+    the chest with drum lines (the chest beat)."""
+    fur, silver, face = (0.2, 0.2, 0.22), (0.68, 0.68, 0.7), (0.3, 0.28, 0.3)
+    # legs
+    for side in (-1, 1):
+        shape(c, smooth([(x + side * 40 * s, yb - 120 * s), (x + side * 150 * s, yb - 110 * s), (x + side * 160 * s, yb), (x + side * 50 * s, yb)], 4), fur, LW, seed + side)
+    body = smooth([(x - 170 * s, yb - 80 * s), (x - 220 * s, yb - 260 * s), (x - 150 * s, yb - 400 * s), (x, yb - 430 * s), (x + 150 * s, yb - 400 * s), (x + 220 * s, yb - 260 * s), (x + 170 * s, yb - 80 * s)], 6)
+    shape(c, body, fur, LW + 0.6, seed + 3)
+    shape(c, smooth([(x - 180 * s, yb - 330 * s), (x, yb - 420 * s), (x + 180 * s, yb - 330 * s), (x + 120 * s, yb - 290 * s), (x - 120 * s, yb - 290 * s)], 5), silver, 2.4, seed + 4)
+    shape(c, ell(x, yb - 200 * s, 95 * s, 85 * s, 28), (0.36, 0.34, 0.36), 2.4, seed + 5)  # bare chest
+    if beat:
+        k = (t * 6) % 1 < 0.5
+        for side in (-1, 1):
+            hx_, hy_ = x + side * (60 if k == (side > 0) else 80) * s, yb - 215 * s
+            line(c, smooth([(x + side * 190 * s, yb - 330 * s), (x + side * 200 * s, yb - 230 * s), (hx_, hy_)], 4, False), 70 * s, seed + 6 + side, INK)
+            line(c, smooth([(x + side * 190 * s, yb - 330 * s), (x + side * 200 * s, yb - 230 * s), (hx_, hy_)], 4, False), 62 * s, seed + 8 + side, fur)
+            shape(c, ell(hx_, hy_, 48 * s, 40 * s, 18), face, 2.4, seed + 10 + side)
+        for r in (1, 2, 3):  # drum waves
+            c.set_source_rgba(1, 0.95, 0.5, 0.95 - 0.25 * r); c.set_line_width(8)
+            c.arc(x, yb - 210 * s, (130 + 70 * r + 30 * ((t * 6) % 1)) * s, math.pi * 0.75, math.pi * 1.25); c.stroke()
+            c.arc(x, yb - 210 * s, (130 + 70 * r + 30 * ((t * 6) % 1)) * s, -math.pi * 0.25, math.pi * 0.25); c.stroke()
+    else:
+        for side in (-1, 1):  # knuckles on the ground
+            line(c, smooth([(x + side * 190 * s, yb - 330 * s), (x + side * 250 * s, yb - 170 * s), (x + side * 240 * s, yb - 30 * s)], 4, False), 70 * s, seed + 6 + side, INK)
+            line(c, smooth([(x + side * 190 * s, yb - 330 * s), (x + side * 250 * s, yb - 170 * s), (x + side * 240 * s, yb - 30 * s)], 4, False), 62 * s, seed + 8 + side, fur)
+            shape(c, ell(x + side * 240 * s, yb - 20 * s, 42 * s, 26 * s, 16), face, 2.4, seed + 10 + side)
+    hy = yb - 470 * s
+    shape(c, smooth([(x - 100 * s, hy + 40 * s), (x - 105 * s, hy - 40 * s), (x - 40 * s, hy - 120 * s), (x, hy - 150 * s), (x + 40 * s, hy - 120 * s), (x + 105 * s, hy - 40 * s), (x + 100 * s, hy + 40 * s), (x, hy + 90 * s)], 6), fur, LW + 0.6, seed + 12)
+    shape(c, smooth([(x - 80 * s, hy - 20 * s), (x + 80 * s, hy - 20 * s), (x + 75 * s, hy + 50 * s), (x, hy + 85 * s), (x - 75 * s, hy + 50 * s)], 5), face, LW, seed + 13)
+    line(c, smooth([(x - 85 * s, hy - 22 * s), (x, hy - 40 * s), (x + 85 * s, hy - 22 * s)], 4, False), 14 * s, seed + 14, INK)  # brow ridge
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.15)
+    for side in (-1, 1):
+        shape(c, ell(x + side * 38 * s, hy - 2 * s, 22 * s, 20 * s, 16), (0.96, 0.92, 0.85), 2.2, seed + 15 + side)
+        eye(c, x + side * 38 * s, hy - 2 * s, 17 * s, (0, 0.1) if expr != "scared" else (0, -0.5), lid, side * 0.15 if expr == "smug" else 0, bag=False, skin=(0.96, 0.92, 0.85), seed=seed + 17 + side, lw=LW, pupil=0.42)
+    for side in (-1, 1):
+        c.set_source_rgb(*INK); c.arc(x + side * 14 * s, hy + 32 * s, 7 * s, 0, 7); c.fill()
+    _mouth(c, x, hy + 55 * s, 70 * s, expr, seed + 20)
+    if expr == "scared":
+        C.sweat(c, x + 110 * s, hy - 60 * s, s, 2, seed + 21)
+
+
+def pistolshrimp(c, x, yb, s, expr, seed, snap=0.0):
+    """Snapping (pistol) shrimp: small orange-red body, ONE giant claw. snap 0..1: claw closes, a bubble shoots out
+    and collapses with a flash."""
+    col, claw = (0.92, 0.45, 0.3), (0.82, 0.25, 0.2)
+    for k in range(5):  # legs
+        line(c, [(x - 120 * s + k * 40 * s, yb - 40 * s), (x - 130 * s + k * 40 * s, yb)], 6 * s + 1, seed + k, col)
+    body = smooth([(x - 230 * s, yb - 60 * s), (x - 200 * s, yb - 130 * s), (x + 40 * s, yb - 150 * s), (x + 120 * s, yb - 110 * s), (x + 100 * s, yb - 40 * s), (x - 180 * s, yb - 30 * s)], 6)
+    shape(c, body, col, LW + 0.4, seed + 6)
+    for k in range(4):
+        line(c, smooth([(x - 180 * s + k * 50 * s, yb - 140 * s), (x - 170 * s + k * 50 * s, yb - 40 * s)], 3, False), 2.2, seed + 7 + k, (0.75, 0.3, 0.2))
+    shape(c, smooth([(x - 230 * s, yb - 70 * s), (x - 300 * s, yb - 120 * s), (x - 310 * s, yb - 30 * s)], 3), col, LW, seed + 12)  # tail fan
+    # the giant claw, in front, pointing right
+    cx, cy = x + 150 * s, yb - 120 * s
+    shape(c, smooth([(cx - 50 * s, cy + 20 * s), (cx + 40 * s, cy - 60 * s), (cx + 230 * s, cy - 70 * s), (cx + 260 * s, cy - 10 * s), (cx + 200 * s, cy + 40 * s), (cx - 20 * s, cy + 50 * s)], 6), claw, LW + 0.6, seed + 13)
+    line(c, smooth([(cx + 40 * s, cy - 20 * s), (cx + 140 * s, cy - 30 * s), (cx + 220 * s, cy - 45 * s)], 3, False), 2.4, seed + 16)
+    c.set_source_rgba(1, 1, 1, 0.35); c.arc(cx + 90 * s, cy - 35 * s, 18 * s, 0, 7); c.fill()
+    ang = 0.55 * (1 - snap)
+    c.save(); c.translate(cx + 220 * s, cy - 50 * s); c.rotate(-ang)
+    shape(c, smooth([(0, 0), (120 * s, 10 * s), (150 * s, 40 * s), (100 * s, 50 * s), (0, 30 * s)], 4), claw, LW, seed + 14)
+    c.restore()
+    if snap > 0.6:
+        bx = cx + 250 * s + 40 * s * min(1.0, (snap - 0.6) / 0.3)
+        if snap < 0.92:
+            c.set_source_rgba(0.85, 0.95, 1, 0.8); c.arc(bx, cy - 10 * s, 40 * s, 0, 7); c.fill()
+            line(c, ell(bx, cy - 10 * s, 40 * s, 40 * s, 20), 2.4, seed + 15, (0.4, 0.6, 0.8))
+        else:  # the bubble collapses: a flash of light
+            g = cairo.RadialGradient(bx, cy - 10 * s, 0, bx, cy - 10 * s, 170 * s)
+            g.add_color_stop_rgba(0, 1, 1, 0.95, 1); g.add_color_stop_rgba(0.3, 1, 0.85, 0.3, 0.85); g.add_color_stop_rgba(1, 1, 0.5, 0.1, 0)
+            c.set_source(g); c.arc(bx, cy - 10 * s, 170 * s, 0, 7); c.fill()
+    # head with stalked eyes
+    hx, hy = x + 70 * s, yb - 150 * s
+    for side in (-1, 1):
+        line(c, [(hx + side * 22 * s, hy), (hx + side * 30 * s, hy - 60 * s)], 6 * s + 1, seed + 20 + side, col)
+        lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.1)
+        shape(c, ell(hx + side * 30 * s, hy - 75 * s, 22 * s, 22 * s, 16), (0.98, 0.96, 0.9), 2.2, seed + 22 + side)
+        eye(c, hx + side * 30 * s, hy - 75 * s, 18 * s, (0.3, 0) if expr != "scared" else (0, -0.5), lid, 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 24 + side, lw=LW, pupil=0.4)
+    for k in (-1, 1):  # antennae
+        line(c, smooth([(hx, hy - 10 * s), (hx + k * 60 * s, hy - 160 * s), (hx + k * 130 * s, hy - 200 * s)], 4, False), 2.2, seed + 26 + k)
+    _mouth(c, hx + 40 * s, hy + 50 * s, 50 * s, expr, seed + 28)
+
+
+def mantisshrimp(c, x, yb, s, expr, seed, punch=0.0):
+    """Peacock mantis shrimp: green body, orange legs, blue-red tail, stalked eyes, folded club. punch 0..1 = strike."""
+    col, legs, club = (0.3, 0.7, 0.45), (0.98, 0.55, 0.25), (0.95, 0.35, 0.4)
+    for k in range(6):
+        line(c, [(x - 160 * s + k * 50 * s, yb - 40 * s), (x - 170 * s + k * 50 * s, yb)], 8 * s + 1, seed + k, legs)
+    body = smooth([(x - 260 * s, yb - 50 * s), (x - 230 * s, yb - 150 * s), (x + 80 * s, yb - 170 * s), (x + 160 * s, yb - 120 * s), (x + 140 * s, yb - 40 * s), (x - 220 * s, yb - 30 * s)], 6)
+    shape(c, body, col, LW + 0.4, seed + 8)
+    for k in range(6):
+        line(c, smooth([(x - 220 * s + k * 50 * s, yb - 160 * s), (x - 210 * s + k * 50 * s, yb - 40 * s)], 3, False), 2.2, seed + 9 + k, (0.2, 0.5, 0.35))
+    shape(c, smooth([(x - 260 * s, yb - 60 * s), (x - 340 * s, yb - 130 * s), (x - 350 * s, yb - 20 * s)], 3), (0.25, 0.45, 0.85), LW, seed + 16)
+    for k in range(3):
+        c.set_source_rgb(0.9, 0.25, 0.3); c.arc(x - 320 * s, yb - 100 * s + k * 30 * s, 6 * s, 0, 7); c.fill()
+    # the club (raptorial appendage): folded under the head, or shot forward
+    hx, hy = x + 150 * s, yb - 140 * s
+    reach = 150 * s * ease_out(punch)
+    line(c, [(hx - 10 * s, hy + 40 * s), (hx + 40 * s + reach, hy + 10 * s)], 22 * s + 4, seed + 17, INK)
+    line(c, [(hx - 10 * s, hy + 40 * s), (hx + 40 * s + reach, hy + 10 * s)], 22 * s, seed + 18, club)
+    shape(c, ell(hx + 60 * s + reach, hy + 8 * s, 36 * s, 30 * s, 18), club, LW, seed + 19)
+    if punch > 0.5:
+        for k in range(4):
+            line(c, [(hx - 60 * s + reach * 0.3, hy - 20 * s + k * 22 * s), (hx + reach * 0.7, hy - 20 * s + k * 22 * s)], 3, seed + 20 + k, (1, 1, 1))
+        c.set_source_rgba(1, 1, 0.7, 0.6); c.arc(hx + 110 * s + reach, hy + 8 * s, 40 * s, 0, 7); c.fill()
+    for side in (-1, 1):  # stalked eyes, big
+        line(c, [(hx + side * 22 * s, hy - 20 * s), (hx + side * 35 * s, hy - 100 * s)], 9 * s + 1, seed + 25 + side, col)
+        lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.1)
+        shape(c, ell(hx + side * 38 * s, hy - 120 * s, 28 * s, 24 * s, 16), (0.98, 0.96, 0.9), 2.4, seed + 27 + side)
+        eye(c, hx + side * 38 * s, hy - 120 * s, 21 * s, (0.3, 0) if expr != "scared" else (0, -0.5), lid, 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 29 + side, lw=LW, pupil=0.4)
+    _mouth(c, hx + 10 * s, hy + 0 * s, 50 * s, expr, seed + 31)
+
+
+def ease_out(u):
+    u = max(0.0, min(1.0, u))
+    return 1 - (1 - u) ** 3
+
+
+def sheet3(out):
+    W, H = 2000, 1000
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "Real-Life Powers — lote 3: gorila, camarão-pistola, tamarutaca", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    gorilla(c, 260, 900, 0.75, "proud", 1); label(c, "gorila", 260, 940, 22)
+    gorilla(c, 720, 900, 0.75, "talk", 2, beat=True); label(c, "· batendo no peito", 720, 940, 22)
+    pistolshrimp(c, 1050, 330, 0.6, "smug", 3); label(c, "camarão-pistola", 1100, 370, 22)
+    pistolshrimp(c, 1050, 600, 0.6, "proud", 4, snap=0.75); label(c, "· estalo (bolha)", 1100, 640, 22)
+    pistolshrimp(c, 1050, 870, 0.6, "talk", 4, snap=1.0); label(c, "· clarão", 1100, 910, 22)
+    mantisshrimp(c, 1700, 450, 0.7, "talk", 5); label(c, "tamarutaca-pavão", 1700, 490, 22)
+    mantisshrimp(c, 1650, 850, 0.7, "proud", 6, punch=1.0); label(c, "· soco", 1650, 890, 22)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1150
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -289,4 +422,5 @@ def sheet2(out):
 
 
 if __name__ == "__main__":
-    (sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/powers.png")
+    fn = {"1": sheet, "2": sheet2, "3": sheet3}[sys.argv[2] if len(sys.argv) > 2 else "1"]
+    fn(sys.argv[1] if len(sys.argv) > 1 else "/tmp/powers.png")

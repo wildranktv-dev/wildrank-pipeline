@@ -1,0 +1,104 @@
+{
+ "slug": "hzp9-mbaku-gorilla",
+ "title": "Real-Life M'Baku: A Gorilla's Chest Beat Carries Over 1 km #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "gorilla": "SILVERBACK"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Wright et al., Scientific Reports 11:6949 (2021): 'Chest beats as an honest signal of body size in male mountain gorillas'",
+  "Max Planck Society press release (7 Apr 2021): 'Gorillas do not bluff when they chest beat' — audible more than 1 km away",
+  "WWF, 'What do gorillas eat?': adult males up to 440 lb (~200 kg)"
+ ],
+ "facts": [
+  "Adult male gorillas can weigh up to about 200 kg (440 lb) and eat mainly plants (WWF).",
+  "A silverback's chest beat can be heard more than 1 km away (Max Planck Society).",
+  "Bigger males make lower-pitched chest beats, an honest signal of body size (Wright et al., Scientific Reports, 2021)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "gorilla": {
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life M'Baku! Strength! Swagger! My money's on a very big cat!",
+   "text_pt": "M'Baku da vida real! Força! Marra! Meu dinheiro tá num gato bem grande!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Wrong department, Zip. For strength and showing it off, meet the silverback.",
+   "text_pt": "Departamento errado, Zip. Pra força e pra se exibir, conheça o costas-prateadas."
+  },
+  {
+   "who": "gorilla",
+   "tone": "proud",
+   "text": "Up to two hundred kilos. Built on leaves. Don't ask.",
+   "text_pt": "Até duzentos quilos. Feito de folhas. Não pergunte."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "And when a silverback beats his chest, the sound can carry more than a kilometre through the forest.",
+   "text_pt": "E quando um costas-prateadas bate no peito, o som pode chegar a mais de um quilômetro pela floresta."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "I can do that! Watch this! BOOM! BOOM!",
+   "text_pt": "Eu consigo! Olha só! BUM! BUM!"
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "...Why does mine go 'pip pip'?",
+   "text_pt": "...Por que o meu faz 'pip pip'?"
+  },
+  {
+   "who": "hoot",
+   "tone": "laughs",
+   "text": "Science! A 2021 study found that bigger gorillas make lower-pitched chest beats. Yours says: tiny lizard.",
+   "text_pt": "Ciência! Um estudo de 2021 descobriu que gorilas maiores fazem batidas mais graves. A sua diz: lagartinho."
+  },
+  {
+   "who": "gorilla",
+   "tone": "laughs",
+   "text": "It's an honest signal, little guy. Nobody fakes the bass.",
+   "text_pt": "É um sinal honesto, pequeno. Ninguém finge o grave."
+  },
+  {
+   "who": "zip",
+   "tone": "sighs",
+   "text": "So my chest beat just told the whole forest I'm small.",
+   "text_pt": "Então minha batida no peito contou pra floresta inteira que eu sou pequeno."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life M'Baku: the silverback gorilla. Loud, honest, and mostly vegetarian.",
+   "text_pt": "M'Baku da vida real: o gorila costas-prateadas. Barulhento, honesto e quase vegetariano."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Human Torch! I bet on the spiciest pepper in the world!",
+   "text_pt": "Próximo: o Tocha Humana da vida real! Eu aposto na pimenta mais ardida do mundo!"
+  }
+ ],
+ "module": "cartoon/duels/hzp9-mbaku-gorilla.py"
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "hz02-honey-badger-vs-cobra",
+ "title": "Honey Badger vs Cobra: Who Would Win? #shorts",
+ "language": "en",
+ "arc": "duels",
+ "ending": "loop",
+ "names_en": {
+  "badger": "HONEY BADGER",
+  "cobra": "COBRA"
+ },
+ "note": "Duel 2 (promised at the end of hz01). Verdict follows the evidence: venom resistance is real but not immunity.",
+ "sources": [
+  "Drabeck, Dean & Jansa, Toxicon 102 (2015): 'Why the honey badger don't care: convergent evolution of venom-targeted nicotinic acetylcholine receptors in mammals that survive venomous snake bites'",
+  "University of Minnesota / Slate (16 Jun 2015) coverage of the study: the same receptor changes evolved independently in honey badgers, mongooses, hedgehogs and pigs",
+  "National Geographic, Honey badger: 13–30 lb (about 6–14 kg)"
+ ],
+ "facts": [
+  "Honey badgers carry mutations in the nicotinic acetylcholine receptor, the target of cobra alpha-neurotoxins, so the toxin struggles to bind (Drabeck et al., Toxicon, 2015).",
+  "The same kind of change evolved independently in mongooses, hedgehogs and pigs.",
+  "A honey badger weighs about 6–14 kg (National Geographic). Resistant is not immune: snakes sometimes win."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "badger": {
+   "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+   "speed": 1.0
+  },
+  "cobra": {
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "My lunch money is on the COBRA! Fangs! Hood! Drama! What could possibly go wrong?",
+   "text_pt": "Meu dinheiro do lanche está na NAJA! Presas! Capuz! Drama! O que pode dar errado?"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Everything, Zip. Historically, everything.",
+   "text_pt": "Tudo, Zip. Historicamente, tudo."
+  },
+  {
+   "who": "cobra",
+   "tone": "mischievously",
+   "text": "My venom paralyzes the muscles a mammal breathes with. Ssso... who's first?",
+   "text_pt": "Meu veneno paralisa os músculos que um mamífero usa pra respirar. Então... quem é o primeiro?"
+  },
+  {
+   "who": "badger",
+   "tone": "cheerfully",
+   "text": "Me! Hi! Fourteen kilos of bad attitude. Is that lunch?",
+   "text_pt": "Eu! Oi! Catorze quilos de mau humor. Aquilo é o almoço?"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Here's the trick. Cobra toxin grabs a receptor on the muscles. In honey badgers, that receptor is mutated. The toxin can barely hold on.",
+   "text_pt": "O truque é este. A toxina da naja agarra um receptor nos músculos. No texugo-do-mel, esse receptor é mutado. A toxina mal consegue se segurar."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "So the badger is IMMUNE?!",
+   "text_pt": "Então o texugo é IMUNE?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Resistant. Not immune. Mongooses, hedgehogs and even pigs evolved the same trick.",
+   "text_pt": "Resistente. Não imune. Mangustos, ouriços e até porcos desenvolveram o mesmo truque."
+  },
+  {
+   "who": "cobra",
+   "tone": "nervous",
+   "text": "Wait. Wait wait wait. You EAT snakes?",
+   "text_pt": "Peraí. Peraí, peraí. Você COME cobra?"
+  },
+  {
+   "who": "badger",
+   "tone": "laughs",
+   "text": "Snakes are a regular on my menu. Cobras included. Nothing personal.",
+   "text_pt": "Cobra é prato fixo no meu cardápio. Naja inclusa. Nada pessoal."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Verdict: most of the time, the honey badger. But resistant isn't invincible. Snakes do win sometimes. Nature is not a cartoon.",
+   "text_pt": "Veredito: na maioria das vezes, o texugo-do-mel. Mas resistente não é invencível. Às vezes a cobra vence. A natureza não é desenho animado."
+  },
+  {
+   "who": "zip",
+   "tone": "sighs",
+   "text": "Fine. I lost the bet. But at least I still have my honey sandwich.",
+   "text_pt": "Tá bom. Perdi a aposta. Mas pelo menos ainda tenho meu sanduíche de mel."
+  },
+  {
+   "who": "badger",
+   "tone": "whispers, mischievously",
+   "text": "Did somebody say... HONEY?",
+   "text_pt": "Alguém falou... MEL?"
+  },
+  {
+   "who": "zip",
+   "tone": "crying, shouts",
+   "text": "NOOO! The money AND the SANDWICH?!",
+   "text_pt": "NÃÃÃO! O dinheiro E o SANDUÍCHE?!"
+  }
+ ],
+ "module": "cartoon/duels/hz02-honey-badger-vs-cobra.py"
+}

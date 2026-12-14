@@ -1,0 +1,115 @@
+{
+ "slug": "hzp10-human-torch-pistol-shrimp",
+ "title": "Real-Life Human Torch: This Shrimp's Snap Makes a 5,000 K Flash #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "shrimp": "SNAPPING SHRIMP"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Versluis et al., Science 289:2114–2117 (2000): 'How snapping shrimp snap: through cavitating bubbles' — jet ~25 m/s, bubble radius ~3.5 mm",
+  "Lohse, Schmitz & Versluis, Nature 413:477–478 (2001): 'Snapping shrimp make flashing bubbles' — temperatures of at least 5,000 K inside the collapsing bubble"
+ ],
+ "facts": [
+  "The snapping shrimp's claw shoots a water jet of about 25 m/s that creates a cavitation bubble (Versluis et al., Science, 2000).",
+  "When the bubble collapses it emits a brief flash of light; the inside is estimated to reach at least 5,000 K (Lohse et al., Nature, 2001).",
+  "The bubble is only a few millimetres wide and lasts a split second."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "shrimp": {
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Real-life Human Torch! Fire! Heat! My bet: the spiciest pepper in the WORLD!",
+   "text_pt": "Tocha Humana da vida real! Fogo! Calor! Minha aposta: a pimenta mais ardida do MUNDO!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "A pepper only feels hot, Zip. I found an animal that actually makes heat. Underwater.",
+   "text_pt": "Pimenta só parece quente, Zip. Eu achei um animal que produz calor de verdade. Debaixo d'água."
+  },
+  {
+   "who": "shrimp",
+   "tone": "mischievously",
+   "text": "Snapping shrimp. A few centimetres long. One ridiculous claw.",
+   "text_pt": "Camarão-pistola. Poucos centímetros. Uma garra ridícula."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Its claw snaps shut so fast it fires a jet of water at about twenty-five metres per second. The jet makes a bubble.",
+   "text_pt": "A garra fecha tão rápido que dispara um jato de água a uns vinte e cinco metros por segundo. O jato cria uma bolha."
+  },
+  {
+   "who": "zip",
+   "tone": "sarcastic",
+   "text": "A bubble? That's it? Bubbles are cute.",
+   "text_pt": "Uma bolha? Só isso? Bolha é fofinha."
+  },
+  {
+   "who": "shrimp",
+   "tone": "whispers",
+   "text": "Watch it pop.",
+   "text_pt": "Olha ela estourar."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "When the bubble collapses, it flashes light. Inside, scientists estimate at least five thousand kelvin.",
+   "text_pt": "Quando a bolha colapsa, ela solta um clarão. Lá dentro, os cientistas estimam pelo menos cinco mil kelvin."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "FIVE THOUSAND?! That's almost the surface of the SUN!",
+   "text_pt": "CINCO MIL?! Isso é quase a superfície do SOL!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "For a split second, in a bubble a few millimetres wide. So, no barbecue.",
+   "text_pt": "Por uma fração de segundo, numa bolha de poucos milímetros. Então, nada de churrasco."
+  },
+  {
+   "who": "shrimp",
+   "tone": "laughs",
+   "text": "The snap stuns my prey. The light show is free.",
+   "text_pt": "O estalo atordoa minha presa. O show de luz é de graça."
+  },
+  {
+   "who": "zip",
+   "tone": "crying",
+   "text": "And I already ate the pepper. The only thing on fire here is my MOUTH!",
+   "text_pt": "E eu já comi a pimenta. A única coisa pegando fogo aqui é a minha BOCA!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Human Torch: the snapping shrimp.",
+   "text_pt": "Tocha Humana da vida real: o camarão-pistola."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Shang-Chi! I bet on a kangaroo. It boxes!",
+   "text_pt": "Próximo: o Shang-Chi da vida real! Eu aposto num canguru. Ele luta boxe!"
+  }
+ ],
+ "module": "cartoon/duels/hzp10-human-torch-pistol-shrimp.py"
+}

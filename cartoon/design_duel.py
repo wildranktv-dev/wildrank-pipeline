@@ -168,6 +168,91 @@ def croc(c, x, yb, s, expr, seed):
             C.sweat(c, hx + 40 * s, hy - 100 * s, s, 3, seed + 42)
 
 
+def badger(c, x, yb, s, expr, seed, t=0.0):
+    """Honey badger (side view, facing right): black body, grey-white mantle from the head to the tail, short legs,
+    big claws. expr: talk, smug, proud, scared, sleepy."""
+    blk, mantle = (0.16, 0.15, 0.16), (0.86, 0.86, 0.82)
+    for k, lx in enumerate((-150, -70, 60, 140)):
+        shape(c, [(x + lx * s - 26 * s, yb - 70 * s), (x + lx * s + 26 * s, yb - 70 * s), (x + lx * s + 28 * s, yb), (x + lx * s - 28 * s, yb)], blk, LW, seed + k)
+        for j in range(3):
+            line(c, [(x + lx * s + 18 * s + j * 9 * s, yb - 6 * s), (x + lx * s + 30 * s + j * 9 * s, yb + 4 * s)], 3, seed + 5 + j, (0.9, 0.88, 0.8))
+    line(c, smooth([(x - 200 * s, yb - 120 * s), (x - 260 * s, yb - 150 * s), (x - 280 * s, yb - 120 * s)], 3, False), 26 * s + 3, seed + 9, INK)
+    body = smooth([(x - 220 * s, yb - 50 * s), (x - 230 * s, yb - 150 * s), (x - 100 * s, yb - 200 * s), (x + 120 * s, yb - 200 * s), (x + 200 * s, yb - 140 * s), (x + 190 * s, yb - 50 * s)], 6)
+    shape(c, body, blk, LW + 0.6, seed + 10)
+    shape(c, smooth([(x - 230 * s, yb - 140 * s), (x - 100 * s, yb - 205 * s), (x + 130 * s, yb - 205 * s), (x + 230 * s, yb - 170 * s), (x + 150 * s, yb - 150 * s), (x - 90 * s, yb - 150 * s)], 5), mantle, 2.4, seed + 11)
+    hx, hy = x + 240 * s, yb - 140 * s
+    head = smooth([(hx - 70 * s, hy - 60 * s), (hx + 30 * s, hy - 70 * s), (hx + 110 * s, hy - 20 * s), (hx + 120 * s, hy + 20 * s), (hx + 40 * s, hy + 50 * s), (hx - 70 * s, hy + 40 * s)], 6)
+    shape(c, head, blk, LW + 0.6, seed + 12)
+    shape(c, smooth([(hx - 70 * s, hy - 60 * s), (hx + 30 * s, hy - 72 * s), (hx + 100 * s, hy - 35 * s), (hx + 20 * s, hy - 30 * s), (hx - 60 * s, hy - 20 * s)], 4), mantle, 2.2, seed + 13)
+    shape(c, ell(hx - 40 * s, hy - 62 * s, 16 * s, 12 * s, 12), mantle, 2.2, seed + 14)  # small ear
+    c.set_source_rgb(*INK); c.arc(hx + 118 * s, hy + 6 * s, 10 * s, 0, 7); c.fill()  # nose
+    lid = {"smug": 0.5, "scared": 0.0, "proud": 0.3, "sleepy": 0.62}.get(expr, 0.15)
+    shape(c, ell(hx + 30 * s, hy - 10 * s, 24 * s, 22 * s, 16), (0.98, 0.96, 0.9), 2.4, seed + 15)
+    eye(c, hx + 30 * s, hy - 10 * s, 19 * s, (0.4, 0.1) if expr != "scared" else (-0.4, -0.3), lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 16, lw=LW, pupil=0.42)
+    kind = {"smug": "smirk", "proud": "grin", "scared": "sad", "sleepy": "smirk"}.get(expr, "grin")
+    if expr == "talk":
+        mouth(c, hx + 70 * s, hy + 25 * s, 55 * s, "scream", seed + 17, lw=LW, open_=0.45)
+    else:
+        mouth(c, hx + 70 * s, hy + 25 * s, 55 * s, kind, seed + 17, lw=LW)
+    if expr == "sleepy":
+        for k in range(3):
+            label(c, "z", hx + 60 * s + k * 30 * s, hy - 100 * s - k * 40 * s - 10 * math.sin(t * 3 + k), int(30 + k * 10), (0.95, 0.95, 1))
+    if expr == "scared":
+        C.sweat(c, hx + 60 * s, hy - 80 * s, s, 2, seed + 18)
+
+
+def cobra(c, x, yb, s, expr, seed, hood=1.0, t=0.0):
+    """A cobra (front view): coils on the ground, raised body, spread hood (hood 0..1). expr: talk, smug, proud,
+    scared, strike (lunging, mouth open)."""
+    col, belly, mark = (0.72, 0.55, 0.25), (0.93, 0.82, 0.55), (0.45, 0.3, 0.12)
+    for k in range(3):  # coils
+        shape(c, ell(x, yb - 30 * s - k * 34 * s, (150 - k * 30) * s, 36 * s, 30), col, LW, seed + k)
+    sway = 18 * s * math.sin(t * 2.2)
+    lean = 70 * s if expr == "strike" else 0
+    neck = smooth([(x, yb - 120 * s), (x + 30 * s + sway, yb - 230 * s), (x + sway + lean, yb - 330 * s)], 4, False)
+    line(c, neck, 64 * s + 4, seed + 4, INK); line(c, neck, 64 * s, seed + 5, col)
+    line(c, smooth([(x, yb - 120 * s), (x + 30 * s + sway, yb - 230 * s), (x + sway + lean, yb - 320 * s)], 4, False), 26 * s, seed + 6, belly)
+    hx, hy = x + sway + lean, yb - 380 * s
+    w = (60 + 70 * hood) * s
+    hd = smooth([(hx, hy - 90 * s), (hx + w, hy - 30 * s), (hx + w * 0.9, hy + 70 * s), (hx, hy + 110 * s), (hx - w * 0.9, hy + 70 * s), (hx - w, hy - 30 * s)], 6)
+    shape(c, hd, col, LW + 0.6, seed + 7)
+    shape(c, ell(hx, hy + 30 * s, w * 0.45, 70 * s, 24), belly, 2.2, seed + 8)
+    if hood > 0.5:  # the "spectacle" marks on the hood
+        for side in (-1, 1):
+            line(c, ell(hx + side * w * 0.6, hy + 10 * s, 18 * s, 22 * s, 16), 4, seed + 9 + side, mark)
+    head = smooth([(hx - 45 * s, hy - 60 * s), (hx + 45 * s, hy - 60 * s), (hx + 50 * s, hy - 10 * s), (hx, hy + 15 * s), (hx - 50 * s, hy - 10 * s)], 5)
+    shape(c, head, col, LW + 0.4, seed + 12)
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3, "strike": 0.25}.get(expr, 0.15)
+    for side in (-1, 1):
+        shape(c, ell(hx + side * 26 * s, hy - 38 * s, 16 * s, 16 * s, 14), (0.98, 0.92, 0.5), 2.2, seed + 13 + side)
+        eye(c, hx + side * 26 * s, hy - 38 * s, 13 * s, (0, 0.2) if expr != "scared" else (0, -0.5), lid, side * 0.25 if expr in ("smug", "strike") else 0, bag=False, skin=(0.98, 0.92, 0.5), seed=seed + 15 + side, lw=LW, pupil=0.42)
+    if expr in ("talk", "strike"):
+        mouth(c, hx, hy - 8 * s, 50 * s, "scream", seed + 17, lw=LW, open_=0.4 if expr == "talk" else 0.7)
+        if expr == "strike":
+            line(c, [(hx - 4 * s, hy + 50 * s), (hx - 4 * s, hy + 80 * s), (hx - 14 * s, hy + 92 * s)], 3, seed + 18, (0.85, 0.2, 0.25))
+            line(c, [(hx - 4 * s, hy + 80 * s), (hx + 6 * s, hy + 92 * s)], 3, seed + 19, (0.85, 0.2, 0.25))
+    else:
+        mouth(c, hx, hy - 6 * s, 50 * s, {"smug": "smirk", "proud": "grin", "scared": "sad"}.get(expr, "smirk"), seed + 17, lw=LW)
+    if expr == "scared":
+        C.sweat(c, hx + w, hy - 70 * s, s, 2, seed + 20)
+
+
+def sheet2(out):
+    W, H = 2000, 900
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "HOOT & ZIP — duelo 2: texugo-do-mel vs naja (todas as expressões têm pupila)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    badger(c, 250, 420, 0.8, "proud", 1); label(c, "texugo-do-mel · orgulhoso", 300, 460, 22)
+    badger(c, 750, 420, 0.8, "talk", 2); label(c, "· falando", 800, 460, 22)
+    badger(c, 250, 820, 0.8, "sleepy", 3); label(c, "· apagado (dormindo)", 300, 860, 22)
+    badger(c, 750, 820, 0.8, "scared", 4); label(c, "· com medo", 800, 860, 22)
+    cobra(c, 1250, 500, 0.95, "smug", 5); label(c, "naja · capuz aberto", 1250, 540, 22)
+    cobra(c, 1700, 500, 0.95, "strike", 6); label(c, "· bote", 1700, 540, 22)
+    cobra(c, 1250, 880, 0.7, "scared", 7, hood=0.0); label(c, "· capuz fechado, medo", 1450, 860, 22)
+    cobra(c, 1750, 880, 0.7, "talk", 8, hood=0.6); label(c, "· falando", 1850, 860, 22)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -186,4 +271,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    sheet(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

@@ -1,0 +1,109 @@
+{
+ "slug": "hzp11-shang-chi-mantis-shrimp",
+ "title": "Real-Life Shang-Chi: The Shrimp Punch That Hits Twice (23 m/s) #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "mantis": "MANTIS SHRIMP"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Patek, Korff & Caldwell, Nature 428:819–820 (2004): 'Deadly strike mechanism of a mantis shrimp' — peak speeds up to 23 m/s (UC Berkeley release, 21 Apr 2004)",
+  "Patek & Caldwell, Journal of Experimental Biology 208:3655–3664 (2005): peak impact forces 400–1,501 N; cavitation forces up to 504 N"
+ ],
+ "facts": [
+  "The peacock mantis shrimp's club strikes at up to 23 m/s (Patek et al., Nature, 2004).",
+  "Peak impact forces measured up to about 1,500 N (Patek & Caldwell, J. Exp. Biol., 2005).",
+  "The strike forms cavitation bubbles that collapse and hit the target a second time (up to 504 N)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "mantis": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Shang-Chi! Master of martial arts! My bet: a kangaroo. It BOXES!",
+   "text_pt": "Shang-Chi da vida real! Mestre das artes marciais! Minha aposta: um canguru. Ele LUTA BOXE!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Kangaroos mostly kick, Zip. For the fastest punch, we go to the reef.",
+   "text_pt": "Canguru mais chuta, Zip. Pro soco mais rápido, a gente vai pro recife."
+  },
+  {
+   "who": "mantis",
+   "tone": "cheerfully",
+   "text": "Peacock mantis shrimp. Not a shrimp. Not a mantis. Just fists.",
+   "text_pt": "Tamarutaca-pavão. Não sou camarão. Não sou louva-a-deus. Só punhos."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Its club strikes at up to twenty-three metres per second. One of the fastest strikes ever filmed in an animal.",
+   "text_pt": "O porrete dela golpeia a até vinte e três metros por segundo. Um dos golpes mais rápidos já filmados num animal."
+  },
+  {
+   "who": "mantis",
+   "tone": "proud",
+   "text": "Snail shells? Crack. Crab shells? Crack.",
+   "text_pt": "Concha de caracol? Crack. Casca de caranguejo? Crack."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Impact forces up to about fifteen hundred newtons. And the strike is so fast it rips a vapour bubble in the water... which collapses and hits the target AGAIN.",
+   "text_pt": "Forças de impacto de até uns mil e quinhentos newtons. E o golpe é tão rápido que abre uma bolha de vapor na água... que colapsa e acerta o alvo DE NOVO."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "TWO hits with ONE punch?!",
+   "text_pt": "DOIS golpes com UM soco?!"
+  },
+  {
+   "who": "mantis",
+   "tone": "laughs",
+   "text": "Combo move. Snails hate it.",
+   "text_pt": "Combo. Caracol odeia."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "Okay. I'm cancelling the kangaroo. Can I bet on the shrimp now?",
+   "text_pt": "Tá. Cancelo o canguru. Posso apostar na tamarutaca agora?"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "No, Zip. You can't bet after the result. That's not betting. That's reading.",
+   "text_pt": "Não, Zip. Não dá pra apostar depois do resultado. Isso não é aposta. É leitura."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Shang-Chi: the peacock mantis shrimp.",
+   "text_pt": "Shang-Chi da vida real: a tamarutaca-pavão."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Captain America! I bet on a frying pan. It's round! It's a shield!",
+   "text_pt": "Próximo: o Capitão América da vida real! Eu aposto numa frigideira. É redonda! É um escudo!"
+  }
+ ],
+ "module": "cartoon/duels/hzp11-shang-chi-mantis-shrimp.py"
+}
