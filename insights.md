@@ -527,3 +527,37 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   (meta 55%) → no formato novo a 1ª fala já tem a aposta e o confronto. Longos: CTR 2,4% (meta 4%).
 - Geladeira: nossos 2 melhores episódios (3 da manhã, TV/novela) coincidem com os maiores temas do nicho → priorizar
   verdades universais da casa. Experimento: título "Quando..." x "POV:" com o mesmo tipo de premissa (um avulso por vez).
+
+## Geladeira da Vó — 2026-12-14 (daily run: ep32–34 for 15/12)
+- Sources: metrics/geladeira_velocity.csv + geladeira_views.csv (public counts 14/12 05:29 UTC), geladeira_analytics.csv
+  (API, 3D episodes only so far: 2–3 day lag), Metricool YTEV01 (subscribers 43 on 13/12 → 61 on 14/12 = +18, the
+  biggest day yet). No new Studio rows.
+- **2D v2 vs 3D, first read (ep23–25 are 29–38 h old; verdict at 48 h on 15/12):** views at 24 h — 2D controle 2,893
+  (index 2.28), Ceia p1 2,006 (1.49), neto olhando 1,273 (0.88) → median 2,006; 3D refri do fundo 1,949, tampa 1,554,
+  faxina 1,350, pudim 1,191, luz 1,068, dieta 1,020 → median ~1,270. 2D median +58%. Bigger finding: **2D episodes
+  keep growing after 24 h** (controle 2,893 → 3,569 at 38 h, +23%; Ceia p1 2,006 → 3,252 at 32 h, +62%) while every 3D
+  episode plateaued at ~24 h. Only the 2D neto-olhando (fridge, no conflict, loop) is flat like the 3D.
+- **Breakout:** ep26 "a TV da vó fica ligada na novela pra ninguém" = 8,782 views at 14.4 h (~610/h, the channel
+  record pace; ep4 "3 da manhã" needed 128 h for 5,896). Not judged before 48 h, but what it has: sala, a universal truth
+  (TV on for nobody), line 1 = whispered alarm in close-up stating the conflict ("Alerta! O neto quer trocar a novela da
+  vó!"), the neto as antagonist with a plan, the vó as an off-screen force (she never appears, only shouts), object
+  action beats (tap, the Pilha falls), plano_falha ending.
+- Arc retention: Ceia p2 1,613 at 8.5 h vs p1 1,427 at the same age → the novela holds (part 2 ≥ part 1).
+- API (3D, all ≥ 72 h): engaged/views ep4 0.48, tomate 0.47, pudim 0.43, dieta 0.43, refri do fundo 0.40, sorvete 0.39,
+  faxina 0.37, tampa 0.37, luz 0.35, limão 0.35 (target 0.50: none). Subs per 1,000 views: luz 5.4, pudim 3.6, tomate
+  2.8, faxina 2.2, tampa 2.1, dieta 2.0, ep4 1.9, limão 1.8, refri 1.6, sorvete 1.5. Channel 13/12: +18 subs on ~12k new
+  views ≈ 1.5/1,000. First 2D API rows expected 15–16/12.
+- Top third now (2D): novela (sala), controle (sala), Ceia p1 (fridge + cozinha, arc). Bottom: neto olhando (fridge).
+  Shared by the top: a house object with a status conflict against a person (neto wants to change/take something, vó
+  rules from off-screen). Bottom: a person passively staring, no conflict.
+- Experiments: `exp: abertura` — ADVANCED: the best two 2D openers are a whispered alarm (ep26) and a statement (ep23);
+  the shouted openers (ep24, ep27, ep28) are good but lower → what matters is that line 1 states the conflict in one
+  sentence, not the volume. Close on 15/12 with ep26–28 at 48 h. `exp: curto` — ep29 went live 14/12 12:00, read 16/12.
+  `exp: quando` — STARTS with ep32 ("Quando você senta no sofá de plástico da vó", universal-truth object, same premise
+  type as the POV controls); read at 48 h (17/12).
+- **Decision (15/12 batch):** 12:00 = sala again with an object vs a person (sofá de plástico: Almofada and Controle vs the
+  neta, the neta's first episode; ending confissao, callback to the Controle's plastic of ep23), title test "Quando...".
+  18:00 = Ceia parte 4 (amigo secreto; Limão tirou ele mesmo; the vó on the phone orders the Peru → gancho; callback to the
+  Suco's two asterisks). 21:00 = "fecha essa geladeira!" (fridge; universal truth from the niche scan, 396k "pai
+  economizando"; the Ovo's fear of the dark subplot; twist: the vó herself stands staring at the open fridge →
+  inversao_papeis). Line 1 of all three states the conflict; the vó never has the last line.

@@ -20,19 +20,19 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] POV: o gelo do congelador fez greve (verdade: a forminha vazia que quem bebeu não encheu)
 - [ ] POV: o pote de açúcar do armário que, na verdade, é sal (verdade; núcleo armário; final: confissao)
 - [ ] POV: o pano de prato no ombro da vó, que serve pra tudo (verdade; novo; cozinha; personagem novo Pano, desenho v2)
-- [ ] POV: a capa de plástico do sofá que ninguém pode tirar (verdade; novo; sala; callback do Controle embrulhado)
+- [x] POV: a capa de plástico do sofá que ninguém pode tirar (ep32-sofa-plastico; 15/12 12:00; sala; 1ª aparição da neta; callback do Controle embrulhado; final: confissao; exp: quando — título "Quando você senta no sofá de plástico da vó")
 - [ ] POV: a garrafa térmica de café da vó que nunca está vazia (verdade; novo; cozinha; personagem novo Garrafa Térmica, desenho v2)
 - [ ] POV: a esponja da pia que a vó não troca desde 2019 (verdade; núcleo pia; final: inversao_papeis)
 - [ ] POV: a vó fez a lista do mercado (verdade; ninguém da geladeira foi lembrado... ou foi?)
 
 ### Da pesquisa do YouTube Studio em 13/12 (Investigação > valores atípicos no nicho; temas com demanda provada)
-- [ ] exp: título "Quando..." em vez de "POV:" num avulso (os maiores do nicho usam "Quando tem doce na geladeira" 14 mi,
+- [x] exp: título "Quando..." em vez de "POV:" num avulso (começou com ep32, 15/12 12:00; ler em 17/12) (os maiores do nicho usam "Quando tem doce na geladeira" 14 mi,
   "Quando você tá pegando algo pra comer às 3 da manhã" 10 mi, "Toda mãe vendo novela" 7,6 mi); mesmo tipo de premissa
 - [ ] O último pedaço (de pudim/pizza) que ninguém pega e todo mundo vigia (822 mil / 2,9 mi no nicho)
 - [ ] A caixa de leite VAZIA que alguém guardou de volta na geladeira (27 mil, mas é verdade universal e é a casa do Pote)
 - [ ] Como a geladeira é na casa da vó x na casa dos outros (6,8 mi "casa x casa dos outros")
 - [ ] O doce escondido no fundo da geladeira que o neto acha (14 mi "doce na geladeira")
-- [ ] O pai que economiza: "fecha essa geladeira!" (396 mil "pai economizando") — sem marca, sem conta real
+- [x] O pai que economiza: "fecha essa geladeira!" (ep34-fecha-geladeira; 15/12 21:00; a vó grita e depois fica ela mesma olhando a geladeira aberta; subtrama do Ovo e o escuro; final: inversao_papeis)
 
 ### Fruteira e outros núcleos da casa (avulsos 12:00/21:00; universo ampliado pelo dono em 11/12/2026)
 - [ ] POV: o neto chegou e a banana tem certeza que é a preferida (teste 3 pronto: cartoon/tests/teste3-fruteira.json)
@@ -46,7 +46,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] parte 1 (12/12) — O aviso: a ceia vai ser aqui e vai precisar de espaço (ep24-ceia-parte1; final: gancho)
 - [x] parte 2 (13/12) — A lista de quem sai da geladeira (ep27-ceia-parte2; 13/12 18:00; final: revelacao — o 1º nome é o SUCO DE UVA, com um asterisco: pagar o asterisco na parte 11 "Operação Suco de Uva" ou na 13)
 - [x] parte 3 (14/12) — Operação Esconderijo: o Suco de Uva se esconde atrás do Pote (o Pudim ainda não tem desenho v2); a vó pega o Pote pro feijão e acha o Suco: agora são DOIS asteriscos (ep30-ceia-parte3; 14/12 18:00; final: plano_falha; pagar os asteriscos na parte 11 ou 13)
-- [ ] parte 4 (15/12) — O amigo secreto: o Limão tirou ele mesmo; alguém tirou o Peru (final: gancho)
+- [x] parte 4 (15/12) — O amigo secreto: o Limão tirou ele mesmo; o papel que ninguém abriu diz PERU e a vó encomenda o peru pelo telefone (ep33-ceia-parte4; 15/12 18:00; final: gancho — "ele vai morar ONDE?")
 - [ ] parte 5 (16/12) — Chegou o Peru (personagem novo, desenho v2) (final: inversao_papeis)
 - [ ] parte 6 (17/12) — Pudim vs. Peru (final: plano_falha)
 - [ ] parte 7 (18/12) — (novo) O Ovo espião na cozinha ouve o cardápio da ceia (final: revelacao)
@@ -112,3 +112,6 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > pelo menos 1 de cada 3 episódios fora da geladeira. Natal fica para 20–24/12.
 > 12/12/2026: ep26–28 (2D v2) ocupam 13/12 12:00/18:00/21:00. Os 3D ep17 (panela), ep18 (ímã) e ep19 (limão coach) de 13/12 viraram rascunho: substituídos pelo 2D.
 > 13/12/2026: ep29–31 (2D v2) ocupam 14/12 12:00/18:00/21:00. Os 3D ep20 (margarina), ep21 (pote da vizinha) e ep22 (pão no forno) de 14/12 viraram rascunho: substituídos pelo 2D. 2 de 3 episódios fora da geladeira (sala, cozinha).
+> 14/12/2026: ep32–34 (2D v2) ocupam 15/12 12:00/18:00/21:00 (slots estavam vazios; nenhum 3D a substituir). 1 de 3 fora da geladeira (sala). Novos temas originais abaixo para manter a fila ≥ 9.
+- [ ] POV: o pano de prato da vó virou toalha, avental e espanta-mosca no mesmo dia (verdade; cozinha; personagem novo Pano)
+- [ ] POV: o neto tentou trocar o canal e a novela voltou sozinha (callback do ep26; sala; Controle e Pilha; o neto planeja, a sala reage)

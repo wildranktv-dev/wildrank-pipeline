@@ -333,3 +333,14 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
   "Toda mãe vendo novela" 7,6 mi (nosso melhor começo, "TV da vó", é o mesmo tema), "casa x casa dos outros" 6,8 mi,
   "o último pedaço" 0,8–2,9 mi. Adotar: temas desse tipo na fila e um teste de título "Quando...". Evitar: copiar falas,
   personagens ou piadas desses canais (só a premissa universal, com nossos personagens).
+
+## 14/12/2026 — Geladeira da Vó (daily run)
+- "AI food yelling at you" (Know Your Meme, 2026): food characters shouting straight at the viewer in POV is a
+  recognised meme format → adopt the direct-address shout only where the story earns it (ep34 ends with the Ovo yelling
+  "fecha essa geladeira, vó!" at the camera); avoid the generic AI-slop version (no story, no recurring cast).
+- Chikn Nuggit / The Tiny Chef Show (holiday specials ordered by Nick): original recurring characters + short
+  episodes + seasonal specials keep audiences returning → our Ceia arc and the 25/12 long cut follow that pattern.
+- Brazil: production companies are opening microdrama hubs and the vertical novela keeps growing (Meio & Mensagem,
+  Fast Company Brasil) → daily chapter at 18:00 + cliffhanger stays; our own numbers agree (Ceia p2 ≥ p1 at the same age).
+- Adopt: each chapter ends on a concrete new question (ep33: "o Peru vai morar ONDE?"). Avoid: romance/sensual
+  microdrama tropes, copying any channel's bits.
