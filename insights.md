@@ -561,3 +561,10 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   Suco's two asterisks). 21:00 = "fecha essa geladeira!" (fridge; universal truth from the niche scan, 396k "pai
   economizando"; the Ovo's fear of the dark subplot; twist: the vó herself stands staring at the open fridge →
   inversao_papeis). Line 1 of all three states the conflict; the vó never has the last line.
+- Production/QA ep32–34: 43.8 s, 40.4 s, 36.8 s; audio −17 dB; voices from cast.json (no new character; the neta's
+  first episode). Two fixes with reuse_audio (no new TTS): ep33 last line was a "low" shot that hid the Limão's mouth
+  behind the shelf → close; ep34 crashed after 4 s because a door event carried "who" (render2d now drops it, and the
+  Render step now uses pipefail, so a crashed render fails the run instead of uploading a 4-second video), and the
+  vó's line had an xclose override without "on" (it showed the Tomate) → the automatic POV face. Rule: never put
+  "low" on a character on a lower shelf, and never an override without "on" for a character who lives in another scene.
+  Published: 15/12 12:00 ep32, 18:00 ep33, 21:00 ep34 (slots were empty; no 3D to replace).
