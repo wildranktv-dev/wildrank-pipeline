@@ -2,10 +2,16 @@
 
 > **MASTER RULE (owner, 14/12/2026) — Hoot & Zip:** every video goes up with ENGLISH as the original language
 > ("Idioma do vídeo: Inglês" in Studio) AND ALWAYS gets our PORTUGUESE (Brasil) audio track `<slug>_pt_audio.m4a`
-> (character voices), replacing YouTube's generic automatic Portuguese dub. Review it every time. The scheduled task
-> "Hoot & Zip — áudio em português" (12:47, 16:47, 21:47, owner's Chrome) checks the last 3 days and uploads what is
-> missing; any session with Claude in Chrome does the same. How: Studio > vídeo > Idiomas > Português (Brasil) >
-> Áudio > Adicionar (intercept the file picker with JS, upload to the dialog's hidden file input) > Publicar > Atualizar.
+> (character voices), replacing YouTube's generic automatic Portuguese dub. Review it every time.
+> GATE (owner, 14/12/2026: "não pode sair nenhum sem o áudio em português junto"): NO Hoot & Zip video goes public
+> without our PT track. Metricool schedules every Hoot & Zip post with privacy PRIVATE at its slot time; the scheduled
+> task "Hoot & Zip — áudio em português" (owner's Chrome, :04 after 10/12/14/16/18/21 h) sets Inglês, deletes the
+> automatic PT dub, uploads ours, waits for "Publicado" and only then sets the video Público. Any session with Claude in
+> Chrome does the same. If Chrome is off the video simply stays private (safe). A release without `_pt_audio.m4a` is
+> never scheduled. How: Studio > vídeo > Idiomas > Português (Brasil) > Áudio > Adicionar (intercept the file picker
+> with JS, upload to the dialog's hidden file input) > Publicar > Atualizar; then Detalhes > Visibilidade > Público.
+> Geladeira (owner, 14/12/2026): when a cast voice or drawing changes, re-render every episode that is already rendered
+> but not yet published (reuse_audio=false only for the lines whose voice changed) and swap the Metricool media.
 
 > Owner, 13/12/2026: the Wild Rank channel is now **Hoot & Zip** (animated 2D duel show: Prof. Hoot the owl + Zip the gecko,
 > real animal facts with sources, humor, English narration). The old ranking/footage production is PAUSED (its scheduled
