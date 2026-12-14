@@ -100,7 +100,7 @@
    "tone": "shouts, panicking",
    "text": "ABRIR ESPAÇO?! Ele vai morar ONDE?!",
    "shot": {
-    "cam": "low",
+    "cam": "close",
     "on": "limao",
     "fx": [
      "shake"
