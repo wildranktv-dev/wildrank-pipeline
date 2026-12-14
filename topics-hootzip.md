@@ -18,9 +18,9 @@ Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT co
 - [x] hzp6 Loki → mimic octopus (15/12 12:00)
 - [x] hzp7 Doctor Doom → pangolin (15/12 18:00)
 - [x] hzp8 Magneto → loggerhead sea turtle, magnetic map (15/12 21:00)
-- [ ] M'Baku (strength) → silverback gorilla (promised at the end of hzp8)
-- [ ] Human Torch (fire) → snapping/pistol shrimp: its collapsing bubble flashes light and gets extremely hot (Lohse et al., Nature 2001)
-- [ ] Shang-Chi (martial arts) → peacock mantis shrimp punch (Patek et al., Nature 2004)
+- [x] hzp9 M'Baku → silverback gorilla, chest beat (16/12 12:00)
+- [x] hzp10 Human Torch → snapping shrimp, flashing bubble ≥ 5,000 K (16/12 18:00)
+- [x] hzp11 Shang-Chi → peacock mantis shrimp, punch that hits twice (16/12 21:00; promised next: Captain America, Zip bet on a frying pan)
 - [ ] Captain America (shield) → three-banded armadillo rolls into a ball
 - [ ] Mystique (shapeshifter) → cuttlefish (colour and texture change)
 - [ ] Mister Fantastic (stretching) → chameleon tongue (fires up to about twice body length)
@@ -37,7 +37,7 @@ Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT co
 
 ## Duels
 - [x] hz01 Hippo vs Nile Crocodile (14/12 16:00)
-- [ ] Honey Badger vs Cobra (promised on screen in ep. 1)
+- [x] hz02 Honey Badger vs Cobra (15/12 16:00; promised next: Gorilla vs Grizzly, "Zip already has a bet")
 - [ ] Gorilla vs Grizzly Bear (demand: 8.9M "Not Even Close", 1.1M, 329k)
 - [ ] Polar Bear vs Hippo (9.2M, 2.1M, 506k)
 - [ ] Eagle vs Owl (2.8M; Prof. Hoot is an owl: he must stay impartial — the gag writes itself)

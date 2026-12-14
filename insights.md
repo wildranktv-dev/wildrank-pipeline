@@ -568,3 +568,22 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   vó's line had an xclose override without "on" (it showed the Tomate) → the automatic POV face. Rule: never put
   "low" on a character on a lower shelf, and never an override without "on" for a character who lives in another scene.
   Published: 15/12 12:00 ep32, 18:00 ep33, 21:00 ep34 (slots were empty; no 3D to replace).
+
+## Hoot & Zip — daily run 14/12/2026 (morning): decision
+- Numbers: no Hoot & Zip episode is public yet (hzp1 goes live 14/12 10:00, hz01 16:00), so powers vs duels and hero vs
+  hero cannot be compared; first read at 48 h = 16/12 (hzp1–5, hz01), never before. Channel 25 subscribers (Metricool
+  YTEV01; 23 on 13/12). No YouTube Analytics for this channel yet (HZ_REFRESH_TOKEN missing): traffic_sources.csv and
+  search_terms.csv have no Hoot & Zip rows; a Studio refresh is due (Chrome).
+- Prior evidence from the old-format Shorts on the SAME animals (Metricool, cumulative): hippo jaws 1,555, electric fish
+  860 V 770, beetle 100x 770, mantis-shrimp punch 347, gorilla #9 18 → the animal itself and a concrete number carry
+  the click; a rank label ("#9 strongest") kills it. Flagged under 100 views after 48 h (old format, now retired): goldfish
+  18, colour-change 13, hummingbird 25, bee 32, owl 41, camel 54, ostrich 69 — cause: famous-animal myth titles without a
+  surprising number, posted while the format was being replaced; nothing to fix (format retired).
+- Length: hz02 came out at 82 s (13 lines, two talkative fighters) vs 54–73 s for the others. Shorts up to 3 min are
+  allowed, but this is now `exp: duração` — compare its average % viewed with hz01 (54 s) at 48 h. If it loses retention,
+  duels are capped at ~150 spoken words (~60 s).
+- **Decision (16/12 batch):** keep the queue order (each card promises the next hero); every Real-Life Powers title keeps
+  "Real-Life <Hero>:" + one true number; a new comedy device per episode (16/12: Zip's squeaky chest beat explained by
+  the real chest-beat pitch study; Zip ate the pepper; Zip tries to bet after the result). On 16/12 (48 h for hzp1–5)
+  rank heroes by views/hour vs the median and move the strongest remaining heroes (Captain America, Mystique, Mister
+  Fantastic, Namor, Shuri) earlier if one pattern stands out.
