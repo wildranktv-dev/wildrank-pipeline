@@ -56,8 +56,14 @@ jobs:
       - name: Portuguese audio track
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
+          af="${{ github.event.inputs.audio_from }}"
+          if [ -n "$af" ] && gh release download "${af%%/*}" -p "${af#*/}_pt_audio.m4a" -D /tmp/ptprev 2>/dev/null; then
+            cp /tmp/ptprev/${af#*/}_pt_audio.m4a out/${SLUG}_pt_audio.m4a  # never pay TTS twice
+          else
           python cartoon/dub_pt.py "${{ github.event.inputs.episode }}" aud/${SLUG}_timeline.json out/${SLUG}_en.sfx.wav out/${SLUG}_en.mp4 out/${SLUG}_pt_audio.m4a aud/pt
+          fi
           ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -i out/${SLUG}_pt_audio.m4a -map 0:v -map 1:a -c copy out/${SLUG}_pt_preview.mp4
       - name: Upload
         env:

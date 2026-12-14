@@ -48,7 +48,7 @@ def hab_rainforest(K):
         g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.12, 0.3, 0.22); g.add_color_stop_rgb(1, 0.05, 0.16, 0.12)
         c.set_source(g); c.paint()
         for k in range(9):
-            x = (k * 151) % K.W
+            x = (k * 97) % K.W
             D.line(c, [(x, K.H), (x + 30 * math.sin(k), 0)], 14, s + k, (0.08, 0.2, 0.14))
         for k in range(5):  # big leaves; the frog sits on the middle one
             cx, cy = 140 + k * 200, 700 + 260 * ((k * 7) % 3) / 2
@@ -67,7 +67,7 @@ def hab_sky(K):
         for k in range(5):
             y = (200 + k * 330 - t * 900) % (K.H + 300) - 150
             D.shape(c, D.ell((k * 290) % K.W + 60, y, 140, 45, 24), (1, 1, 1), 2, s + k)
-        D.shape(c, [(0, K.H), (0, 1500), (260, 1420), (420, 1560), (K.W, 1480), (K.W, K.H)], (0.45, 0.5, 0.42), 3, s + 20)
+        D.shape(c, [(0, K.H), (0, 1150), (260, 1090), (420, 1180), (K.W, 1480), (K.W, K.H)], (0.45, 0.5, 0.42), 3, s + 20)
     return fn
 
 
@@ -93,7 +93,6 @@ def hab_deepsea(K):
                 c.set_source_rgba(0.15, 0.15, 0.17, 0.55); c.arc(x + 20 * math.sin(t + j), y, 40 + j * 8, 0, 7); c.fill()
         c.set_source_rgb(0.15, 0.13, 0.13); c.rectangle(0, 1250, K.W, K.H); c.fill()
         D.line(c, [(0, 1250), (K.W, 1250)], 4, s + 9)
-        K.text(c, "~2,400–2,900 m deep", K.W / 2, 1680, 34, (0.75, 0.8, 0.9))
     return fn
 
 
@@ -126,15 +125,15 @@ def build(tl, K, CFG):
         else:  # big single-number card
             c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(40, 330, W - 80, 260); c.fill()
             D.line(c, [(40, 330), (W - 40, 330), (W - 40, 590), (40, 590)], 4, seed, closed=True)
-            K.text(c, spec["title"], W / 2, 400, 40, RED)
-            K.text(c, spec["big"], W / 2, 500, 78 if len(spec["big"]) < 14 else 56, D.INK)
+            K.text(c, spec["title"], W / 2, 400, min(40, 760 / max(1, len(spec["title"]))), RED)
+            K.text(c, spec["big"], W / 2, 500, min(76, 900 / max(1, len(spec["big"]))), D.INK)
             if spec.get("small"):
-                K.text(c, spec["small"], W / 2, 560, 28, (0.35, 0.33, 0.3))
+                K.text(c, spec["small"], W / 2, 560, min(28, 950 / max(1, len(spec["small"]))), (0.35, 0.33, 0.3))
 
     def banner(c, lines, col=RED):
         c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(0, 330, W, 230); c.fill()
-        K.text(c, lines[0], W / 2, 420, min(64, 1000 / max(1, len(lines[0]))), col)
-        K.text(c, lines[1], W / 2, 510, min(40, 1150 / max(1, len(lines[1]))), D.INK)
+        K.text(c, lines[0], W / 2, 420, min(60, 760 / max(1, len(lines[0]))), col)
+        K.text(c, lines[1], W / 2, 510, min(38, 900 / max(1, len(lines[1]))), D.INK)
 
     out = []
     for i, sp in enumerate(CFG["shots"]):
