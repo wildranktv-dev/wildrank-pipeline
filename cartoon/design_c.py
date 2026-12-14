@@ -83,9 +83,10 @@ def neto3(c, x, yb, s, expr, seed):
     for side in (-1, 1):
         lx = x + side * 26 * s
         line(c, [(lx, yb - 120 * s), (lx + side * 6 * s, yb - 24 * s)], LW, seed + side)
-        shape(c, smooth([(lx - 22 * s + side * 6 * s, yb), (lx - 22 * s + side * 6 * s, yb - 24 * s), (lx + side * 6 * s + 12 * s, yb - 30 * s),
+        # shoe drawn for the right foot and mirrored for the left one (side=-1), so both point outward
+        shape(c, smooth([(lx - side * 16 * s, yb), (lx - side * 16 * s, yb - 24 * s), (lx + side * 18 * s, yb - 30 * s),
                          (lx + side * 40 * s, yb - 14 * s), (lx + side * 40 * s, yb)], 5), (0.95, 0.95, 0.93), LW, seed + 3 + side)
-        line(c, [(lx - 20 * s + side * 6 * s, yb - 5 * s), (lx + side * 38 * s, yb - 5 * s)], 2, seed + 5 + side, (0.82, 0.3, 0.28))
+        line(c, [(lx - side * 14 * s, yb - 5 * s), (lx + side * 38 * s, yb - 5 * s)], 2, seed + 5 + side, (0.82, 0.3, 0.28))
     # shorts + tee (small body)
     shape(c, smooth([(x - 52 * s, yb - 110 * s), (x - 56 * s, yb - 160 * s), (x + 56 * s, yb - 160 * s), (x + 52 * s, yb - 110 * s)], 3), (0.38, 0.5, 0.7), LW, seed + 8)
     tee = smooth([(x - 58 * s, yb - 150 * s), (x - 66 * s, yb - 250 * s), (x - 30 * s, yb - 300 * s), (x + 30 * s, yb - 300 * s),

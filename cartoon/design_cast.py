@@ -75,7 +75,7 @@ def obj(c, x, yb, s, spec, seed):
         for side in (-1, 1):
             lx = x + side * w * 0.18
             line(c, [(lx, yb2 - 4 * s), (lx + side * 4 * s, yb - 10 * s)], LW, seed + 70 + side)
-            shape(c, smooth([(lx - 14 * s + side * 6 * s, yb), (lx - 14 * s + side * 6 * s, yb - 12 * s), (lx + side * 26 * s, yb - 14 * s), (lx + side * 28 * s, yb)], 4),
+            shape(c, smooth([(lx - side * 8 * s, yb), (lx - side * 8 * s, yb - 12 * s), (lx + side * 26 * s, yb - 14 * s), (lx + side * 28 * s, yb)], 4),
                   spec.get("shoe", (0.3, 0.25, 0.22)), 2.4, seed + 72 + side)
     if spec.get("under"):
         spec["under"](c, x, yb2, w, h, s, seed)
@@ -129,7 +129,7 @@ def human(c, x, yb, s, spec, seed):
             shape(c, [(lx - 16 * s, yb - leg_h), (lx + 16 * s, yb - leg_h), (lx + 15 * s, yb - 22 * s), (lx - 15 * s, yb - 22 * s)], spec.get("bottom_col", (0.35, 0.42, 0.6)), LW, seed + side)
         else:
             line(c, [(lx, yb - leg_h), (lx + side * 4 * s, yb - 22 * s)], LW, seed + side)
-        shape(c, smooth([(lx - 20 * s + side * 6 * s, yb), (lx - 20 * s + side * 6 * s, yb - 24 * s), (lx + side * 8 * s + 10 * s, yb - 28 * s), (lx + side * 36 * s, yb - 12 * s), (lx + side * 36 * s, yb)], 5),
+        shape(c, smooth([(lx - side * 14 * s, yb), (lx - side * 14 * s, yb - 24 * s), (lx + side * 18 * s, yb - 28 * s), (lx + side * 36 * s, yb - 12 * s), (lx + side * 36 * s, yb)], 5),
               spec.get("shoe", (0.95, 0.95, 0.93)), LW, seed + 3 + side)
     torso_top = yb - body_h
     if bottom == "dress":
