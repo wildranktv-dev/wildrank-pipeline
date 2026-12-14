@@ -29,6 +29,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 
 ## Linha do tempo
 
+- **14/12/2026 (madrugada) — Real-Life Powers (semana de Vingadores: Doomsday).** Pedido do dono: Shorts comparando animais com os poderes dos heróis do filme que estreia em 18/12, com as palavras-chave do momento. Feitos 5 episódios novos do Hoot & Zip (Thor → poraquê 860 V; Homem-Formiga → rola-bosta 1.141x; Mulher Invisível → perereca-de-vidro; Falcão → falcão-peregrino; Coisa → caramujo-de-pé-escamoso), cada um com fonte científica e faixa de áudio em português, agendados para hoje 10h/12h/14h/18h/21h (os 3 Shorts antigos do dia viraram rascunho). Regra: heróis só citados no texto, nunca desenhados; aviso de que não é afiliado à Marvel/Disney.
+
 - **13/12/2026 (noite) — Wild Rank vira Hoot & Zip.** Dono aprovou a simulação do formato 2 (duelo animado com humor): nome, capa, foto e descrição trocados no Studio (o @WildRank_TV fica por enquanto). Produção do formato antigo (ranking com footage) pausada; vídeos antigos seguem públicos até o pedido de monetização. Ep. 1 "Hippo vs Crocodile: Who Would Win?" (54 s, legendas em inglês, fontes na descrição) agendado para 14/12 16:00. Aprendizado: o duelo A vs B foi o único formato do canal com tração (leão vs tigre), então a série nova nasce dele.
 
 ### 27/11/2026 — início
