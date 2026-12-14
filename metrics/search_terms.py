@@ -2,7 +2,7 @@
 YouTube para melhorar o alcance"). Read-only YouTube Analytics API, last 28 days and since launch:
   metrics/search_terms.csv     date, channel, window, term, views, watch minutes
   metrics/traffic_sources.csv  date, channel, window, source, views, watch minutes
-Hoot & Zip (ex Wild Rank) uses the YT_* secrets, Geladeira da Vó the GDV_* secrets. A channel whose token lacks the
+Hoot & Zip (ex Wild Rank) uses HZ_REFRESH_TOKEN (read-only Analytics token; client = YT_CLIENT_ID/SECRET), Geladeira da Vó the GDV_* secrets. A channel whose token lacks the
 yt-analytics.readonly scope is skipped with a message (re-authorize that token with the scope to enable it)."""
 import csv
 import os
@@ -13,7 +13,7 @@ import requests
 
 HERE = Path(__file__).parent
 API = "https://youtubeanalytics.googleapis.com/v2/reports"
-CHANNELS = [("hootzip", "UCE6icOTx09L4cguDtRUgyTg", "YT", "2026-11-20"),
+CHANNELS = [("hootzip", "UCE6icOTx09L4cguDtRUgyTg", "HZ", "2026-11-20"),
             ("geladeiradavo", "UC0yBf_m6h0EnOBoijVSM2Lg", "GDV", "2026-12-07")]
 
 

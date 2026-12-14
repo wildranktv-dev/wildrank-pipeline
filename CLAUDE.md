@@ -142,8 +142,8 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
   for that topic in the title's first words and the description's first line, plus 2–3 relevant hashtags. Ignore noise
   terms (Shorts shown in search for unrelated queries, old Setup Rank terms). Long videos and compilations are where
   search matters most: give them a searchable title ("A Ceia da Vó completa", "<A> vs <B> who would win").
-- Hoot & Zip: the YT_* token has no yt-analytics.readonly scope yet, so its search terms need the owner to re-authorize
-  that token with the scope; until then use Studio (Chrome) > Analytics > Alcance > "Pesquisa do YouTube".
+- Hoot & Zip: the YT_* token (used by localize) has no yt-analytics.readonly scope; analytics use a separate secret
+  HZ_REFRESH_TOKEN (owner creates it; never touch YT_REFRESH_TOKEN for this); until then use Studio (Chrome) > Analytics > Alcance > "Pesquisa do YouTube".
 - Whenever a session has Claude in Chrome (at least in every weekly review): Studio > Estatísticas > Investigação for
   BOTH channels (switch channel via youtube.com/channel_switcher): "Valores atípicos no meu nicho" and a topic search
   ("who would win animal" / the Geladeira premise of the week). Log the patterns in market-notes.md and reorder
