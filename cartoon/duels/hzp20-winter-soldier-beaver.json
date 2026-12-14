@@ -1,0 +1,110 @@
+{
+ "slug": "hzp20-winter-soldier-beaver",
+ "title": "Real-Life Winter Soldier: This 30 kg Rodent Has Iron in Its Teeth #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "beaver": "BEAVER"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Gordon et al., Science 347:746 (2015): iron-rich enamel in rodent incisors (Northwestern University); Washington University / Northwestern press releases, Feb 2015: beaver enamel resists acid better than regular and fluoride-treated enamel",
+  "Smithsonian's National Zoo, '8 facts to celebrate International Beaver Day': North American beavers weigh 35–65 lb; incisors grow continuously and are orange from iron-rich enamel",
+  "McGill Office for Science and Society: beavers have iron in their enamel where other rodents have magnesium"
+ ],
+ "facts": [
+  "A beaver's front teeth are orange because their enamel is rich in iron (Smithsonian's National Zoo; Gordon et al., Science, 2015).",
+  "That iron-rich layer makes the enamel harder and more acid-resistant, even compared with fluoride-treated enamel (2015 study).",
+  "North American beavers weigh about 16–30 kg (35–65 lb) and their incisors never stop growing."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "beaver": {
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Winter Soldier! The metal arm! My bet: a can opener. It's metal and it never gives up!",
+   "text_pt": "Soldado Invernal da vida real! O braço de metal! Minha aposta: um abridor de latas. É de metal e nunca desiste!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "A can opener has no teeth, Zip. This one has iron in them.",
+   "text_pt": "Abridor de latas não tem dente, Zip. Este aqui tem ferro nos dentes."
+  },
+  {
+   "who": "beaver",
+   "tone": "proud",
+   "text": "North American beaver. Up to thirty kilos. Orange smile.",
+   "text_pt": "Castor-americano. Até trinta quilos. Sorriso laranja."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "That orange colour comes from iron in the enamel of a beaver's front teeth. Other rodents use magnesium there.",
+   "text_pt": "Essa cor laranja vem do ferro no esmalte dos dentes da frente do castor. Outros roedores usam magnésio ali."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "IRON teeth?!",
+   "text_pt": "DENTE de FERRO?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "A 2015 study found that iron-rich layer makes the enamel harder and more resistant to acid. Even better than fluoride-treated enamel.",
+   "text_pt": "Um estudo de 2015 descobriu que essa camada com ferro deixa o esmalte mais duro e mais resistente a ácido. Melhor até que esmalte tratado com flúor."
+  },
+  {
+   "who": "beaver",
+   "tone": "mischievously",
+   "text": "And they never stop growing. So I never stop chewing.",
+   "text_pt": "E eles nunca param de crescer. Então eu nunca paro de roer."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "Wait. Is that why you keep looking at our desk?",
+   "text_pt": "Peraí. É por isso que você não para de olhar pra nossa mesa?"
+  },
+  {
+   "who": "beaver",
+   "tone": "laughs",
+   "text": "It's a very nice desk.",
+   "text_pt": "É uma mesa muito bonita."
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers",
+   "text": "Zip. Move the microphone. Slowly.",
+   "text_pt": "Zip. Afasta o microfone. Devagar."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Winter Soldier: the beaver.",
+   "text_pt": "Soldado Invernal da vida real: o castor."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Gambit! I bet on fireworks!",
+   "text_pt": "Próximo: o Gambit da vida real! Eu aposto em fogos de artifício!"
+  }
+ ],
+ "module": "cartoon/duels/hzp20-winter-soldier-beaver.py"
+}

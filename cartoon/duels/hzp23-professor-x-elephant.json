@@ -1,0 +1,110 @@
+{
+ "slug": "hzp23-professor-x-elephant",
+ "title": "Real-Life Professor X: Elephant Rumbles Travel 6 km Through the Ground #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "eleph": "ELEPHANT"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Mortimer et al., Current Biology (2018) (Universities of Bristol and Oxford): elephant rumbles could travel more than 6 km through the ground (estimate up to ~6.4 km)",
+  "Cornell Lab of Ornithology, Elephant Listening Project: part of a typical rumble, including its fundamental frequency, falls below 20 Hz, at or below the limit of human hearing",
+  "Stanford / Caitlin O'Connell-Rodwell's research: elephants are thought to sense ground vibrations through their feet and trunk"
+ ],
+ "facts": [
+  "Elephant rumbles are so low that part of them falls below 20 Hz, at the edge of or below human hearing (Cornell Elephant Listening Project).",
+  "A 2018 study estimated that rumbles could travel more than 6 km through the ground (Mortimer et al., Current Biology).",
+  "Researchers think elephants feel these vibrations through their feet and trunk. It's not telepathy, it's physics."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "eleph": {
+   "voice_id": "9BWtsMINqrJLrRacOk9x",
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Professor X! Messages without words! My bet: my Wi-Fi router! Five bars!",
+   "text_pt": "Professor X da vida real! Mensagens sem palavras! Minha aposta: meu roteador de Wi-Fi! Cinco barrinhas!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Your router drops every time you microwave popcorn, Zip. Meet the original long-distance network.",
+   "text_pt": "Seu roteador cai toda vez que você faz pipoca no micro-ondas, Zip. Conheça a rede de longa distância original."
+  },
+  {
+   "who": "eleph",
+   "tone": "cheerfully",
+   "text": "African elephant. I'm listening. Partly with my feet.",
+   "text_pt": "Elefante-africano. Estou ouvindo. Em parte, com os pés."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Elephants rumble so low that part of the sound falls below what humans can hear.",
+   "text_pt": "Os elefantes roncam tão grave que parte do som fica abaixo do que um humano consegue ouvir."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "And those rumbles also travel through the ground. A 2018 study estimated more than six kilometres.",
+   "text_pt": "E esses roncos também viajam pelo chão. Um estudo de 2018 estimou mais de seis quilômetros."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "SIX kilometres?! Through DIRT?!",
+   "text_pt": "SEIS quilômetros?! Pela TERRA?!"
+  },
+  {
+   "who": "eleph",
+   "tone": "proud",
+   "text": "No password. No bars. Just a good, deep rumble.",
+   "text_pt": "Sem senha. Sem barrinha. Só um ronco bem grave."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "It's not mind reading. Researchers think elephants feel these vibrations through their feet and trunk.",
+   "text_pt": "Não é leitura de mente. Os pesquisadores acham que os elefantes sentem essas vibrações pelos pés e pela tromba."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "So if I stomp really hard... someone far away hears me?",
+   "text_pt": "Então se eu pisar bem forte... alguém lá longe me escuta?"
+  },
+  {
+   "who": "eleph",
+   "tone": "laughs",
+   "text": "Little one, you'd need a few more tonnes.",
+   "text_pt": "Pequeno, você ia precisar de mais algumas toneladas."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Professor X: the African elephant.",
+   "text_pt": "Professor X da vida real: o elefante-africano."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: the final quiz! Guess the real-life Avenger! I'm winning this time!",
+   "text_pt": "Próximo: o quiz final! Adivinhe o Vingador da vida real! Dessa vez eu ganho!"
+  }
+ ],
+ "module": "cartoon/duels/hzp23-professor-x-elephant.py"
+}

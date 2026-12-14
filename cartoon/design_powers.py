@@ -627,6 +627,133 @@ def sheet5(out):
     surf.write_to_png(out)
 
 
+def beaver(c, x, yb, s, expr, seed, gnaw=False):
+    """North American beaver (front 3/4 view): brown fur, flat scaly tail, big ORANGE incisors (iron-rich enamel)."""
+    fur, tail = (0.5, 0.34, 0.2), (0.32, 0.27, 0.24)
+    shape(c, ell(x - 150 * s, yb - 30 * s, 120 * s, 40 * s, 24, rot=-0.15), tail, LW, seed)
+    for k in range(6):
+        line(c, [(x - 230 * s + k * 30 * s, yb - 55 * s + k * 4 * s), (x - 220 * s + k * 30 * s, yb - 10 * s + k * 4 * s)], 1.6, seed + 1 + k, (0.45, 0.4, 0.36))
+    body = smooth([(x - 120 * s, yb - 10 * s), (x - 140 * s, yb - 150 * s), (x - 80 * s, yb - 250 * s), (x + 80 * s, yb - 250 * s), (x + 140 * s, yb - 150 * s), (x + 120 * s, yb - 10 * s)], 6)
+    shape(c, body, fur, LW + 0.6, seed + 8)
+    shape(c, ell(x, yb - 100 * s, 70 * s, 80 * s, 24), (0.66, 0.5, 0.34), 2.2, seed + 9)
+    for side in (-1, 1):
+        shape(c, ell(x + side * 60 * s, yb - 160 * s, 26 * s, 20 * s, 14), (0.35, 0.25, 0.18), 2.2, seed + 10 + side)  # paws
+    hy = yb - 300 * s
+    shape(c, ell(x, hy, 100 * s, 85 * s, 30), fur, LW + 0.4, seed + 12)
+    for side in (-1, 1):
+        shape(c, ell(x + side * 78 * s, hy - 65 * s, 18 * s, 16 * s, 14), fur, 2.4, seed + 13 + side)
+    shape(c, ell(x, hy + 35 * s, 52 * s, 36 * s, 20), (0.66, 0.5, 0.34), 2.4, seed + 15)
+    c.set_source_rgb(*INK); c.arc(x, hy + 15 * s, 13 * s, 0, 7); c.fill()
+    for side in (-1, 1):  # the orange incisors
+        shape(c, [(x + side * 2 * s, hy + 45 * s), (x + side * 24 * s, hy + 45 * s), (x + side * 22 * s, hy + (95 if not gnaw else 80) * s), (x + side * 3 * s, hy + (95 if not gnaw else 80) * s)], (0.95, 0.55, 0.15), 2.4, seed + 16 + side)
+    if gnaw:
+        for k in range(5):
+            c.set_source_rgba(0.75, 0.55, 0.3, 0.9); c.arc(x + 120 * s - k * 40 * s, hy + 140 * s + (k % 2) * 30 * s, 9 * s, 0, 7); c.fill()
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.12)
+    for side in (-1, 1):
+        shape(c, ell(x + side * 38 * s, hy - 22 * s, 19 * s, 19 * s, 16), (0.98, 0.96, 0.9), 2.2, seed + 20 + side)
+        eye(c, x + side * 38 * s, hy - 22 * s, 15 * s, (0, 0.1) if expr != "scared" else (0, -0.5), lid, side * 0.15 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 22 + side, lw=LW, pupil=0.42)
+    if expr == "talk":
+        shape(c, ell(x, hy + 105 * s, 16 * s, 10 * s, 12), (0.5, 0.15, 0.15), 1.8, seed + 25)
+
+
+def bombardier(c, x, yb, s, expr, seed, spray=0.0, t=0.0):
+    """Bombardier beetle (side view, facing right): orange head/legs, dark blue-black wing covers with pale marks.
+    spray 0..1: pulses of hot spray shoot from the rear (left), with puffs of steam."""
+    col, wing = (0.92, 0.55, 0.2), (0.15, 0.17, 0.3)
+    for k in range(3):
+        for d in (-1, 1):
+            line(c, smooth([(x - 40 * s + k * 50 * s, yb - 40 * s), (x - 50 * s + k * 50 * s + d * 10 * s, yb - 10 * s), (x - 60 * s + k * 50 * s + d * 15 * s, yb)], 3, False), 7 * s + 1, seed + k * 2 + d, col)
+    body = smooth([(x - 150 * s, yb - 70 * s), (x - 120 * s, yb - 150 * s), (x + 30 * s, yb - 160 * s), (x + 80 * s, yb - 110 * s), (x + 60 * s, yb - 40 * s), (x - 130 * s, yb - 40 * s)], 6)
+    shape(c, body, wing, LW + 0.6, seed + 8)
+    line(c, [(x - 140 * s, yb - 100 * s), (x + 70 * s, yb - 100 * s)], 2.2, seed + 9, (0.35, 0.38, 0.55))
+    for k in range(3):
+        c.set_source_rgba(0.95, 0.85, 0.5, 0.85); c.arc(x - 90 * s + k * 50 * s, yb - 125 * s, 9 * s, 0, 7); c.fill()
+    shape(c, ell(x + 100 * s, yb - 100 * s, 40 * s, 36 * s, 20), col, LW, seed + 10)  # thorax
+    hx, hy = x + 160 * s, yb - 105 * s
+    shape(c, ell(hx, hy, 45 * s, 40 * s, 20), col, LW + 0.4, seed + 11)
+    for d in (-1, 1):
+        line(c, smooth([(hx + 25 * s, hy - 25 * s), (hx + 80 * s, hy - 80 * s + d * 20 * s), (hx + 120 * s, hy - 70 * s + d * 40 * s)], 3, False), 3, seed + 12 + d, col)
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.12)
+    shape(c, ell(hx + 10 * s, hy - 10 * s, 18 * s, 18 * s, 14), (0.98, 0.96, 0.9), 2.2, seed + 15)
+    eye(c, hx + 10 * s, hy - 10 * s, 14 * s, (0.4, 0) if expr != "scared" else (0, -0.5), lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 16, lw=LW, pupil=0.42)
+    _mouth(c, hx + 30 * s, hy + 18 * s, 30 * s, expr, seed + 17)
+    if spray > 0.05:
+        for k in range(7):  # pulses: small hot droplets in a stream, leaving to the left
+            px = x - 160 * s - (k * 45 * s + (t * 900 * s) % (45 * s)) * spray
+            c.set_source_rgba(1, 0.95, 0.7, 0.9); c.arc(px, yb - 70 * s - k * 6 * s, (12 - k) * s + 2, 0, 7); c.fill()
+        for k in range(4):
+            c.set_source_rgba(1, 1, 1, 0.45); c.arc(x - 200 * s - k * 60 * s * spray, yb - 120 * s - k * 30 * s, (25 + k * 10) * s, 0, 7); c.fill()
+
+
+def archerfish(c, x, yb, s, expr, seed, shoot=0.0, t=0.0):
+    """Archerfish (side view, facing right, just under the surface): silver with black bands, big eyes.
+    shoot 0..1: a jet of water arcs up-right from its mouth and merges into a blob before the target."""
+    col = (0.85, 0.88, 0.85)
+    body = smooth([(x - 170 * s, yb - 80 * s), (x - 60 * s, yb - 150 * s), (x + 90 * s, yb - 140 * s), (x + 160 * s, yb - 95 * s), (x + 90 * s, yb - 40 * s), (x - 60 * s, yb - 30 * s)], 6)
+    shape(c, smooth([(x - 160 * s, yb - 85 * s), (x - 250 * s, yb - 140 * s), (x - 235 * s, yb - 85 * s), (x - 250 * s, yb - 30 * s)], 3), col, LW, seed)
+    shape(c, body, col, LW + 0.6, seed + 1)
+    c.save(); D_path(c, body); c.clip()
+    for k in range(4):
+        line(c, [(x - 110 * s + k * 55 * s, yb - 160 * s), (x - 100 * s + k * 55 * s, yb - 110 * s)], 18 * s, seed + 2 + k, (0.12, 0.12, 0.14))
+    c.restore()
+    hx, hy = x + 110 * s, yb - 105 * s
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.12)
+    shape(c, ell(hx, hy - 10 * s, 26 * s, 26 * s, 18), (0.98, 0.96, 0.9), 2.4, seed + 9)
+    eye(c, hx, hy - 10 * s, 21 * s, (0.5, -0.4) if expr != "scared" else (0, -0.5), lid, 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 10, lw=LW, pupil=0.42)
+    _mouth(c, hx + 40 * s, hy + 25 * s, 30 * s, expr, seed + 11)
+    if shoot > 0.05:
+        mx, my = x + 160 * s, yb - 100 * s
+        n = int(14 * shoot)
+        pts = [(mx + k * 22 * s, my - k * 38 * s + k * k * 0.9 * s) for k in range(n)]
+        for k, (px, py) in enumerate(pts):
+            r = (6 + k * 0.8) * s if k < n - 1 or shoot < 0.95 else 22 * s
+            c.set_source_rgba(0.75, 0.9, 1, 0.9); c.arc(px, py, r, 0, 7); c.fill()
+
+
+def elephant(c, x, yb, s, expr, seed, rumble=0.0, t=0.0):
+    """African elephant (front 3/4 view, facing right): grey, big ears, trunk. rumble 0..1: low-frequency waves travel
+    through the ground from its feet."""
+    col = (0.6, 0.6, 0.62)
+    if rumble > 0.02:
+        for k in range(5):
+            r = ((t * 220 + k * 120) % 600) * s
+            c.set_source_rgba(0.5, 0.35, 0.2, max(0, 0.6 - r / (700 * s)) * rumble); c.set_line_width(5)
+            c.save(); c.translate(x, yb); c.scale(1, 0.25); c.arc(0, 0, r + 40 * s, 0, 2 * math.pi); c.restore(); c.stroke()
+    for lx in (-110, -40, 50, 120):
+        shape(c, [(x + lx * s - 32 * s, yb - 140 * s), (x + lx * s + 32 * s, yb - 140 * s), (x + lx * s + 34 * s, yb), (x + lx * s - 34 * s, yb)], col, LW, seed + lx)
+    body = smooth([(x - 180 * s, yb - 100 * s), (x - 190 * s, yb - 250 * s), (x - 80 * s, yb - 330 * s), (x + 100 * s, yb - 320 * s), (x + 170 * s, yb - 220 * s), (x + 160 * s, yb - 100 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 5)
+    hx, hy = x + 180 * s, yb - 300 * s
+    shape(c, smooth([(hx - 70 * s, hy - 110 * s), (hx - 190 * s, hy - 60 * s), (hx - 180 * s, hy + 110 * s), (hx - 70 * s, hy + 80 * s)], 5), (0.55, 0.55, 0.58), LW, seed + 6)  # ear
+    shape(c, ell(hx, hy, 90 * s, 95 * s, 28), col, LW + 0.4, seed + 7)
+    trunk = smooth([(hx + 40 * s, hy + 30 * s), (hx + 70 * s, hy + 140 * s), (hx + 50 * s, hy + 240 * s), (hx + 90 * s, hy + 280 * s)], 5, False)
+    line(c, trunk, 44 * s + 4, seed + 8, INK); line(c, trunk, 44 * s, seed + 9, col)
+    for k in range(5):
+        line(c, [(hx + 45 * s + k * 2 * s, hy + 90 * s + k * 35 * s), (hx + 85 * s + k * 2 * s, hy + 90 * s + k * 35 * s)], 1.8, seed + 10 + k, (0.45, 0.45, 0.48))
+    shape(c, [(hx + 5 * s, hy + 55 * s), (hx + 25 * s, hy + 50 * s), (hx - 10 * s, hy + 130 * s)], (0.97, 0.95, 0.88), 2, seed + 16)  # tusk
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.15)
+    shape(c, ell(hx + 20 * s, hy - 20 * s, 20 * s, 20 * s, 16), (0.98, 0.96, 0.9), 2.2, seed + 17)
+    eye(c, hx + 20 * s, hy - 20 * s, 16 * s, (0.3, 0) if expr != "scared" else (0, -0.5), lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 18, lw=LW, pupil=0.42)
+    _mouth(c, hx - 15 * s, hy + 50 * s, 40 * s, expr, seed + 19)
+
+
+def sheet6(out):
+    W, H = 2000, 1000
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "Real-Life Powers — lote 6: castor, besouro-bombardeiro, peixe-arqueiro, elefante", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    beaver(c, 250, 470, 0.9, "talk", 1); label(c, "castor", 250, 500, 22)
+    beaver(c, 250, 930, 0.9, "proud", 2, gnaw=True); label(c, "· roendo", 250, 960, 22)
+    bombardier(c, 750, 380, 1.1, "smug", 3); label(c, "besouro-bombardeiro", 750, 420, 22)
+    bombardier(c, 800, 800, 1.1, "proud", 4, spray=1.0, t=0.3); label(c, "· jato", 800, 840, 22)
+    archerfish(c, 1200, 380, 0.9, "talk", 5); label(c, "peixe-arqueiro", 1200, 420, 22)
+    archerfish(c, 1150, 900, 0.8, "proud", 6, shoot=1.0); label(c, "· jato d'água", 1150, 940, 22)
+    elephant(c, 1700, 480, 0.8, "talk", 7); label(c, "elefante", 1700, 510, 22)
+    elephant(c, 1650, 930, 0.7, "proud", 8, rumble=1.0, t=0.5); label(c, "· ronco pelo chão", 1650, 960, 22)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1150
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -660,5 +787,5 @@ def sheet2(out):
 
 
 if __name__ == "__main__":
-    fn = {"1": sheet, "2": sheet2, "3": sheet3, "4": sheet4, "5": sheet5}[sys.argv[2] if len(sys.argv) > 2 else "1"]
+    fn = {"1": sheet, "2": sheet2, "3": sheet3, "4": sheet4, "5": sheet5, "6": sheet6}[sys.argv[2] if len(sys.argv) > 2 else "1"]
     fn(sys.argv[1] if len(sys.argv) > 1 else "/tmp/powers.png")

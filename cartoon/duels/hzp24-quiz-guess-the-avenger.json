@@ -1,0 +1,110 @@
+{
+ "slug": "hzp24-quiz-guess-the-avenger",
+ "title": "Guess the Real-Life Avenger: 3 Animals, 3 Superpowers (Quiz) #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {},
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated. Quiz recap of facts already sourced in hzp2, hzp15 and hzp3.",
+ "sources": [
+  "Knell & Simmons, Proceedings of the Royal Society B (2010): Onthophagus taurus pulled up to 1,141x its body weight",
+  "Schorr et al., PLoS ONE (2014): Cuvier's beaked whale dive to 2,992 m",
+  "Taboada et al., Science 378:1315 (2022): resting glass frogs remove ~89% of their red blood cells from circulation and become 2–3x more transparent"
+ ],
+ "facts": [
+  "Ant-Man → dung beetle: pulled up to 1,141 times its body weight (Knell & Simmons, 2010).",
+  "Namor → Cuvier's beaked whale: a dive to 2,992 m on one breath (Schorr et al., 2014).",
+  "Invisible Woman → glass frog: hides ~89% of its red blood cells to turn almost see-through (Taboada et al., Science, 2022)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Final episode of the week! Guess the real-life Avenger! Three rounds. I'm winning ALL of them!",
+   "text_pt": "Último episódio da semana! Adivinhe o Vingador da vida real! Três rodadas. Eu vou ganhar TODAS!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Round one. This animal pulls one thousand one hundred and forty-one times its own weight. Which hero?",
+   "text_pt": "Rodada um. Este animal puxa mil cento e quarenta e uma vezes o próprio peso. Qual herói?"
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "THOR! He lifts a hammer!",
+   "text_pt": "THOR! Ele levanta um martelo!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Ant-Man. The dung beetle. Small hero, huge pull.",
+   "text_pt": "Homem-Formiga. O besouro-rola-bosta. Herói pequeno, puxada enorme."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Round two. This one dives two thousand nine hundred and ninety-two metres on a single breath.",
+   "text_pt": "Rodada dois. Este aqui mergulha dois mil novecentos e noventa e dois metros com um fôlego só."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Easy! Magneto! Metal sinks!",
+   "text_pt": "Fácil! Magneto! Metal afunda!"
+  },
+  {
+   "who": "hoot",
+   "tone": "laughs",
+   "text": "Namor. The beaked whale. Magneto was the sea turtle with the magnetic map.",
+   "text_pt": "Namor. A baleia-bicuda. O Magneto era a tartaruga com o mapa magnético."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Last round. This animal hides about eighty-nine percent of its red blood cells and turns almost see-through.",
+   "text_pt": "Última rodada. Este animal esconde uns oitenta e nove por cento das células vermelhas do sangue e fica quase transparente."
+  },
+  {
+   "who": "zip",
+   "tone": "whispers",
+   "text": "...The Invisible Woman. The glass frog.",
+   "text_pt": "...A Mulher Invisível. A perereca-de-vidro."
+  },
+  {
+   "who": "hoot",
+   "tone": "gasps",
+   "text": "Correct! Zip... you got one!",
+   "text_pt": "Certo! Zip... você acertou uma!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "ONE OUT OF THREE! Now give me back my lunch money!",
+   "text_pt": "UMA DE TRÊS! Agora devolve o meu dinheiro do lanche!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "That's not how quizzes work either, Zip.",
+   "text_pt": "Quiz também não funciona assim, Zip."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: back to Who Would Win! New duels every day!",
+   "text_pt": "Próximo: de volta ao Quem Vence! Duelos novos todo dia!"
+  }
+ ],
+ "module": "cartoon/duels/hzp24-quiz-guess-the-avenger.py"
+}

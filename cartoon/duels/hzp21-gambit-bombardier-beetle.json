@@ -1,0 +1,116 @@
+{
+ "slug": "hzp21-gambit-bombardier-beetle",
+ "title": "Real-Life Gambit: This Beetle Fires a 100 °C Spray in Rapid Pulses #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "bomb": "BOMBARDIER BEETLE"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Arndt, Moore, Lee & Ortiz, Science 348:563 (2015): 'Mechanistically analogous synthetic and natural pulse-jet systems' — synchrotron X-ray video of bombardier beetle spray (MIT)",
+  "National Geographic (2015): 'How this beetle creates 500 explosions per second' — 368 to 735 pulses per second, spray around 100 °C",
+  "MIT News (30 Apr 2015): two chemicals mixed in a reaction chamber; the pulsing may give the chamber walls time to cool (researchers' hypothesis)"
+ ],
+ "facts": [
+  "The bombardier beetle mixes two chemicals in a reaction chamber in its abdomen; the reaction heats its defensive spray to around 100 °C (MIT / Science, 2015).",
+  "X-ray video showed the spray comes out in pulses: about 368 to 735 per second (National Geographic).",
+  "Researchers think the pulsing may give the chamber walls time to cool between bursts."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "bomb": {
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Gambit! Explosive energy! My bet: fireworks! Boom! Pretty colours!",
+   "text_pt": "Gambit da vida real! Energia explosiva! Minha aposta: fogos de artifício! Bum! Cores lindas!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Fireworks need a match, Zip. This beetle carries its own chemistry set.",
+   "text_pt": "Fogos precisam de fósforo, Zip. Este besouro carrega o próprio kit de química."
+  },
+  {
+   "who": "bomb",
+   "tone": "mischievously",
+   "text": "Bombardier beetle. Please, don't stand behind me.",
+   "text_pt": "Besouro-bombardeiro. Por favor, não fique atrás de mim."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "It mixes two chemicals in a reaction chamber in its abdomen. The reaction heats the spray to around one hundred degrees Celsius.",
+   "text_pt": "Ele mistura dois químicos numa câmara de reação no abdômen. A reação esquenta o jato a uns cem graus Celsius."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "BOILING?!",
+   "text_pt": "FERVENDO?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "And it doesn't fire once. X-ray video showed hundreds of tiny pulses every second. Up to about seven hundred.",
+   "text_pt": "E não é um disparo só. Um vídeo de raio X mostrou centenas de pulsinhos por segundo. Até uns setecentos."
+  },
+  {
+   "who": "bomb",
+   "tone": "laughs",
+   "text": "Pop pop pop pop. Predators hate the encore.",
+   "text_pt": "Pá pá pá pá. Predador odeia o bis."
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "Okay, but how does it not cook itself?",
+   "text_pt": "Tá, mas como ele não se cozinha?"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Researchers think the pulsing gives the chamber walls a moment to cool between bursts.",
+   "text_pt": "Os pesquisadores acham que os pulsos dão um tempinho pras paredes da câmara esfriarem entre um disparo e outro."
+  },
+  {
+   "who": "bomb",
+   "tone": "whispers",
+   "text": "Zip. You're standing behind me.",
+   "text_pt": "Zip. Você tá atrás de mim."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts, nervous",
+   "text": "I'M MOVING! I'M MOVIIING!",
+   "text_pt": "TÔ SAINDO! TÔ SAAAINDO!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Gambit: the bombardier beetle.",
+   "text_pt": "Gambit da vida real: o besouro-bombardeiro."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Cyclops! I bet on a laser pointer!",
+   "text_pt": "Próximo: o Ciclope da vida real! Eu aposto num apontador laser!"
+  }
+ ],
+ "module": "cartoon/duels/hzp21-gambit-bombardier-beetle.py"
+}

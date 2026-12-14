@@ -1,0 +1,115 @@
+{
+ "slug": "hzp19-thor-vs-doom-eel-vs-pangolin",
+ "title": "Real-Life Thor vs Doom: Electric Eel vs Pangolin, Who Would Win? #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "eel": "ELECTRIC EEL",
+  "pangolin": "PANGOLIN"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated. Honest verdict: they live on different continents and would never meet.",
+ "sources": [
+  "de Santana et al., Nature Communications (2019): Electrophorus voltai discharges up to 860 V; electric eels live in South American rivers",
+  "Catania, PNAS 113:6979 (2016): 'Leaping eels electrify threats, supporting Humboldt's account of a battle with horses' (Vanderbilt University)",
+  "African Wildlife Foundation: pangolin scales are made of keratin and can be about 20% of body weight; pangolins live in Africa and Asia"
+ ],
+ "facts": [
+  "Electric eels (South American rivers) can discharge up to 860 V (de Santana et al., 2019) and have been filmed leaping out of the water to shock a threat (Catania, PNAS, 2016).",
+  "Pangolins (Africa and Asia) are covered in keratin scales that can make up about 20% of their body weight (AWF) and roll into a ball when threatened.",
+  "Honest verdict: they live on different continents and would never meet; in water the eel has the edge, on land the pangolin."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "eel": {
+   "voice_id": "2EiwWnXFnvU5JabPnv8n",
+   "speed": 1.0
+  },
+  "pangolin": {
+   "voice_id": "TxGEqnHWrfWFTfGW9XjX",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Real-life Thor versus real-life Doom! Electric eel versus pangolin! My lunch money is on DOOM!",
+   "text_pt": "Thor da vida real contra Doom da vida real! Poraquê contra pangolim! Meu dinheiro do lanche tá no DOOM!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Before anyone fights: electric eels live in South American rivers. Pangolins live in Africa and Asia. They would never meet.",
+   "text_pt": "Antes de qualquer briga: o poraquê vive nos rios da América do Sul. O pangolim vive na África e na Ásia. Eles nunca iam se encontrar."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "HYPOTHETICALLY, Hoot!",
+   "text_pt": "HIPOTETICAMENTE, Hoot!"
+  },
+  {
+   "who": "eel",
+   "tone": "mischievously",
+   "text": "Hypothetically? Eight hundred and sixty volts. And I don't just wait in the water.",
+   "text_pt": "Hipoteticamente? Oitocentos e sessenta volts. E eu não fico só esperando na água."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "True. A 2016 study filmed electric eels leaping out of the water and pressing against a threat to shock it.",
+   "text_pt": "É verdade. Um estudo de 2016 filmou poraquês pulando pra fora da água e encostando na ameaça pra dar o choque."
+  },
+  {
+   "who": "pangolin",
+   "tone": "proud",
+   "text": "And I'm wrapped in keratin scales. About a fifth of my weight. Good luck.",
+   "text_pt": "E eu sou coberto de escamas de queratina. Um quinto do meu peso. Boa sorte."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Armour stops teeth and claws. Nobody has tested it against an electric eel, and nobody should.",
+   "text_pt": "Armadura segura dente e garra. Ninguém testou contra um poraquê, e ninguém deveria."
+  },
+  {
+   "who": "pangolin",
+   "tone": "nervous",
+   "text": "So I just... roll into a ball and stay on land?",
+   "text_pt": "Então eu só... viro uma bola e fico em terra firme?"
+  },
+  {
+   "who": "eel",
+   "tone": "laughs",
+   "text": "And I stay in the river. Great fight.",
+   "text_pt": "E eu fico no rio. Que lutão."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Verdict: in the water, the eel. On land, the pangolin. In real life, they never meet. It's a draw.",
+   "text_pt": "Veredito: na água, o poraquê. Em terra, o pangolim. Na vida real, eles nunca se encontram. Empate."
+  },
+  {
+   "who": "zip",
+   "tone": "crying, shouts",
+   "text": "A DRAW?! On a draw, the house keeps my lunch money!",
+   "text_pt": "EMPATE?! No empate, a banca fica com o meu dinheiro do lanche!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Winter Soldier! I bet on a can opener!",
+   "text_pt": "Próximo: o Soldado Invernal da vida real! Eu aposto num abridor de latas!"
+  }
+ ],
+ "module": "cartoon/duels/hzp19-thor-vs-doom-eel-vs-pangolin.py"
+}

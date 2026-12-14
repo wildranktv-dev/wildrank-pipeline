@@ -1,0 +1,108 @@
+{
+ "slug": "hzp22-cyclops-archerfish",
+ "title": "Real-Life Cyclops: This Fish Shoots Down Bugs From 6 Body Lengths Away #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "fish": "ARCHERFISH"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Burnette & Ashley-Ross, Zoology (2015) (Wake Forest University): archerfish hit targets up to six times their body length away with little loss of force; the jet merges into a single blob just before impact, timed to the target distance (ScienceDaily, 20 Aug 2015)"
+ ],
+ "facts": [
+  "Archerfish spit a jet of water from under the surface to knock insects off leaves into the water.",
+  "In a 2015 study, archerfish hit targets up to six times their body length away with little loss of force (Burnette & Ashley-Ross, Zoology).",
+  "The fish adjusts the jet so it merges into a single blob just before impact."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "fish": {
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Cyclops! A beam from the face! My bet: a laser pointer! The cat goes crazy!",
+   "text_pt": "Ciclope da vida real! Um raio saindo da cara! Minha aposta: um apontador laser! O gato fica doido!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "A laser pointer doesn't knock anything down, Zip. This fish does. From underwater.",
+   "text_pt": "Apontador laser não derruba nada, Zip. Este peixe derruba. Debaixo d'água."
+  },
+  {
+   "who": "fish",
+   "tone": "proud",
+   "text": "Archerfish. I don't fish for bugs. I shoot them down.",
+   "text_pt": "Peixe-arqueiro. Eu não pesco inseto. Eu derrubo."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "It spits a jet of water at insects sitting on leaves above the surface. The bug falls in. Lunch.",
+   "text_pt": "Ele cospe um jato de água nos insetos parados nas folhas acima da superfície. O inseto cai. Almoço."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "From UNDER the water? But the light bends!",
+   "text_pt": "Debaixo d'ÁGUA? Mas a luz entorta!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "And it still hits. In a 2015 study, archerfish knocked down targets up to six times their body length away, with barely any loss of force.",
+   "text_pt": "E mesmo assim acerta. Num estudo de 2015, peixes-arqueiros derrubaram alvos a até seis vezes o tamanho do corpo, quase sem perder força."
+  },
+  {
+   "who": "fish",
+   "tone": "mischievously",
+   "text": "Trick shot: I time the jet so it bunches into one blob just before it hits.",
+   "text_pt": "Tiro de mestre: eu calculo o jato pra ele virar uma bolota só bem na hora de acertar."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Teach me! I'll practise with my water bottle!",
+   "text_pt": "Me ensina! Vou treinar com a minha garrafinha!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "You just spilled it all over the desk.",
+   "text_pt": "Você acabou de derramar tudo na mesa."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "...That was a warning shot.",
+   "text_pt": "...Foi um tiro de aviso."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Cyclops: the archerfish.",
+   "text_pt": "Ciclope da vida real: o peixe-arqueiro."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Professor X! I bet on my Wi-Fi router!",
+   "text_pt": "Próximo: o Professor X da vida real! Eu aposto no meu roteador de Wi-Fi!"
+  }
+ ],
+ "module": "cartoon/duels/hzp22-cyclops-archerfish.py"
+}
