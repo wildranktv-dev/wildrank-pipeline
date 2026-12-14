@@ -30,6 +30,9 @@ W, H, F, SR = E.W, E.H, 900.0, E.SR
 TARGET_Y = 760          # where the subject's face lands on screen (captions live on top)
 HUMANS = {"vo", "neto", "neta"}
 E.FN.setdefault("neta", DC.neta)
+# owner, 14/12/2026 ("está tudo aprovado"): the approved cast replaces the old neto and pote drawings
+E.FN["neto"] = lambda c, x, yb, s, expr, seed: DC.C.neto3(c, x, yb, s * 0.85, expr, seed)
+E.FN["pote"] = lambda c, x, yb, s, expr, seed: DC.pote_sorvete(c, x, yb, s, seed, mood=expr)
 E.NAMES.setdefault("neta", "NETA")
 
 # ---------------------------------------------------------------- moods
@@ -37,8 +40,8 @@ E.NAMES.setdefault("neta", "NETA")
 MOODS = {
     "ovo": dict(neutral="happy", happy="happy", excited="happy", sad="whisper", scared="panic", shout="panic", sneaky="whisper",
                 sarcastic="whisper", nervous="panic", dramatic="panic", love="happy"),
-    "pote": dict(neutral="proud", happy="proud", excited="proud", sad="busted", scared="busted", shout="busted", sneaky="sneaky",
-                 sarcastic="sneaky", nervous="busted", dramatic="busted", love="proud"),
+    "pote": dict(neutral="sarcastic", happy="happy", excited="excited", sad="sad", scared="scared", shout="shout", sneaky="smirk",
+                 sarcastic="sarcastic", nervous="nervous", dramatic="dramatic", love="happy"),
     "limao": dict(neutral="sarcastic", happy="sarcastic", excited="sarcastic", sad="nervous", scared="scared", shout="scared",
                   sneaky="sarcastic", sarcastic="sarcastic", nervous="nervous", dramatic="scared", love="sarcastic"),
     "tomate": dict(neutral="excited", happy="excited", excited="excited", sad="scared", scared="scared", shout="shout",
@@ -57,8 +60,8 @@ MOODS = {
                  sarcastic="sarcastic", nervous="nervous", dramatic="dramatic", love="happy", dead="sad"),
     "neta": dict(neutral="sly", happy="happy", excited="happy", sad="sad", scared="shout", shout="shout", sneaky="sly",
                  sarcastic="sly", nervous="sad", dramatic="shout", love="happy"),
-    "neto": dict(neutral="sly", happy="sly", excited="shout", sad="sad", scared="shout", shout="shout", sneaky="sly",
-                 sarcastic="sly", nervous="sad", dramatic="shout", love="sly"),
+    "neto": dict(neutral="bored", happy="happy", excited="happy", sad="sad", scared="shout", shout="shout", sneaky="sly",
+                 sarcastic="sly", nervous="sad", dramatic="shout", love="happy"),
 }
 TONE_MOOD = [("shout", "shout"), ("scream", "shout"), ("panick", "shout"), ("offended", "shout"), ("gasp", "scared"),
              ("nervous", "nervous"), ("whisper", "sneaky"), ("mischiev", "sneaky"), ("sarcas", "sarcastic"), ("sigh", "sad"),
