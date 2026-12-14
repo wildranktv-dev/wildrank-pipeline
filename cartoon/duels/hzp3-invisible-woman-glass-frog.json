@@ -1,0 +1,102 @@
+{
+ "slug": "hzp3-invisible-woman-glass-frog",
+ "title": "Real-Life Invisible Woman: This Frog Hides 89% of Its Blood #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "module": "cartoon/duels/hzp3-invisible-woman-glass-frog.py",
+ "names_en": {
+  "frog": "GLASS FROG"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Taboada, Delia et al., Science 378:1315–1320 (2022): 'Glassfrogs conceal blood in their liver to maintain transparency'",
+  "American Museum of Natural History / Duke University press releases, Dec 2022"
+ ],
+ "facts": [
+  "Resting glass frogs remove ~89% of their red blood cells from circulation and pack them in the liver, becoming 2–3x more transparent (Taboada et al., Science, 2022).",
+  "Researchers are studying how they avoid blood clots while doing it."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "frog": {
+   "voice_id": "jBpfuIE2acCO8z3wKNLl",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Invisible Woman! I bet on a ghost. Ghosts are animals, right?",
+   "text_pt": "Mulher Invisível da vida real! Eu aposto num fantasma. Fantasma é animal, né?"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "No. But there IS a frog you can see straight through.",
+   "text_pt": "Não. Mas EXISTE um sapinho que dá pra ver através dele."
+  },
+  {
+   "who": "frog",
+   "tone": "cheerfully",
+   "text": "Hi! Look at my belly. That's my heart. Say hi, heart!",
+   "text_pt": "Oi! Olha minha barriga. Aquele é meu coração. Dá oi, coração!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Glass frogs have see-through bellies. The problem is blood. Red blood gives you away.",
+   "text_pt": "As pererecas-de-vidro têm a barriga transparente. O problema é o sangue. Sangue vermelho entrega você."
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "So the blood ruins the invisibility?",
+   "text_pt": "Então o sangue estraga a invisibilidade?"
+  },
+  {
+   "who": "frog",
+   "tone": "whispers, mischievously",
+   "text": "Not when I sleep. Watch this.",
+   "text_pt": "Não quando eu durmo. Olha só."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "A 2022 study in Science found that sleeping glass frogs pack about eighty-nine percent of their red blood cells into the liver. They get two to three times more transparent.",
+   "text_pt": "Um estudo de 2022 na revista Science mostrou que, dormindo, elas guardam cerca de oitenta e nove por cento das hemácias no fígado. Ficam de duas a três vezes mais transparentes."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "It HIDES its BLOOD?! In its LIVER?!",
+   "text_pt": "Ela ESCONDE o SANGUE?! No FÍGADO?!"
+  },
+  {
+   "who": "frog",
+   "tone": "sighs, cheerfully",
+   "text": "Mirror-coated liver. Very fashionable.",
+   "text_pt": "Fígado revestido de espelhinhos. Muito chique."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Real-life Invisible Woman: the glass frog. Doctors are even studying how it avoids blood clots.",
+   "text_pt": "Mulher Invisível da vida real: a perereca-de-vidro. Médicos até estudam como ela evita coágulos."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Falcon! My bet? A pigeon with a jetpack!",
+   "text_pt": "Próximo: o Falcão da vida real! Minha aposta? Um pombo de mochila a jato!"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Hoot & Zip — "Real-Life Powers" mini-series (owner, 14/12/2026: shorts comparing animals with the powers of the
+heroes of the film releasing on 18/12). Original animal drawings only, in the same hand-drawn style as design_duel.py.
+No film character, costume, logo or prop is ever drawn: the heroes exist only as words.
+
+expr for every animal: talk, smug, proud, scared.
+
+    python cartoon/design_powers.py out.png
+"""
+import math
+import random
+import sys
+from pathlib import Path
+
+import cairocffi as cairo
+
+sys.path.insert(0, str(Path(__file__).parent))
+import design_c as C  # noqa: E402
+from design_b import INK, ell, line, shape, smooth, eye, mouth, label, paper  # noqa: E402
+
+LW = 3.2
+
+
+def _mouth(c, x, y, w, expr, seed, open_talk=True):
+    kind = {"smug": "smirk", "proud": "grin", "scared": "sad"}.get(expr, "grin")
+    if expr == "talk":
+        mouth(c, x, y, w, "scream", seed, lw=LW, open_=0.45)
+    else:
+        mouth(c, x, y, w, kind, seed, lw=LW)
+
+
+def eel(c, x, yb, s, expr, seed, t=0.0):
+    """Electric eel (Electrophorus voltai): long olive-grey body, orange belly, sparks when proud/talk."""
+    col, belly = (0.38, 0.42, 0.36), (0.95, 0.6, 0.3)
+    pts = [(x - 280 * s + k * 40 * s, yb - 60 * s - 40 * s * math.sin(k * 0.7 + t * 3)) for k in range(12)]
+    line(c, smooth(pts, 6, False), 70 * s, seed, INK)
+    line(c, smooth(pts, 6, False), 62 * s, seed + 1, col)
+    line(c, smooth([(px, py + 18 * s) for px, py in pts], 6, False), 18 * s, seed + 2, belly)
+    hx, hy = pts[-1]
+    head = smooth([(hx - 40 * s, hy - 40 * s), (hx + 50 * s, hy - 45 * s), (hx + 95 * s, hy - 5 * s), (hx + 60 * s, hy + 40 * s), (hx - 40 * s, hy + 38 * s)], 5)
+    shape(c, head, col, LW + 0.4, seed + 3)
+    C.soft(c, head, (0.1, 0.12, 0.1), 0.18)
+    lid = {"smug": 0.5, "scared": 0.0}.get(expr, 0.15)
+    eye(c, hx + 30 * s, hy - 18 * s, 20 * s, (0.4, 0) if expr != "scared" else (-0.5, 0), lid, -0.2 if expr == "smug" else 0, bag=False, skin=col, seed=seed + 4, lw=LW, pupil=0.3)
+    _mouth(c, hx + 55 * s, hy + 18 * s, 55 * s, expr, seed + 5)
+    if expr in ("proud", "talk"):
+        r = random.Random(seed + int(t * 8))
+        for k in range(7):  # lightning sparks along the body
+            px, py = pts[r.randrange(len(pts))]
+            zz = [(px, py - 40 * s)]
+            for j in range(4):
+                zz.append((zz[-1][0] + r.uniform(-22, 22) * s, zz[-1][1] - r.uniform(18, 30) * s))
+            line(c, zz, 4, seed + 10 + k, (1.0, 0.9, 0.2))
+    if expr == "scared":
+        C.sweat(c, hx + 70 * s, hy - 60 * s, s, 2, seed + 9)
+
+
+def glassfrog(c, x, yb, s, expr, seed, clear=0.0):
+    """Glass frog: lime green back, see-through belly. clear 0..1 = how transparent (sleeping = clearer)."""
+    col = (0.62, 0.86, 0.35)
+    a = 1.0 - 0.75 * clear
+    body = smooth([(x - 120 * s, yb), (x - 140 * s, yb - 90 * s), (x - 80 * s, yb - 170 * s), (x + 80 * s, yb - 170 * s), (x + 140 * s, yb - 90 * s), (x + 120 * s, yb)], 6)
+    c.save(); c.push_group()
+    shape(c, body, col, LW + 0.4, seed)
+    bel = ell(x, yb - 55 * s, 80 * s, 45 * s, 24)
+    shape(c, bel, (0.85, 0.93, 0.88), 2.4, seed + 1)
+    # organs visible through the belly (heart red fades as it "hides" the blood)
+    shape(c, ell(x - 20 * s, yb - 60 * s, 18 * s, 14 * s, 14), (0.85 - 0.3 * clear, 0.25 + 0.5 * clear, 0.3 + 0.5 * clear), 1.8, seed + 2)
+    shape(c, ell(x + 25 * s, yb - 50 * s, 26 * s, 16 * s, 14), (0.75, 0.78, 0.82), 1.8, seed + 3)
+    for k in range(6):
+        c.set_source_rgba(0.95, 0.85, 0.4, 0.9); c.arc(x + (k - 2.5) * 38 * s, yb - 135 * s + 12 * math.sin(k) * s, 7 * s, 0, 7); c.fill()
+    c.pop_group_to_source(); c.paint_with_alpha(a); c.restore()
+    for side in (-1, 1):  # legs + toe pads stay visible
+        line(c, smooth([(x + side * 110 * s, yb - 20 * s), (x + side * 170 * s, yb - 10 * s), (x + side * 190 * s, yb)], 3, False), 18 * s, seed + 5 + side, col)
+        for k in range(3):
+            c.set_source_rgb(*col); c.arc(x + side * (180 + k * 14) * s, yb + 2, 8 * s, 0, 7); c.fill()
+    for side in (-1, 1):  # big eyes on top, always fully visible
+        shape(c, ell(x + side * 62 * s, yb - 175 * s, 40 * s, 38 * s, 24), col, LW, seed + 8 + side)
+        lid = {"smug": 0.45, "scared": 0.0}.get(expr, 0.1)
+        eye(c, x + side * 62 * s, yb - 178 * s, 30 * s, (0.2 * side, 0) if expr != "scared" else (-0.4, -0.2), lid, 0, bag=False, skin=col, seed=seed + 10 + side, lw=LW, pupil=0.32)
+    _mouth(c, x, yb - 115 * s, 120 * s, expr, seed + 12)
+
+
+def falcon(c, x, yb, s, expr, seed, dive=False):
+    """Peregrine falcon: slate-blue back, barred cream chest, dark 'helmet' head, yellow beak base."""
+    col, chest, helm = (0.42, 0.48, 0.6), (0.96, 0.92, 0.82), (0.2, 0.22, 0.3)
+    c.save()
+    if dive:
+        c.translate(x, yb - 150 * s); c.rotate(0.9); c.translate(-x, -(yb - 150 * s))
+    wl = 120 if not dive else 40
+    for side in (-1, 1):
+        shape(c, smooth([(x + side * 50 * s, yb - 200 * s), (x + side * (90 + wl) * s, yb - 230 * s), (x + side * (60 + wl * 0.9) * s, yb - 160 * s), (x + side * 60 * s, yb - 110 * s)], 4), col, LW, seed + side)
+    body = smooth([(x - 70 * s, yb - 30 * s), (x - 85 * s, yb - 170 * s), (x - 55 * s, yb - 250 * s), (x + 55 * s, yb - 250 * s), (x + 85 * s, yb - 170 * s), (x + 70 * s, yb - 30 * s), (x, yb)], 6)
+    shape(c, body, col, LW + 0.4, seed + 3)
+    bel = ell(x, yb - 110 * s, 55 * s, 85 * s, 26)
+    shape(c, bel, chest, 2.4, seed + 4)
+    for k in range(5):
+        line(c, [(x - 35 * s, yb - 70 * s - k * 25 * s), (x + 35 * s, yb - 70 * s - k * 25 * s)], 2, seed + 5 + k, (0.4, 0.4, 0.45))
+    hy = yb - 290 * s
+    head = ell(x, hy, 75 * s, 65 * s, 30)
+    shape(c, head, chest, LW + 0.4, seed + 10)
+    shape(c, smooth([(x - 75 * s, hy + 5 * s), (x - 70 * s, hy - 45 * s), (x, hy - 68 * s), (x + 70 * s, hy - 45 * s), (x + 75 * s, hy + 5 * s), (x + 40 * s, hy - 10 * s), (x - 40 * s, hy - 10 * s)], 4), helm, LW, seed + 11)
+    for side in (-1, 1):
+        shape(c, smooth([(x + side * 40 * s, hy - 10 * s), (x + side * 55 * s, hy + 45 * s), (x + side * 30 * s, hy + 40 * s)], 3), helm, 2.4, seed + 12 + side)
+        lid = {"smug": 0.4, "scared": 0.0, "proud": 0.25}.get(expr, 0.1)
+        shape(c, ell(x + side * 30 * s, hy - 5 * s, 22 * s, 22 * s, 16), (0.98, 0.85, 0.3), 2.2, seed + 14 + side)
+        eye(c, x + side * 30 * s, hy - 5 * s, 17 * s, (0.3, 0) if expr != "scared" else (0, -0.5), lid, side * 0.25 if expr == "proud" else 0, bag=False, skin=chest, seed=seed + 16 + side, lw=LW, pupil=0.4)
+    shape(c, [(x - 18 * s, hy + 18 * s), (x + 18 * s, hy + 18 * s), (x + 4 * s, hy + 52 * s)], (0.95, 0.8, 0.25), 2.4, seed + 18)
+    if expr == "talk":
+        shape(c, ell(x, hy + 36 * s, 10 * s, 7 * s, 10), (0.5, 0.15, 0.15), 1.8, seed + 19)
+    if dive:
+        for k in range(5):
+            line(c, [(x - 60 * s + k * 30 * s, yb - 420 * s), (x - 60 * s + k * 30 * s, yb - 560 * s)], 3, seed + 30 + k, (1, 1, 1))
+    c.restore()
+
+
+def beetle(c, x, yb, s, expr, seed, pull=0.0):
+    """Horned dung beetle (Onthophagus taurus): glossy black-bronze, two curved horns, six legs."""
+    col, hi = (0.22, 0.2, 0.18), (0.55, 0.45, 0.3)
+    for k in range(3):
+        for side in (-1, 1):
+            line(c, smooth([(x + side * 50 * s, yb - 60 * s - k * 30 * s), (x + side * (110 + 10 * k) * s, yb - 40 * s - k * 30 * s + 10 * pull * s), (x + side * (130 + 10 * k) * s, yb)], 3, False), 9 * s + 1, seed + k * 2 + side, INK)
+    body = ell(x, yb - 90 * s, 105 * s, 80 * s, 36)
+    shape(c, body, col, LW + 0.4, seed + 10)
+    line(c, [(x, yb - 170 * s), (x, yb - 12 * s)], 2.2, seed + 11, (0.45, 0.4, 0.35))
+    c.set_source_rgba(*hi, 0.55); c.arc(x - 40 * s, yb - 125 * s, 22 * s, 0, 7); c.fill()
+    hx, hy = x, yb - 190 * s
+    shape(c, ell(hx, hy, 70 * s, 50 * s, 28), col, LW + 0.4, seed + 12)
+    for side in (-1, 1):  # two horns curving back
+        line(c, smooth([(hx + side * 35 * s, hy - 30 * s), (hx + side * 55 * s, hy - 95 * s), (hx + side * 30 * s, hy - 130 * s)], 3, False), 12 * s + 2, seed + 13 + side, INK)
+        line(c, smooth([(hx + side * 35 * s, hy - 30 * s), (hx + side * 55 * s, hy - 95 * s), (hx + side * 30 * s, hy - 130 * s)], 3, False), 8 * s, seed + 15 + side, col)
+        lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.1)
+        shape(c, ell(hx + side * 30 * s, hy - 5 * s, 22 * s, 22 * s, 16), (0.96, 0.93, 0.85), 2.2, seed + 17 + side)
+        eye(c, hx + side * 30 * s, hy - 5 * s, 18 * s, (0, 0.1) if expr != "scared" else (0, -0.5), lid, side * 0.2 if expr == "proud" else 0, bag=False, skin=(0.96, 0.93, 0.85), seed=seed + 19 + side, lw=LW, pupil=0.38)
+    _mouth(c, hx, hy + 28 * s, 60 * s, expr, seed + 21)
+    if expr == "scared":
+        C.sweat(c, hx + 70 * s, hy - 40 * s, s, 2, seed + 22)
+
+
+def ironsnail(c, x, yb, s, expr, seed, glint=0.0):
+    """Scaly-foot snail (Chrysomallon squamiferum): dark metallic shell, foot covered in iron-black scales."""
+    shell, scale, skin = (0.3, 0.27, 0.25), (0.18, 0.18, 0.2), (0.86, 0.72, 0.6)
+    foot = smooth([(x - 150 * s, yb), (x + 170 * s, yb), (x + 200 * s, yb - 40 * s), (x + 150 * s, yb - 70 * s), (x - 140 * s, yb - 60 * s)], 5)
+    shape(c, foot, scale, LW + 0.4, seed)
+    r = random.Random(seed)
+    for k in range(18):  # the iron scales
+        px, py = x - 130 * s + k * 17 * s, yb - 18 * s - r.uniform(0, 30) * s
+        shape(c, [(px - 9 * s, py), (px, py - 16 * s), (px + 9 * s, py), (px, py + 8 * s)], (0.28, 0.28, 0.32), 1.4, seed + 1 + k)
+    sh = ell(x - 30 * s, yb - 150 * s, 120 * s, 105 * s, 40)
+    shape(c, sh, shell, LW + 0.4, seed + 30)
+    line(c, [(x - 30 * s + 100 * s * math.cos(a) * (1 - a / 16), yb - 150 * s + 90 * s * math.sin(a) * (1 - a / 16)) for a in [k * 0.3 for k in range(50)]], 3, seed + 31, (0.55, 0.52, 0.5))
+    c.set_source_rgba(1, 1, 1, 0.35 + 0.5 * glint); c.arc(x - 70 * s, yb - 200 * s, 18 * s, 0, 7); c.fill()
+    hx, hy = x + 170 * s, yb - 90 * s
+    shape(c, ell(hx, hy, 50 * s, 42 * s, 22), skin, LW, seed + 32)
+    for k, side in enumerate((-1, 1)):
+        line(c, [(hx + side * 18 * s, hy - 35 * s), (hx + side * 28 * s, hy - 100 * s)], 7 * s + 1, seed + 33 + k, skin)
+        lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.1)
+        shape(c, ell(hx + side * 28 * s, hy - 110 * s, 20 * s, 20 * s, 16), (0.97, 0.95, 0.9), 2.2, seed + 35 + k)
+        eye(c, hx + side * 28 * s, hy - 110 * s, 16 * s, (0.2, 0.2) if expr != "scared" else (0, -0.5), lid, 0, bag=False, skin=(0.97, 0.95, 0.9), seed=seed + 37 + k, lw=LW, pupil=0.38)
+    _mouth(c, hx + 10 * s, hy + 12 * s, 50 * s, expr, seed + 40)
+
+
+def sheet(out):
+    W, H = 2000, 1150
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "HOOT & ZIP — Real-Life Powers: os 5 animais (todas as expressões têm pupila)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    eel(c, 330, 420, 0.9, "proud", 1); label(c, "enguia-elétrica · orgulhosa", 330, 470, 22)
+    eel(c, 330, 680, 0.7, "scared", 2); label(c, "· com medo", 330, 720, 22)
+    glassfrog(c, 900, 420, 1.0, "talk", 3, 0.0); label(c, "perereca-de-vidro · acordada", 900, 470, 22)
+    glassfrog(c, 900, 720, 1.0, "smug", 4, 1.0); label(c, "· dormindo (transparente)", 900, 760, 22)
+    falcon(c, 1350, 460, 0.95, "proud", 5); label(c, "falcão-peregrino", 1350, 500, 22)
+    falcon(c, 1750, 640, 0.8, "talk", 6, dive=True); label(c, "· mergulho", 1750, 700, 22)
+    beetle(c, 450, 1080, 1.0, "smug", 7); label(c, "besouro-rola-bosta (O. taurus)", 450, 1120, 22)
+    ironsnail(c, 1150, 1080, 0.95, "proud", 8, 1.0); label(c, "caramujo-de-pé-escamoso", 1150, 1120, 22)
+    ironsnail(c, 1700, 1080, 0.7, "scared", 9); label(c, "· com medo", 1700, 1120, 22)
+    surf.write_to_png(out)
+
+
+if __name__ == "__main__":
+    sheet(sys.argv[1] if len(sys.argv) > 1 else "/tmp/powers.png")

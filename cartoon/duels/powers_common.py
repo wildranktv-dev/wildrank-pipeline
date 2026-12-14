@@ -1,0 +1,229 @@
+"""Shared direction helpers for the Hoot & Zip "Real-Life Powers" mini-series (owner, 14/12/2026).
+Each episode module (cartoon/duels/hzpN-*.py) calls build(tl, K, CFG) with its own per-line shot list, habitat,
+cards and texts, so every episode keeps its own staging and jokes. Heroes are only named in text, never drawn.
+"""
+import math
+import sys
+from pathlib import Path
+
+import cairocffi as cairo
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import design_b as D  # noqa: E402
+import design_powers as DP  # noqa: E402
+import episode_fridge as FR  # noqa: E402
+from scene_test import Cam, lerp, ease  # noqa: E402
+
+RED = (0.6, 0.14, 0.12)
+
+
+def studio(K):
+    """Same set as the duels, but the sign reads REAL-LIFE POWERS."""
+    def fn(c, cam, t, seed):
+        c.set_source_rgb(0.18, 0.2, 0.34); c.paint()
+        cx, cy = cam.p(0, 2.2, 7)
+        for k in range(14):
+            a = k * 2 * math.pi / 14 + t * 0.15
+            c.move_to(cx, cy); c.line_to(cx + 1400 * math.cos(a), cy + 1400 * math.sin(a)); c.line_to(cx + 1400 * math.cos(a + 0.18), cy + 1400 * math.sin(a + 0.18)); c.close_path()
+            c.set_source_rgba(0.7, 0.85, 1, 0.07); c.fill()
+        sx, sy = cam.p(-1.3, 2.9, 7); ex_, ey = cam.p(1.3, 1.5, 7)
+        D.shape(c, [(sx, sy), (ex_, sy), (ex_, ey), (sx, ey)], (0.95, 0.85, 0.35), 4, seed)
+        sc = cam.scale(7) / 300
+        K.text(c, "HOOT & ZIP", (sx + ex_) / 2, sy + (ey - sy) * 0.45, 120 * sc, RED)
+        K.text(c, "REAL-LIFE POWERS", (sx + ex_) / 2, sy + (ey - sy) * 0.85, 58 * sc, D.INK)
+        yf = cam.p(0, 0, 7)[1]
+        c.set_source_rgb(0.28, 0.25, 0.34); c.rectangle(0, yf, K.W, K.H); c.fill()
+        for i in range(-10, 11):
+            D.line(c, [cam.p(i * 0.5, 0, 1.0), cam.p(i * 0.5, 0, 7)], 1.2, seed + 20 + i, (0.5, 0.45, 0.55), 0.2)
+    return fn
+
+
+# ---------- habitats ----------
+def hab_river(K):
+    return lambda c, t, s: K.river(c, t, 0.5, s)
+
+
+def hab_rainforest(K):
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.12, 0.3, 0.22); g.add_color_stop_rgb(1, 0.05, 0.16, 0.12)
+        c.set_source(g); c.paint()
+        for k in range(9):
+            x = (k * 151) % K.W
+            D.line(c, [(x, K.H), (x + 30 * math.sin(k), 0)], 14, s + k, (0.08, 0.2, 0.14))
+        for k in range(5):  # big leaves; the frog sits on the middle one
+            cx, cy = 140 + k * 200, 700 + 260 * ((k * 7) % 3) / 2
+            D.shape(c, D.smooth([(cx - 160, cy), (cx, cy - 70), (cx + 170, cy - 10), (cx, cy + 60)], 5), (0.3, 0.62, 0.3), 3, s + 10 + k)
+        D.shape(c, D.smooth([(140, 1110), (540, 980), (960, 1060), (560, 1200)], 5), (0.42, 0.75, 0.35), 4, s + 30)
+        D.line(c, [(200, 1100), (900, 1060)], 3, s + 31, (0.25, 0.5, 0.25))
+        for k in range(14):  # night drizzle / fireflies
+            c.set_source_rgba(1, 0.95, 0.6, 0.5 + 0.4 * math.sin(t * 3 + k)); c.arc((k * 233) % K.W, (k * 377) % 650 + 60, 4, 0, 7); c.fill()
+    return fn
+
+
+def hab_sky(K):
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.45, 0.68, 0.95); g.add_color_stop_rgb(1, 0.85, 0.93, 1.0)
+        c.set_source(g); c.paint()
+        for k in range(5):
+            y = (200 + k * 330 - t * 900) % (K.H + 300) - 150
+            D.shape(c, D.ell((k * 290) % K.W + 60, y, 140, 45, 24), (1, 1, 1), 2, s + k)
+        D.shape(c, [(0, K.H), (0, 1500), (260, 1420), (420, 1560), (K.W, 1480), (K.W, K.H)], (0.45, 0.5, 0.42), 3, s + 20)
+    return fn
+
+
+def hab_soil(K):
+    def fn(c, t, s):
+        c.set_source_rgb(0.42, 0.3, 0.2); c.paint()
+        c.set_source_rgb(0.55, 0.75, 0.4); c.rectangle(0, 0, K.W, 250); c.fill()
+        D.line(c, [(0, 250), (K.W, 250)], 4, s)
+        for k in range(40):
+            c.set_source_rgba(0.3, 0.2, 0.12, 0.6); c.arc((k * 197) % K.W, 300 + (k * 431) % 1500, 6 + k % 5, 0, 7); c.fill()
+        D.shape(c, D.smooth([(60, 1000), (K.W - 60, 960), (K.W - 40, 1180), (80, 1200)], 5), (0.3, 0.2, 0.13), 3, s + 1)  # the tunnel
+    return fn
+
+
+def hab_deepsea(K):
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.02, 0.06, 0.16); g.add_color_stop_rgb(1, 0.05, 0.1, 0.2)
+        c.set_source(g); c.paint()
+        for k, (x, w) in enumerate(((120, 90), (820, 120))):  # black smokers
+            D.shape(c, [(x - w, 1300), (x - w * 0.4, 700), (x + w * 0.4, 700), (x + w, 1300)], (0.2, 0.18, 0.18), 3, s + k)
+            for j in range(6):
+                y = 700 - ((t * 120 + j * 90) % 540)
+                c.set_source_rgba(0.15, 0.15, 0.17, 0.55); c.arc(x + 20 * math.sin(t + j), y, 40 + j * 8, 0, 7); c.fill()
+        c.set_source_rgb(0.15, 0.13, 0.13); c.rectangle(0, 1250, K.W, K.H); c.fill()
+        D.line(c, [(0, 1250), (K.W, 1250)], 4, s + 9)
+        K.text(c, "~2,400–2,900 m deep", K.W / 2, 1680, 34, (0.75, 0.8, 0.9))
+    return fn
+
+
+HABS = {"river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea}
+
+
+def build(tl, K, CFG):
+    """CFG: animal (key in tl 'who'), draw (DP function name), pos (x, yb, s), hab, title (2 lines), verdict (2 lines),
+    next (2 lines), cards [{title, rows}], shots [one dict per timeline item, see the episode modules]."""
+    K.studio = studio(K)
+    W, H = K.W, K.H
+    draw = getattr(DP, CFG["draw"])
+    hab = HABS[CFG["hab"]](K)
+    HOOT, ZIP = K.HOOT, K.ZIP
+    S = lambda i: tl[i]["start"]  # noqa: E731
+    talking = lambda i, t: tl[i]["start"] <= t <= tl[i]["end"] and (t * 7) % 1 < 0.55  # noqa: E731
+
+    def hosts(moods):
+        return [{"n": "hoot", "X": HOOT[0], "Y": 0, "Z": HOOT[2], "size": 0.95, "expr": moods[0], "lean": 0, "rot": 0, "extra": {}},
+                {"n": "zip", "X": ZIP[0], "Y": 0, "Z": ZIP[2], "size": 1.0, "expr": moods[1], "lean": 0, "rot": 0, "extra": {}}]
+
+    cams = {"wide": lambda u: Cam(0.05, 1.05, 600, lerp(1.2, 1.7, ease(u))),
+            "hoot": lambda u: Cam(HOOT[0] + 0.05, 1.05, 640, lerp(2.4, 2.6, u)),
+            "zip": lambda u: Cam(ZIP[0] - 0.05, 1.0, 650, lerp(2.3, 2.6, u)),
+            "zipx": lambda u: Cam(ZIP[0], 1.15, 600, 2.95)}
+
+    def card(c, spec, u, seed):
+        if spec.get("rows"):
+            K.card_bars(c, spec["title"], spec["rows"], u, seed)
+        else:  # big single-number card
+            c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(40, 330, W - 80, 260); c.fill()
+            D.line(c, [(40, 330), (W - 40, 330), (W - 40, 590), (40, 590)], 4, seed, closed=True)
+            K.text(c, spec["title"], W / 2, 400, 40, RED)
+            K.text(c, spec["big"], W / 2, 500, 78 if len(spec["big"]) < 14 else 56, D.INK)
+            if spec.get("small"):
+                K.text(c, spec["small"], W / 2, 560, 28, (0.35, 0.33, 0.3))
+
+    def banner(c, lines, col=RED):
+        c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(0, 330, W, 230); c.fill()
+        K.text(c, lines[0], W / 2, 420, min(64, 1000 / max(1, len(lines[0]))), col)
+        K.text(c, lines[1], W / 2, 510, min(40, 1150 / max(1, len(lines[1]))), D.INK)
+
+    out = []
+    for i, sp in enumerate(CFG["shots"]):
+        k = sp["k"]
+        t0 = 0.0 if i == 0 else S(i) - sp.get("lead", 0.0)
+        if k == "cut":
+            def drawfn(c, t, u, b, i=i, sp=sp):
+                hab(c, t, 40 + b)
+                x, yb, s = sp.get("pos", CFG["pos"])
+                z = sp.get("zoom", 0.0)
+                if z:
+                    zz = 1 + z * ease(u)
+                    c.save(); c.translate(x, yb); c.scale(zz, zz); c.translate(-x, -yb)
+                expr = sp.get("expr", "smug")
+                if tl[i].get("who") == CFG["animal"] and talking(i, t):
+                    expr = "talk"
+                kw = dict(sp.get("state", {}))
+                if "anim" in sp:  # a state that animates over the shot, e.g. {"clear": [0, 1]}
+                    for key, (a, b2) in sp["anim"].items():
+                        kw[key] = lerp(a, b2, ease(min(1.0, u * 1.4)))
+                if CFG["draw"] in ("eel",):
+                    kw.setdefault("t", t)
+                draw(c, x, yb, s, expr, 50 + b, **kw)
+                if z:
+                    c.restore()
+                if sp.get("card") is not None and u > sp.get("card_at", 0.25):
+                    card(c, CFG["cards"][sp["card"]], (u - sp.get("card_at", 0.25)) / (1 - sp.get("card_at", 0.25)), 60 + b)
+                if sp.get("fx") == "flash" and (t * 6) % 1 < 0.3:
+                    c.set_source_rgba(1, 1, 0.6, 0.25); c.paint()
+            out.append((t0, (lambda d: (lambda t, u: (Cam(0, 1, 640, 0), [], {"room": "cut", "draw": d})))(drawfn)))
+        else:
+            ov = sp.get("ov")
+
+            def overlay(c, t, b, ov=ov, i=i):
+                if ov == "title" and t - S(i) < 3.4:
+                    banner(c, CFG["title"])
+                elif ov == "verdict":
+                    banner(c, CFG["verdict"])
+                    FR.confetti_post(c, t)
+                elif ov == "tears":
+                    K.C_tears(c, t, b)
+            ex = {"overlay": overlay} if ov else {}
+            if sp.get("shake"):
+                ex["shake"] = sp["shake"]
+            moods = tuple(sp.get("moods", ("neutral", "excited")))
+
+            def fn(t, u, cam_fn=cams[k], moods=moods, ex=ex):
+                cam = cam_fn(u)
+                e = {"room": "studio", "post": lambda c, t_, b, cam=cam: K.desk(c, cam, 700 + b)}
+                e.update(ex)
+                return cam, hosts(moods), e
+            out.append((t0, fn))
+    # end card: the next real-life power
+    out.append((tl[-1]["end"] + 0.25, lambda t, u: (Cam(0.05, 1.05, 600, lerp(1.5, 1.9, u)), hosts(("sarcastic", "excited")),
+                                                    {"room": "studio", "post": lambda c, t_, b: K.desk(c, Cam(0.05, 1.05, 600, 1.7), 700 + b),
+                                                     "overlay": lambda c, t_, b: banner(c, CFG["next"])})))
+    return out
+
+
+def sfx(tl, K, verdict_line, zap_lines=()):
+    """Music bed under the dialogue, whoosh on each cut, optional zaps, ta-da on the verdict, loop sting at the end."""
+    import wave
+    import numpy as np
+    SR = K.SR
+    MU = K.MU
+
+    def fn(path, tl_, total):
+        n = int((total + 0.5) * SR)
+        out = np.zeros(n, np.float32)
+        rng = np.random.default_rng(11)
+        spoken = [(it["start"], it["end"]) for it in tl if it.get("who")]
+        out += MU.bed(total + 0.5, spoken, tl[verdict_line]["start"] - 0.2)[:n]
+
+        def add(t0, sig, g):
+            s0 = int(t0 * SR); e = min(n, s0 + len(sig))
+            if s0 < n:
+                out[s0:e] += g * sig[: e - s0]
+        lp = lambda x, k: np.convolve(x, np.ones(k) / k, mode="same")  # noqa: E731
+        for i in range(1, len(tl)):
+            L = int(0.3 * SR)
+            add(max(0, tl[i]["start"] - 0.15), (lp(rng.standard_normal(L), 14) * np.sin(np.linspace(0, np.pi, L)) ** 2).astype(np.float32), 0.12)
+        for i in zap_lines:
+            L = int(0.35 * SR); tt = np.arange(L) / SR
+            z = (np.sign(np.sin(2 * np.pi * 180 * tt)) * 0.4 + lp(rng.standard_normal(L), 2) * 0.6) * np.exp(-tt / 0.12)
+            add(tl[i]["start"] + 0.3, z.astype(np.float32), 0.35)
+        add(tl[verdict_line]["start"], MU.jingle("final_feliz"), 0.4)
+        add(tl[-1]["end"] + 0.3, MU.jingle("loop"), 0.5)
+        out[:] = np.clip(out, -1, 1)
+        with wave.open(str(path), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+            w.writeframes((out * 32767).astype(np.int16).tobytes())
+    return fn

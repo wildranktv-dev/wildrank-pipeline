@@ -1,0 +1,102 @@
+{
+ "slug": "hzp4-falcon-peregrine",
+ "title": "Real-Life Falcon? This Bird Dives at Over 320 km/h #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "module": "cartoon/duels/hzp4-falcon-peregrine.py",
+ "names_en": {
+  "falcon": "PEREGRINE FALCON"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Guinness World Records: Fastest bird (diving) — ~320 km/h estimated; 389 km/h in experimental dives (Frightful, 1999)",
+  "Live Science, 'Fastest flying animal' (2018 Journal of Comparative Physiology A study)"
+ ],
+ "facts": [
+  "Peregrine falcons are estimated to exceed 320 km/h in a hunting dive (Guinness World Records).",
+  "A trained falcon, Frightful, was clocked at ~389 km/h in 1999 diving from a plane; some ornithologists question whether wild dives reach that."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "falcon": {
+   "voice_id": "ODq5zmih8GrVes37Dizd",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Real-life Falcon! The hero has metal wings. I bet on a pigeon with a JETPACK!",
+   "text_pt": "Falcão da vida real! O herói tem asas de metal. Eu aposto num pombo de MOCHILA A JATO!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "The real one doesn't need a jetpack. It is literally called a falcon.",
+   "text_pt": "O de verdade não precisa de mochila a jato. Ele se chama literalmente falcão."
+  },
+  {
+   "who": "falcon",
+   "tone": "dramatically",
+   "text": "Peregrine falcon. Fastest animal on the planet. You may clap now.",
+   "text_pt": "Falcão-peregrino. O animal mais rápido do planeta. Podem aplaudir."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "In a hunting dive called a stoop, peregrines are estimated to pass three hundred and twenty kilometers per hour.",
+   "text_pt": "Num mergulho de caça, peregrinos passam de trezentos e vinte quilômetros por hora, segundo as estimativas."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "That's three times highway speed!",
+   "text_pt": "É três vezes a velocidade da estrada!"
+  },
+  {
+   "who": "falcon",
+   "tone": "sarcastic",
+   "text": "And my record? Three hundred and eighty-nine. Ask Guinness.",
+   "text_pt": "E meu recorde? Trezentos e oitenta e nove. Pergunta pro Guinness."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "A trained falcon named Frightful was clocked at about three hundred and eighty-nine in 1999, diving from a plane. Some scientists think wild dives are slower.",
+   "text_pt": "Uma falcoa treinada chamada Frightful foi medida a uns trezentos e oitenta e nove em 1999, mergulhando de um avião. Alguns cientistas acham que no mundo selvagem é menos."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "Does it at least have brakes?",
+   "text_pt": "Pelo menos tem freio?"
+  },
+  {
+   "who": "falcon",
+   "tone": "laughs",
+   "text": "Brakes are for pigeons.",
+   "text_pt": "Freio é coisa de pombo."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Falcon: the peregrine falcon. No suit required.",
+   "text_pt": "Falcão da vida real: o falcão-peregrino. Sem traje nenhum."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Thing! I bet on... a rock. Rocks are animals, right?",
+   "text_pt": "Próximo: o Coisa da vida real! Eu aposto numa... pedra. Pedra é animal, né?"
+  }
+ ]
+}
