@@ -144,6 +144,10 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
   search matters most: give them a searchable title ("A Ceia da Vó completa", "<A> vs <B> who would win").
 - Hoot & Zip: the YT_* token has no yt-analytics.readonly scope yet, so its search terms need the owner to re-authorize
   that token with the scope; until then use Studio (Chrome) > Analytics > Alcance > "Pesquisa do YouTube".
+- Whenever a session has Claude in Chrome (at least in every weekly review): Studio > Estatísticas > Investigação for
+  BOTH channels (switch channel via youtube.com/channel_switcher): "Valores atípicos no meu nicho" and a topic search
+  ("who would win animal" / the Geladeira premise of the week). Log the patterns in market-notes.md and reorder
+  topics-hootzip.md / topics-geladeira.md by proven demand (premise only; never copy another channel's bit).
 
 # Geladeira da Vó — second channel (replaces Setup Rank since 07/12/2026), Portuguese (Brazil)
 Same YouTube channel as the old Setup Rank (ID UC0yBf_m6h0EnOBoijVSM2Lg), Metricool brand/blogId 8422245, timezone
