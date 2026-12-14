@@ -50,13 +50,7 @@
   {
    "who": "vo",
    "tone": "shouts",
-   "text": "FECHA ESSA GELADEIRA, MENINO! Tá saindo o frio!",
-   "shot": {
-    "cam": "xclose",
-    "fx": [
-     "shake"
-    ]
-   }
+   "text": "FECHA ESSA GELADEIRA, MENINO! Tá saindo o frio!"
   },
   {
    "who": "ovo",
@@ -109,7 +103,7 @@
    "tone": "laughs, shouts",
    "text": "FECHA ESSA GELADEIRA, VÓ!",
    "shot": {
-    "cam": "low",
+    "cam": "close",
     "on": "ovo",
     "fx": [
      "confetti",
