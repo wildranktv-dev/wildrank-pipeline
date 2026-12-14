@@ -1,0 +1,145 @@
+{
+ "slug": "ep34-fecha-geladeira",
+ "title": "POV: a vó gritou \"fecha essa geladeira!\"",
+ "arc": "avulso",
+ "ending": "inversao_papeis",
+ "scene": "fridge",
+ "star": "ovo",
+ "thesis": [
+  "TODA VÓ JÁ GRITOU",
+  "ISSO PRO NETO:"
+ ],
+ "cast": {
+  "ovo": {
+   "at": "mid_c"
+  },
+  "pote": {
+   "at": "mid_l"
+  },
+  "tomate": {
+   "at": "mid_r"
+  },
+  "neto": {
+   "at": "cozinha:l"
+  },
+  "vo": {
+   "at": "cozinha:c"
+  }
+ },
+ "lines": [
+  {
+   "who": "ovo",
+   "tone": "whispers, excited",
+   "text": "Passos na cozinha... a porta vai ABRIR!",
+   "shot": {
+    "cam": "close",
+    "on": "ovo",
+    "move": "push"
+   }
+  },
+  {
+   "event": "door",
+   "dur": 1.2,
+   "stay_open": true,
+   "who": "neto"
+  },
+  {
+   "who": "neto",
+   "tone": "curious",
+   "text": "Vó, tem alguma coisa gostosa aqui?"
+  },
+  {
+   "who": "vo",
+   "tone": "shouts",
+   "text": "FECHA ESSA GELADEIRA, MENINO! Tá saindo o frio!",
+   "shot": {
+    "cam": "xclose",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "crying, shouts",
+   "text": "NÃO FECHA! Eu tenho medo do ESCURO!",
+   "shot": {
+    "cam": "xclose",
+    "on": "ovo",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "event": "close",
+   "dur": 1.0
+  },
+  {
+   "who": "pote",
+   "tone": "sarcastic",
+   "text": "Quarenta \"fecha essa geladeira\" por dia. Eu conto."
+  },
+  {
+   "who": "ovo",
+   "tone": "nervous, whispers",
+   "text": "Tá escuro... alguém segura minha mão?"
+  },
+  {
+   "event": "door",
+   "dur": 1.6,
+   "stay_open": true,
+   "who": "vo"
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, excited",
+   "text": "LUZ! Quem abriu?!"
+  },
+  {
+   "who": "tomate",
+   "tone": "whispers",
+   "text": "É a vó. Parada... olhando... sem pegar nada.",
+   "shot": {
+    "cam": "close",
+    "on": "tomate",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "laughs, shouts",
+   "text": "FECHA ESSA GELADEIRA, VÓ!",
+   "shot": {
+    "cam": "low",
+    "on": "ovo",
+    "fx": [
+     "confetti",
+     "shake"
+    ]
+   }
+  }
+ ],
+ "characters": {
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "tomate": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.18,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ }
+}

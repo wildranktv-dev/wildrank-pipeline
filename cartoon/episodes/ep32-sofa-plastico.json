@@ -1,0 +1,129 @@
+{
+ "slug": "ep32-sofa-plastico",
+ "title": "Quando você senta no sofá de plástico da vó",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "sala",
+ "star": "almofada",
+ "thesis": [
+  "TODO SOFÁ DE VÓ",
+  "TEM ESSE SEGREDO:"
+ ],
+ "cast": {
+  "almofada": {
+   "at": "sofa_c"
+  },
+  "controle": {
+   "at": "sofa_r"
+  },
+  "neta": {
+   "at": "floor_l"
+  }
+ },
+ "lines": [
+  {
+   "who": "almofada",
+   "tone": "gasps, shouts",
+   "text": "NÃO SENTA! O sofá tá de plástico!",
+   "shot": {
+    "cam": "close",
+    "on": "almofada",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "curious",
+   "text": "Por que o sofá da vó usa capa de plástico?"
+  },
+  {
+   "who": "almofada",
+   "tone": "dramatically",
+   "text": "Pra ficar NOVO! Vinte anos e nunca foi usado!"
+  },
+  {
+   "who": "neta",
+   "tone": "mischievously",
+   "text": "Então eu vou estrear."
+  },
+  {
+   "who": "neta",
+   "tone": "shouts",
+   "text": "AAAI! Grudou na minha perna!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neta",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "almofada": "sarcastic"
+    }
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "laughs, sarcastic",
+   "text": "Verão no sofá da vó. Eu avisei."
+  },
+  {
+   "who": "neta",
+   "tone": "sighs",
+   "text": "Vou pedir pra vó tirar esse plástico."
+  },
+  {
+   "who": "controle",
+   "tone": "gasps, shouts",
+   "text": "NÃO! Se o sofá ficar pelado, a próxima é a MINHA capa!",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "almofada": "scared"
+    }
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "nervous, whispers",
+   "text": "Confesso... fui eu que escondi a tesoura.",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "move": "push"
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "shouts, offended",
+   "text": "VOCÊ?! Vinte anos e eu nunca encostei no sofá!",
+   "shot": {
+    "cam": "two",
+    "on": "almofada",
+    "on2": "controle",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ],
+ "characters": {
+  "almofada": {
+   "pitch": 1.02,
+   "speed": 1.05
+  },
+  "controle": {
+   "pitch": 0.98,
+   "speed": 1.06
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ }
+}

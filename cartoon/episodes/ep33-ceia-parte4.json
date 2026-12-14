@@ -1,0 +1,141 @@
+{
+ "slug": "ep33-ceia-parte4",
+ "title": "POV: a geladeira fez amigo secreto | A Ceia da Vó, parte 4",
+ "arc": "ceia-da-vo",
+ "part": 4,
+ "ending": "gancho",
+ "scene": "fridge",
+ "star": "limao",
+ "thesis": [
+  "AMIGO SECRETO",
+  "DA GELADEIRA:"
+ ],
+ "cast": {
+  "limao": {
+   "at": "top_c"
+  },
+  "ovo": {
+   "at": "mid_l"
+  },
+  "pote": {
+   "at": "mid_c"
+  },
+  "garrafa": {
+   "at": "mid_r"
+  },
+  "tomate": {
+   "at": "top_l"
+  },
+  "vo": {
+   "at": "cozinha:c"
+  }
+ },
+ "lines": [
+  {
+   "who": "limao",
+   "tone": "shouts, offended",
+   "text": "Tirei EU MESMO! Três anos seguidos!",
+   "shot": {
+    "cam": "close",
+    "on": "limao",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "laughs",
+   "text": "Então dá um presente pra você! Uma alegria!"
+  },
+  {
+   "who": "limao",
+   "tone": "sarcastic",
+   "text": "Limão alegre não existe. Chama limonada."
+  },
+  {
+   "who": "garrafa",
+   "tone": "nervous",
+   "text": "E os meus dois asteriscos? Será que é presente?"
+  },
+  {
+   "who": "pote",
+   "tone": "mischievously",
+   "text": "Calma, Suco. Tem um papel que ninguém quis abrir."
+  },
+  {
+   "who": "tomate",
+   "tone": "whispers",
+   "text": "Tá escrito só uma palavra... P... E... R... U.",
+   "shot": {
+    "cam": "close",
+    "on": "tomate",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps",
+   "text": "Peru?! Nenhum peru mora aqui!",
+   "shot": {
+    "cam": "xclose",
+    "on": "ovo",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Alô? Pode mandar o peru amanhã cedo! Vou abrir espaço!",
+   "shot": {
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "shouts, panicking",
+   "text": "ABRIR ESPAÇO?! Ele vai morar ONDE?!",
+   "shot": {
+    "cam": "low",
+    "on": "limao",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "ovo": "scared",
+     "garrafa": "scared"
+    }
+   }
+  }
+ ],
+ "characters": {
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "tomate": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ }
+}
