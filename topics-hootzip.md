@@ -5,19 +5,35 @@ demand on comparable channels. Each episode's last card announces the next line.
 Owner's rule: the verdict follows the evidence; if it really depends, say so and make that the joke.
 
 ## Real-Life Powers (owner, 14/12/2026: Avengers: Doomsday week, premiere 18/12; heroes only in words, never drawn)
-Until 21/12 every run also makes ONE of these (cartoon/duels/powers_common.py + a new animal in design_powers.py),
-scheduled at 12:00 (set the old-format Short in that slot to draft). On 18/12 (premiere) make two (12:00 and 21:00).
+Owner, 14/12 (later): "coloque mais animais, tem muitos vingadores e o próprio Doom; lance mais durante a semana".
+Cadence: 3 per day at 12:00, 18:00, 21:00 on 15–17/12, 4 on 18/12 (10:00, 12:00, 18:00, 21:00), then 2 per day
+(12:00, 21:00) on 19–21/12 while the queue lasts; set the old-format footage Short in each slot to draft. Only
+characters officially confirmed for the film (cast announcement: Avengers, Fantastic Four, Thunderbolts, X-Men,
+Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT confirmed).
 - [x] hzp1 Thor → electric eel (14/12 10:00)
 - [x] hzp2 Ant-Man → dung beetle Onthophagus taurus (14/12 12:00)
 - [x] hzp3 Invisible Woman → glass frog (14/12 14:00)
 - [x] hzp4 Falcon → peregrine falcon (14/12 18:00)
 - [x] hzp5 The Thing → scaly-foot snail (14/12 21:00)
-- [ ] Loki (shapeshifter) → mimic octopus (promised at the end of hzp5)
-- [ ] Magneto (magnetism) → sea turtles navigating by Earth's magnetic field
-- [ ] M'Baku (strength) → silverback gorilla
-- [ ] Captain America (shield) → three-banded armadillo
-- [ ] Mystique (changes colour) → cuttlefish
-- [ ] Doctor Doom (armor, the villain) → pangolin
+- [x] hzp6 Loki → mimic octopus (15/12 12:00)
+- [x] hzp7 Doctor Doom → pangolin (15/12 18:00)
+- [x] hzp8 Magneto → loggerhead sea turtle, magnetic map (15/12 21:00)
+- [ ] M'Baku (strength) → silverback gorilla (promised at the end of hzp8)
+- [ ] Human Torch (fire) → snapping/pistol shrimp: its collapsing bubble flashes light and gets extremely hot (Lohse et al., Nature 2001)
+- [ ] Shang-Chi (martial arts) → peacock mantis shrimp punch (Patek et al., Nature 2004)
+- [ ] Captain America (shield) → three-banded armadillo rolls into a ball
+- [ ] Mystique (shapeshifter) → cuttlefish (colour and texture change)
+- [ ] Mister Fantastic (stretching) → chameleon tongue (fires up to about twice body length)
+- [ ] Namor (king of the deep) → Cuvier's beaked whale (dive 2,992 m, 137 min; Schorr et al., PLoS ONE 2014)
+- [ ] Shuri (genius inventor) → New Caledonian crow making tools
+- [ ] Beast (strong genius) → orangutan (tool use) — check facts
+- [ ] ANALYSIS 18/12 (premiere): "Ranking the Real-Life Avengers: which animal power is strongest?" — Hoot ranks the
+      animals of the series by a clear, sourced criterion (say which), Zip disagrees; big-number cards; trend: "most
+      powerful characters" rankings (Makeshift Project 1.2M) and "Doom vs Thor" from the trailer
+- [ ] ANALYSIS: "Real-Life Thor vs Real-Life Doom: Electric Eel vs Pangolin — who would win?" (duel format, honest
+      verdict: it depends / they would never meet; trend: Doom vs Thor / Magneto vs Doom videos 0.2–0.8M)
+- [ ] ANALYSIS: "Guess the Avenger from the animal" quiz Short (Hoot shows the power, pause, answer) — trend: "guess"
+      Shorts
 
 ## Duels
 - [x] hz01 Hippo vs Nile Crocodile (14/12 16:00)
