@@ -47,6 +47,9 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] parte 11 (22/12) — Operação Suco de Uva: guardado pro Natal desde o ano passado (final: gancho)
 - [ ] parte 12 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (final: confissao)
 - [ ] parte 13 (24/12) — A Ceia (final: final_feliz)
+- [ ] **25/12 16:00 — vídeo LONGO "A Ceia da Vó — o arco completo"** (dono, 13/12/2026: "sim"): as 13 partes em sequência
+  num vídeo horizontal 16:9 de 8–12 min, com abertura nova, cenas-ponte inéditas entre capítulos e um final extra que só
+  existe no longo (não é colagem: o YouTube exige valor novo). Conta para as 8.000 h de vídeo longo. Feito pela tarefa de 24/12.
 ### Avulsos (12:00 e 21:00; cada um com uma subtrama ou callback do arco)
 - [x] POV: a TV da vó fica ligada na novela pra ninguém (ep26-novela-da-vo; 13/12 12:00; sala; callback ep23 "plano B" + vó treinando a ceia; final: plano_falha; exp: abertura)
 - [x] POV: a vó falou pra visita "leva um pouquinho" (ep28-leva-um-pouquinho; 13/12 21:00; callback ep21 o Pote é da vizinha + "devolve na ceia"; final: virada_interna; exp: abertura)
