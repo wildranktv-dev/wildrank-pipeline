@@ -24,10 +24,10 @@ Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT co
 - [x] hzp12 Captain America → three-banded armadillo, complete ball (17/12 12:00)
 - [x] hzp13 Mystique → cuttlefish, ~200 colour cells/mm² and colour-blind (17/12 18:00)
 - [x] hzp14 Mister Fantastic → chameleon tongue 2.5x body, 264 g (17/12 21:00; promised next: Namor, Zip bet on a submarine)
-- [ ] Namor (king of the deep) → Cuvier's beaked whale (dive 2,992 m, 137 min; Schorr et al., PLoS ONE 2014)
-- [ ] Shuri (genius inventor) → New Caledonian crow making tools
-- [ ] Beast (strong genius) → orangutan (tool use) — check facts
-- [ ] ANALYSIS 18/12 (premiere): "Ranking the Real-Life Avengers: which animal power is strongest?" — Hoot ranks the
+- [x] hzp15 Namor → Cuvier's beaked whale, 2,992 m / 137 min (18/12 10:00)
+- [x] hzp16 Shuri → New Caledonian crow, tools of up to 4 pieces (18/12 12:00)
+- [x] hzp18 Beast → Sumatran orangutan Rakus, self-treated wound (18/12 21:00; promised next: Thor vs Doom, eel vs pangolin)
+- [x] hzp17 (18/12 18:00; rule = times the human best: #1 beaked whale ~14x, #2 tie falcon/eel ~7x, beetle honourable mention) ANALYSIS 18/12 (premiere): "Ranking the Real-Life Avengers: which animal power is strongest?" — Hoot ranks the
       animals of the series by a clear, sourced criterion (say which), Zip disagrees; big-number cards; trend: "most
       powerful characters" rankings (Makeshift Project 1.2M) and "Doom vs Thor" from the trailer
 - [ ] ANALYSIS: "Real-Life Thor vs Real-Life Doom: Electric Eel vs Pangolin — who would win?" (duel format, honest
