@@ -265,7 +265,7 @@ def build(tl, K, CFG):
                 if "anim" in sp:  # a state that animates over the shot, e.g. {"clear": [0, 1]}
                     for key, (a, b2) in sp["anim"].items():
                         kw[key] = lerp(a, b2, ease(min(1.0, u * 1.4)))
-                if CFG["draw"] in ("eel", "octopus", "turtle", "gorilla", "badger", "cobra"):
+                if CFG["draw"] in ("eel", "octopus", "turtle", "gorilla", "badger", "cobra", "cuttlefish", "chameleon"):
                     kw.setdefault("t", t)
                 draw(c, x, yb, s, expr, 50 + b, **kw)
                 if z:

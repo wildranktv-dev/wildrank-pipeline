@@ -1,0 +1,108 @@
+{
+ "slug": "hzp12-captain-america-armadillo",
+ "title": "Real-Life Captain America: This 1.5 kg Animal Turns Into a Shield #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "armadillo": "ARMADILLO"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Smithsonian's National Zoo & Conservation Biology Institute, 'La Plata three-banded armadillo': the only armadillo that can curl up into a complete ball; about 1.5 kg (3 lb), body ~30 cm; the carapace is not attached to the skin on the sides; the armour snaps shut on a predator's paw"
+ ],
+ "facts": [
+  "Three-banded armadillos are the armadillos that can roll into a complete ball (Smithsonian's National Zoo).",
+  "A La Plata three-banded armadillo weighs about 1.5 kg (3 lb).",
+  "Its shell is not attached to the skin on the sides, so head, legs and tail tuck inside; the closing armour can trap a predator's paw."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "armadillo": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Captain America! The shield! My bet: a frying pan. It's round! It's metal! It makes pancakes!",
+   "text_pt": "Capitão América da vida real! O escudo! Minha aposta: uma frigideira. É redonda! É de metal! Faz panqueca!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "A frying pan can't walk away from danger, Zip. This one can. And then it becomes the shield.",
+   "text_pt": "Frigideira não foge do perigo, Zip. Este aqui foge. E depois vira o escudo."
+  },
+  {
+   "who": "armadillo",
+   "tone": "proud",
+   "text": "Three-banded armadillo. One and a half kilos. Fully armoured.",
+   "text_pt": "Tatu-bola. Um quilo e meio. Totalmente blindado."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Most armadillos dig or run. Three-banded armadillos are the ones that can roll into a complete ball.",
+   "text_pt": "A maioria dos tatus cava ou corre. Os tatus-bola são os que conseguem virar uma bola completa."
+  },
+  {
+   "who": "armadillo",
+   "tone": "mischievously",
+   "text": "Head in. Tail in. Feet in. Ta-da.",
+   "text_pt": "Cabeça pra dentro. Rabo pra dentro. Pé pra dentro. Tcharam."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Its shell isn't attached to the skin on the sides, so everything tucks inside. And if a paw pokes the gap... the armour snaps shut on it.",
+   "text_pt": "O casco não é preso na pele dos lados, então tudo cabe lá dentro. E se uma pata cutucar a fresta... a armadura fecha nela."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "The shield BITES BACK?!",
+   "text_pt": "O escudo CONTRA-ATACA?!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Okay, my turn! I'm a ball! Look, I'm a BALL!",
+   "text_pt": "Tá, minha vez! Eu sou uma bola! Olha, eu sou uma BOLA!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "You're a lizard lying on the floor, Zip.",
+   "text_pt": "Você é um lagarto deitado no chão, Zip."
+  },
+  {
+   "who": "armadillo",
+   "tone": "laughs",
+   "text": "Ten out of ten for effort. Zero for armour.",
+   "text_pt": "Dez pelo esforço. Zero pela armadura."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Captain America: the three-banded armadillo.",
+   "text_pt": "Capitão América da vida real: o tatu-bola."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Mystique! I bet on a mood ring!",
+   "text_pt": "Próximo: a Mística da vida real! Eu aposto num anel do humor!"
+  }
+ ],
+ "module": "cartoon/duels/hzp12-captain-america-armadillo.py"
+}

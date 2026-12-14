@@ -389,6 +389,142 @@ def sheet3(out):
     surf.write_to_png(out)
 
 
+def armadillo(c, x, yb, s, expr, seed, ball=0.0):
+    """Three-banded armadillo: tan-grey armour with 3 movable bands, small head shield, ears. ball 0..1 rolls it up."""
+    arm, band, skin = (0.72, 0.62, 0.48), (0.62, 0.52, 0.4), (0.9, 0.78, 0.66)
+    if ball > 0.5:
+        r = 120 * s
+        shape(c, ell(x, yb - r, r, r * 0.95, 40), arm, LW + 0.6, seed)
+        for k in range(3):
+            line(c, smooth([(x - r * 0.95, yb - r + (k - 1) * 30 * s), (x, yb - r - 40 * s + (k - 1) * 30 * s), (x + r * 0.95, yb - r + (k - 1) * 30 * s)], 4, False), 3, seed + 1 + k)
+        rr = random.Random(seed)
+        for k in range(26):
+            a, d = rr.uniform(0, 6.28), rr.uniform(0, 0.85)
+            c.set_source_rgba(0.55, 0.45, 0.35, 0.6); c.arc(x + r * d * math.cos(a), yb - r + r * 0.9 * d * math.sin(a), 6 * s, 0, 7); c.fill()
+        hx, hy = x + 55 * s, yb - r + 10 * s  # head shield + tail tip close the ball; one eye peeks
+        shape(c, smooth([(hx - 40 * s, hy - 30 * s), (hx + 40 * s, hy - 30 * s), (hx + 30 * s, hy + 30 * s), (hx - 30 * s, hy + 30 * s)], 4), band, 2.6, seed + 5)
+        shape(c, ell(hx - 50 * s, hy - 8 * s, 18 * s, 18 * s, 14), (0.97, 0.95, 0.9), 2.2, seed + 6)
+        eye(c, hx - 50 * s, hy - 8 * s, 14 * s, (0.3, 0), 0.3 if expr != "scared" else 0.0, 0, bag=False, skin=(0.97, 0.95, 0.9), seed=seed + 7, lw=LW, pupil=0.42)
+        return
+    for lx in (-90, -40, 50, 100):
+        shape(c, [(x + lx * s - 18 * s, yb - 40 * s), (x + lx * s + 18 * s, yb - 40 * s), (x + lx * s + 20 * s, yb), (x + lx * s - 20 * s, yb)], skin, LW, seed + lx)
+    line(c, smooth([(x - 150 * s, yb - 60 * s), (x - 210 * s, yb - 40 * s), (x - 230 * s, yb - 20 * s)], 3, False), 22 * s, seed + 1, arm)
+    body = smooth([(x - 160 * s, yb - 40 * s), (x - 160 * s, yb - 130 * s), (x - 60 * s, yb - 200 * s), (x + 80 * s, yb - 200 * s), (x + 170 * s, yb - 130 * s), (x + 160 * s, yb - 40 * s)], 6)
+    shape(c, body, arm, LW + 0.6, seed + 2)
+    for k in range(3):  # the 3 movable bands in the middle
+        bx = x - 30 * s + k * 34 * s
+        line(c, smooth([(bx, yb - 200 * s), (bx + 6 * s, yb - 120 * s), (bx, yb - 42 * s)], 3, False), 4, seed + 3 + k, (0.45, 0.36, 0.28))
+    rr = random.Random(seed)
+    for k in range(30):
+        c.set_source_rgba(0.55, 0.45, 0.35, 0.55); c.arc(x + rr.uniform(-140, 150) * s, yb - rr.uniform(60, 180) * s, 6 * s, 0, 7); c.fill()
+    hx, hy = x + 210 * s, yb - 110 * s
+    head = smooth([(hx - 50 * s, hy - 50 * s), (hx + 30 * s, hy - 40 * s), (hx + 100 * s, hy + 10 * s), (hx + 40 * s, hy + 40 * s), (hx - 50 * s, hy + 40 * s)], 5)
+    shape(c, head, skin, LW + 0.4, seed + 8)
+    shape(c, smooth([(hx - 50 * s, hy - 50 * s), (hx + 30 * s, hy - 45 * s), (hx + 60 * s, hy - 15 * s), (hx - 30 * s, hy - 20 * s)], 4), band, 2.4, seed + 9)  # head shield
+    for k in (-1, 1):
+        shape(c, ell(hx - 30 * s + k * 18 * s, hy - 70 * s, 14 * s, 26 * s, 14), skin, 2.4, seed + 10 + k)
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.12)
+    shape(c, ell(hx + 20 * s, hy - 5 * s, 20 * s, 20 * s, 16), (0.97, 0.95, 0.9), 2.2, seed + 12)
+    eye(c, hx + 20 * s, hy - 5 * s, 16 * s, (0.4, 0) if expr != "scared" else (0, -0.5), lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.97, 0.95, 0.9), seed=seed + 13, lw=LW, pupil=0.42)
+    _mouth(c, hx + 65 * s, hy + 22 * s, 40 * s, expr, seed + 14)
+    if expr == "scared":
+        C.sweat(c, hx + 40 * s, hy - 70 * s, s, 2, seed + 15)
+
+
+def cuttlefish(c, x, yb, s, expr, seed, pattern="plain", t=0.0):
+    """Cuttlefish (side view, facing right): oval mantle with a wavy fin skirt, W-pupil eye drawn as a round pupil for
+    the cartoon, 8 short arms. pattern: plain, zebra (dark stripes), sand (mottled + bumps = papillae), flash (pulsing
+    bands of colour, 'passing clouds')."""
+    base = {"plain": (0.88, 0.72, 0.55), "zebra": (0.92, 0.88, 0.8), "sand": (0.82, 0.74, 0.58), "flash": (0.95, 0.55, 0.45)}[pattern]
+    mx, my = x - 20 * s, yb - 130 * s
+    fin = [(mx + 210 * s * math.cos(a), my + 95 * s * math.sin(a) + 8 * s * math.sin(a * 9 + t * 8)) for a in [k * 0.2 for k in range(32)]]
+    shape(c, smooth(fin, 3), (0.95, 0.85, 0.7), 2.4, seed)
+    mantle = ell(mx, my, 185 * s, 80 * s, 36)
+    shape(c, mantle, base, LW + 0.6, seed + 1)
+    c.save(); D_path(c, mantle); c.clip()
+    rr = random.Random(seed)
+    if pattern == "zebra":
+        for k in range(9):
+            line(c, [(mx - 170 * s + k * 42 * s, my - 90 * s), (mx - 150 * s + k * 42 * s, my + 90 * s)], 12 * s, seed + 10 + k, (0.2, 0.18, 0.2))
+    elif pattern == "sand":
+        for k in range(40):
+            c.set_source_rgba(0.5, 0.4, 0.28, 0.6); c.arc(mx + rr.uniform(-180, 180) * s, my + rr.uniform(-75, 75) * s, rr.uniform(5, 14) * s, 0, 7); c.fill()
+    elif pattern == "flash":
+        for k in range(6):
+            xx = mx - 200 * s + ((t * 260 * s + k * 80 * s) % (420 * s))
+            c.set_source_rgba(0.45, 0.2, 0.5, 0.55); c.rectangle(xx, my - 90 * s, 34 * s, 180 * s); c.fill()
+    else:
+        for k in range(14):
+            c.set_source_rgba(0.7, 0.5, 0.35, 0.5); c.arc(mx + rr.uniform(-170, 170) * s, my + rr.uniform(-60, 60) * s, 6 * s, 0, 7); c.fill()
+    c.restore()
+    if pattern == "sand":  # papillae: little 3-D bumps on top
+        for k in range(7):
+            px = mx - 140 * s + k * 45 * s
+            shape(c, [(px - 12 * s, my - 72 * s), (px, my - 100 * s), (px + 12 * s, my - 72 * s)], (0.6, 0.5, 0.36), 1.8, seed + 40 + k)
+    hx, hy = mx + 190 * s, my + 5 * s
+    shape(c, ell(hx, hy, 55 * s, 50 * s, 24), base, LW + 0.4, seed + 50)
+    for k in range(5):  # arms
+        a = -0.6 + k * 0.3
+        line(c, smooth([(hx + 40 * s, hy + 10 * s), (hx + 110 * s, hy + 10 * s + 70 * s * a), (hx + 150 * s, hy + 20 * s + 90 * s * a + 8 * s * math.sin(t * 5 + k))], 3, False), 14 * s, seed + 51 + k, base)
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.12)
+    shape(c, ell(hx - 10 * s, hy - 22 * s, 26 * s, 26 * s, 18), (0.98, 0.96, 0.9), 2.4, seed + 60)
+    eye(c, hx - 10 * s, hy - 22 * s, 21 * s, (0.3, 0) if expr != "scared" else (0, -0.5), lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 61, lw=LW, pupil=0.42)
+    _mouth(c, hx + 20 * s, hy + 22 * s, 40 * s, expr, seed + 62)
+
+
+def chameleon(c, x, yb, s, expr, seed, tongue=0.0, t=0.0):
+    """Tiny chameleon on a branch (facing right): green body, curled tail, turret eye. tongue 0..1 shoots the tongue
+    out to ~2.5 body lengths (the record of Rhampholeon spinosus)."""
+    col = (0.45, 0.75, 0.35)
+    D_branch = [(x - 300 * s, yb + 10 * s), (x + 420 * s, yb - 10 * s)]
+    line(c, D_branch, 26 * s, seed, (0.45, 0.32, 0.2))
+    for k in (-1, 1):
+        line(c, smooth([(x + k * 60 * s, yb - 50 * s), (x + k * 75 * s, yb - 10 * s), (x + k * 70 * s, yb + 5 * s)], 3, False), 12 * s, seed + 1 + k, col)
+    tail = [(x - 120 * s + 60 * s * math.cos(a) * (1 - a / 14), yb - 30 * s + 60 * s * math.sin(a) * (1 - a / 14)) for a in [k * 0.35 for k in range(30)]]
+    line(c, tail, 16 * s, seed + 4, col)
+    body = smooth([(x - 130 * s, yb - 40 * s), (x - 110 * s, yb - 120 * s), (x - 20 * s, yb - 160 * s), (x + 90 * s, yb - 130 * s), (x + 120 * s, yb - 70 * s), (x + 80 * s, yb - 30 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 5)
+    for k in range(6):
+        line(c, [(x - 90 * s + k * 35 * s, yb - 150 * s + abs(k - 2.5) * 6 * s), (x - 80 * s + k * 35 * s, yb - 170 * s + abs(k - 2.5) * 6 * s)], 3, seed + 6 + k, (0.3, 0.55, 0.25))
+    hx, hy = x + 140 * s, yb - 110 * s
+    head = smooth([(hx - 50 * s, hy - 60 * s), (hx + 20 * s, hy - 70 * s), (hx + 80 * s, hy - 10 * s), (hx + 70 * s, hy + 30 * s), (hx - 40 * s, hy + 40 * s)], 5)
+    shape(c, head, col, LW + 0.4, seed + 13)
+    if tongue > 0.02:  # the tongue: pink line + sticky club tip, up to 2.5 body lengths (~2.5 x 250 s)
+        L = 620 * s * tongue
+        line(c, [(hx + 70 * s, hy + 12 * s), (hx + 70 * s + L, hy + 12 * s - 0.25 * L)], 10 * s + 2, seed + 14, (0.92, 0.45, 0.55))
+        shape(c, ell(hx + 70 * s + L, hy + 12 * s - 0.25 * L, 22 * s, 18 * s, 16), (0.95, 0.5, 0.6), 2.4, seed + 15)
+    shape(c, ell(hx + 5 * s, hy - 25 * s, 34 * s, 34 * s, 20), col, LW, seed + 16)  # turret
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.12)
+    shape(c, ell(hx + 8 * s, hy - 25 * s, 22 * s, 22 * s, 16), (0.98, 0.96, 0.9), 2.2, seed + 17)
+    look = (0.6, 0.1) if tongue > 0.02 else ((0.3, 0) if expr != "scared" else (0, -0.5))
+    eye(c, hx + 8 * s, hy - 25 * s, 17 * s, look, lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 18, lw=LW, pupil=0.42)
+    if tongue <= 0.02:
+        _mouth(c, hx + 45 * s, hy + 15 * s, 45 * s, expr, seed + 19)
+
+
+def D_path(c, pts):
+    c.move_to(*pts[0])
+    for p in pts[1:]:
+        c.line_to(*p)
+    c.close_path()
+
+
+def sheet4(out):
+    W, H = 2000, 1000
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "Real-Life Powers — lote 4: tatu-bola, choco (siba), camaleão", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    armadillo(c, 260, 430, 0.9, "proud", 1); label(c, "tatu-bola", 300, 470, 22)
+    armadillo(c, 260, 880, 0.9, "smug", 2, ball=1.0); label(c, "· bola", 260, 920, 22)
+    cuttlefish(c, 800, 330, 0.75, "talk", 3); label(c, "choco", 800, 370, 22)
+    cuttlefish(c, 800, 600, 0.75, "smug", 4, pattern="zebra"); label(c, "· zebra", 800, 640, 22)
+    cuttlefish(c, 800, 880, 0.75, "proud", 5, pattern="sand"); label(c, "· areia + papilas", 800, 920, 22)
+    cuttlefish(c, 1300, 330, 0.6, "proud", 6, pattern="flash", t=0.4); label(c, "· nuvens passando", 1300, 370, 22)
+    chameleon(c, 1450, 600, 0.75, "talk", 7); label(c, "camaleão", 1450, 640, 22)
+    chameleon(c, 1300, 900, 0.6, "proud", 8, tongue=1.0); label(c, "· língua (2,5x o corpo)", 1450, 940, 22)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1150
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -422,5 +558,5 @@ def sheet2(out):
 
 
 if __name__ == "__main__":
-    fn = {"1": sheet, "2": sheet2, "3": sheet3}[sys.argv[2] if len(sys.argv) > 2 else "1"]
+    fn = {"1": sheet, "2": sheet2, "3": sheet3, "4": sheet4}[sys.argv[2] if len(sys.argv) > 2 else "1"]
     fn(sys.argv[1] if len(sys.argv) > 1 else "/tmp/powers.png")

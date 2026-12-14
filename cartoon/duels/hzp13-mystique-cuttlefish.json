@@ -1,0 +1,116 @@
+{
+ "slug": "hzp13-mystique-cuttlefish",
+ "title": "Real-Life Mystique: Up to 200 Color Cells per mm², and It's Colorblind #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "cuttle": "CUTTLEFISH"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "National Geographic, 'Cuttlefish Change Color, Shape-Shift to Elude Predators' (2008): up to 200 chromatophores per square millimetre; cuttlefish are colorblind (Roger Hanlon, Marine Biological Laboratory)",
+  "Woo et al., Nature 619:122–128 (2023): cuttlefish camouflage uses millions of skin chromatophores controlled by motoneurons in the brain",
+  "Gonzalez-Bellido et al., iScience (2018): neural control of 3-D skin papillae for cuttlefish camouflage (University of Cambridge)"
+ ],
+ "facts": [
+  "Cuttlefish skin has up to about 200 colour cells (chromatophores) per square millimetre (National Geographic, Hanlon).",
+  "Millions of chromatophores are controlled directly by the brain (Woo et al., Nature, 2023), and muscular papillae change skin texture (iScience, 2018).",
+  "Cuttlefish are colorblind, yet match their background."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "cuttle": {
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Mystique! Master of disguise! My bet: a mood ring. It changes colour when I'm hungry!",
+   "text_pt": "Mística da vida real! Mestre do disfarce! Minha aposta: um anel do humor. Ele muda de cor quando eu tô com fome!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "That's not a disguise, Zip. That's a very cheap ring. Meet a real shapeshifter.",
+   "text_pt": "Isso não é disfarce, Zip. É um anel bem baratinho. Conheça um transformista de verdade."
+  },
+  {
+   "who": "cuttle",
+   "tone": "mischievously",
+   "text": "Cuttlefish. Now you see me... now you see sand.",
+   "text_pt": "Choco. Agora você me vê... agora você vê areia."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Its skin packs up to about two hundred colour cells in every square millimetre. Millions in total, wired to the brain.",
+   "text_pt": "A pele dele tem até uns duzentos pontinhos de cor em cada milímetro quadrado. Milhões no total, ligados ao cérebro."
+  },
+  {
+   "who": "cuttle",
+   "tone": "proud",
+   "text": "Stripes? Done. Spots? Done. Bumps? Also done.",
+   "text_pt": "Listras? Feito. Pintas? Feito. Calombos? Também feito."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Tiny muscles called papillae raise bumps on its skin. It copies texture, not just colour.",
+   "text_pt": "Musculinhos chamados papilas levantam calombos na pele. Ele copia a textura, não só a cor."
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "Okay, but how does it pick the right colours?",
+   "text_pt": "Tá, mas como ele escolhe as cores certas?"
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers",
+   "text": "Here's the strange part. Cuttlefish are colour-blind.",
+   "text_pt": "Aí vem a parte estranha. O choco não enxerga cores."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "COLOUR-BLIND?! It's the best painter in the OCEAN!",
+   "text_pt": "NÃO ENXERGA COR?! Ele é o melhor pintor do OCEANO!"
+  },
+  {
+   "who": "cuttle",
+   "tone": "laughs",
+   "text": "Scientists are still working out how I do it. I'm not telling.",
+   "text_pt": "Os cientistas ainda estão descobrindo como eu faço. Eu não vou contar."
+  },
+  {
+   "who": "zip",
+   "tone": "sighs",
+   "text": "I can see every colour there is... and I still match nothing.",
+   "text_pt": "Eu enxergo todas as cores do mundo... e ainda não combino com nada."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Mystique: the cuttlefish.",
+   "text_pt": "Mística da vida real: o choco."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Mister Fantastic! I bet on a bowl of spaghetti!",
+   "text_pt": "Próximo: o Senhor Fantástico da vida real! Eu aposto num prato de espaguete!"
+  }
+ ],
+ "module": "cartoon/duels/hzp13-mystique-cuttlefish.py"
+}
