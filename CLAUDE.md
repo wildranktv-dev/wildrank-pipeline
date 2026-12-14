@@ -10,6 +10,9 @@
 > cartoon/dub_pt.py, same character voices). YouTube's API cannot add audio tracks: once the Short is live, add it in
 > Studio (video > Idiomas > Adicionar idioma: Português (Brasil) > Dobragem/áudio > carregar ficheiro) whenever a session
 > has Claude in Chrome; otherwise list the pending ones in the report.
+> 14/12/2026: the first Short had no video language, so YouTube made no automatic dub. Fixed in Studio: video language
+> = English and "use as channel default" ON; YouTube then auto-dubbed it into 20 languages incl. Português (Brasil).
+> Every new Short must show "Idioma do vídeo: Inglês" in Studio > Idiomas (check it in Chrome sessions).
 
 Git: before committing, run `git config user.name "daathos-diogenes"` and `git config user.email "diogenes.lopes@daathos.com.br"` (commits are authored by the owner's account).
 
