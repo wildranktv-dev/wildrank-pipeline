@@ -1,0 +1,108 @@
+{
+ "slug": "hzp6-loki-mimic-octopus",
+ "title": "Real-Life Loki: This Octopus Pretends to Be Other Animals #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "module": "cartoon/duels/hzp6-loki-mimic-octopus.py",
+ "names_en": {
+  "octopus": "MIMIC OCTOPUS"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Norman, Finn & Tregenza, Proceedings of the Royal Society B 268:1755–1758 (2001): 'Dynamic mimicry in an Indo-Malayan octopus'",
+  "Norman & Hochberg, Molluscan Research 25:57–70 (2005): description of Thaumoctopus mimicus"
+ ],
+ "facts": [
+  "The mimic octopus impersonates venomous animals such as lionfish and banded sea snakes (Norman et al., Proc. R. Soc. B, 2001).",
+  "Observations suggest it picks the disguise for the threat: harassed by damselfish, one mimicked a banded sea snake, a damselfish predator."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "octopus": {
+   "voice_id": "ErXwobaYiN019PkySvjV",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Loki! The god of tricks. I bet on my uncle. He lies about his fishing all the time!",
+   "text_pt": "Loki da vida real! O deus da trapaça. Eu aposto no meu tio. Ele mente sobre pescaria toda hora!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Your uncle is not an animal, Zip. Mostly. The real trickster lives in Indonesia.",
+   "text_pt": "Seu tio não é um animal, Zip. Quase. O trapaceiro de verdade vive na Indonésia."
+  },
+  {
+   "who": "octopus",
+   "tone": "mischievously",
+   "text": "Hello. I'm a lionfish. Venomous spines. Very scary.",
+   "text_pt": "Olá. Eu sou um peixe-leão. Espinhos venenosos. Muito assustador."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "A LIONFISH! Everybody RUN!",
+   "text_pt": "Um PEIXE-LEÃO! Todo mundo CORRE!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "That's an octopus spreading its arms like spines. The mimic octopus.",
+   "text_pt": "Isso é um polvo abrindo os braços como espinhos. O polvo-mímico."
+  },
+  {
+   "who": "octopus",
+   "tone": "whispers, mischievously",
+   "text": "Fine. Now I'm a sea snake.",
+   "text_pt": "Tá bom. Agora eu sou uma cobra-marinha."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Scientists who filmed it in 2001 described it impersonating venomous animals, like lionfish and banded sea snakes, by hiding six arms and waving two.",
+   "text_pt": "Os cientistas que o filmaram em 2001 descreveram ele imitando animais venenosos, como peixe-leão e cobra-marinha, escondendo seis braços e balançando dois."
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "And it chooses which disguise to use?",
+   "text_pt": "E ele escolhe qual disfarce usar?"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Their observations suggest it does. When damselfish bothered one, it turned into a sea snake, a predator of damselfish.",
+   "text_pt": "As observações sugerem que sim. Quando peixes-donzela incomodaram um, ele virou cobra-marinha, que caça peixe-donzela."
+  },
+  {
+   "who": "octopus",
+   "tone": "laughs",
+   "text": "Glorious purpose. Mostly lunch.",
+   "text_pt": "Propósito glorioso. Principalmente almoço."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Loki: the mimic octopus. Discovered by science only in 1998.",
+   "text_pt": "Loki da vida real: o polvo-mímico. Descoberto pela ciência só em 1998."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: the villain himself! Real-life Doctor Doom! I bet on... a toaster with a mask.",
+   "text_pt": "Próximo: o vilão em pessoa! O Doutor Destino da vida real! Eu aposto numa... torradeira de máscara."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "slug": "hzp7-doom-pangolin",
+ "title": "Real-Life Doctor Doom? The Only Mammal Covered in Armor Scales #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "module": "cartoon/duels/hzp7-doom-pangolin.py",
+ "names_en": {
+  "pangolin": "PANGOLIN"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "National Geographic: pangolins, the only mammals with true scales, made of keratin; the world's most trafficked non-human mammal",
+  "African Wildlife Foundation: scales ~20% of body weight; WWF species page",
+  "CITES / IUCN Pangolin Specialist Group reports on pangolin trafficking"
+ ],
+ "facts": [
+  "Pangolins are the only mammals covered in large protective keratin scales, the same material as fingernails (National Geographic).",
+  "Scales can be ~20% of body weight (AWF); pangolins roll into a ball when threatened and are believed to be the world's most trafficked mammal."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "pangolin": {
+   "voice_id": "TxGEqnHWrfWFTfGW9XjX",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Real-life DOCTOR DOOM! Full armor, iron mask, very dramatic. I bet on a toaster with a mask!",
+   "text_pt": "DOUTOR DESTINO da vida real! Armadura completa, máscara de ferro, muito dramático. Eu aposto numa torradeira de máscara!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Toasters are not animals. But one mammal really does wear armor from head to tail.",
+   "text_pt": "Torradeira não é animal. Mas um mamífero realmente usa armadura da cabeça ao rabo."
+  },
+  {
+   "who": "pangolin",
+   "tone": "dramatically",
+   "text": "Kneel before... the pangolin.",
+   "text_pt": "Ajoelhem-se diante do... pangolim."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Pangolins are the only mammals covered in large scales. Made of keratin, the same stuff as your fingernails.",
+   "text_pt": "Pangolins são os únicos mamíferos cobertos de escamas grandes. Feitas de queratina, o mesmo material das suas unhas."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "FINGERNAIL ARMOR?! That's so gross! I love it!",
+   "text_pt": "ARMADURA DE UNHA?! Que nojo! Eu amei!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "The scales can make up around twenty percent of its body weight. When threatened, it rolls into a ball.",
+   "text_pt": "As escamas podem ser uns vinte por cento do peso dele. Quando se sente ameaçado, ele vira uma bola."
+  },
+  {
+   "who": "pangolin",
+   "tone": "whispers",
+   "text": "Doom does not run. Doom... rolls.",
+   "text_pt": "O Destino não corre. O Destino... rola."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "Okay, but what's his weakness? Every villain has one!",
+   "text_pt": "Tá, mas qual a fraqueza dele? Todo vilão tem uma!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Sadly, us. It's believed to be the most trafficked mammal in the world, hunted for those scales.",
+   "text_pt": "Infelizmente, nós. Ele é considerado o mamífero mais traficado do mundo, caçado por essas escamas."
+  },
+  {
+   "who": "pangolin",
+   "tone": "sighs",
+   "text": "And they don't even cure anything. It's just fingernail.",
+   "text_pt": "E elas nem curam nada. É só unha."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Doctor Doom: the pangolin. Scary armor. Gentle ant-eater. Please protect it.",
+   "text_pt": "Doutor Destino da vida real: o pangolim. Armadura assustadora. Comedor de formiga gentil. Por favor, proteja."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Magneto! I bet on... my fridge. It holds magnets!",
+   "text_pt": "Próximo: o Magneto da vida real! Eu aposto na... minha geladeira. Ela segura ímã!"
+  }
+ ]
+}

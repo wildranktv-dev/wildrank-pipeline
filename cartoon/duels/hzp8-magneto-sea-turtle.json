@@ -1,0 +1,108 @@
+{
+ "slug": "hzp8-magneto-sea-turtle",
+ "title": "Real-Life Magneto: Sea Turtles Read Earth's Magnetic Field #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "module": "cartoon/duels/hzp8-magneto-sea-turtle.py",
+ "names_en": {
+  "turtle": "SEA TURTLE"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Brothers & Lohmann, Current Biology (2015): loggerhead nesting sites track shifts in Earth's magnetic field over 19 years in Florida",
+  "Lohmann et al., Science (2001): regional magnetic fields as navigational markers for sea turtles"
+ ],
+ "facts": [
+  "Loggerhead sea turtles appear to imprint on the magnetic signature of their natal beach and use it to return as adults (Brothers & Lohmann, Current Biology, 2015).",
+  "Over 19 years of Florida nest data, nests clustered or spread as the beaches' magnetic signatures shifted."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "turtle": {
+   "voice_id": "XB0fDUnXU5powFXDhCwa",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Magneto! Master of magnetism! I bet on my fridge. It holds four magnets!",
+   "text_pt": "Magneto da vida real! Mestre do magnetismo! Eu aposto na minha geladeira. Ela segura quatro ímãs!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Your fridge doesn't navigate oceans, Zip. This one does. With magnetism.",
+   "text_pt": "Sua geladeira não navega oceanos, Zip. Esta aqui navega. Com magnetismo."
+  },
+  {
+   "who": "turtle",
+   "tone": "cheerfully",
+   "text": "Loggerhead sea turtle. I read the Earth's magnetic field like a map. Casually.",
+   "text_pt": "Tartaruga-cabeçuda. Eu leio o campo magnético da Terra como um mapa. De boa."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Every stretch of coast has a slightly different magnetic signature. Hatchlings seem to memorize the one of their beach.",
+   "text_pt": "Cada trecho da costa tem uma assinatura magnética um pouco diferente. Os filhotes parecem memorizar a da sua praia."
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "Then they swim away... and just come back?",
+   "text_pt": "Aí eles nadam pra longe... e simplesmente voltam?"
+  },
+  {
+   "who": "turtle",
+   "tone": "proud",
+   "text": "Years later. Same stretch of beach. No phone.",
+   "text_pt": "Anos depois. Mesmo trecho de praia. Sem celular."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "A 2015 study followed nineteen years of nests in Florida. When the magnetic field shifted, the turtles' nests shifted with it.",
+   "text_pt": "Um estudo de 2015 acompanhou dezenove anos de ninhos na Flórida. Quando o campo magnético mudou, os ninhos mudaram junto."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "The NESTS moved with the MAGNETS?!",
+   "text_pt": "Os NINHOS se mexeram junto com o MAGNETISMO?!"
+  },
+  {
+   "who": "turtle",
+   "tone": "laughs",
+   "text": "Told you. Magneto wishes.",
+   "text_pt": "Eu falei. O Magneto queria."
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "To be fair, she can't lift a metal bridge. She just never gets lost.",
+   "text_pt": "Pra ser justo, ela não levanta uma ponte de metal. Ela só nunca se perde."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Magneto: the loggerhead sea turtle.",
+   "text_pt": "Magneto da vida real: a tartaruga-cabeçuda."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life M'Baku! I bet on a very big cat. Or a very angry gorilla!",
+   "text_pt": "Próximo: o M'Baku da vida real! Eu aposto num gato bem grande. Ou num gorila bem bravo!"
+  }
+ ]
+}

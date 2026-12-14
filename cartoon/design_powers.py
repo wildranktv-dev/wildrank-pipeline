@@ -160,6 +160,102 @@ def ironsnail(c, x, yb, s, expr, seed, glint=0.0):
     _mouth(c, hx + 10 * s, hy + 12 * s, 50 * s, expr, seed + 40)
 
 
+def octopus(c, x, yb, s, expr, seed, mode="octopus", t=0.0):
+    """Mimic octopus (Thaumoctopus mimicus): cream with brown bands. mode: octopus, lionfish (arms spread like
+    spines), snake (two banded arms waving, the rest hidden)."""
+    col, band = (0.93, 0.85, 0.72), (0.45, 0.28, 0.18)
+    hx, hy = x, yb - 210 * s
+    if mode == "snake":
+        for k, side in enumerate((-1, 1)):
+            pts = [(x + side * (40 + j * 38) * s, yb - 60 * s - 40 * s * math.sin(j * 0.9 + t * 4 + k)) for j in range(8)]
+            line(c, smooth(pts, 5, False), 34 * s, seed + k, INK)
+            line(c, smooth(pts, 5, False), 28 * s, seed + 2 + k, col)
+            for j in range(1, 8, 2):
+                c.set_source_rgb(*band); c.arc(pts[j][0], pts[j][1], 13 * s, 0, 7); c.fill()
+        hy = yb - 90 * s
+        shape(c, ell(x, yb - 20, 150 * s, 30 * s, 24), (0.85, 0.78, 0.6), 2.4, seed + 9)  # the burrow
+    else:
+        n = 8
+        for k in range(n):
+            a = math.pi * (0.1 + 0.8 * k / (n - 1))
+            L = (230 if mode == "lionfish" else 170) * s
+            ex, ey = x - math.cos(a) * L, yb - 40 * s - (math.sin(a) * L * (0.9 if mode == "lionfish" else 0.35))
+            mid = ((x + ex) / 2 + 20 * s * math.sin(t * 3 + k), (yb - 60 * s + ey) / 2 + 30 * s)
+            line(c, smooth([(x, yb - 90 * s), mid, (ex, ey)], 4, False), 26 * s, seed + 10 + k, INK)
+            line(c, smooth([(x, yb - 90 * s), mid, (ex, ey)], 4, False), 20 * s, seed + 20 + k, col)
+            for j in (0.4, 0.7):
+                c.set_source_rgb(*band); c.arc(x + (ex - x) * j, yb - 90 * s + (ey - yb + 90 * s) * j, 9 * s, 0, 7); c.fill()
+    mantle = smooth([(hx - 80 * s, hy + 60 * s), (hx - 90 * s, hy - 40 * s), (hx, hy - 110 * s), (hx + 90 * s, hy - 40 * s), (hx + 80 * s, hy + 60 * s)], 6)
+    shape(c, mantle, col, LW + 0.4, seed + 30)
+    for k in range(3):
+        line(c, smooth([(hx - 70 * s, hy - 30 * s + k * 30 * s), (hx, hy - 45 * s + k * 30 * s), (hx + 70 * s, hy - 30 * s + k * 30 * s)], 3, False), 6 * s, seed + 31 + k, band)
+    for side in (-1, 1):
+        lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.1)
+        shape(c, ell(hx + side * 38 * s, hy + 30 * s, 24 * s, 24 * s, 16), (0.98, 0.96, 0.9), 2.2, seed + 34 + side)
+        eye(c, hx + side * 38 * s, hy + 30 * s, 19 * s, (0.3 * side, 0) if expr != "scared" else (0, -0.5), lid, side * 0.2 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 36 + side, lw=LW, pupil=0.38)
+    _mouth(c, hx, hy + 70 * s, 50 * s, expr, seed + 40)
+
+
+def pangolin(c, x, yb, s, expr, seed, ball=False):
+    """Pangolin: overlapping brown keratin scales, long tail, small pointed face. ball=True: rolled up."""
+    col, scale, skin = (0.55, 0.38, 0.22), (0.62, 0.45, 0.28), (0.85, 0.7, 0.58)
+    if ball:
+        shape(c, ell(x, yb - 130 * s, 135 * s, 125 * s, 40), col, LW + 0.6, seed)
+        for ring in range(4):
+            for k in range(8 + ring * 3):
+                a = k * 2 * math.pi / (8 + ring * 3)
+                r = (110 - ring * 28) * s
+                px, py = x + r * math.cos(a), yb - 130 * s + r * 0.92 * math.sin(a)
+                shape(c, [(px - 16 * s, py), (px, py - 14 * s), (px + 16 * s, py), (px, py + 12 * s)], scale, 1.6, seed + ring * 20 + k)
+        hx, hy = x + 30 * s, yb - 110 * s  # the face peeking out
+        shape(c, ell(hx, hy, 38 * s, 30 * s, 18), skin, 2.4, seed + 99)
+        eye(c, hx + 10 * s, hy - 6 * s, 13 * s, (0.4, 0), 0.3 if expr != "scared" else 0.0, 0, bag=False, skin=skin, seed=seed + 98, lw=2.6, pupil=0.42)
+        return
+    line(c, smooth([(x - 120 * s, yb - 60 * s), (x - 230 * s, yb - 40 * s), (x - 290 * s, yb + 0 * s)], 4, False), 60 * s, seed, INK)
+    line(c, smooth([(x - 120 * s, yb - 60 * s), (x - 230 * s, yb - 40 * s), (x - 290 * s, yb + 0 * s)], 4, False), 52 * s, seed + 1, col)
+    body = smooth([(x - 150 * s, yb - 20 * s), (x - 160 * s, yb - 140 * s), (x - 60 * s, yb - 220 * s), (x + 80 * s, yb - 200 * s), (x + 140 * s, yb - 110 * s), (x + 120 * s, yb - 20 * s)], 6)
+    for lx in (-100, 70):
+        line(c, [(x + lx * s, yb - 40 * s), (x + lx * s, yb)], 22 * s, seed + 3 + lx, skin)
+    shape(c, body, col, LW + 0.6, seed + 5)
+    r = random.Random(seed)
+    for row in range(5):
+        for k in range(7):
+            px = x - 130 * s + k * 40 * s + (row % 2) * 20 * s
+            py = yb - 50 * s - row * 34 * s - 18 * s * math.sin((k + 0.5) / 7 * math.pi)
+            shape(c, [(px - 20 * s, py), (px, py - 18 * s), (px + 20 * s, py), (px, py + 14 * s)], scale, 1.6, seed + 10 + row * 10 + k)
+    hx, hy = x + 150 * s, yb - 130 * s
+    shape(c, smooth([(hx - 40 * s, hy - 40 * s), (hx + 60 * s, hy - 20 * s), (hx + 110 * s, hy + 10 * s), (hx + 50 * s, hy + 35 * s), (hx - 40 * s, hy + 40 * s)], 5), skin, LW, seed + 80)
+    lid = {"smug": 0.5, "scared": 0.0, "proud": 0.3}.get(expr, 0.15)
+    shape(c, ell(hx + 20 * s, hy - 8 * s, 20 * s, 20 * s, 16), (0.97, 0.95, 0.9), 2.2, seed + 81)
+    eye(c, hx + 20 * s, hy - 8 * s, 16 * s, (0.4, 0) if expr != "scared" else (0, -0.5), lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.97, 0.95, 0.9), seed=seed + 82, lw=LW, pupil=0.4)
+    _mouth(c, hx + 70 * s, hy + 18 * s, 40 * s, expr, seed + 83)
+    if expr == "scared":
+        C.sweat(c, hx + 40 * s, hy - 60 * s, s, 2, seed + 84)
+
+
+def turtle(c, x, yb, s, expr, seed, field=False, t=0.0):
+    """Loggerhead sea turtle: red-brown shell, yellow-tan skin, flippers. field=True: magnetic field lines + compass."""
+    shell, skin = (0.62, 0.36, 0.2), (0.85, 0.7, 0.42)
+    if field:
+        for k in range(6):
+            y0 = yb - 420 * s + k * 70 * s
+            line(c, smooth([(x - 330 * s, y0 + 30 * s), (x, y0 - 20 * s + 8 * math.sin(t * 2 + k) * s), (x + 330 * s, y0 + 30 * s)], 4, False), 3, seed + 90 + k, (0.4, 0.7, 1.0))
+    for side in (-1, 1):
+        shape(c, smooth([(x + side * 60 * s, yb - 120 * s), (x + side * 210 * s, yb - 150 * s + 20 * math.sin(t * 3) * s), (x + side * 200 * s, yb - 110 * s), (x + side * 70 * s, yb - 80 * s)], 4), skin, LW, seed + side)
+        shape(c, smooth([(x + side * 80 * s, yb - 40 * s), (x + side * 150 * s, yb - 10 * s), (x + side * 90 * s, yb - 15 * s)], 3), skin, LW, seed + 3 + side)
+    sh = ell(x, yb - 90 * s, 150 * s, 100 * s, 40)
+    shape(c, sh, shell, LW + 0.6, seed + 6)
+    for k in range(5):
+        shape(c, ell(x - 80 * s + k * 40 * s, yb - 100 * s + (k % 2) * 30 * s, 26 * s, 22 * s, 6), (0.7, 0.45, 0.25), 1.8, seed + 7 + k)
+    hx, hy = x, yb - 210 * s
+    shape(c, ell(hx, hy, 60 * s, 52 * s, 26), skin, LW + 0.4, seed + 20)
+    for side in (-1, 1):
+        lid = {"smug": 0.45, "scared": 0.0, "proud": 0.25}.get(expr, 0.15)
+        shape(c, ell(hx + side * 26 * s, hy - 10 * s, 18 * s, 18 * s, 14), (0.98, 0.96, 0.9), 2.2, seed + 21 + side)
+        eye(c, hx + side * 26 * s, hy - 10 * s, 14 * s, (0, 0.1) if expr != "scared" else (0, -0.5), lid, 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 23 + side, lw=LW, pupil=0.42)
+    _mouth(c, hx, hy + 25 * s, 45 * s, expr, seed + 26)
+
+
 def sheet(out):
     W, H = 2000, 1150
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -177,5 +273,20 @@ def sheet(out):
     surf.write_to_png(out)
 
 
+def sheet2(out):
+    W, H = 2000, 900
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "Real-Life Powers — lote 2: polvo-mímico, pangolim, tartaruga-marinha", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    octopus(c, 230, 520, 0.9, "talk", 1); label(c, "polvo", 230, 560, 22)
+    octopus(c, 560, 520, 0.8, "smug", 2, mode="lionfish"); label(c, "· peixe-leão", 560, 560, 22)
+    octopus(c, 900, 520, 0.9, "proud", 3, mode="snake"); label(c, "· cobra-marinha", 900, 560, 22)
+    pangolin(c, 1350, 520, 1.0, "smug", 4); label(c, "pangolim", 1350, 560, 22)
+    pangolin(c, 1780, 520, 1.0, "scared", 5, ball=True); label(c, "· bola", 1780, 560, 22)
+    turtle(c, 600, 860, 1.0, "proud", 6, field=True); label(c, "tartaruga-cabeçuda + campo magnético", 600, 890, 22)
+    turtle(c, 1300, 860, 0.9, "talk", 7); label(c, "· falando", 1300, 890, 22)
+    surf.write_to_png(out)
+
+
 if __name__ == "__main__":
-    sheet(sys.argv[1] if len(sys.argv) > 1 else "/tmp/powers.png")
+    (sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/powers.png")

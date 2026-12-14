@@ -96,7 +96,45 @@ def hab_deepsea(K):
     return fn
 
 
-HABS = {"river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea}
+def hab_seafloor(K):
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.2, 0.55, 0.7); g.add_color_stop_rgb(1, 0.1, 0.3, 0.45)
+        c.set_source(g); c.paint()
+        for k in range(6):  # light rays
+            x = 60 + k * 130 + 30 * math.sin(t * 0.7 + k)
+            c.move_to(x, 0); c.line_to(x + 60, 0); c.line_to(x + 160, K.H * 0.8); c.line_to(x + 40, K.H * 0.8); c.close_path()
+            c.set_source_rgba(1, 1, 0.9, 0.06); c.fill()
+        D.shape(c, D.smooth([(-20, 1000), (200, 960), (420, 990), (740, 950), (740, 1300), (-20, 1300)], 5), (0.85, 0.78, 0.6), 3, s)
+        for k in range(10):
+            y = (1200 - (t * 80 + k * 137) % 1200)
+            c.set_source_rgba(1, 1, 1, 0.35); c.arc(80 + (k * 71) % 600, y, 6 + k % 4, 0, 7); c.stroke()
+    return fn
+
+
+def hab_savanna_night(K):
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.08, 0.1, 0.25); g.add_color_stop_rgb(1, 0.2, 0.18, 0.3)
+        c.set_source(g); c.paint()
+        c.set_source_rgba(1, 0.97, 0.8, 0.95); c.arc(560, 230, 70, 0, 7); c.fill()
+        for k in range(30):
+            c.set_source_rgba(1, 1, 1, 0.5 + 0.4 * math.sin(t * 2 + k)); c.arc((k * 97) % K.W, (k * 53) % 600, 2, 0, 7); c.fill()
+        D.shape(c, [(0, 1000), (K.W, 960), (K.W, K.H), (0, K.H)], (0.35, 0.3, 0.2), 3, s)
+        for k in range(8):
+            D.line(c, [(30 + k * 95, 1000), (40 + k * 95, 950)], 3, s + k, (0.5, 0.55, 0.3))
+    return fn
+
+
+def hab_ocean(K):
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.15, 0.45, 0.75); g.add_color_stop_rgb(1, 0.05, 0.2, 0.45)
+        c.set_source(g); c.paint()
+        for k in range(8):
+            y = 120 + k * 140 + 10 * math.sin(t + k)
+            D.line(c, [(40 + (k * 83) % 200, y), (240 + (k * 83) % 200, y)], 2, s + k, (0.6, 0.8, 0.95), 0.2)
+    return fn
+
+
+HABS = {"seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea}
 
 
 def build(tl, K, CFG):
@@ -154,7 +192,7 @@ def build(tl, K, CFG):
                 if "anim" in sp:  # a state that animates over the shot, e.g. {"clear": [0, 1]}
                     for key, (a, b2) in sp["anim"].items():
                         kw[key] = lerp(a, b2, ease(min(1.0, u * 1.4)))
-                if CFG["draw"] in ("eel",):
+                if CFG["draw"] in ("eel", "octopus", "turtle"):
                     kw.setdefault("t", t)
                 draw(c, x, yb, s, expr, 50 + b, **kw)
                 if z:
