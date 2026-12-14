@@ -1,5 +1,12 @@
 # Wild Rank pipeline — rules for every production run
 
+> **MASTER RULE (owner, 14/12/2026) — Hoot & Zip:** every video goes up with ENGLISH as the original language
+> ("Idioma do vídeo: Inglês" in Studio) AND ALWAYS gets our PORTUGUESE (Brasil) audio track `<slug>_pt_audio.m4a`
+> (character voices), replacing YouTube's generic automatic Portuguese dub. Review it every time. The scheduled task
+> "Hoot & Zip — áudio em português" (12:47, 16:47, 21:47, owner's Chrome) checks the last 3 days and uploads what is
+> missing; any session with Claude in Chrome does the same. How: Studio > vídeo > Idiomas > Português (Brasil) >
+> Áudio > Adicionar (intercept the file picker with JS, upload to the dialog's hidden file input) > Publicar > Atualizar.
+
 > Owner, 13/12/2026: the Wild Rank channel is now **Hoot & Zip** (animated 2D duel show: Prof. Hoot the owl + Zip the gecko,
 > real animal facts with sources, humor, English narration). The old ranking/footage production is PAUSED (its scheduled
 > task is disabled); the rules below for footage jobs stay only for reference. Duel episodes: `cartoon/duels/<slug>.json`,
