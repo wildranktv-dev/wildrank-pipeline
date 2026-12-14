@@ -288,5 +288,15 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; ep32-34 (2D) for 15/12 (slots were empty, no 3D to replace); subscribers 43 -> 61 (+18, record day, novela breakout 8,782 views in 14 h); 2D median at 24 h 2,006 vs 3D ~1,270 and 2D keeps growing after 24 h"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "09:58",
+  "channel": "hootzip",
+  "source": "metricool",
+  "subscribers": 25,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Hoot & Zip daily run; no Hoot & Zip episode public yet (first at 14/12 10:00); scheduled hz02 duel 15/12 16:00 and hzp9-11 on 16/12; subscribers 23 -> 25; old-format Shorts 1-14/12 per Metricool YTVV06 (cumulative)"
  }
 ]
