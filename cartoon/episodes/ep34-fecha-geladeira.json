@@ -40,8 +40,7 @@
   {
    "event": "door",
    "dur": 1.2,
-   "stay_open": true,
-   "who": "neto"
+   "stay_open": true
   },
   {
    "who": "neto",
@@ -88,8 +87,7 @@
   {
    "event": "door",
    "dur": 1.6,
-   "stay_open": true,
-   "who": "vo"
+   "stay_open": true
   },
   {
    "who": "ovo",
