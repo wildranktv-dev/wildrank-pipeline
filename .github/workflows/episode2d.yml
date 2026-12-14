@@ -65,6 +65,7 @@ jobs:
           done
       - name: Render
         run: |
+          set -o pipefail
           mkdir -p out
           ep="${{ github.event.inputs.episode }}"
           custom=$(python -c "import json;print(json.load(open('$ep')).get('renderer',''))")

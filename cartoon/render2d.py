@@ -512,6 +512,12 @@ def make_sfx(ep, scene, shots):
 def main(ep_path, tl_path, mix, out):
     ep = json.loads(Path(ep_path).read_text())
     tl = json.loads(Path(tl_path).read_text())
+    # an event item never speaks: a stray "who" on an event (old timelines reused with reuse_audio) crashed the captions
+    if any(it.get("event") and "who" in it for it in tl):
+        for it in tl:
+            if it.get("event"):
+                it.pop("who", None)
+        Path(tl_path).write_text(json.dumps(tl, ensure_ascii=False))
     scene, cast, shots, built = build(ep, tl)
     for s in shots:
         print(f"{s['t0']:6.2f}  {s['scene']:7s} {s.get('cam', ''):7s} {s.get('on') or '':9s} {s.get('move', ''):5s} {','.join(s.get('fx', []))}")
