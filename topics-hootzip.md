@@ -30,10 +30,15 @@ Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT co
 - [x] hzp17 (18/12 18:00; rule = times the human best: #1 beaked whale ~14x, #2 tie falcon/eel ~7x, beetle honourable mention) ANALYSIS 18/12 (premiere): "Ranking the Real-Life Avengers: which animal power is strongest?" — Hoot ranks the
       animals of the series by a clear, sourced criterion (say which), Zip disagrees; big-number cards; trend: "most
       powerful characters" rankings (Makeshift Project 1.2M) and "Doom vs Thor" from the trailer
-- [ ] ANALYSIS: "Real-Life Thor vs Real-Life Doom: Electric Eel vs Pangolin — who would win?" (duel format, honest
+- [x] hzp19 (19/12 12:00; honest verdict: draw, they never meet) ANALYSIS: "Real-Life Thor vs Real-Life Doom: Electric Eel vs Pangolin — who would win?" (duel format, honest
       verdict: it depends / they would never meet; trend: Doom vs Thor / Magneto vs Doom videos 0.2–0.8M)
-- [ ] ANALYSIS: "Guess the Avenger from the animal" quiz Short (Hoot shows the power, pause, answer) — trend: "guess"
+- [x] hzp24 (21/12 21:00; 3 rounds: beetle, beaked whale, glass frog) ANALYSIS: "Guess the Avenger from the animal" quiz Short (Hoot shows the power, pause, answer) — trend: "guess"
       Shorts
+- [x] hzp20 Winter Soldier (Bucky) → beaver, iron-rich orange enamel (19/12 21:00; added 14/12, confirmed cast)
+- [x] hzp21 Gambit → bombardier beetle, ~100 °C spray in ~370–735 pulses/s (20/12 12:00)
+- [x] hzp22 Cyclops → archerfish, hits targets up to 6x its length (20/12 21:00)
+- [x] hzp23 Professor X → African elephant, rumbles through the ground 6+ km (21/12 12:00)
+(After 21/12: only duels unless the owner says otherwise.)
 
 ## Duels
 - [x] hz01 Hippo vs Nile Crocodile (14/12 16:00)
