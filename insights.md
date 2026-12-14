@@ -587,3 +587,7 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   the real chest-beat pitch study; Zip ate the pepper; Zip tries to bet after the result). On 16/12 (48 h for hzp1–5)
   rank heroes by views/hour vs the median and move the strongest remaining heroes (Captain America, Mystique, Mister
   Fantastic, Namor, Shuri) earlier if one pattern stands out.
+- 14/12 (tarde) — fila da semana fechada até 21/12 (hzp12–24, todos privados até a faixa PT). `exp: duração` ganha mais
+  pontos: ranking hzp17 = 90 s, Thor vs Doom hzp19 = 77 s, hz02 = 82 s, contra 55–68 s nos episódios de um animal só. Ler o
+  % médio assistido em 48 h de cada um; se os longos perderem retenção, limitar roteiros a ~130 palavras faladas.
+  Depois de 21/12 só duelos (16:00, rodada diária).
