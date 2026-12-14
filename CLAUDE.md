@@ -134,6 +134,17 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 - Footage only from Pixabay, or Wikimedia Commons with CC0/public-domain/CC BY licences (credited). Narration is an AI voice
   (disclosed in the description).
 
+## Owner, 13/12/2026: search terms and traffic sources (both channels)
+- The daily `search-terms` workflow writes metrics/traffic_sources.csv and metrics/search_terms.csv (YouTube Analytics,
+  last 28 days and since launch). Every production run and weekly review reads them: share of views per source
+  (Shorts feed, search, channel page, subscribers, related/suggested) and the search terms that bring real watch time.
+- Use a term only when it matches what the video really is (honesty rules win): put the real searched words people use
+  for that topic in the title's first words and the description's first line, plus 2–3 relevant hashtags. Ignore noise
+  terms (Shorts shown in search for unrelated queries, old Setup Rank terms). Long videos and compilations are where
+  search matters most: give them a searchable title ("A Ceia da Vó completa", "<A> vs <B> who would win").
+- Hoot & Zip: the YT_* token has no yt-analytics.readonly scope yet, so its search terms need the owner to re-authorize
+  that token with the scope; until then use Studio (Chrome) > Analytics > Alcance > "Pesquisa do YouTube".
+
 # Geladeira da Vó — second channel (replaces Setup Rank since 07/12/2026), Portuguese (Brazil)
 Same YouTube channel as the old Setup Rank (ID UC0yBf_m6h0EnOBoijVSM2Lg), Metricool brand/blogId 8422245, timezone
 America/Sao_Paulo. Owner, 07/12/2026: Setup Rank no longer exists; the channel is now "Geladeira da Vó": short comedy (2D hand-drawn style since 12/12; 3D before)

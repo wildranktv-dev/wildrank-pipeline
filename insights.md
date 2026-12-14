@@ -511,3 +511,13 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - Still open: `exp: abertura` (all 2D open with a shout; ep23, the statement control, is the best → the shout alone is
   not the driver; read ep26–28 at 48 h on 15/12), `exp: curto` (ep29 goes live 14/12 12:00).
 - 21:00 slot: same as Wild Rank — no evidence against it; keep 3/day.
+
+
+## 13/12/2026 — Origem das views e termos de pesquisa (YouTube Analytics, Geladeira da Vó, 28 dias)
+- Feed de Shorts 18.203 views (92%), Pesquisa 871 (4,4%), Inscritos 362, Página do canal 260 (823 min: quem chega
+  pela página assiste muito mais), Relacionados 35.
+- Os termos de pesquisa são ruído (Shorts mostrados em buscas sem relação: "gta 6", "the sims 4", termos do antigo Setup
+  Rank como "melhor mouse gamer"). Nenhum termo do nosso nicho ainda traz views.
+- Decisão: o alcance da Geladeira vem do feed de Shorts → a prioridade continua sendo o 1º segundo e a retenção. A busca
+  entra nos vídeos longos/coletâneas (títulos com os termos reais: "geladeira da vó", "ceia de natal", nome do arco) e na
+  página do canal (playlists por arco, porque quem chega por ela assiste 3x mais minutos por view).
