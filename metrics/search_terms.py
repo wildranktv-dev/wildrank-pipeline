@@ -62,7 +62,7 @@ def main():
                          dimensions="insightTrafficSourceType", sort="-views")
             terms = report(H, startDate=start, endDate=end, metrics="views,estimatedMinutesWatched",
                            dimensions="insightTrafficSourceDetail", filters="insightTrafficSourceType==YT_SEARCH",
-                           sort="-views", maxResults=50)
+                           sort="-views", maxResults=25)
             append(HERE / "traffic_sources.csv", ["date", "channel", "window", "source", "views", "watch_minutes"],
                    [[end, name, window] + r for r in src])
             append(HERE / "search_terms.csv", ["date", "channel", "window", "term", "views", "watch_minutes"],
