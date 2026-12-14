@@ -1,0 +1,125 @@
+{
+ "slug": "hzp17-ranking-real-life-avengers",
+ "title": "Ranking the Real-Life Avengers: Which Animal Beats Humans the Most? #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "whale": "BEAKED WHALE",
+  "beetle": "DUNG BEETLE"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated. Ranking rule stated on screen: the animal's record divided by the best comparable human number.",
+ "sources": [
+  "Schorr et al., PLoS ONE 9(3): e92633 (2014): 'First long-term behavioral records from Cuvier's beaked whales reveal record-breaking dives' — 8 whales tagged; deepest dive 2,992 m; longest 137.5 min",
+  "Guinness World Records: Freediving, no limit (men), Herbert Nitsch, 214 m, Spetses, Greece, 14 June 2007",
+  "Guinness World Records: peregrine falcon, over 320 km/h estimated in a hunting dive",
+  "Usain Bolt's peak speed ~44.7 km/h in the 9.58 s 100 m (Berlin 2009), as widely reported from the IAAF biomechanics analysis",
+  "de Santana et al., Nature Communications (2019): Electrophorus voltai discharges up to 860 V; standard US household outlet: 120 V",
+  "Knell & Simmons, Proceedings of the Royal Society B (2010): Onthophagus taurus pulled up to 1,141x its body weight"
+ ],
+ "facts": [
+  "Rule: the animal's record divided by the best comparable human number (a dive is not a sprint, so it's a fun comparison, not a lab test).",
+  "#1 Cuvier's beaked whale: 2,992 m dive vs 214 m human freedive record ≈ 14x.",
+  "#2 (tie) Peregrine falcon: over 320 km/h vs Usain Bolt's ~44.7 km/h ≈ 7x; electric eel: 860 V vs a 120 V US outlet ≈ 7x.",
+  "Honourable mention: the dung beetle pulled 1,141x its own weight (for a 70 kg person, about 80 tonnes); there is no fair human record to compare."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "whale": {
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "speed": 0.95
+  },
+  "beetle": {
+   "voice_id": "VR6AewLTigWG4xSOukaG",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "It's premiere day! The real-life Avengers RANKING! My number one: the beetle. Obviously!",
+   "text_pt": "É dia de estreia! O RANKING dos Vingadores da vida real! Meu número um: o besouro. Óbvio!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "We need a rule, Zip. Here it is: how many times does the animal beat the best a human can do?",
+   "text_pt": "A gente precisa de uma regra, Zip. É esta: quantas vezes o animal supera o melhor que um humano consegue?"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Second place, a tie! The peregrine falcon dives at over three hundred and twenty kilometres per hour. Usain Bolt peaked near forty-five. About seven times.",
+   "text_pt": "Segundo lugar, empate! O falcão-peregrino mergulha a mais de trezentos e vinte por hora. O Usain Bolt chegou perto de quarenta e cinco. Umas sete vezes."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "And the electric eel fires up to eight hundred and sixty volts. A US wall socket gives one hundred and twenty. Also about seven times.",
+   "text_pt": "E o poraquê dispara até oitocentos e sessenta volts. Uma tomada americana dá cento e vinte. Também umas sete vezes."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "Seven AND seven? Nature copied its own homework!",
+   "text_pt": "Sete E sete? A natureza colou a própria lição!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "First place: Cuvier's beaked whale. Two thousand nine hundred and ninety-two metres down. The human freediving record is two hundred and fourteen. Fourteen times deeper.",
+   "text_pt": "Primeiro lugar: a baleia-bicuda-de-cuvier. Dois mil novecentos e noventa e dois metros de profundidade. O recorde humano de mergulho livre é duzentos e catorze. Catorze vezes mais fundo."
+  },
+  {
+   "who": "whale",
+   "tone": "cheerfully",
+   "text": "Thank you. I'd wave, but I'm busy holding my breath.",
+   "text_pt": "Obrigada. Eu acenaria, mas estou ocupada prendendo a respiração."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "WHERE'S THE BEETLE?!",
+   "text_pt": "CADÊ O BESOURO?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "There's no fair human record to compare. It pulled one thousand one hundred and forty-one times its own weight. For a person, that's like pulling about eighty tonnes.",
+   "text_pt": "Não existe um recorde humano justo pra comparar. Ele puxou mil cento e quarenta e uma vezes o próprio peso. Pra uma pessoa, seria puxar umas oitenta toneladas."
+  },
+  {
+   "who": "beetle",
+   "tone": "proud",
+   "text": "Honourable mention. I'll take it. Actually, I'll pull it.",
+   "text_pt": "Menção honrosa. Eu aceito. Aliás, eu puxo."
+  },
+  {
+   "who": "zip",
+   "tone": "crying",
+   "text": "I bet my lunch money on the beetle being number one...",
+   "text_pt": "Eu apostei o dinheiro do lanche no besouro em primeiro..."
+  },
+  {
+   "who": "hoot",
+   "tone": "laughs",
+   "text": "Then your lunch gets an honourable mention too.",
+   "text_pt": "Então o seu lanche também ganha menção honrosa."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Beast! I bet on a bodybuilder who reads!",
+   "text_pt": "Próximo: o Fera da vida real! Eu aposto num fisiculturista que lê!"
+  }
+ ],
+ "module": "cartoon/duels/hzp17-ranking-real-life-avengers.py"
+}

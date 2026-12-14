@@ -1,0 +1,109 @@
+{
+ "slug": "hzp18-beast-orangutan",
+ "title": "Real-Life Beast: This Orangutan Treated His Own Wound, Healed in 5 Days #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "orang": "RAKUS (ORANGUTAN)"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "Laumer et al., Scientific Reports (2024): 'Active self-treatment of a facial wound with a biologically active plant by a male Sumatran orangutan' (Max Planck Institute of Animal Behavior)",
+  "Natural History Museum (London), news, May 2024: Rakus chewed akar kuning (Fibraurea tinctoria) leaves and applied the juice and pulp to a facial wound at Suaq Balimbing, Indonesia, in June 2022; the wound closed within 5 days"
+ ],
+ "facts": [
+  "In June 2022 a wild Sumatran orangutan, Rakus, chewed leaves of the medicinal vine akar kuning (Fibraurea tinctoria) and applied the juice, then the pulp, to a facial wound (Laumer et al., Scientific Reports, 2024).",
+  "The wound closed within 5 days and was barely visible two months later.",
+  "Researchers describe it as the first documented case of a wild animal actively treating a wound with a plant known to have medicinal properties."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "orang": {
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Beast! Strong AND a genius! My bet: a bodybuilder who reads!",
+   "text_pt": "Fera da vida real! Forte E gênio! Minha aposta: um fisiculturista que lê!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Strong and smart. Fine. Then meet someone who treated his own injury. With a plant.",
+   "text_pt": "Forte e inteligente. Tá. Então conheça alguém que tratou o próprio machucado. Com uma planta."
+  },
+  {
+   "who": "orang",
+   "tone": "proud",
+   "text": "Rakus. Sumatran orangutan. Part-time doctor.",
+   "text_pt": "Rakus. Orangotango-de-sumatra. Médico nas horas vagas."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "In 2022, researchers in Indonesia saw Rakus with a wound on his face. He chewed the leaves of a medicinal vine and pressed the juice onto it.",
+   "text_pt": "Em 2022, pesquisadores na Indonésia viram o Rakus com um machucado no rosto. Ele mastigou as folhas de um cipó medicinal e passou o sumo em cima."
+  },
+  {
+   "who": "orang",
+   "tone": "mischievously",
+   "text": "Then I covered it with the chewed leaves. Like a bandage.",
+   "text_pt": "Depois cobri com as folhas mastigadas. Tipo um curativo."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Within five days the wound had closed. Researchers call it the first documented case of a wild animal treating a wound with a medicinal plant.",
+   "text_pt": "Em cinco dias o machucado fechou. Os pesquisadores dizem que é o primeiro caso registrado de um animal selvagem tratando uma ferida com uma planta medicinal."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "He's a DOCTOR?!",
+   "text_pt": "Ele é MÉDICO?!"
+  },
+  {
+   "who": "orang",
+   "tone": "laughs",
+   "text": "No diploma. Very good results.",
+   "text_pt": "Sem diploma. Resultado excelente."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "Can you check my knee? I fell off the desk in the armadillo episode.",
+   "text_pt": "Dá uma olhada no meu joelho? Eu caí da mesa no episódio do tatu."
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Zip, that's a cartoon knee. You're fine.",
+   "text_pt": "Zip, isso é um joelho de desenho animado. Você está ótimo."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Beast: the Sumatran orangutan.",
+   "text_pt": "Fera da vida real: o orangotango-de-sumatra."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: real-life Thor versus real-life Doom! Electric eel versus pangolin! I already bet!",
+   "text_pt": "Próximo: Thor da vida real contra Doom da vida real! Poraquê contra pangolim! Eu já apostei!"
+  }
+ ],
+ "module": "cartoon/duels/hzp18-beast-orangutan.py"
+}

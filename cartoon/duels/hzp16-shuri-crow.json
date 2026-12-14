@@ -1,0 +1,109 @@
+{
+ "slug": "hzp16-shuri-crow",
+ "title": "Real-Life Shuri: This Crow Builds Tools From 4 Pieces #AvengersDoomsday #shorts",
+ "language": "en",
+ "arc": "real-life-powers",
+ "ending": "loop",
+ "names_en": {
+  "crow": "CROW"
+ },
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated.",
+ "sources": [
+  "von Bayern et al., Scientific Reports (2018): 'Compound tool construction by New Caledonian crows' (Max Planck Institute for Ornithology / University of Oxford): 4 of 8 crows combined short pieces into longer tools without help; one crow, Mango, made tools of 3 and 4 parts",
+  "Max Planck Society press release (24 Oct 2018): 'New Caledonian crows can create compound tools'"
+ ],
+ "facts": [
+  "New Caledonian crows make their own tools from twigs and leaves, including hooked tools, to fish food out of holes.",
+  "In a 2018 study, 4 of 8 crows joined short pieces into a longer tool to reach food, with no help (von Bayern et al., Scientific Reports).",
+  "One crow, Mango, built tools out of three and even four pieces."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.05
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.0
+  },
+  "crow": {
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Real-life Shuri! Genius inventor! My bet: my calculator. It does fractions!",
+   "text_pt": "Shuri da vida real! Gênio inventora! Minha aposta: minha calculadora. Ela faz fração!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Your calculator can't build anything, Zip. This bird builds its own tools.",
+   "text_pt": "Sua calculadora não constrói nada, Zip. Este pássaro constrói as próprias ferramentas."
+  },
+  {
+   "who": "crow",
+   "tone": "proud",
+   "text": "New Caledonian crow. Engineer. Self-taught.",
+   "text_pt": "Corvo-da-nova-caledônia. Engenheiro. Autodidata."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "In the wild, these crows shape twigs and leaves into tools, even hooks, to fish insects out of holes.",
+   "text_pt": "Na natureza, esses corvos transformam galhos e folhas em ferramentas, até ganchos, pra pescar insetos dos buracos."
+  },
+  {
+   "who": "crow",
+   "tone": "mischievously",
+   "text": "Stick too short? Fine. I'll build a longer one.",
+   "text_pt": "Graveto curto demais? Tudo bem. Eu monto um maior."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "In a 2018 study, crows joined short pieces into one long pole to reach food. One crow, Mango, combined FOUR pieces.",
+   "text_pt": "Num estudo de 2018, corvos juntaram pedaços curtos numa vara comprida pra alcançar comida. Um corvo, o Mango, juntou QUATRO pedaços."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts",
+   "text": "FOUR?! I can't even build a shelf WITH the instructions!",
+   "text_pt": "QUATRO?! Eu não consigo montar nem uma prateleira COM o manual!"
+  },
+  {
+   "who": "crow",
+   "tone": "laughs",
+   "text": "Instructions are for people without beaks.",
+   "text_pt": "Manual é pra quem não tem bico."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Nobody showed them how. Four of the eight crows tested worked it out on their own.",
+   "text_pt": "Ninguém ensinou. Quatro dos oito corvos testados descobriram sozinhos."
+  },
+  {
+   "who": "zip",
+   "tone": "sighs",
+   "text": "My calculator says I lost the bet. Twice.",
+   "text_pt": "Minha calculadora diz que eu perdi a aposta. Duas vezes."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Real-life Shuri: the New Caledonian crow.",
+   "text_pt": "Shuri da vida real: o corvo-da-nova-caledônia."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Next: tonight's big ranking! Which real-life Avenger beats humans the most?",
+   "text_pt": "Próximo: o grande ranking de hoje à noite! Qual Vingador da vida real dá mais surra nos humanos?"
+  }
+ ],
+ "module": "cartoon/duels/hzp16-shuri-crow.py"
+}

@@ -230,7 +230,7 @@ def build(tl, K, CFG):
         t0 = 0.0 if i == 0 else S(i) - sp.get("lead", 0.0)
         if k == "cut":
             def drawfn(c, t, u, b, i=i, sp=sp):
-                hab(c, t, 40 + b)
+                (HABS[sp['hab']](K) if sp.get('hab') else hab)(c, t, 40 + b)  # per-shot habitat (rankings)
                 if sp.get("actors"):  # several animals in one shot (duels): [{draw, pos, expr, state, who}]
                     z = sp.get("zoom", 0.0)
                     zx, zy = sp.get("zoom_at", (W / 2, 1100))
@@ -265,7 +265,7 @@ def build(tl, K, CFG):
                 if "anim" in sp:  # a state that animates over the shot, e.g. {"clear": [0, 1]}
                     for key, (a, b2) in sp["anim"].items():
                         kw[key] = lerp(a, b2, ease(min(1.0, u * 1.4)))
-                if CFG["draw"] in ("eel", "octopus", "turtle", "gorilla", "badger", "cobra", "cuttlefish", "chameleon"):
+                if CFG["draw"] in ("eel", "octopus", "turtle", "gorilla", "badger", "cobra", "cuttlefish", "chameleon", "beakedwhale"):
                     kw.setdefault("t", t)
                 draw(c, x, yb, s, expr, 50 + b, **kw)
                 if z:

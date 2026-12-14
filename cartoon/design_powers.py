@@ -525,6 +525,108 @@ def sheet4(out):
     surf.write_to_png(out)
 
 
+def beakedwhale(c, x, yb, s, expr, seed, t=0.0, dive=False):
+    """Cuvier's beaked whale (side view, facing right): grey-brown body, pale scarred head, short beak, small fin.
+    dive=True tilts it nose-down."""
+    col, head = (0.48, 0.45, 0.45), (0.82, 0.8, 0.76)
+    c.save()
+    if dive:
+        c.translate(x, yb - 120 * s); c.rotate(0.55); c.translate(-x, -(yb - 120 * s))
+    body = smooth([(x - 330 * s, yb - 120 * s), (x - 200 * s, yb - 190 * s), (x + 120 * s, yb - 210 * s), (x + 280 * s, yb - 160 * s), (x + 300 * s, yb - 110 * s),
+                   (x + 200 * s, yb - 60 * s), (x - 120 * s, yb - 50 * s), (x - 300 * s, yb - 100 * s)], 6)
+    shape(c, smooth([(x - 300 * s, yb - 110 * s), (x - 400 * s, yb - 170 * s + 15 * math.sin(t * 3) * s), (x - 380 * s, yb - 110 * s), (x - 400 * s, yb - 50 * s - 15 * math.sin(t * 3) * s)], 3), col, LW, seed)
+    shape(c, body, col, LW + 0.6, seed + 1)
+    shape(c, smooth([(x + 120 * s, yb - 210 * s), (x + 280 * s, yb - 160 * s), (x + 300 * s, yb - 110 * s), (x + 200 * s, yb - 80 * s), (x + 120 * s, yb - 120 * s)], 4), head, 2.4, seed + 2)
+    shape(c, smooth([(x + 290 * s, yb - 130 * s), (x + 360 * s, yb - 115 * s), (x + 290 * s, yb - 100 * s)], 3), head, LW, seed + 3)  # beak
+    shape(c, [(x - 120 * s, yb - 190 * s), (x - 90 * s, yb - 240 * s), (x - 60 * s, yb - 195 * s)], col, LW, seed + 4)
+    rr = random.Random(seed)
+    for k in range(7):  # pale scars
+        px, py = x + rr.uniform(-200, 100) * s, yb - rr.uniform(90, 180) * s
+        line(c, [(px, py), (px + rr.uniform(30, 60) * s, py + rr.uniform(-10, 10) * s)], 2.4, seed + 10 + k, (0.85, 0.83, 0.8))
+    shape(c, smooth([(x + 40 * s, yb - 90 * s), (x + 100 * s, yb - 40 * s), (x + 60 * s, yb - 80 * s)], 3), col, LW, seed + 5)  # flipper
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.12)
+    shape(c, ell(x + 215 * s, yb - 150 * s, 22 * s, 22 * s, 16), (0.98, 0.96, 0.9), 2.2, seed + 6)
+    eye(c, x + 215 * s, yb - 150 * s, 17 * s, (0.4, 0) if expr != "scared" else (0, -0.5), lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 7, lw=LW, pupil=0.42)
+    _mouth(c, x + 300 * s, yb - 100 * s, 45 * s, expr, seed + 8)
+    c.restore()
+
+
+def crow(c, x, yb, s, expr, seed, tool=0):
+    """New Caledonian crow: glossy black, strong straight bill. tool: 0 none, 1 hooked stick in the bill,
+    4 = a long pole of 4 pieces joined together."""
+    blk, hi = (0.14, 0.14, 0.18), (0.32, 0.34, 0.45)
+    for k in (-1, 1):
+        line(c, [(x + k * 25 * s, yb - 40 * s), (x + k * 30 * s, yb)], 6 * s + 1, seed + k, INK)
+    shape(c, smooth([(x - 60 * s, yb - 160 * s), (x - 170 * s, yb - 60 * s), (x - 110 * s, yb - 50 * s)], 3), blk, LW, seed + 2)  # tail
+    body = smooth([(x - 90 * s, yb - 60 * s), (x - 100 * s, yb - 170 * s), (x - 20 * s, yb - 230 * s), (x + 80 * s, yb - 200 * s), (x + 90 * s, yb - 100 * s), (x + 30 * s, yb - 40 * s)], 6)
+    shape(c, body, blk, LW + 0.6, seed + 3)
+    line(c, smooth([(x - 70 * s, yb - 170 * s), (x - 20 * s, yb - 120 * s), (x + 40 * s, yb - 110 * s)], 3, False), 3, seed + 4, hi)
+    hx, hy = x + 60 * s, yb - 260 * s
+    shape(c, ell(hx, hy, 62 * s, 55 * s, 26), blk, LW + 0.4, seed + 5)
+    bill = [(hx + 45 * s, hy - 10 * s), (hx + 140 * s, hy + 10 * s), (hx + 45 * s, hy + 25 * s)]
+    shape(c, bill, (0.2, 0.2, 0.22), LW, seed + 6)
+    if tool == 1:
+        line(c, [(hx + 110 * s, hy + 12 * s), (hx + 330 * s, hy + 60 * s)], 7 * s + 2, seed + 7, (0.55, 0.4, 0.25))
+        line(c, smooth([(hx + 330 * s, hy + 60 * s), (hx + 350 * s, hy + 80 * s), (hx + 335 * s, hy + 95 * s)], 3, False), 7 * s + 2, seed + 8, (0.55, 0.4, 0.25))
+    elif tool >= 2:
+        L = 90 * s
+        for k in range(tool):
+            col = [(0.55, 0.4, 0.25), (0.75, 0.6, 0.35), (0.5, 0.55, 0.3), (0.7, 0.45, 0.3)][k % 4]
+            line(c, [(hx + 110 * s + k * L, hy + 12 * s + k * 0.18 * L), (hx + 110 * s + (k + 1) * L, hy + 12 * s + (k + 1) * 0.18 * L)], 10 * s + 2, seed + 9 + k, col)
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.12)
+    shape(c, ell(hx + 15 * s, hy - 12 * s, 20 * s, 20 * s, 16), (0.98, 0.96, 0.9), 2.2, seed + 20)
+    eye(c, hx + 15 * s, hy - 12 * s, 16 * s, (0.4, 0) if expr != "scared" else (0, -0.5), lid, -0.2 if expr == "smug" else 0, bag=False, skin=(0.98, 0.96, 0.9), seed=seed + 21, lw=LW, pupil=0.42)
+    if expr == "talk" and not tool:
+        shape(c, [(hx + 45 * s, hy + 12 * s), (hx + 130 * s, hy + 30 * s), (hx + 45 * s, hy + 40 * s)], (0.5, 0.15, 0.15), 1.8, seed + 22)
+
+
+def orangutan(c, x, yb, s, expr, seed, leaf=False):
+    """Sumatran orangutan (front view): long orange-red hair, long arms, pale face. leaf=True holds a leafy vine."""
+    fur, face = (0.78, 0.38, 0.16), (0.72, 0.55, 0.42)
+    for side in (-1, 1):  # long arms
+        line(c, smooth([(x + side * 110 * s, yb - 300 * s), (x + side * 230 * s, yb - 200 * s), (x + side * 220 * s, yb - 20 * s)], 4, False), 60 * s + 4, seed + side, INK)
+        line(c, smooth([(x + side * 110 * s, yb - 300 * s), (x + side * 230 * s, yb - 200 * s), (x + side * 220 * s, yb - 20 * s)], 4, False), 54 * s, seed + 2 + side, fur)
+        shape(c, ell(x + side * 220 * s, yb - 15 * s, 36 * s, 24 * s, 14), face, 2.4, seed + 4 + side)
+    body = smooth([(x - 150 * s, yb - 20 * s), (x - 170 * s, yb - 200 * s), (x - 110 * s, yb - 330 * s), (x + 110 * s, yb - 330 * s), (x + 170 * s, yb - 200 * s), (x + 150 * s, yb - 20 * s)], 6)
+    shape(c, body, fur, LW + 0.6, seed + 6)
+    rr = random.Random(seed)
+    for k in range(16):  # shaggy hair strokes
+        px, py = x + rr.uniform(-140, 140) * s, yb - rr.uniform(30, 300) * s
+        line(c, [(px, py), (px + rr.uniform(-8, 8) * s, py + 30 * s)], 2.4, seed + 10 + k, (0.6, 0.26, 0.1))
+    if leaf:
+        hx_, hy_ = x + 150 * s, yb - 300 * s
+        line(c, smooth([(hx_, hy_ + 60 * s), (hx_ + 30 * s, hy_ - 40 * s), (hx_ + 10 * s, hy_ - 140 * s)], 3, False), 4, seed + 30, (0.3, 0.45, 0.2))
+        for k in range(4):
+            shape(c, ell(hx_ + 30 * s + (k % 2) * 30 * s, hy_ - 30 * s - k * 30 * s, 26 * s, 12 * s, 14, rot=0.5), (0.4, 0.65, 0.3), 2, seed + 31 + k)
+    hy = yb - 400 * s
+    shape(c, ell(x, hy, 110 * s, 95 * s, 30), fur, LW + 0.4, seed + 40)
+    shape(c, smooth([(x - 75 * s, hy - 40 * s), (x + 75 * s, hy - 40 * s), (x + 85 * s, hy + 30 * s), (x + 40 * s, hy + 85 * s), (x - 40 * s, hy + 85 * s), (x - 85 * s, hy + 30 * s)], 6), face, LW, seed + 41)
+    if leaf:  # the healed wound mark on the right cheek, barely visible
+        line(c, [(x + 40 * s, hy + 10 * s), (x + 65 * s, hy + 20 * s)], 2, seed + 42, (0.6, 0.42, 0.32))
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.15)
+    for side in (-1, 1):
+        shape(c, ell(x + side * 32 * s, hy - 12 * s, 19 * s, 18 * s, 16), (0.97, 0.94, 0.88), 2.2, seed + 43 + side)
+        eye(c, x + side * 32 * s, hy - 12 * s, 15 * s, (0, 0.1) if expr != "scared" else (0, -0.5), lid, side * 0.15 if expr == "smug" else 0, bag=False, skin=(0.97, 0.94, 0.88), seed=seed + 45 + side, lw=LW, pupil=0.42)
+    for side in (-1, 1):
+        c.set_source_rgb(*INK); c.arc(x + side * 10 * s, hy + 22 * s, 5 * s, 0, 7); c.fill()
+    _mouth(c, x, hy + 52 * s, 60 * s, expr, seed + 48)
+
+
+def sheet5(out):
+    W, H = 2000, 1000
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "Real-Life Powers — lote 5: baleia-bicuda-de-cuvier, corvo-da-nova-caledônia, orangotango", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    beakedwhale(c, 450, 420, 0.9, "talk", 1); label(c, "baleia-bicuda-de-cuvier", 450, 460, 22)
+    beakedwhale(c, 450, 850, 0.8, "proud", 2, dive=True); label(c, "· mergulho", 450, 930, 22)
+    crow(c, 1000, 450, 1.0, "talk", 3); label(c, "corvo", 1000, 490, 22)
+    crow(c, 950, 880, 0.9, "proud", 4, tool=4); label(c, "· vara de 4 peças", 1000, 920, 22)
+    crow(c, 1250, 450, 0.7, "smug", 5, tool=1); label(c, "· gancho", 1300, 490, 22)
+    orangutan(c, 1650, 450, 0.75, "talk", 6); label(c, "orangotango", 1650, 490, 22)
+    orangutan(c, 1650, 900, 0.75, "proud", 7, leaf=True); label(c, "· com a planta", 1650, 940, 22)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1150
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -558,5 +660,5 @@ def sheet2(out):
 
 
 if __name__ == "__main__":
-    fn = {"1": sheet, "2": sheet2, "3": sheet3, "4": sheet4}[sys.argv[2] if len(sys.argv) > 2 else "1"]
+    fn = {"1": sheet, "2": sheet2, "3": sheet3, "4": sheet4, "5": sheet5}[sys.argv[2] if len(sys.argv) > 2 else "1"]
     fn(sys.argv[1] if len(sys.argv) > 1 else "/tmp/powers.png")
