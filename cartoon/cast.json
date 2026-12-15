@@ -179,7 +179,8 @@
  },
  "termica": {
   "tone": "nervous",
-  "speed_min": 1.08
+  "speed_min": 1.08,
+  "voice_name": "BR Roberta - Casual, Engaging and"
  },
  "tia": {
   "tone": "laughs",

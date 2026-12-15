@@ -94,7 +94,7 @@ const CMP=[
   ['Teste do Pote, opção 4 (sua escolha)','voz/teste_pote_zel.mp3','Zel']],note:'Mesma voz. No teste a fala era cochichada e depois gritada; nos episódios as falas são mais calmas, por isso soa mais grave.'},
  {img:'img/02.webp',name:'Neto',items:[
   ['No episódio','voz/neto.mp3','Zozo, mais aguda'],
-  ['Teste das crianças, opção 3B (sua escolha)','voz/teste_neto_3b.mp3','Zozo, mais aguda']],note:'Mesma voz e mesmo ajuste de agudo. No teste ele choramingava e gritava; no episódio de 15/12 ele só pergunta, em tom curioso.'},
+  ['Teste das crianças, opção 3B (sua escolha)','voz/teste_neto_3b.mp3','Zozo, mais aguda']],note:'Mesma voz e mesmo ajuste de agudo. No teste ele choramingava e gritava; no episódio de 16/12 ele também grita.'},
  {img:'img/13.webp',name:'Limão',items:[
   ['No episódio','voz/limao.mp3','Sergio'],
   ['Teste geral, opção 4 (sua escolha)','voz/teste_limao_4.mp3','Sergio']],note:'Mesma voz.'},
@@ -110,11 +110,12 @@ function drawChips(){chips.innerHTML=['Todos','No ar',...ORDER].map(g=>`<button 
 function card(p){
  const v=p.voice?`<b>Voz: ${esc(p.voice)}</b>`:'<b>Voz: ainda não definida</b>';
  const a=p.audio?`<audio controls preload="none" src="${esc(p.audio)}"></audio><p class="line">“${esc(p.line)}”</p>`:'';
- const t=p.onair?`<span class="tag air">No ar (${esc(p.ep.split('-')[0])})</span>`:'<span class="tag">Aprovado, ainda não estreou</span>';
+ const soon=p.from&&new Date(p.from)>new Date();
+ const t=soon?`<span class="tag">Estreia em ${esc(p.from.slice(8,10)+'/'+p.from.slice(5,7))} (${esc(p.ep.split('-')[0])})</span>`:p.onair?`<span class="tag air">No ar (${esc(p.ep.split('-')[0])})</span>`:'<span class="tag">Aprovado, ainda não estreou</span>';
  return `<article class="card" id="p${p.n}"><div class="pic"><img loading="lazy" src="${esc(p.img)}" alt="${esc(p.name)}"></div><h3><span class="num">${p.n}.</span> ${esc(p.name)}</h3><p class="desc">${esc(p.desc)}</p><div class="voice">${v}${a}${t}</div></article>`}
 function render(){
  const s=q.trim().toLowerCase();
- const f=data.filter(p=>(group==='Todos'||(group==='No ar'?p.onair:p.group===group))&&(!s||(p.name+' '+p.desc+' '+p.voice).toLowerCase().includes(s)));
+ const f=data.filter(p=>(group==='Todos'||(group==='No ar'?p.onair&&!(p.from&&new Date(p.from)>new Date()):p.group===group))&&(!s||(p.name+' '+p.desc+' '+p.voice).toLowerCase().includes(s)));
  document.getElementById('count').textContent=f.length+' de '+data.length;
  document.getElementById('list').innerHTML=ORDER.map(g=>{const ps=f.filter(p=>p.group===g);return ps.length?`<section class="wrap grp"><h2>${esc(g)}</h2><div class="grid">${ps.map(card).join('')}</div></section>`:''}).join('');
 }
@@ -122,7 +123,7 @@ chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retu
 document.getElementById('q').addEventListener('input',e=>{q=e.target.value;render()});
 document.addEventListener('play',e=>{for(const a of document.querySelectorAll('audio'))if(a!==e.target)a.pause()},true);
 drawChips();
-fetch('personagens.json').then(r=>r.json()).then(d=>{data=d;render();document.getElementById('foot').textContent='Vozes: fala real do último episódio de cada personagem (mesma voz que está no ar). Atualizado em 14/12/2026.'}).catch(()=>{document.getElementById('foot').textContent='Não consegui carregar o elenco. Recarregue a página.'});
+fetch('personagens.json').then(r=>r.json()).then(d=>{data=d;render();document.getElementById('foot').textContent='Vozes: fala real do último episódio de cada personagem (no ar ou já agendado). Atualizado em 15/12/2026.'}).catch(()=>{document.getElementById('foot').textContent='Não consegui carregar o elenco. Recarregue a página.'});
 }
 </script>
 </body>

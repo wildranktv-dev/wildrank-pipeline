@@ -298,5 +298,15 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "Hoot & Zip daily run; no Hoot & Zip episode public yet (first at 14/12 10:00); scheduled hz02 duel 15/12 16:00 and hzp9-11 on 16/12; subscribers 23 -> 25; old-format Shorts 1-14/12 per Metricool YTVV06 (cumulative)"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "05:00",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 72,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep36-38 (2D) for 16/12 (slots empty, no 3D left); subscribers 61 -> 72; 2D median at 48 h 3,410 (n=3) vs 3D 1,361 (n=9); novela 12,471 views at 39 h (record); Ceia p3 36% below p2 at 9 h"
  }
 ]

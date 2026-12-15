@@ -591,3 +591,31 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   pontos: ranking hzp17 = 90 s, Thor vs Doom hzp19 = 77 s, hz02 = 82 s, contra 55–68 s nos episódios de um animal só. Ler o
   % médio assistido em 48 h de cada um; se os longos perderem retenção, limitar roteiros a ~130 palavras faladas.
   Depois de 21/12 só duelos (16:00, rodada diária).
+
+## Geladeira da Vó — 2026-12-15 (daily run: ep36–38 for 16/12)
+- Sources: geladeira_velocity.csv / geladeira_views.csv (public counts 15/12 06:22 UTC), geladeira_analytics.csv (API, first
+  2D rows: ep23–25), Metricool YTEV01 (subscribers 61 on 14/12 → 72 on 15/12 = +11). No new Studio rows.
+- **2D vs 3D, first verdict at 48 h (small sample: 3 x 9):** 2D controle 3,643, Ceia p1 3,410, neto olhando 1,322 → median
+  3,410; 3D (9 episodes, "3 da manhã" has no 48 h point) 1,030–2,114 → median 1,361. 2D median = 2.5x. But not every 2D wins: the
+  neto olhando (no conflict) sits at the 3D level → premise first, style second.
+- 2D does NOT win on every metric: average % viewed controle 74.9, Ceia p1 72.6, neto 87.4 (3D median 87.9); engaged/views
+  0.46, 0.40, 0.32 (3D best 0.48). Subs per 1,000 views: Ceia p1 2.7, controle 1.1, neto 0.8 (3D: luz 4.9, pudim 3.6, tomate 2.8).
+  So the gain is reach, not retention or conversion. The API lags (views in it are lower than the public count): re-read 17/12.
+- Not judged yet (< 48 h): novela 12,471 at 39 h (best episode of the channel, 2x ep4), Ceia p2 1,894 at 33 h, "leva um
+  pouquinho" 1,235 at 30 h, wi-fi 1,125 at 15 h, Ceia p3 1,042 at 9 h, lata 1,521 at 6 h, doce escondido 975 at 4.7 h.
+- **Watch: the arc.** Views at 9 h: p1 1,431, p2 1,617, p3 1,041 (−36% vs p2). One weak chapter is not a trend; p3 repeats the
+  star (garrafa) and the hiding premise of p2. If p4 and p5 also stay under ~1,200 at 9 h, put the universal truth (peru, "é
+  pavê ou é pra comer?", tia) first in the title and in line 1, and the arc label only at the end.
+- Same-age comparison at 6 h: novela 3,644, controle 1,855, p2 1,537, lata 1,495, p1 1,315, neto 1,228, "leva" 1,122, wi-fi
+  1,022, p3 1,017. Top half = an object with a job being disputed or hiding a secret; bottom = people talking about a habit.
+- Experiments: `exp: abertura` stays open until ep26–28 pass 48 h (16/12 run). `exp: curto` (ep29) and `exp: quando` (ep32):
+  16/12 and 17/12. New `exp: sequencia` (ep37): does a sequel to the record episode (novela, 72 h later) beat the sala median?
+- **Decision (16/12 batch):** 12:00 = sequel of the breakout (the TV herself turns the novela back on; new character TV de
+  Tubo); 18:00 = Ceia p5, the Peru thinks he is a guest (opens Pudim vs Peru); 21:00 = kitchen, object vs person, a truth
+  everybody knows (the visit that says "já tô indo" for four hours), ending sets up part 10 (the tia brings everybody).
+- Production: the whole approved object/human cast is now wired in render2d through design_cast.production() (ACTORS): a
+  key in the episode + a voice is enough. New props/places: `mesa` (kitchen table, "cozinha"), `sobre_mesa`, `tv` (sala).
+  ZOOM in render2d keeps the neto v3 head and wide objects well framed.
+- Bug fixed: voices.py gave new characters the voices of Manteiga, Maçã and Pão (account ids ≠ shared ids). ep38 was re-voiced
+  (Garrafa Térmica had the Manteiga's voice, already on air in ep10). Peru keeps the Pão's old voice and the Tia the Maçã's: neither
+  Pão nor Maçã was ever published, both get a new voice on their debut.

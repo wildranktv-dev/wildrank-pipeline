@@ -344,3 +344,17 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
   Fast Company Brasil) → daily chapter at 18:00 + cliffhanger stays; our own numbers agree (Ceia p2 ≥ p1 at the same age).
 - Adopt: each chapter ends on a concrete new question (ep33: "o Peru vai morar ONDE?"). Avoid: romance/sensual
   microdrama tropes, copying any channel's bits.
+
+## 15/12/2026 — Geladeira da Vó (daily run)
+- YouTube Shorts Series (Made on YouTube, 24/09/2026, Tubefilter; MediaPost 28/10/2026): Shorts can be organised in seasons and
+  episodes with sequential playback; rolling out to YouTube Partner Program creators. Microdramas reached 6.5 billion views on
+  YouTube in the first half of 2026 (+50%), TV-screen views +90%. → Our arcs (numbered parts) are the right format; when the
+  channel enters the YPP, turn "A Ceia da Vó" and "A Geladeira Nova" into official series. Until then: playlist per arc.
+- YouTube inauthentic-content policy (in force since 16/07/2026, TechCrunch 20/07/2026): generic, repetitive or template-based
+  content is not monetizable and the judgment is by channel; the example of what fails is content with no narrative arc or
+  creativity. → Keep variety_check, varied endings and continuing story; a sequel must have a new twist (ep37: the TV did it).
+- December trend lists (anijam.ai, no sources cited, treat as weak): audio memes and "GTA 6 in real life"; nothing on talking
+  objects or food this month. No specific new breakout of talking food in Brazil found by web search (YouTube itself is not
+  readable from this session: a Studio > Investigação scan is due in the next Chrome session).
+- Adopt: numbered parts with a concrete open question; sequel of a proven hit. Avoid: meme audio (breaks the series' voice),
+  adult/romantic microdrama tropes, any other channel's characters or lines.

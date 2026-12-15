@@ -21,7 +21,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] POV: o pote de açúcar do armário que, na verdade, é sal (verdade; núcleo armário; final: confissao)
 - [ ] POV: o pano de prato no ombro da vó, que serve pra tudo (verdade; novo; cozinha; personagem novo Pano, desenho v2)
 - [x] POV: a capa de plástico do sofá que ninguém pode tirar (ep32-sofa-plastico; 15/12 12:00; sala; 1ª aparição da neta; callback do Controle embrulhado; final: confissao; exp: quando — título "Quando você senta no sofá de plástico da vó")
-- [ ] POV: a garrafa térmica de café da vó que nunca está vazia (verdade; novo; cozinha; personagem novo Garrafa Térmica, desenho v2)
+- [x] POV: a visita falou "já tô indo" faz quatro horas (ep38-garrafa-termica; 16/12 21:00; cozinha com mesa; estreia da Garrafa Térmica e da Tia; final: plano_falha; prepara a parte 10 da Ceia)
 - [ ] POV: a esponja da pia que a vó não troca desde 2019 (verdade; núcleo pia; final: inversao_papeis)
 - [ ] POV: a vó fez a lista do mercado (verdade; ninguém da geladeira foi lembrado... ou foi?)
 
@@ -47,12 +47,12 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] parte 2 (13/12) — A lista de quem sai da geladeira (ep27-ceia-parte2; 13/12 18:00; final: revelacao — o 1º nome é o SUCO DE UVA, com um asterisco: pagar o asterisco na parte 11 "Operação Suco de Uva" ou na 13)
 - [x] parte 3 (14/12) — Operação Esconderijo: o Suco de Uva se esconde atrás do Pote (o Pudim ainda não tem desenho v2); a vó pega o Pote pro feijão e acha o Suco: agora são DOIS asteriscos (ep30-ceia-parte3; 14/12 18:00; final: plano_falha; pagar os asteriscos na parte 11 ou 13)
 - [x] parte 4 (15/12) — O amigo secreto: o Limão tirou ele mesmo; o papel que ninguém abriu diz PERU e a vó encomenda o peru pelo telefone (ep33-ceia-parte4; 15/12 18:00; final: gancho — "ele vai morar ONDE?")
-- [ ] parte 5 (16/12) — Chegou o Peru (personagem novo, desenho v2) (final: inversao_papeis)
-- [ ] parte 6 (17/12) — Pudim vs. Peru (final: plano_falha)
+- [x] parte 5 (16/12) — O Peru chegou achando que era convidado (ep36-ceia-parte5; 16/12 18:00; estreia do Peru e do Pudim em 2D; final: gancho — o Pudim: "a estrela dessa ceia SOU EU!")
+- [ ] parte 6 (17/12) — Pudim vs. Peru: briga pelo posto de estrela da ceia, aberta no fim da parte 5 (final previsto: plano_falha só se ep37/ep38 permitirem — ep38 já usou plano_falha, então trocar: confissao ou inversao_papeis)
 - [ ] parte 7 (18/12) — (novo) O Ovo espião na cozinha ouve o cardápio da ceia (final: revelacao)
 - [ ] parte 8 (19/12) — O Pavê, cansado do "é pavê ou é pra comer?" (personagem novo, desenho v2) (final: loop)
 - [ ] parte 9 (20/12) — As luzes de Natal e o medo do escuro do Ovo (final: final_feliz)
-- [ ] parte 10 (21/12) — (novo) A tia ligou: vem mais gente! A geladeira entra em pânico (final: gancho)
+- [ ] parte 10 (21/12) — (novo) A tia ligou: vem mais gente! (gancho plantado no ep38: "na ceia eu trago TODO MUNDO!") A geladeira entra em pânico (final: gancho)
 - [ ] parte 11 (22/12) — Operação Suco de Uva: guardado pro Natal desde o ano passado (final: gancho)
 - [ ] parte 12 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (final: confissao)
 - [ ] parte 13 (24/12) — A Ceia (final: final_feliz)
@@ -65,7 +65,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: o neto pediu a senha do wi-fi e a vó respondeu com a história da família (ep29-senha-wifi; 14/12 12:00; sala; 297 caracteres; exp: curto; callback ep23 fita do controle + "conto na ceia"; final: inversao_papeis)
 - [x] POV: a lata de biscoito da vó que guarda costura (ep31-lata-biscoito; 14/12 21:00; cozinha; novo personagem Lata, desenho v2, voz BR Bia; a vó escondeu ali o biscoito da ceia; final: revelacao; exp: verdade-universal)
 - [ ] POV: a Lata de costura conta ao Pote que ela também "não é o que parece" (os dois disfarçados da casa; callback ep31/ep28)
-- [ ] POV: o Pudim ganha desenho v2 e descobre que perdeu o lugar de estrela da ceia (prepara a parte 6 Pudim vs. Peru)
+- [x] O Pudim em 2D descobre que perdeu o lugar de estrela da ceia (entrou no final do ep36)
 
 > 10/12/2026 (dados do Studio): o ep4 "3 da manhã" fez 5,3 mil em 48 h, 4x os outros. Hipótese: verdade universal da
 > casa brasileira + começo já na ação + elenco reagindo junto + título com momento concreto. Os primeiros temas abaixo
@@ -114,4 +114,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > 13/12/2026: ep29–31 (2D v2) ocupam 14/12 12:00/18:00/21:00. Os 3D ep20 (margarina), ep21 (pote da vizinha) e ep22 (pão no forno) de 14/12 viraram rascunho: substituídos pelo 2D. 2 de 3 episódios fora da geladeira (sala, cozinha).
 > 14/12/2026: ep32–34 (2D v2) ocupam 15/12 12:00/18:00/21:00 (slots estavam vazios; nenhum 3D a substituir). 1 de 3 fora da geladeira (sala). Novos temas originais abaixo para manter a fila ≥ 9.
 - [ ] POV: o pano de prato da vó virou toalha, avental e espanta-mosca no mesmo dia (verdade; cozinha; personagem novo Pano)
-- [ ] POV: o neto tentou trocar o canal e a novela voltou sozinha (callback do ep26; sala; Controle e Pilha; o neto planeja, a sala reage)
+- [x] POV: o neto tirou da novela e ela voltou sozinha (ep37-novela-voltou; 16/12 12:00; sala; estreia da TV de Tubo; callback ep26 e ep23; final: revelacao; exp: sequencia)
+
+> 15/12/2026: ep36–38 (2D v2) ocupam 16/12 12:00 (ep37), 18:00 (ep36, Ceia parte 5) e 21:00 (ep38). Slots estavam vazios; não há mais
+> nenhum 3D agendado para substituir. 2 de 3 fora da geladeira. Todo o elenco aprovado já pode atuar (chaves em design_cast.ACTORS).
+- [ ] POV: a TV da vó descobriu quem é o pai do bebê e não pode contar (sequência do ep37 se ele passar da mediana da sala; final: confissao)
+- [ ] POV: o chinelo da vó só apareceu e a casa ficou em silêncio (verdade; sala; personagem Chinelo, só susto, sem bater em ninguém)
+- [ ] POV: o carregador da casa sumiu e todo mundo é suspeito (verdade; sala; Celular com 1%, Controle detetive)

@@ -343,3 +343,13 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 8. Shorts de humor: a premissa vencedora é uma verdade universal da casa contada por um objeto que todo mundo
    reconhece (comprovado em 13/12/2026 na Geladeira da Vó, 3 melhores x 3 piores).
 9. Um 3º horário diário de Shorts (21:00) não derruba a média por Short (teste de 2 semanas, 01–13/12/2026).
+
+### 15/12/2026 — Geladeira da Vó: o Peru chega, a TV fala e o 2D tem o 1º veredito
+- Lote de 16/12: 12:00 ep37 "o neto tirou da novela e ela voltou sozinha" (continuação do nosso recorde, estreia da TV de
+  Tubo), 18:00 ep36 "A Ceia da Vó, parte 5" (o Peru acha que é convidado; o Pudim entra na briga), 21:00 ep38 "a visita falou
+  'já tô indo' faz quatro horas" (estreia da Garrafa Térmica e da Tia). Não havia 3D para substituir.
+- Números: inscritos 61 → 72. Com 48 h, a mediana do 2D é 3.410 views contra 1.361 do 3D (2,5x, com só 3 episódios 2D). O
+  episódio da novela chegou a 12.471 em 39 h, recorde do canal. A parte 3 da Ceia abriu 36% abaixo da parte 2 em 9 h.
+- Problema corrigido: personagem novo recebia a voz de um personagem antigo; a Garrafa Térmica foi regravada com voz própria.
+- Aprendizado: o 2D aumenta o alcance, mas a retenção e os inscritos por mil views não subiram; o que separa os episódios
+  continua sendo a premissa (um objeto com um segredo ou um posto em disputa).
