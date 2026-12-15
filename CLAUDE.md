@@ -18,6 +18,10 @@
 > Geladeira (owner, 14/12/2026): when a cast voice or drawing changes, re-render every episode that is already rendered
 > but not yet published (reuse_audio=false only for the lines whose voice changed) and swap the Metricool media.
 
+> NUMBERS (15/12/2026): metrics/hootzip_velocity.csv (hourly, same job as geladeira-views) has public views, views per hour,
+> 24 h / 48 h views and the privacy status of each upload (private = still waiting for the PT track). Use it before Metricool,
+> whose per-video data lags days. Duel scripts: max ~115 spoken words (v3 creative voices are slow).
+
 > Owner, 13/12/2026: the Wild Rank channel is now **Hoot & Zip** (animated 2D duel show: Prof. Hoot the owl + Zip the gecko,
 > real animal facts with sources, humor, English narration). The old ranking/footage production is PAUSED (its scheduled
 > task is disabled); the rules below for footage jobs stay only for reference. Duel episodes: `cartoon/duels/<slug>.json`,

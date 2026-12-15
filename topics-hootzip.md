@@ -43,7 +43,7 @@ Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT co
 ## Duels
 - [x] hz01 Hippo vs Nile Crocodile (14/12 16:00)
 - [x] hz02 Honey Badger vs Cobra (15/12 16:00; promised next: Gorilla vs Grizzly, "Zip already has a bet")
-- [ ] Gorilla vs Grizzly Bear (demand: 8.9M "Not Even Close", 1.1M, 329k)
+- [x] hz03 Gorilla vs Grizzly Bear (16/12 16:00; verdict: probably the grizzly; promised next: Polar Bear vs Hippo, Zip already bet on the polar bear)
 - [ ] Polar Bear vs Hippo (9.2M, 2.1M, 506k)
 - [ ] Eagle vs Owl (2.8M; Prof. Hoot is an owl: he must stay impartial — the gag writes itself)
 - [ ] Jaguar vs Caiman (97M on a real-footage short; we do it animated, real bite data)

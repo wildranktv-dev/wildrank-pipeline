@@ -619,3 +619,21 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - Bug fixed: voices.py gave new characters the voices of Manteiga, Maçã and Pão (account ids ≠ shared ids). ep38 was re-voiced
   (Garrafa Térmica had the Manteiga's voice, already on air in ep10). Peru keeps the Pão's old voice and the Tia the Maçã's: neither
   Pão nor Maçã was ever published, both get a new voice on their debut.
+
+## Hoot & Zip — daily run 15/12/2026: first numbers and decision
+- Source: metrics/hootzip_velocity.csv (NEW: hourly public counts + privacy status; Metricool still has no rows after 12/12),
+  Metricool YTEV01 (25 subscribers, same as 14/12). traffic_sources.csv / search_terms.csv still have no Hoot & Zip rows
+  (HZ_REFRESH_TOKEN missing), so retention and traffic source are unknown; Studio refresh due.
+- Reading at 12–24 h (NOT a verdict, 48 h starts 16/12 10:05): duel hz01 78 views in 17.2 h (4.5/h). Real-Life Powers: Thor 55 in
+  23.7 h (2.3/h), Thing 0.8/h, Falcon 0.7/h, Ant-Man 0.5/h, Invisible Woman 0.4/h; median 0.7/h. For scale, the last old-format
+  Shorts ranged from 29 ('Blind as a Bat', 45.7 h) to 862 (shark, 36.7 h). Confounds: Ant-Man went public at 12:09 but three of the
+  others at 14:46, 18:30 and 22:03 (off slot, waiting for the PT track); n = 1 duel.
+- Old format, under 100 views after 48 h (retired, nothing to fix): dogs' colour vision 28, hummingbird 37, owl 44, 12-gram bat 99
+  (famous-animal myth or no surprising number in the first words). Ostrich rose from 69 to 897 at 84.7 h: judge Shorts late.
+- Bug found and fixed: captions over 3 rows were CUT on screen in every Hoot & Zip episode (the payoff number was often the part
+  missing). Captions now turn pages while the line is spoken. hzp1–5 and hz01 are already public with the old captions, so a
+  retention comparison before/after 15/12 has this as a confound.
+- Length: the v3 creative voices are slower. 151 spoken words came out at 85 s; the trimmed script at 71 s.
+- **Decision:** (1) keep the owner's cadence until the 48 h read; (2) duel scripts are capped at ~115 spoken words (about 65 s);
+  (3) on 16/12 and 17/12 compare powers vs duel at 48 h: if powers stay below half the duel's views, propose to the owner that the
+  19–21/12 powers slots become duels; (4) keep the duel queue order (proven demand).

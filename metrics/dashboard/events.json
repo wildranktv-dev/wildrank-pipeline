@@ -280,5 +280,17 @@
   "date": "2026-12-15",
   "channel": "Geladeira da Vó",
   "change": "1º veredito 2D x 3D em 48 h: mediana 3.410 x 1.361 views (2,5x, 3 episódios 2D); decisão: continuar o recorde da novela com uma sequência (ep37) e estrear Peru, TV de Tubo, Garrafa Térmica e Tia"
+ },
+ {
+  "n": 45,
+  "date": "2026-12-15",
+  "channel": "Hoot & Zip",
+  "change": "Duelo Gorila vs Grizzly agendado para 16/12 16:00 (privado até o áudio em português); legendas longas deixaram de ser cortadas: 19 episódios agendados foram re-renderizados (mesmas vozes) e trocados no Metricool"
+ },
+ {
+  "n": 46,
+  "date": "2026-12-15",
+  "channel": "Hoot & Zip",
+  "change": "Contagem pública de views de hora em hora (hootzip_velocity.csv), com situação privado/público de cada Short; 1ª leitura: duelo 4,5 views/h, Poderes da Vida Real mediana 0,7 views/h (sem veredito antes de 48 h)"
  }
 ]

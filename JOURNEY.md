@@ -353,3 +353,12 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Problema corrigido: personagem novo recebia a voz de um personagem antigo; a Garrafa Térmica foi regravada com voz própria.
 - Aprendizado: o 2D aumenta o alcance, mas a retenção e os inscritos por mil views não subiram; o que separa os episódios
   continua sendo a premissa (um objeto com um segredo ou um posto em disputa).
+
+### 15/12/2026 — Hoot & Zip: Gorila vs Grizzly e legendas inteiras
+- Agendado: duelo Gorila vs Grizzly (16/12 16:00, privado até o áudio em português). Surpresa real: em média os dois pesam quase o
+  mesmo (180 kg x 187 kg). Veredito: provavelmente o grizzly. A fila da semana Vingadores segue completa até 21/12.
+- Problema corrigido: legendas com mais de 3 linhas eram cortadas em todos os episódios. Agora viram página; os 19 episódios que
+  ainda não tinham subido foram refeitos com as mesmas vozes e trocados no Metricool.
+- Primeiros números (contagem pública, sem veredito antes de 48 h): duelo Hipopótamo vs Crocodilo 78 views em 17 h; Poderes da
+  Vida Real entre 8 e 55 views. Inscritos: 25 (estável).
+- Aprendizado: as vozes mais expressivas falam mais devagar; roteiro de duelo passa a ter no máximo ~115 palavras.
