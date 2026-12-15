@@ -10,6 +10,11 @@
 > Chrome does the same. If Chrome is off the video simply stays private (safe). A release without `_pt_audio.m4a` is
 > never scheduled. How: Studio > vídeo > Idiomas > Português (Brasil) > Áudio > Adicionar (intercept the file picker
 > with JS, upload to the dialog's hidden file input) > Publicar > Atualizar; then Detalhes > Visibilidade > Público.
+> TIMING (owner, 14/12/2026 night): Hoot & Zip views died while Shorts waited private for the PT track (published off
+> the peak hours). So every Hoot & Zip Metricool post is scheduled PRIVATE 2 HOURS BEFORE its real slot (slot 12:00 ->
+> Metricool 10:00; slots 12:00/16:00/18:00/21:00 -> 10:00/14:00/16:00/19:00). After the PT track shows "Publicado", set
+> Studio > Detalhes > Visibilidade > "Agendar" to the real slot (Metricool time + 2 h) so it goes public exactly at the
+> slot; if that time has already passed, set Público at once.
 > Geladeira (owner, 14/12/2026): when a cast voice or drawing changes, re-render every episode that is already rendered
 > but not yet published (reuse_audio=false only for the lines whose voice changed) and swap the Metricool media.
 
