@@ -253,6 +253,105 @@ def sheet2(out):
     surf.write_to_png(out)
 
 
+def grizzly(c, x, yb, s, expr, seed, paw=False, sleep=False, moths=0, t=0.0):
+    """Grizzly bear (front view, sitting): brown grizzled fur, shoulder hump, round ears, pale muzzle, long claws.
+    paw=True: one forepaw raised, claws towards the viewer; sleep=True: lying down with a nightcap and z's;
+    moths=n: moths fluttering around the head. expr: talk, smug, proud, scared, sleepy."""
+    fur, dark, tip, muz = (0.52, 0.34, 0.2), (0.38, 0.24, 0.14), (0.72, 0.54, 0.34), (0.8, 0.64, 0.45)
+    clawc = (0.95, 0.9, 0.76)
+
+    def claws(px, py, w, up, sd):
+        for j in range(5):
+            cx = px + (j - 2) * w * 0.36
+            d = -1 if up else 1
+            L = w * (1.15 if up else 0.85)
+            shape(c, smooth([(cx - w * 0.13, py), (cx + (j - 2) * w * 0.1 - w * 0.04, py + d * L * 0.6), (cx + (j - 2) * w * 0.16, py + d * L),
+                             (cx + (j - 2) * w * 0.1 + w * 0.09, py + d * L * 0.5), (cx + w * 0.13, py)], 3), clawc, 2.4, sd + j)
+
+    if sleep:
+        br = 1 + 0.03 * math.sin(t * 1.8)
+        body = smooth([(x - 290 * s, yb), (x - 310 * s, yb - 130 * s), (x - 180 * s, yb - 270 * s * br), (x + 30 * s, yb - 300 * s * br), (x + 200 * s, yb - 210 * s), (x + 280 * s, yb - 90 * s), (x + 260 * s, yb)], 6)
+        shape(c, body, fur, LW + 0.6, seed + 3)
+        C.soft(c, body, (0.2, 0.1, 0.05), 0.18)
+        hx, hy = x + 130 * s, yb - 105 * s
+    else:
+        for side in (-1, 1):  # hind legs + soles
+            shape(c, ell(x + side * 165 * s, yb - 55 * s, 105 * s, 60 * s, 26), fur, LW, seed + side)
+            shape(c, ell(x + side * 215 * s, yb - 48 * s, 46 * s, 46 * s, 22), dark, 2.6, seed + 4 + side)
+        body = smooth([(x - 175 * s, yb - 15 * s), (x - 215 * s, yb - 200 * s), (x - 190 * s, yb - 370 * s), (x - 90 * s, yb - 470 * s), (x + 90 * s, yb - 470 * s),
+                       (x + 190 * s, yb - 370 * s), (x + 215 * s, yb - 200 * s), (x + 175 * s, yb - 15 * s)], 6)
+        shape(c, body, fur, LW + 0.6, seed + 3)
+        C.soft(c, body, (0.2, 0.1, 0.05), 0.18)
+        shape(c, ell(x, yb - 165 * s, 115 * s, 125 * s, 30), (0.62, 0.43, 0.26), 2.2, seed + 7)
+        r = random.Random(5)
+        for k in range(16):  # grizzled (silver-tipped) fur
+            px, py = x + r.uniform(-165, 165) * s, yb - r.uniform(290, 430) * s
+            line(c, [(px, py), (px + 5 * s, py + 20 * s)], 2.6, seed + 20 + k, tip)
+        for side in (-1, 1):
+            up = paw and side == 1
+            if up:
+                pts = smooth([(x + 165 * s, yb - 360 * s), (x + 255 * s, yb - 330 * s), (x + 262 * s, yb - 440 * s)], 4, False)
+            else:
+                pts = smooth([(x + side * 165 * s, yb - 360 * s), (x + side * 205 * s, yb - 230 * s), (x + side * 110 * s, yb - 130 * s)], 4, False)
+            line(c, pts, 84 * s, seed + 40 + side, INK); line(c, pts, 76 * s, seed + 42 + side, fur)
+            px, py = pts[-1]
+            claws(px, py - 34 * s if up else py + 28 * s, 56 * s if up else 46 * s, up, seed + 50 + 6 * side)
+            shape(c, ell(px, py, 58 * s if up else 50 * s, 52 * s if up else 42 * s, 24), dark if up else fur, LW, seed + 44 + side)
+            if up:
+                shape(c, ell(px, py + 12 * s, 30 * s, 22 * s, 18), (0.24, 0.15, 0.1), 2, seed + 47)
+                for j in (-1, 0, 1):
+                    shape(c, ell(px + j * 27 * s, py - 22 * s, 11 * s, 11 * s, 12), (0.24, 0.15, 0.1), 1.8, seed + 48 + j)
+        hx, hy = x, yb - 530 * s
+    for side in (-1, 1):
+        shape(c, ell(hx + side * 108 * s, hy - 92 * s, 42 * s, 42 * s, 22), fur, LW, seed + 60 + side)
+        shape(c, ell(hx + side * 108 * s, hy - 88 * s, 22 * s, 22 * s, 16), dark, 2, seed + 62 + side)
+    head = smooth([(hx - 150 * s, hy + 25 * s), (hx - 140 * s, hy - 70 * s), (hx - 70 * s, hy - 125 * s), (hx + 70 * s, hy - 125 * s), (hx + 140 * s, hy - 70 * s), (hx + 150 * s, hy + 25 * s),
+                   (hx + 80 * s, hy + 100 * s), (hx - 80 * s, hy + 100 * s)], 6)
+    shape(c, head, fur, LW + 0.6, seed + 65)
+    shape(c, ell(hx, hy + 42 * s, 78 * s, 62 * s, 28), muz, LW, seed + 66)
+    shape(c, smooth([(hx - 30 * s, hy + 2 * s), (hx + 30 * s, hy + 2 * s), (hx + 14 * s, hy + 28 * s), (hx - 14 * s, hy + 28 * s)], 4), (0.14, 0.1, 0.1), 2.4, seed + 67)
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3, "sleepy": 0.62}.get(expr, 0.35 if sleep else 0.15)
+    for side in (-1, 1):
+        ex_, ey = hx + side * 62 * s, hy - 32 * s
+        if sleep and expr != "talk":
+            line(c, smooth([(ex_ - 24 * s, ey), (ex_, ey + 14 * s), (ex_ + 24 * s, ey)], 4, False), 5, seed + 70 + side)
+            continue
+        shape(c, ell(ex_, ey, 28 * s, 27 * s, 18), (0.97, 0.93, 0.85), 2.2, seed + 70 + side)
+        eye(c, ex_, ey, 23 * s, (0, 0.15) if expr != "scared" else (0, -0.4), lid, side * 0.15 if expr == "smug" else 0, bag=False, skin=fur, seed=seed + 72 + side, lw=LW, pupil=0.42)
+    my = hy + 56 * s
+    if expr == "talk":
+        mouth(c, hx, my, 64 * s, "scream", seed + 75, lw=LW, open_=0.45)
+    else:
+        mouth(c, hx, my, 60 * s, {"smug": "smirk", "proud": "grin", "scared": "sad", "sleepy": "smirk"}.get(expr, "smirk"), seed + 75, lw=LW)
+    if sleep:  # nightcap + z's
+        cap = smooth([(hx - 100 * s, hy - 100 * s), (hx - 30 * s, hy - 200 * s), (hx + 110 * s, hy - 215 * s), (hx + 185 * s, hy - 130 * s), (hx + 100 * s, hy - 150 * s), (hx + 95 * s, hy - 100 * s)], 5)
+        shape(c, cap, (0.35, 0.45, 0.75), LW, seed + 80)
+        line(c, [(hx - 108 * s, hy - 98 * s), (hx + 104 * s, hy - 98 * s)], 26 * s, seed + 81, (0.95, 0.95, 0.95))
+        shape(c, ell(hx + 187 * s, hy - 122 * s, 24 * s, 24 * s, 16), (0.97, 0.97, 0.97), 2.4, seed + 82)
+        for k in range(3):
+            label(c, "Z", hx - 150 * s - k * 55 * s, hy - 170 * s - k * 75 * s - 12 * math.sin(t * 2.5 + k), int((46 + k * 22) * max(s, 0.7)), (1, 1, 1))
+    for k in range(moths):
+        a = t * (1.1 + 0.15 * (k % 4)) + k * 2.4
+        mx, my_ = hx + (190 + 40 * (k % 3)) * s * math.cos(a), hy - 60 * s + (150 + 30 * (k % 2)) * s * math.sin(a * 1.3)
+        fl = 0.45 + 0.55 * abs(math.sin(t * 16 + k))
+        for side in (-1, 1):
+            shape(c, smooth([(mx, my_), (mx + side * 30 * fl * s, my_ - 22 * s), (mx + side * 34 * fl * s, my_ + 8 * s), (mx + side * 12 * s, my_ + 16 * s)], 4), (0.78, 0.7, 0.55), 2, seed + 90 + 3 * k + side)
+        line(c, [(mx, my_ - 12 * s), (mx, my_ + 16 * s)], 7 * s, seed + 91 + 3 * k, (0.4, 0.32, 0.24))
+
+
+def sheet3(out):
+    W, H = 2000, 1300
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "HOOT & ZIP — duelo 3: urso-grizzly (todas as expressões têm pupila)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    for k, (e, kw) in enumerate((("smug", {}), ("talk", {"paw": True}), ("proud", {"moths": 5}), ("sleepy", {}), ("scared", {}), ("smug", {"sleep": True}))):
+        px, py = 320 + (k % 3) * 670, 640 + (k // 3) * 590
+        if kw.get("sleep"):
+            c.set_source_rgb(0.3, 0.4, 0.5); c.rectangle(px - 330, py - 480, 660, 500); c.fill()
+        grizzly(c, px, py, 0.72, e, 1 + 100 * k, t=0.7, **kw); label(c, f"{e} {kw}", px, py + 36, 22)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -271,4 +370,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

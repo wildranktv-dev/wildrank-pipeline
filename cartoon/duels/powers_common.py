@@ -182,7 +182,41 @@ def hab_reef(K):
     return fn
 
 
-HABS = {"seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea,
+def hab_mountains(K):
+    """High mountain meadow with snowy peaks and conifers (grizzly)."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.5, 0.74, 0.92); g.add_color_stop_rgb(0.6, 0.88, 0.93, 0.92); g.add_color_stop_rgb(1, 0.88, 0.93, 0.92)
+        c.set_source(g); c.paint()
+        for k, (x, h, w) in enumerate(((120, 330, 300), (610, 300, 320), (370, 430, 260))):
+            D.shape(c, [(x - w, 900), (x, h), (x + w, 900)], (0.5 + 0.05 * k, 0.55 + 0.04 * k, 0.64), 3, s + k)
+            f = 0.3
+            D.shape(c, [(x - w * f, h + (900 - h) * f), (x, h), (x + w * f, h + (900 - h) * f), (x + w * 0.1, h + (900 - h) * f * 0.75), (x - w * 0.06, h + (900 - h) * f * 1.05)], (0.97, 0.98, 1), 2.4, s + 5 + k)
+        for k in range(9):  # conifers
+            x, y = 10 + k * 90, 880 + (k * 37) % 40
+            D.line(c, [(x, y), (x, y - 40)], 9, s + 10 + k, (0.35, 0.26, 0.2))
+            for j in range(3):
+                D.shape(c, [(x - 46 + j * 10, y - 26 - j * 42), (x, y - 100 - j * 42), (x + 46 - j * 10, y - 26 - j * 42)], (0.2, 0.42, 0.3), 2.2, s + 20 + 3 * k + j)
+        D.shape(c, [(0, 890), (K.W, 870), (K.W, K.H), (0, K.H)], (0.55, 0.7, 0.36), 3, s + 60)
+        for k in range(22):  # meadow flowers
+            x, y = (k * 173) % K.W, 930 + (k * 97) % 330
+            c.new_path(); c.set_source_rgb(*((0.98, 0.85, 0.35) if k % 2 else (0.95, 0.6, 0.75))); c.arc(x, y, 7, 0, 7); c.fill()
+    return fn
+
+
+def hab_split(K):
+    """Split screen: misty African forest (left) and the Rockies (right) — the two fighters never share a continent."""
+    a, b2 = hab_cloudforest(K), hab_mountains(K)
+
+    def fn(c, t, s):
+        a(c, t, s)
+        c.save(); c.new_path(); c.move_to(400, 0); c.line_to(K.W, 0); c.line_to(K.W, K.H); c.line_to(320, K.H); c.close_path(); c.clip()
+        b2(c, t, s)
+        c.restore(); c.new_path()
+        D.line(c, [(400, 0), (320, K.H)], 12, s + 90, (0.98, 0.95, 0.85))
+    return fn
+
+
+HABS = {"mountains": hab_mountains, "split": hab_split, "seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea,
         "cloudforest": hab_cloudforest, "savanna": hab_savanna, "reef": hab_reef}
 
 

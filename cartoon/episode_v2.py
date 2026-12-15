@@ -302,6 +302,23 @@ def wrap(c, s, size, maxw):
     return out + [cur]
 
 
+def caption_page(ls, u, per=3):
+    """Captions longer than `per` lines are shown page by page while the line is spoken (u = 0..1), never cut off
+    (found 15/12/2026: lines over 3 rows lost their ending on screen)."""
+    if len(ls) <= per:
+        return ls
+    n = math.ceil(len(ls) / per)
+    cuts = [round(k * len(ls) / n) for k in range(n + 1)]
+    pages = [ls[a:b] for a, b in zip(cuts, cuts[1:])]
+    total = sum(len(x) for x in ls)
+    acc = 0.0
+    for pg in pages:
+        acc += sum(len(x) for x in pg) / total
+        if u < acc:
+            return pg
+    return pages[-1]
+
+
 def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA DA VÓ,", "QUEM MANDA É ELE:"), tail=1.6, hz_shift=190, handle="@geladeiradavo"):
     room = room or (lambda c, cam, t, seed, ex, t0: draw_room(c, cam, t, seed, tv_on=1.0 if ex.get("tv") and t > t0 + 0.2 else 0.0))
     tl = json.loads(Path(tl_path).read_text())
@@ -391,7 +408,7 @@ def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA
             on = speaker in [a["n"] for a in acts]
             txt = cur["text"] if on else f"{NAMES.get(speaker, speaker)}: {cur['text']}"
             col = (0.6, 0.14, 0.12) if speaker == "vo" else (0.2, 0.3, 0.55)
-            ls = wrap(c, txt, 34, W - 110)[:3]
+            ls = caption_page(wrap(c, txt, 34, W - 110), (t - cur["start"]) / max(0.1, cur["end"] - cur["start"]))
             c.set_source_rgba(*D.PAPER, 0.85); c.rectangle(30, y0 - 40, W - 60, 44 * len(ls) + 18); c.fill()
             for j, ln in enumerate(ls):
                 text(c, ln, W / 2, y0 + j * 44, 34, col)
