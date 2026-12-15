@@ -90,9 +90,14 @@
   }
  },
  "pao": {
-  "voice_name": "BR Diego - Confident Announcer",
   "tone": "excited",
-  "speed_min": 1.08
+  "speed_min": 1.08,
+  "retired_voice": "BR Diego - Confident Announcer",
+  "recast": {
+   "gender": "male",
+   "search": "Funny"
+  },
+  "note": "nunca publicado; a voz passou para o Peru em 15/12/2026; ganha voz nova na próxima aparição"
  },
  "banana": {
   "tone": "dramatically",
@@ -102,7 +107,12 @@
  "maca": {
   "tone": "sarcastic",
   "speed_min": 1.06,
-  "voice_name": "BR Larissa - Vibrant and Playful"
+  "retired_voice": "BR Larissa - Vibrant and Playful",
+  "recast": {
+   "gender": "female",
+   "search": "Funny"
+  },
+  "note": "nunca publicado; a voz passou para a Tia em 15/12/2026; ganha voz nova na próxima aparição"
  },
  "abacaxi": {
   "tone": "curious",
@@ -159,11 +169,13 @@
  },
  "peru": {
   "tone": "cheerfully",
-  "speed_min": 1.05
+  "speed_min": 1.05,
+  "voice_name": "BR Diego - Confident Announcer"
  },
  "tv": {
   "tone": "dramatically",
-  "speed_min": 1.05
+  "speed_min": 1.05,
+  "voice_name": "BR Sara - Didactic & Reliable"
  },
  "termica": {
   "tone": "nervous",
@@ -171,6 +183,7 @@
  },
  "tia": {
   "tone": "laughs",
-  "speed_min": 1.1
+  "speed_min": 1.1,
+  "voice_name": "BR Larissa - Vibrant and Playful"
  }
 }

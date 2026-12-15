@@ -45,7 +45,9 @@ def find_br(crit, taken):
     except Exception as e:
         print("shared-voices search failed:", e); return None
     for v in r.json().get("voices", []):
-        if v["voice_id"] in taken:
+        # "taken" holds account ids, shared-library ids and "BR <name>" labels: the account id differs from the shared id,
+        # so without the labels a new character got a recurring character's voice (Garrafa Térmica = Manteiga, 15/12/2026)
+        if v["voice_id"] in taken or f"BR {v.get('name', 'voz')[:30]}" in taken:
             continue
         return v
     if crit.get("search"):  # nothing matched the descriptive search: same gender/age, most used
@@ -159,6 +161,7 @@ def main(ep_path, out_dir):
             else:
                 print(f"WARNING: cast voice for {n} ({cc['voice_name']}) is missing and could not be restored")
     taken |= {by_name[v[k]] for v in CAST.values() for k in ("voice_name", "old_voice_name") if v.get(k) in by_name}
+    taken |= {v[k] for v in CAST.values() for k in ("voice_name", "old_voice_name", "shared_voice_id") if v.get(k)}
     for n, c in ep["characters"].items():
         vid = label = None
         cc = CAST.get(n, {})
@@ -185,7 +188,7 @@ def main(ep_path, out_dir):
                     vid, label = short[pref], pref; break
         if not vid:
             vid, label = "7lu3ze7orhWaNeSPowWx", "padrão do canal"
-        taken.add(vid); c["_vid"] = vid; chosen[n] = label
+        taken |= {vid, label}; c["_vid"] = vid; chosen[n] = label
         print(f"{n}: {label}")
     (out / f"{ep['slug']}_voices.txt").write_text("\n".join(f"{k}: {v}" for k, v in chosen.items()))
 
