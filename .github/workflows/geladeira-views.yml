@@ -30,11 +30,19 @@ jobs:
           GDV_CLIENT_SECRET: ${{ secrets.GDV_CLIENT_SECRET }}
           GDV_REFRESH_TOKEN: ${{ secrets.GDV_REFRESH_TOKEN }}
         run: python metrics/geladeira_views.py
+      - name: Hoot & Zip view counts (public data + privacy status, read-only)
+        if: always()
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python metrics/hootzip_views.py
       - name: Commit
         run: |
           git config user.name "daathos-diogenes"
           git config user.email "diogenes.lopes@daathos.com.br"
-          git add metrics/geladeira_*.csv
+          git add metrics/geladeira_*.csv; git add metrics/hootzip_*.csv || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Geladeira views snapshot [skip ci]"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
