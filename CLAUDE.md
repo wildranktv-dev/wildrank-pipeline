@@ -21,6 +21,9 @@
 > every other connected browser one by one: open youtube.com/channel_switcher and look for "Hoot & Zip" / "Geladeira da
 > Vó" (account wildrank.tv@gmail.com). In a wrong browser only look, change nothing, close the tab and go to the next.
 > Report it as blocked only after checking all of them. If the right deviceId changed, update it here.
+> Owner, 15/12/2026 (16:35): "sempre procure a CONTA certa e não pelo id do chrome" — the deviceId is only a hint; the
+> test is the ACCOUNT (wildrank.tv@gmail.com, channels Hoot & Zip + Geladeira da Vó). The same Dell has several Chrome
+> profiles (bldiogenes, Daathos AI, wildrank tv) and they reconnect in any order after the screen locks.
 > Geladeira (owner, 14/12/2026): when a cast voice or drawing changes, re-render every episode that is already rendered
 > but not yet published (reuse_audio=false only for the lines whose voice changed) and swap the Metricool media.
 
