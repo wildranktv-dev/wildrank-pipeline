@@ -209,6 +209,17 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
    there after its first render. Keep at least 9 unchecked topics in topics-geladeira.md (write new original ones).
 7. Log the episode in `topics-geladeira.md` (date) and in JOURNEY.md / metrics like the other channel.
 
+## Owner, 14/12/2026: voices exactly as in the casting test, with the test's intensity (everyone)
+- The owner's picks are pinned in cast.json by the exact shared voice (shared_voice_id + public_owner_id; voices.py adds
+  that exact voice): neto = teste das crianças 3B (Zozo, pitch_rb 1.19), neta = 6C (Keren, pitch_rb 1.26), limão = 4
+  (Sergio), pote = teste do pote 4 (Zel). Never swap a picked voice without the owner.
+- All lines are generated in ElevenLabs v3 "creative" mode (stability 0.0), the mode the casting test used: the flatter
+  0.5 mode made the same voices sound like different people. Write every line with the test's intensity: two tone tags
+  where it fits ("whispers, mischievously", "whining, shouts", "laughs, excited", "crying, dramatically"), CAPS on the
+  word that explodes, stretched vowels on screams (VÓÓÓ), interjections (Psiu..., Aaai!). Calm lines still carry an
+  emotion (whispered secret, sarcastic sigh), never a flat read. The pote whispers then explodes; the neto whines and
+  shouts; the ovo panics; the limão grumbles; the neta is shrill and bossy; the vó switches from sweet to general.
+
 ## Owner, 14/12/2026: character library (Biblioteca de personagens)
 - One page where the owner sees every Geladeira character's drawing, personality and CURRENT voice (a real line sliced
   from the latest episode it spoke in): artifact slug 54460a52-c75e-47bd-bbb7-fbc28b4a2b8d
