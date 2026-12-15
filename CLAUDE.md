@@ -209,6 +209,14 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
    there after its first render. Keep at least 9 unchecked topics in topics-geladeira.md (write new original ones).
 7. Log the episode in `topics-geladeira.md` (date) and in JOURNEY.md / metrics like the other channel.
 
+## Owner, 14/12/2026: character library (Biblioteca de personagens)
+- One page where the owner sees every Geladeira character's drawing, personality and CURRENT voice (a real line sliced
+  from the latest episode it spoke in): artifact slug 54460a52-c75e-47bd-bbb7-fbc28b4a2b8d
+  (https://claude.ai/artifact/BQaLmYmGMbRXNGDtRcpj2c). Source: cartoon/biblioteca/ (render_imgs.py -> img/NN.webp from
+  design_cast.cast_list; pick.py + slice.py -> voz/<key>.mp3 from <slug>_voices.txt/_timeline.json/_mix.wav; index.html
+  + personagens.json). Whenever a character is added, redrawn or gets a new voice, rebuild and republish the changed
+  files to the SAME artifact (publish_files patch with slug + base_version from get_artifact) in that same run.
+
 ## Owner, 10/12/2026: every voice has a body, new places, decisions from the numbers
 - Every new character with a voice gets a drawing on screen (v2 drawing in design_b.py, checked on a PNG sheet before the
   render). No more voice-only characters (the new ice cream of ep13 and the caipira eggs of ep14 were voice-only: build

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biblioteca de personagens — Geladeira da Vó</title>
+<meta name="claude:search" content="Biblioteca de personagens da série animada Geladeira da Vó: cada personagem com desenho, personalidade, voz atual e uma fala de exemplo para ouvir. Tem filtros por lugar da casa, busca por nome e uma área para conferir as vozes escolhidas no teste. Funciona como um catálogo ou elenco ilustrado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9f4f3,#0f2426);--card:light-dark(#ffffff,#16333a);--ink:light-dark(#17302f,#e6f2f0);--mute:light-dark(#4e6766,#a9c2bf);--line:light-dark(#cfe3e0,#24474c);--red:#d8402f;--mint:light-dark(#bfe3dc,#1f4a4b);--gold:#f2c14e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+button,input{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--red);color:#fff;padding:22px 0 0}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:end}
+.top h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+.top p{margin:8px 0 18px;max-width:60ch;color:#ffe9e4}
+.parade{display:flex;justify-content:flex-end;align-items:flex-end;gap:0;height:190px;overflow:hidden}
+.parade img{height:100%;width:auto;margin-left:-28px}
+@media(max-width:700px){.top .wrap{grid-template-columns:1fr}.parade{justify-content:center;height:140px}}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{flex:1 1 180px;min-height:44px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--card);color:var(--ink);font-size:16px}
+.count{color:var(--mute);font-size:14px}
+</style>
+<header class="top"><div class="wrap">
+ <div><h1>Biblioteca de personagens</h1>
+ <p>Geladeira da Vó: o desenho, a personalidade e a voz de cada personagem. Aperte o play para ouvir uma fala real do último episódio em que ele apareceu. Personagem novo entra aqui.</p></div>
+ <div class="parade" aria-hidden="true"><img src="img/01.webp" alt=""><img src="img/12.webp" alt=""><img src="img/11.webp" alt=""><img src="img/14.webp" alt=""><img src="img/02.webp" alt=""></div>
+</div></header>
+
+<nav class="bar" aria-label="Filtros"><div class="wrap">
+ <input id="q" type="search" placeholder="Buscar personagem" aria-label="Buscar personagem">
+ <div id="chips" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+ <span class="count" id="count"></span>
+</div></nav>
+
+<style>
+.check{margin:22px auto 6px;background:var(--card);border:2px solid var(--gold);border-radius:18px;padding:18px}
+.check h2{font-size:28px}
+.check>p{margin:6px 0 14px;color:var(--mute)}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px}
+.cmp article{border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:start}
+.cmp img{width:72px;height:auto}
+.cmp h3{font-size:20px}
+.cmp .row{margin-top:8px}
+.cmp .lab{font-size:13px;font-weight:700}
+.cmp .warn{color:var(--red)}
+audio{width:100%;height:36px;margin-top:4px}
+</style>
+<section class="wrap"><div class="check">
+ <h2>Conferir vozes escolhidas no teste</h2>
+ <p>Compare a voz que está indo ao ar com a que foi escolhida no teste. Diga qual está certa e eu troco no elenco e refaço os episódios que ainda não saíram.</p>
+ <div class="cmp" id="cmp"></div>
+</div></section>
+
+<style>
+.grp{margin:28px auto 0}
+.grp h2{font-size:30px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column}
+.pic{background:var(--mint);border-radius:12px;aspect-ratio:420/500;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.pic img{width:100%;height:auto}
+.card h3{font-size:22px;margin-top:10px}
+.num{color:var(--mute);font-weight:500}
+.desc{margin:4px 0 8px;color:var(--mute);font-size:15px}
+.voice{font-size:14px;margin-top:auto}
+.voice b{display:block}
+.line{font-size:14px;font-style:italic;margin:4px 0 0}
+.tag{display:inline-block;font-size:13px;border-radius:99px;padding:2px 10px;margin-top:8px;background:var(--mint)}
+.tag.air{background:var(--red);color:#fff}
+.foot{margin:32px auto 40px;color:var(--mute);font-size:14px}
+</style>
+<main id="list"></main>
+<p class="wrap foot" id="foot">Carregando o elenco…</p>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CMP=[
+ {img:'img/12.webp',name:'Pote de Sorvete',items:[
+  ['Atual (no ar)','voz/pote.mp3','Zel'],
+  ['Teste do Pote, opção 4','voz/teste_pote_zel.mp3','Zel'],
+  ['Teste geral, Pote opção 4','voz/teste_pote_bianca.mp3','Bianca']],note:'No teste do Pote a opção 4 era a Zel (a atual). No teste geral, a opção 4 do Pote era a Bianca.'},
+ {img:'img/02.webp',name:'Neto',items:[
+  ['Atual (no ar)','voz/neto.mp3','Zozo, mais aguda'],
+  ['Teste das crianças, opção 3B','voz/teste_neto_3b_jonas.mp3','Jonas, mais aguda'],
+  ['Teste das crianças, opção 5B','voz/teste_neto_5b_zozo.mp3','Zozo, mais aguda']],note:'Divergência: a escolha registrada foi 3B, que no teste era a voz Jonas. A que está no ar é a 5B (Zozo).',warn:1},
+ {img:'img/13.webp',name:'Limão',items:[
+  ['Atual (no ar)','voz/limao.mp3','Sergio'],
+  ['Teste geral, opção 4','voz/teste_limao_4.mp3','Sergio']],note:'Atual igual à opção 4 do teste.'},
+ {img:'img/03.webp',name:'Neta',items:[
+  ['Atual (no ar)','voz/neta.mp3','Keren, bem aguda'],
+  ['Teste da neta, opção 6C','voz/teste_neta_6c.mp3','Keren, bem aguda']],note:'Atual igual à opção 6C do teste.'}];
+document.getElementById('cmp').innerHTML=CMP.map(c=>`<article><img src="${c.img}" alt="${esc(c.name)}"><div><h3>${esc(c.name)}</h3>${c.items.map(([l,src,v])=>`<div class="row"><div class="lab">${esc(l)}: ${esc(v)}</div><audio controls preload="none" src="${src}"></audio></div>`).join('')}<p class="${c.warn?'warn':''}" style="font-size:14px;margin:8px 0 0">${esc(c.note)}</p></div></article>`).join('');
+
+const ORDER=['Família','Geladeira','Sala','Cozinha','Fruteira','Bichos','Crianças de hoje','Natal'];
+let data=[],group='Todos',q='';
+const chips=document.getElementById('chips');
+function drawChips(){chips.innerHTML=['Todos','No ar',...ORDER].map(g=>`<button class="chip" aria-pressed="${g===group}" data-g="${esc(g)}">${esc(g)}</button>`).join('')}
+function card(p){
+ const v=p.voice?`<b>Voz: ${esc(p.voice)}</b>`:'<b>Voz: ainda não definida</b>';
+ const a=p.audio?`<audio controls preload="none" src="${esc(p.audio)}"></audio><p class="line">“${esc(p.line)}”</p>`:'';
+ const t=p.onair?`<span class="tag air">No ar (${esc(p.ep.split('-')[0])})</span>`:'<span class="tag">Aprovado, ainda não estreou</span>';
+ return `<article class="card" id="p${p.n}"><div class="pic"><img loading="lazy" src="${esc(p.img)}" alt="${esc(p.name)}"></div><h3><span class="num">${p.n}.</span> ${esc(p.name)}</h3><p class="desc">${esc(p.desc)}</p><div class="voice">${v}${a}${t}</div></article>`}
+function render(){
+ const s=q.trim().toLowerCase();
+ const f=data.filter(p=>(group==='Todos'||(group==='No ar'?p.onair:p.group===group))&&(!s||(p.name+' '+p.desc+' '+p.voice).toLowerCase().includes(s)));
+ document.getElementById('count').textContent=f.length+' de '+data.length;
+ document.getElementById('list').innerHTML=ORDER.map(g=>{const ps=f.filter(p=>p.group===g);return ps.length?`<section class="wrap grp"><h2>${esc(g)}</h2><div class="grid">${ps.map(card).join('')}</div></section>`:''}).join('');
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;group=b.dataset.g;drawChips();render()});
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value;render()});
+document.addEventListener('play',e=>{for(const a of document.querySelectorAll('audio'))if(a!==e.target)a.pause()},true);
+drawChips();
+fetch('personagens.json').then(r=>r.json()).then(d=>{data=d;render();document.getElementById('foot').textContent='Vozes: fala real do último episódio de cada personagem (mesma voz que está no ar). Atualizado em 14/12/2026.'}).catch(()=>{document.getElementById('foot').textContent='Não consegui carregar o elenco. Recarregue a página.'});
+}
+</script>
+</body>
+</html>
