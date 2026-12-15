@@ -27,6 +27,14 @@
 > Geladeira (owner, 14/12/2026): when a cast voice or drawing changes, re-render every episode that is already rendered
 > but not yet published (reuse_audio=false only for the lines whose voice changed) and swap the Metricool media.
 
+> FIRST COMMENT (15/12/2026): Metricool cannot post the first comment on a Short uploaded PRIVATE, so every Hoot & Zip
+> post also gets its exact title -> first comment in `first_comments.json` (same run that schedules it). The localize
+> workflow (every 30 min) posts it through the YouTube API once the video is public, once per video.
+> REPORTS HERE (owner, 15/12/2026: "sempre avalie as tarefas agendadas para ter um retorno aqui, e me pontuar do que
+> precisa"): every scheduled task ends by writing its report (Portuguese) to `reports/<YYYY-MM-DD>-<task-slug>.md`
+> and pushing it (pull --rebase first). The owner's main conversation reads them every evening and asks him there for
+> anything that needs his decision.
+
 > POLICY WATCH (owner, 15/12/2026: "sempre avaliar as regras novas do youtube para contornarmos qualquer coisa antes de
 > acontecer erro ou quebra de canal"): read `policy-watch.md` in every run. Every production run does one quick search
 > for YouTube policy/YPP changes of the last 7 days (and checks the Studio notifications bell when Chrome is available);

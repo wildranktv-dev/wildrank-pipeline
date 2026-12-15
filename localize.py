@@ -44,7 +44,8 @@ def main():
     done, in_pl = set(state.get("done", [])), set(state.get("in_playlist", []))
 
     def save_state():
-        state_path.write_text(json.dumps({"done": sorted(done), "in_playlist": sorted(in_pl)}))
+        state_path.write_text(json.dumps({"done": sorted(done), "in_playlist": sorted(in_pl),
+                                          "commented": sorted(state.get("commented", []))}))
 
     def get(path, **params):
         # Intermittent 403/5xx from the API (seen 09-10/12) clear on retry; log Google's reason when they don't.
@@ -71,6 +72,28 @@ def main():
         page = data.get("nextPageToken")
         if not page:
             break
+
+    # First comments (owner, 15/12/2026): Hoot & Zip Shorts go up PRIVATE (Portuguese-audio gate), so Metricool's
+    # first comment fails. first_comments.json maps the exact title -> comment; post it once the video is public.
+    commented = set(state.get("commented", []))
+    try:
+        fc = json.loads(Path("first_comments.json").read_text())
+    except (OSError, ValueError):
+        fc = {}
+    want = {videos[t.strip()]: c for t, c in fc.items() if t.strip() in videos and videos[t.strip()] not in commented}
+    ids = list(want)
+    for i in range(0, len(ids), 50):
+        for it in get("videos", part="status,snippet", id=",".join(ids[i:i + 50])).get("items", []):
+            vid = it["id"]
+            if it["status"].get("privacyStatus") != "public":
+                continue
+            r = requests.post(f"{API}/commentThreads", params={"part": "snippet"}, headers=H, timeout=60, json={
+                "snippet": {"channelId": it["snippet"]["channelId"], "videoId": vid,
+                            "topLevelComment": {"snippet": {"textOriginal": want[vid]}}}})
+            print(f"== first comment {vid}: {r.status_code} {'' if r.ok else r.text[:200]}")
+            if r.ok:
+                commented.add(vid)
+    state["commented"] = sorted(commented)
 
     def localize(vid, base, label, title_pt, desc_pt):
         if vid in done:
