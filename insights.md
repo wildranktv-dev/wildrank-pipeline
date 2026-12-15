@@ -598,7 +598,7 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - **2D vs 3D, first verdict at 48 h (small sample: 3 x 9):** 2D controle 3,643, Ceia p1 3,410, neto olhando 1,322 → median
   3,410; 3D (9 episodes, "3 da manhã" has no 48 h point) 1,030–2,114 → median 1,361. 2D median = 2.5x. But not every 2D wins: the
   neto olhando (no conflict) sits at the 3D level → premise first, style second.
-- 2D does NOT win on every metric: average % viewed controle 74.9, Ceia p1 72.6, neto 87.4 (3D median 87.9); engaged/views
+- 2D does NOT win on every metric: average % viewed controle 74.9, Ceia p1 72.6, neto 87.4 (3D median 88.7); engaged/views
   0.46, 0.40, 0.32 (3D best 0.48). Subs per 1,000 views: Ceia p1 2.7, controle 1.1, neto 0.8 (3D: luz 4.9, pudim 3.6, tomate 2.8).
   So the gain is reach, not retention or conversion. The API lags (views in it are lower than the public count): re-read 17/12.
 - Not judged yet (< 48 h): novela 12,471 at 39 h (best episode of the channel, 2x ep4), Ceia p2 1,894 at 33 h, "leva um
