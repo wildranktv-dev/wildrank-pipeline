@@ -24,7 +24,7 @@ for who, (slug, vname) in found.items():
             src = src + '.mp4'
     out = f'/home/claude/canal/biblioteca/voz/{who}.mp3'
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-ss', str(max(0, l['start'] - 0.1)), '-to', str(l['end'] + 0.25), '-i', src,
-                    '-ac', '1', '-b:a', '96k', '-af', 'afade=t=out:st=0:d=0.01', out], check=True)
+                    '-ac', '1', '-b:a', '96k', out], check=True)
     res[who] = dict(slug=slug, voice=vname, text=l['text'])
     print(who, slug, l['text'][:50])
 json.dump(res, open('samples.json', 'w'), ensure_ascii=False, indent=1)
