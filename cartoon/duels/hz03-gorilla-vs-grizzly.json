@@ -24,33 +24,33 @@
  "characters": {
   "zip": {
    "voice_id": "IKne3meq5aSn9XLyUdCD",
-   "speed": 1.05
+   "speed": 1.1
   },
   "hoot": {
    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
-   "speed": 1.0
+   "speed": 1.08
   },
   "gorilla": {
    "voice_id": "nPczCjzI2devNBz1zQrb",
-   "speed": 1.0
+   "speed": 1.05
   },
   "bear": {
    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
-   "speed": 0.95
+   "speed": 1.06
   }
  },
  "lines": [
   {
    "who": "zip",
    "tone": "excited, shouts",
-   "text": "GORILLA versus GRIZZLY! My lunch money's on the gorilla! Look at those ARMS!",
-   "text_pt": "GORILA contra GRIZZLY! Meu dinheiro do lanche tá no gorila! Olha esses BRAÇOS!"
+   "text": "GORILLA versus GRIZZLY! My lunch money's on the gorilla!",
+   "text_pt": "GORILA contra GRIZZLY! Meu dinheiro do lanche tá no gorila!"
   },
   {
    "who": "hoot",
    "tone": "curious",
-   "text": "Closer than you think. Wild male gorillas average a hundred and eighty kilos. Yellowstone's male grizzlies? A hundred and eighty-seven.",
-   "text_pt": "Mais parelho do que parece. Gorilas machos selvagens têm em média cento e oitenta quilos. Os grizzlies machos de Yellowstone? Cento e oitenta e sete."
+   "text": "Closer than you think. Average male gorilla: a hundred and eighty kilos. Yellowstone grizzly: a hundred and eighty-seven.",
+   "text_pt": "Mais parelho do que parece. Gorila macho médio: cento e oitenta quilos. Grizzly de Yellowstone: cento e oitenta e sete."
   },
   {
    "who": "gorilla",
@@ -79,8 +79,8 @@
   {
    "who": "zip",
    "tone": "gasps, shouts",
-   "text": "That's not a paw, that's a CUTLERY DRAWER! What does this monster EAT?!",
-   "text_pt": "Isso não é pata, é uma GAVETA DE TALHERES! O que esse monstro COME?!"
+   "text": "That's not a paw, that's a CUTLERY DRAWER! What does he EAT?!",
+   "text_pt": "Isso não é pata, é uma GAVETA DE TALHERES! O que ele COME?!"
   },
   {
    "who": "bear",
@@ -91,26 +91,26 @@
   {
    "who": "zip",
    "tone": "excited, laughs",
-   "text": "MOTHS?! I eat moths! We're basically TWINS! Switch my bet to the bear!",
-   "text_pt": "MARIPOSAS?! Eu como mariposa! Somos praticamente GÊMEOS! Muda minha aposta pro urso!"
+   "text": "MOTHS?! I eat moths! We're TWINS! Switch my bet to the bear!",
+   "text_pt": "MARIPOSAS?! Eu como mariposa! Somos GÊMEOS! Muda minha aposta pro urso!"
   },
   {
    "who": "hoot",
    "tone": "dramatically",
-   "text": "Verdict: probably the grizzly. Those claws, and the heaviest male in Yellowstone's records topped three hundred kilos. But they live on different continents. And Zip? Bets closed at hello.",
-   "text_pt": "Veredito: provavelmente o grizzly. Por essas garras, e o macho mais pesado dos registros de Yellowstone passou de trezentos quilos. Mas eles vivem em continentes diferentes. E Zip? As apostas fecharam no oi."
+   "text": "Verdict: probably the grizzly, for those claws. But they live on different continents. And Zip? Bets closed at hello.",
+   "text_pt": "Veredito: provavelmente o grizzly, por essas garras. Mas eles vivem em continentes diferentes. E Zip? As apostas fecharam no oi."
   },
   {
    "who": "zip",
    "tone": "whining, shouts",
-   "text": "Then I demand a REMATCH! Right NOW!",
-   "text_pt": "Então eu exijo uma REVANCHE! AGORA!"
+   "text": "I demand a REMATCH! NOW!",
+   "text_pt": "Eu exijo uma REVANCHE! AGORA!"
   },
   {
    "who": "bear",
    "tone": "yawns, sleepy",
-   "text": "Sure. Right after my nap. See you in... a hundred and thirty-one days.",
-   "text_pt": "Claro. Logo depois da minha soneca. Te vejo daqui a... cento e trinta e um dias."
+   "text": "Sure. After my nap. See you in... a hundred and thirty-one days.",
+   "text_pt": "Claro. Depois da soneca. Te vejo em... cento e trinta e um dias."
   }
  ],
  "module": "cartoon/duels/hz03-gorilla-vs-grizzly.py"
