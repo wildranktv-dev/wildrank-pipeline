@@ -1,0 +1,117 @@
+{
+ "slug": "ep35-doce-escondido",
+ "title": "POV: o neto achou o doce escondido na geladeira da vó",
+ "arc": "avulso",
+ "ending": "virada_interna",
+ "scene": "fridge",
+ "star": "pote",
+ "thesis": [
+  "TODA GELADEIRA DE VÓ",
+  "TEM UM DOCE ESCONDIDO:"
+ ],
+ "cast": {
+  "pote": {
+   "at": "mid_l"
+  },
+  "ovo": {
+   "at": "mid_c"
+  },
+  "limao": {
+   "at": "mid_r"
+  },
+  "neto": {
+   "at": "cozinha:l"
+  }
+ },
+ "characters": {
+  "pote": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "pote",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... atrás de mim tem um pote de BRIGADEIRO. Ninguém sabe.",
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, excited",
+   "text": "BRIGADEIRO?! Eu juro que não conto pra NINGUÉM!"
+  },
+  {
+   "who": "limao",
+   "tone": "sarcastic, sighs",
+   "text": "Ele me contou ontem. E pra manteiga. E pro tomate."
+  },
+  {
+   "who": "pote",
+   "tone": "shouts, offended",
+   "text": "Era SEGREDO DE GELADEIRA, Limão!"
+  },
+  {
+   "event": "door",
+   "dur": 1.2,
+   "stay_open": true
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Vóóóó! Não tem NADA pra comer nessa casa!"
+  },
+  {
+   "who": "pote",
+   "tone": "whispers, nervous",
+   "text": "Ninguém se mexe. Ele olha, reclama e fecha."
+  },
+  {
+   "who": "ovo",
+   "tone": "panicking, shouts",
+   "text": "Eu não aguento! TÁ ATRÁS DO POTE!",
+   "shot": {
+    "cam": "xclose",
+    "on": "ovo",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "BRIGADEIROOO! Valeu, Ovo!"
+  },
+  {
+   "event": "close",
+   "dur": 1.0
+  },
+  {
+   "who": "pote",
+   "tone": "crying, dramatically",
+   "text": "Três dias escondendo... e o OVO me entregou!"
+  },
+  {
+   "who": "ovo",
+   "tone": "nervous, whispers",
+   "text": "Eu jurei não contar pra ninguém... o neto não é ninguém, ué."
+  }
+ ]
+}
