@@ -31,7 +31,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] O último pedaço (de pudim/pizza) que ninguém pega e todo mundo vigia (822 mil / 2,9 mi no nicho)
 - [ ] A caixa de leite VAZIA que alguém guardou de volta na geladeira (27 mil, mas é verdade universal e é a casa do Pote)
 - [ ] Como a geladeira é na casa da vó x na casa dos outros (6,8 mi "casa x casa dos outros")
-- [ ] O doce escondido no fundo da geladeira que o neto acha (14 mi "doce na geladeira")
+- [x] O doce escondido no fundo da geladeira que o neto acha (14 mi "doce na geladeira") — ep35-doce-escondido, EXTRA 14/12 22:43 (1º com vozes do teste no modo expressivo + desenhos novos)
 - [x] O pai que economiza: "fecha essa geladeira!" (ep34-fecha-geladeira; 15/12 21:00; a vó grita e depois fica ela mesma olhando a geladeira aberta; subtrama do Ovo e o escuro; final: inversao_papeis)
 
 ### Fruteira e outros núcleos da casa (avulsos 12:00/21:00; universo ampliado pelo dono em 11/12/2026)
