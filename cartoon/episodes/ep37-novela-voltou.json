@@ -1,0 +1,150 @@
+{
+ "slug": "ep37-novela-voltou",
+ "title": "POV: o neto tirou da novela e ela voltou sozinha",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "sala",
+ "star": "tv",
+ "thesis": [
+  "NINGUÉM TIRA A TV",
+  "DA NOVELA DA VÓ:"
+ ],
+ "cast": {
+  "tv": {
+   "at": "tv"
+  },
+  "controle": {
+   "at": "sofa_r"
+  },
+  "neto": {
+   "at": "floor_l"
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "A vó saiu da sala... vou tirar da NOVELA.",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "nervous, whispers",
+   "text": "De novo, menino? Da última vez sobrou pra MIM!",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "move": "push"
+   }
+  },
+  {
+   "event": "tap",
+   "dur": 0.9,
+   "shot": {
+    "on": "tv",
+    "cam": "close",
+    "fx": [
+     "whoosh"
+    ],
+    "react": {
+     "tv": "scared"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "DESENHO! Eu GANHEI!"
+  },
+  {
+   "who": "tv",
+   "tone": "dramatically, shouts",
+   "text": "Voltamos... com a NOVELAAA!",
+   "shot": {
+    "cam": "close",
+    "on": "tv",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "VOLTOU SOZINHA?! Controle, foi VOCÊ?",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "gasps, shouts",
+   "text": "Eu NÃO! Juro pela minha fita adesiva!"
+  },
+  {
+   "who": "tv",
+   "tone": "whispers, mischievously",
+   "text": "Fui EU. Trinta anos de novela, menino...",
+   "shot": {
+    "cam": "close",
+    "on": "tv",
+    "move": "push"
+   }
+  },
+  {
+   "who": "tv",
+   "tone": "crying, dramatically",
+   "text": "Eu PRECISO saber quem é o pai do bebê!",
+   "shot": {
+    "cam": "xclose",
+    "on": "tv",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "sighs, sarcastic",
+   "text": "Que bobagem. Ninguém liga pra isso."
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, curious",
+   "text": "...Mas quem é o pai do bebê?",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push",
+    "mood": "sneaky"
+   }
+  }
+ ],
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "controle": {
+   "pitch": 0.98,
+   "speed": 1.06
+  },
+  "tv": {
+   "pitch": 1.0,
+   "speed": 1.06,
+   "br": {
+    "gender": "female",
+    "age": "old",
+    "search": "Dramatic"
+   }
+  }
+ }
+}

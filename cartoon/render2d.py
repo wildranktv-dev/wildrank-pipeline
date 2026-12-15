@@ -34,6 +34,15 @@ E.FN.setdefault("neta", DC.neta)
 E.FN["neto"] = lambda c, x, yb, s, expr, seed: DC.C.neto3(c, x, yb, s * 0.85, expr, seed)
 E.FN["pote"] = lambda c, x, yb, s, expr, seed: DC.pote_sorvete(c, x, yb, s, seed, mood=expr)
 E.NAMES.setdefault("neta", "NETA")
+# the rest of the approved cast (design_cast.ACTORS), ready to act: key in the episode JSON + voice in cast.json
+_FN, _MOODS, _HUM = DC.production()
+for _k, _f in _FN.items():
+    E.FN.setdefault(_k, _f)
+E.FN["mesa"] = DC.mesa  # prop for "cozinha": {"mesa": {"at": "mesa"}} + characters "at": "sobre_mesa"
+HUMANS |= _HUM
+for _k, _n in dict(peru="PERU", pudim="PUDIM", tv="TV", termica="GARRAFA TÉRMICA", tia="TIA", vizinha="VIZINHA", pave="PAVÊ", leite="LEITE",
+                   manteiga="MANTEIGA", margarina="MARGARINA", vovo="VÔ", mae="MÃE", pai="PAI", maca="MAÇÃ", pao="PÃO", feijao="FEIJÃO").items():
+    E.NAMES.setdefault(_k, _n)
 
 # ---------------------------------------------------------------- moods
 # universal moods -> each character's own drawn expressions
@@ -63,6 +72,8 @@ MOODS = {
     "neto": dict(neutral="bored", happy="happy", excited="happy", sad="sad", scared="shout", shout="shout", sneaky="sly",
                  sarcastic="sly", nervous="sad", dramatic="shout", love="happy"),
 }
+for _k, _m in _MOODS.items():
+    MOODS.setdefault(_k, _m)
 TONE_MOOD = [("shout", "shout"), ("scream", "shout"), ("panick", "shout"), ("offended", "shout"), ("gasp", "scared"),
              ("nervous", "nervous"), ("whisper", "sneaky"), ("mischiev", "sneaky"), ("sarcas", "sarcastic"), ("sigh", "sad"),
              ("disappoint", "sad"), ("cry", "sad"), ("dramatic", "dramatic"), ("laugh", "happy"), ("cheerful", "happy"),
@@ -99,7 +110,12 @@ def hpx(name):
     return _HPX[name]
 
 
-SIZE = {"vo": 0.75, "neto": 0.72, "neta": 0.72, "controle": 0.5, "garrafa": 0.5, "pilha": 0.36}
+SIZE = {"vo": 0.75, "neto": 0.72, "neta": 0.72, "controle": 0.5, "garrafa": 0.5, "pilha": 0.36,
+        "tia": 0.72, "vizinha": 0.72, "vovo": 0.74, "mae": 0.76, "pai": 0.78, "peru": 0.62, "pudim": 0.6, "tv": 0.95, "termica": 0.5, "mesa": 1.0}
+
+
+# camera distance per character: wide-headed kids need a step back, wide flat objects a step closer
+ZOOM = {"neto": 1.45, "neta": 1.2, "tia": 1.2, "vizinha": 1.2, "tv": 0.58, "peru": 0.72}
 
 
 def size_of(name, cast):
@@ -118,10 +134,12 @@ SCENES = {
                "order": ["mid_c", "mid_r", "mid_l", "top_l", "top_r", "bot_l", "bot_r", "top_c", "bot_c"],
                "wide": (0.0, 1.45, -0.3, 630), "zmax": FR.FRONT - 0.15},
     "sala": {"places": {"sofa_l": (-0.55, 0.45, 6.05), "sofa_c": (0.25, 0.45, 6.2), "sofa_r": (0.95, 0.45, 6.05),
-                        "floor_l": (-0.75, 0.0, 4.3), "floor_c": (0.0, 0.0, 4.6), "floor_r": (1.0, 0.0, 5.0), "back": (-1.5, 0.0, 7.2)},
+                        "floor_l": (-0.75, 0.0, 4.3), "floor_c": (0.0, 0.0, 4.6), "floor_r": (1.0, 0.0, 5.0), "back": (-1.5, 0.0, 7.2),
+                        "tv": (2.65, 0.45, 6.8)},  # over the set's TV stand
              "order": ["sofa_c", "sofa_l", "sofa_r", "floor_l", "floor_r", "floor_c", "back"],
              "wide": (0.0, 0.62, 0.6, 790), "zmax": 99},
-    "cozinha": {"places": {"c": (1.0, 0.0, 7.6), "l": (-0.3, 0.0, 7.2), "r": (2.0, 0.0, 8.2), "front": (0.6, 0.0, 6.0)},
+    "cozinha": {"places": {"c": (1.0, 0.0, 7.6), "l": (-0.3, 0.0, 7.2), "r": (2.0, 0.0, 8.2), "front": (0.6, 0.0, 6.0),
+                           "mesa": (0.9, 0.0, 6.9), "sobre_mesa": (0.75, 1.03, 6.85)},
                 "order": ["c", "l", "r", "front"], "wide": (1.0, 1.3, 3.0, 640), "zmax": 99},
 }
 
@@ -243,6 +261,7 @@ def frame_cam(s, cast, u):
         d = hw * {"close": 0.6, "medium": 0.95, "xclose": 0.42, "low": 0.75, "high": 0.8, "two": 0.9}.get(kind, 0.6)
     else:
         d = hw * 3.4 * {"close": 1.0, "medium": 1.8, "xclose": 0.62, "low": 0.95, "high": 1.3, "two": 1.0}.get(kind, 1.0)
+    d *= ZOOM.get(s["on"], 1.0)
     cx = X
     if kind == "two" and s.get("on2") in cast:
         X2 = cast[s["on2"]]["pos"][0]

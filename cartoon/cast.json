@@ -156,5 +156,21 @@
   "approved": "13/12/2026: voz 6C do teste (Keren, bem aguda e chata)",
   "old_voice_name": "BR Keren - Sweet, Vibrant and Rhy",
   "public_owner_id": "c5b0c3c8dfdca43f9969078cb5a4f26cbf45794aefe2a7fb929d94dc05aee26d"
+ },
+ "peru": {
+  "tone": "cheerfully",
+  "speed_min": 1.05
+ },
+ "tv": {
+  "tone": "dramatically",
+  "speed_min": 1.05
+ },
+ "termica": {
+  "tone": "nervous",
+  "speed_min": 1.08
+ },
+ "tia": {
+  "tone": "laughs",
+  "speed_min": 1.1
  }
 }

@@ -1,0 +1,140 @@
+{
+ "slug": "ep38-garrafa-termica",
+ "title": "POV: a visita falou \"já tô indo\" faz quatro horas",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "cozinha",
+ "star": "termica",
+ "thesis": [
+  "TODA VISITA DA VÓ",
+  "FALA \"JÁ TÔ INDO\":"
+ ],
+ "cast": {
+  "termica": {
+   "at": "sobre_mesa"
+  },
+  "mesa": {
+   "at": "mesa"
+  },
+  "vo": {
+   "at": "l"
+  },
+  "tia": {
+   "at": "r"
+  }
+ },
+ "lines": [
+  {
+   "who": "termica",
+   "tone": "shouts, panicking",
+   "text": "SOCORRO! É a QUINTA xícara dela!",
+   "shot": {
+    "cam": "close",
+    "on": "termica",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "laughs, cheerfully",
+   "text": "Só mais um golinho, que eu já tô indo!"
+  },
+  {
+   "who": "termica",
+   "tone": "sarcastic, sighs",
+   "text": "\"Já tô indo.\" Ela falou isso às DUAS. São SEIS."
+  },
+  {
+   "who": "tia",
+   "tone": "whispers, mischievously",
+   "text": "Menina, deixa eu te contar da vizinha..."
+  },
+  {
+   "who": "termica",
+   "tone": "crying, dramatically",
+   "text": "Não... a da vizinha dura UMA HORA!",
+   "shot": {
+    "cam": "xclose",
+    "on": "termica",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "termica",
+   "tone": "whispers, mischievously",
+   "text": "Já sei. Vou fingir que o café ACABOU.",
+   "shot": {
+    "cam": "close",
+    "on": "termica",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "gasps",
+   "text": "Ih, acabou o café!"
+  },
+  {
+   "who": "termica",
+   "tone": "laughs, shouts",
+   "text": "GANHEI! Agora ela vai EMBORA!",
+   "shot": {
+    "cam": "close",
+    "on": "termica",
+    "mood": "happy",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, excited",
+   "text": "Tem nada não! Eu passo OUTRO!"
+  },
+  {
+   "who": "tia",
+   "tone": "excited, shouts",
+   "text": "Então eu fico pra JANTA! E na ceia eu trago TODO MUNDO!",
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "mood": "happy",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "termica": "shout"
+    }
+   }
+  }
+ ],
+ "characters": {
+  "termica": {
+   "pitch": 1.0,
+   "speed": 1.06,
+   "br": {
+    "gender": "female",
+    "age": "young",
+    "search": "Funny"
+   }
+  },
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.06,
+   "br": {
+    "gender": "female",
+    "age": "middle_aged",
+    "search": "Funny"
+   }
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ }
+}

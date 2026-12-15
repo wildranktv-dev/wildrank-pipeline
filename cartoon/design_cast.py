@@ -309,11 +309,15 @@ def steam(c, x, y, s, seed):
 
 # ---------------------------------------------------------------- the cast (number, name, personality, drawer)
 def O(**k):
-    return lambda c, x, yb, s, seed: obj(c, x, yb, s, k, seed)
+    f = lambda c, x, yb, s, seed: obj(c, x, yb, s, k, seed)  # noqa: E731
+    f.obj_spec = k
+    return f
 
 
 def Hm(**k):
-    return lambda c, x, yb, s, seed: human(c, x, yb, s, k, seed)
+    f = lambda c, x, yb, s, seed: human(c, x, yb, s, k, seed)  # noqa: E731
+    f.human_spec = k
+    return f
 
 
 def old_b(fn, expr, scale=1.0):
@@ -389,7 +393,7 @@ def charger(c, x, yb, s, seed):
                                              top=lambda c, x, yb, w, h, s, seed: [line(c, [(x + d * s, yb - h), (x + d * s, yb - h - 34 * s)], 6 * s + 1, seed + d) for d in (-20, 20)]), seed + 5)
 
 
-def tv(c, x, yb, s, seed):
+def tv(c, x, yb, s, seed, mood="sarcastic"):
     def ant(c, x, yb, w, h, s, seed):
         for side in (-1, 1):
             line(c, [(x, yb - h), (x + side * 70 * s, yb - h - 90 * s)], 3, seed + side)
@@ -399,7 +403,7 @@ def tv(c, x, yb, s, seed):
         shape(c, smooth([(x - w * 0.42, yb - h * 0.12), (x - w * 0.44, yb - h * 0.88), (x + w * 0.24, yb - h * 0.88), (x + w * 0.22, yb - h * 0.12)], 3), (0.78, 0.86, 0.82), 2.4, seed + 5)
         for k in range(2):
             shape(c, ell(x + w * 0.36, yb - h * (0.68 - k * 0.3), 14 * s, 14 * s, 12), (0.85, 0.75, 0.5), 2, seed + 6 + k)
-    obj(c, x, yb, s, dict(kind="box", w=300, h=230, col=(0.6, 0.43, 0.3), mood="sarcastic", face=0.52, fx=-30, er=30, skin=(0.78, 0.86, 0.82), legs=45, arms="hips",
+    obj(c, x, yb, s, dict(kind="box", w=300, h=230, col=(0.6, 0.43, 0.3), mood=mood, face=0.52, fx=-30, er=30, skin=(0.78, 0.86, 0.82), legs=45, arms="hips",
                           post=scr, top=ant), seed)
 
 
@@ -480,7 +484,7 @@ def picole(c, x, yb, s, seed):
         line(c, [(x - 70 * s + k * 35 * s, yb - 310 * s), (x - 62 * s + k * 35 * s, yb - 330 * s)], 3, seed + 10 + k, (0.85, 0.92, 1.0))
 
 
-def peru(c, x, yb, s, seed):
+def peru(c, x, yb, s, seed, mood="nervous"):
     """Roast turkey: plump golden body on a platter, two drumsticks up like arms with paper frills."""
     shape(c, ell(x, yb - 8 * s, 190 * s, 26 * s, 36), (0.96, 0.96, 0.95), 2.6, seed)
     col = (0.8, 0.5, 0.22)
@@ -496,7 +500,7 @@ def peru(c, x, yb, s, seed):
     C.soft(c, body, (0.4, 0.2, 0.05), 0.2)
     for k in range(4):
         line(c, smooth([(x - 120 * s + k * 70 * s, yb - 190 * s), (x - 100 * s + k * 70 * s, yb - 110 * s)], 3, False), 2, seed + 20 + k, (0.6, 0.35, 0.12), 0.4)
-    face(c, x, yb - 120 * s, s, "nervous", col, seed + 30, er=28 * s)
+    face(c, x, yb - 120 * s, s, mood, col, seed + 30, er=28 * s)
 
 
 def cast_list():
@@ -580,6 +584,68 @@ def cast_list():
         ("Farofa", "se mete em tudo, gruda em todo mundo", O(kind="pot", w=230, h=120, col=(0.93, 0.78, 0.45), mood="sly", face=0.5, er=20, legs=24, tex=dots((0.6, 0.4, 0.2), 30, 2.5, 0.7))),
     ]
     return L
+
+
+# ---------------------------------------------------------------- approved cast -> production characters (render2d)
+# production key -> name in cast_list(). Any of them can act in an episode: add a voice in cast.json and use the key.
+ACTORS = {"pudim": "Pudim", "manteiga": "Manteiga", "margarina": "Pote de Margarina", "melancia": "Melancia", "leite": "Leite",
+          "queijo": "Queijo", "refri": "Refri (sem marca)", "alface": "Alface", "cenoura": "Cenoura", "banana": "Banana", "maca": "Maçã",
+          "abacaxi": "Abacaxi", "laranja": "Laranja", "passa": "Uva-passa", "panela": "Panela de Pressão", "chaleira": "Chaleira",
+          "termica": "Garrafa Térmica", "liquidificador": "Liquidificador", "pao": "Pão de Ontem", "cebola": "Cebola", "arroz": "Arroz",
+          "feijao": "Feijão", "pave": "Pavê", "tia": "Tia Fofoqueira", "vizinha": "Vizinha", "vovo": "Vô", "mae": "Mãe", "pai": "Pai"}
+ACTOR_HUMANS = {"tia", "vizinha", "vovo", "mae", "pai"}
+OBJ_MOODS = dict(neutral="sarcastic", happy="happy", excited="excited", sad="sad", scared="scared", shout="shout", sneaky="sarcastic",
+                 sarcastic="sarcastic", nervous="nervous", dramatic="dramatic", love="happy", dead="sad")
+HUMAN_MOODS = dict(neutral="sly", happy="happy", excited="happy", sad="sad", scared="shout", shout="shout", sneaky="gossip",
+                   sarcastic="sly", nervous="sad", dramatic="shout", love="happy")
+
+
+def actor(fn):
+    """A cast_list drawing as an actor: same approved drawing, the mood (and raised arms on big emotions) changes."""
+    if hasattr(fn, "obj_spec"):
+        def f(c, x, yb, s, expr, seed):
+            sp = dict(fn.obj_spec, mood=expr)
+            if sp.get("arms") != "none" and expr in ("shout", "scared", "excited", "happy"):
+                sp["arms"] = "up"
+            elif sp.get("arms") == "up":
+                sp["arms"] = "down"
+            obj(c, x, yb, s, sp, seed)
+    else:
+        def f(c, x, yb, s, expr, seed):
+            human(c, x, yb, s * 0.85, dict(fn.human_spec, mood=expr), seed)
+    return f
+
+
+def production():
+    """(FN, MOODS, humans) for render2d: every approved drawing of ACTORS + the custom-drawn ones."""
+    by = {n: fn for n, _, fn in cast_list()}
+    fns = {k: actor(by[n]) for k, n in ACTORS.items()}
+    def base(c, x, yb, w, h, s, seed):  # a flat dark foot so the thermos stands on the table
+        shape(c, [(x - w * 0.47, yb - 26 * s), (x + w * 0.47, yb - 26 * s), (x + w * 0.45, yb + 26 * s), (x - w * 0.45, yb + 26 * s)], (0.25, 0.25, 0.27), 2.6, seed + 63)
+    fns["termica"] = actor(O(**dict(by["Garrafa Térmica"].obj_spec, post=base)))
+    fns["peru"] = lambda c, x, yb, s, expr, seed: peru(c, x, yb, s, seed, mood=expr)
+    fns["tv"] = lambda c, x, yb, s, expr, seed: tv(c, x, yb, s, seed, mood=expr)
+    moods = {k: dict(HUMAN_MOODS if k in ACTOR_HUMANS else OBJ_MOODS) for k in fns}
+    return fns, moods, set(ACTOR_HUMANS)
+
+
+def mesa(c, x, yb, s, expr, seed):
+    """Prop: grandma's kitchen table with a checked cloth and a coffee cup (drawn as an actor so depth order works)."""
+    w, h = 560 * s, 262 * s
+    for lx in (-0.42, 0.42):
+        line(c, [(x + lx * w, yb - h), (x + lx * w, yb)], 9 * s + 2, seed, (0.45, 0.32, 0.22))
+    top = [(x - w * 0.5, yb - h + 16 * s), (x - w * 0.44, yb - h - 26 * s), (x + w * 0.44, yb - h - 26 * s), (x + w * 0.5, yb - h + 16 * s)]
+    cloth = [top[0], top[3], (x + w * 0.49, yb - h + 80 * s)] + [(x + w * (0.49 - 0.98 * k / 8), yb - h + (96 if k % 2 else 78) * s) for k in range(1, 9)]
+    shape(c, cloth, (0.97, 0.95, 0.9), LW, seed + 1)
+    for k in range(1, 12):
+        line(c, [(x - w * 0.5 + w * k / 12, yb - h + 16 * s), (x - w * 0.49 + w * 0.98 * k / 12, yb - h + 78 * s)], 5 * s + 1, seed + 2, (0.82, 0.36, 0.32), 0.3)
+    line(c, [(x - w * 0.49, yb - h + 48 * s), (x + w * 0.49, yb - h + 48 * s)], 5 * s + 1, seed + 3, (0.82, 0.36, 0.32), 0.3)
+    shape(c, top, (0.99, 0.97, 0.93), LW, seed + 4)
+    cx, cy = x + w * 0.3, yb - h - 4 * s  # cup and saucer
+    shape(c, ell(cx, cy, 40 * s, 9 * s, 20), (0.96, 0.96, 0.95), 2.4, seed + 5)
+    shape(c, smooth([(cx - 26 * s, cy - 42 * s), (cx - 20 * s, cy - 4 * s), (cx + 20 * s, cy - 4 * s), (cx + 26 * s, cy - 42 * s)], 3), (0.96, 0.96, 0.95), 2.4, seed + 6)
+    line(c, ell(cx + 32 * s, cy - 26 * s, 12 * s, 12 * s, 12), 2.4, seed + 7)
+    steam(c, cx, cy - 48 * s, s * 0.6, seed + 8)
 
 
 def fit_scale(fn, seed, target_h=430, max_w=310):

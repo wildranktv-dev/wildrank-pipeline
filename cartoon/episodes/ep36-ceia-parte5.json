@@ -1,0 +1,168 @@
+{
+ "slug": "ep36-ceia-parte5",
+ "title": "POV: o peru achou que era convidado | A Ceia da Vó, parte 5",
+ "arc": "ceia-da-vo",
+ "part": 5,
+ "ending": "gancho",
+ "scene": "fridge",
+ "star": "peru",
+ "thesis": [
+  "O PERU DA CEIA CHEGOU",
+  "E ACHOU QUE É VISITA:"
+ ],
+ "cast": {
+  "peru": {
+   "at": "mid_c",
+   "size": 0.75
+  },
+  "limao": {
+   "at": "top_c"
+  },
+  "ovo": {
+   "at": "top_l"
+  },
+  "garrafa": {
+   "at": "top_r"
+  },
+  "pudim": {
+   "at": "bot_c"
+  }
+ },
+ "lines": [
+  {
+   "who": "limao",
+   "tone": "shouts, offended",
+   "text": "Ele pegou a prateleira INTEIRA!",
+   "shot": {
+    "cam": "medium",
+    "on": "peru",
+    "mood": "happy",
+    "move": "push",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "limao": "shout",
+     "ovo": "scared",
+     "garrafa": "scared"
+    }
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "cheerfully, excited",
+   "text": "Boa noite, FAMÍLIA! Obrigado pelo convite!",
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "whispers, nervous",
+   "text": "Convite? Gente... quem conta pra ele?",
+   "shot": {
+    "cam": "close",
+    "on": "ovo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "nervous, whispers",
+   "text": "Eu não! Eu já tenho DOIS asteriscos!"
+  },
+  {
+   "who": "peru",
+   "tone": "laughs, excited",
+   "text": "A vó falou: \"o peru não pode FALTAR\"! Que carinho!",
+   "shot": {
+    "cam": "medium",
+    "on": "peru",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "sighs, sarcastic",
+   "text": "Meu filho... você não veio PRA ceia. Você É a ceia.",
+   "shot": {
+    "cam": "close",
+    "on": "limao",
+    "move": "push"
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "gasps, shouts",
+   "text": "Eu sou o PRATO PRINCIPAL?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "peru",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "ovo": "scared",
+     "garrafa": "scared"
+    }
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "crying, laughs",
+   "text": "PRINCIPAL! Mãe... eu sou a ESTRELA!",
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "mood": "happy",
+    "fx": [
+     "rays",
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "shouts, offended",
+   "text": "ESTRELA?! A estrela dessa ceia SOU EU!",
+   "shot": {
+    "cam": "close",
+    "on": "pudim",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ],
+ "characters": {
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  },
+  "peru": {
+   "pitch": 1.0,
+   "speed": 1.06,
+   "br": {
+    "gender": "male",
+    "age": "middle_aged",
+    "search": "Funny"
+   }
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.12
+  },
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ }
+}
