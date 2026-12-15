@@ -55,6 +55,12 @@ def find_br(crit, taken):
 
 def restore_voice(cc):
     """Find the cast voice in the shared library (by its shared id, else by name) and add it back with its pinned name."""
+    if cc.get("shared_voice_id") and cc.get("public_owner_id"):  # exact voice from the casting test (owner, 14/12/2026)
+        r = requests.post(f"{API}/voices/add/{cc['public_owner_id']}/{cc['shared_voice_id']}", headers=HDR,
+                          json={"new_name": cc["voice_name"]}, timeout=60)
+        if r.ok:
+            return r.json().get("voice_id"), cc["voice_name"]
+        print("add exact shared voice failed:", r.status_code, r.text[:200])
     want_id = cc.get("shared_voice_id")
     base = cc["voice_name"].removeprefix("BR ").split(" - ")[0]
     try:

@@ -13,12 +13,13 @@
   "approved": "13/12/2026: voz 4 do teste (velho ranzinza engraçado)"
  },
  "pote": {
-  "voice_name": "BR Zel - Anime Character",
+  "voice_name": "BR Pote - Zel teste 4",
   "tone": "mischievously",
   "speed_min": 1.05,
   "shared_voice_id": "O4zHchxaTYyyLhoM3tNt",
-  "old_voice_name": "BR Keren - Sweet, Vibrant and Rhy",
-  "approved": "13/12/2026: voz 4 do teste do Pote (Zel, personagem de animação)"
+  "old_voice_name": "BR Zel - Anime Character",
+  "approved": "13/12/2026: voz 4 do teste do Pote (Zel). 14/12: forçada a voz exata do teste (a do episódio saía diferente)",
+  "public_owner_id": "5680f027a1815f1edeb98488e2bbbe535404caf6ea07c2a2f6b6b9bf97392160"
  },
  "ovo": {
   "voice_name": "BR Borges - Slow, Calm and Confid",
@@ -129,12 +130,13 @@
  "neto": {
   "tone": "excited",
   "speed_min": 1.06,
-  "voice_name": "BR Zozo",
-  "old_voice_name": "BR Serena - Cute, Relaxed",
+  "voice_name": "BR Neto - Zozo teste 3B",
+  "old_voice_name": "BR Zozo",
   "shared_voice_id": "4dlXQwYXFHlCAUmQAu9j",
   "pitch_rb": 1.19,
   "treble": 5,
-  "approved": "13/12/2026: voz 3B do teste (Zozo, mais aguda e estridente)"
+  "approved": "13/12/2026: voz 3B do teste das crianças (Zozo, mais aguda). 14/12: forçada a voz exata do teste",
+  "public_owner_id": "cafe304c4de57306f4e3fdbca4b97afb21be387b77b5d6f8bfc9760db3289934"
  },
  "lata": {
   "voice_name": "BR Bia - Versatile & Expressive",
