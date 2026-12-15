@@ -61,7 +61,7 @@ audio{width:100%;height:36px;margin-top:4px}
 </style>
 <section class="wrap"><div class="check">
  <h2>Conferir vozes escolhidas no teste</h2>
- <p>Compare a voz que está indo ao ar com a que foi escolhida no teste. Diga qual está certa e eu troco no elenco e refaço os episódios que ainda não saíram.</p>
+ <p>Compare a voz que vai ao ar com a amostra do teste em que você escolheu cada uma. Se alguma não for a que você escolheu, me diga.</p>
  <div class="cmp" id="cmp"></div>
 </div></section>
 
@@ -90,19 +90,17 @@ audio{width:100%;height:36px;margin-top:4px}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CMP=[
  {img:'img/12.webp',name:'Pote de Sorvete',items:[
-  ['Atual (no ar)','voz/pote.mp3','Zel'],
-  ['Teste do Pote, opção 4','voz/teste_pote_zel.mp3','Zel'],
-  ['Teste geral, Pote opção 4','voz/teste_pote_bianca.mp3','Bianca']],note:'No teste do Pote a opção 4 era a Zel (a atual). No teste geral, a opção 4 do Pote era a Bianca.'},
+  ['No episódio','voz/pote.mp3','Zel'],
+  ['Teste do Pote, opção 4 (sua escolha)','voz/teste_pote_zel.mp3','Zel']],note:'Mesma voz. No teste a fala era cochichada e depois gritada; nos episódios as falas são mais calmas, por isso soa mais grave.'},
  {img:'img/02.webp',name:'Neto',items:[
-  ['Atual (no ar)','voz/neto.mp3','Zozo, mais aguda'],
-  ['Teste das crianças, opção 3B','voz/teste_neto_3b_jonas.mp3','Jonas, mais aguda'],
-  ['Teste das crianças, opção 5B','voz/teste_neto_5b_zozo.mp3','Zozo, mais aguda']],note:'Divergência: a escolha registrada foi 3B, que no teste era a voz Jonas. A que está no ar é a 5B (Zozo).',warn:1},
+  ['No episódio','voz/neto.mp3','Zozo, mais aguda'],
+  ['Teste das crianças, opção 3B (sua escolha)','voz/teste_neto_3b.mp3','Zozo, mais aguda']],note:'Mesma voz e mesmo ajuste de agudo. No teste ele choramingava e gritava; no episódio de 15/12 ele só pergunta, em tom curioso.'},
  {img:'img/13.webp',name:'Limão',items:[
-  ['Atual (no ar)','voz/limao.mp3','Sergio'],
-  ['Teste geral, opção 4','voz/teste_limao_4.mp3','Sergio']],note:'Atual igual à opção 4 do teste.'},
+  ['No episódio','voz/limao.mp3','Sergio'],
+  ['Teste geral, opção 4 (sua escolha)','voz/teste_limao_4.mp3','Sergio']],note:'Mesma voz.'},
  {img:'img/03.webp',name:'Neta',items:[
-  ['Atual (no ar)','voz/neta.mp3','Keren, bem aguda'],
-  ['Teste da neta, opção 6C','voz/teste_neta_6c.mp3','Keren, bem aguda']],note:'Atual igual à opção 6C do teste.'}];
+  ['No episódio','voz/neta.mp3','Keren, bem aguda'],
+  ['Teste da neta, opção 6C (sua escolha)','voz/teste_neta_6c.mp3','Keren, bem aguda']],note:'Mesma voz.'}];
 document.getElementById('cmp').innerHTML=CMP.map(c=>`<article><img src="${c.img}" alt="${esc(c.name)}"><div><h3>${esc(c.name)}</h3>${c.items.map(([l,src,v])=>`<div class="row"><div class="lab">${esc(l)}: ${esc(v)}</div><audio controls preload="none" src="${src}"></audio></div>`).join('')}<p class="${c.warn?'warn':''}" style="font-size:14px;margin:8px 0 0">${esc(c.note)}</p></div></article>`).join('');
 
 const ORDER=['Família','Geladeira','Sala','Cozinha','Fruteira','Bichos','Crianças de hoje','Natal'];
