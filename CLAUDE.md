@@ -27,6 +27,14 @@
 > Geladeira (owner, 14/12/2026): when a cast voice or drawing changes, re-render every episode that is already rendered
 > but not yet published (reuse_audio=false only for the lines whose voice changed) and swap the Metricool media.
 
+> POLICY WATCH (owner, 15/12/2026: "sempre avaliar as regras novas do youtube para contornarmos qualquer coisa antes de
+> acontecer erro ou quebra de canal"): read `policy-watch.md` in every run. Every production run does one quick search
+> for YouTube policy/YPP changes of the last 7 days (and checks the Studio notifications bell when Chrome is available);
+> the weekly review does the full scan described there. Any change that touches either channel: log it in
+> policy-watch.md (what, from when, risk, what we do before it applies), adapt CLAUDE.md / the task prompts, and tell
+> the owner in Portuguese. From 01/02/2027 new YPP entry = 8,000 h or 20M Shorts views/90 d, and Shorts ad revenue
+> needs 10M qualified Shorts views/90 d: long-form watch hours are our main route to monetization.
+
 > NUMBERS (15/12/2026): metrics/hootzip_velocity.csv (hourly, same job as geladeira-views) has public views, views per hour,
 > 24 h / 48 h views and the privacy status of each upload (private = still waiting for the PT track). Use it before Metricool,
 > whose per-video data lags days. Duel scripts: max ~115 spoken words (v3 creative voices are slow).

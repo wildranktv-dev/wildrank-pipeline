@@ -1,0 +1,36 @@
+# Policy watch — regras do YouTube que afetam os dois canais
+
+Regra do dono (15/12/2026): "sempre avaliar as regras novas do YouTube para contornarmos qualquer coisa antes de
+acontecer erro ou quebra de canal". Este arquivo é o registro. Anexar no topo de "Registro" (mais novo primeiro),
+nunca apagar entradas antigas.
+
+## Como checar
+- Revisão semanal (domingo): varredura completa. Fontes primárias primeiro: YouTube Official Blog, canal Creator
+  Insider, Central de Ajuda (políticas do YPP, "conteúdo não autêntico", diretrizes da comunidade, divulgação de
+  conteúdo alterado/sintético, Shorts e monetização), e-mails/avisos no Studio dos dois canais; depois imprensa
+  (TechCrunch, Tubefilter, The Verge) para mudanças anunciadas. Datas de entrada em vigor sempre.
+- Toda produção diária: uma busca rápida ("YouTube policy update" / "YouTube Partner Program" últimos 7 dias) e uma
+  olhada no sino de avisos do Studio quando houver Chrome. Novidade relevante → entrada aqui + ajuste no CLAUDE.md /
+  prompts das tarefas + aviso ao dono no relatório (em português).
+- Para cada mudança: o que muda, quando, qual canal afeta, risco (alto/médio/baixo), o que fazemos ANTES de valer.
+
+## Regras em vigor que nos afetam (estado em 15/12/2026)
+- Conteúdo não autêntico (ex-"repetitivo", renomeado em 15/07/2025; esclarecido em jul/2026 em 3 grupos): (1) genérico,
+  repetitivo ou de molde; (2) insatisfatório / perturbador; (3) personas de IA em temas sensíveis. A detecção passou a
+  ser por canal. → Nosso risco principal é o (1): cada episódio com roteiro, piada e desfecho novos (STORY_BIBLE,
+  variety_check.py, "no template reuse" no Hoot & Zip). Não usamos personas de IA de pessoas reais.
+- Divulgação de conteúdo sintético realista: obrigatória só para conteúdo realista. Nossos desenhos 2D não são
+  realistas; mesmo assim a descrição diz que as vozes são geradas por IA.
+- Entrada no YPP — regra atual (até 31/01/2027): 1.000 inscritos + 4.000 h públicas em 12 meses OU 10 milhões de views
+  de Shorts em 90 dias.
+- Entrada no YPP — a partir de 01/02/2027 (anunciado): 1.000 inscritos + 8.000 h OU 20 milhões de views de Shorts em
+  90 dias, para canais novos. Para continuar recebendo receita de anúncios de Shorts: 10 milhões de views qualificadas
+  de Shorts a cada 90 dias (abaixo disso, só os vídeos longos rendem até voltar).
+  → Consequência para nós: o caminho mais realista para monetizar é o das horas de vídeo LONGO (coletânea da Ceia,
+  compilações por arco, duelos longos), e os Shorts servem para crescer inscritos e levar gente aos longos.
+- Brasil: acesso antecipado ao YPP (fan funding: membros, Super Thanks) a partir de 500 inscritos, com metas
+  adicionais; anúncios só no nível completo.
+
+## Registro
+- 15/12/2026 — arquivo criado. Fontes: TechCrunch 20/07/2026 e Tubefilter 13/07/2026 (conteúdo não autêntico, 3
+  grupos); eMarketer e Metricool (mudanças do YPP em fev/2027); AIR Media-Tech (linha do tempo de 2026).
