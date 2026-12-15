@@ -357,7 +357,7 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 ### 15/12/2026 — Hoot & Zip: Gorila vs Grizzly e legendas inteiras
 - Agendado: duelo Gorila vs Grizzly (16/12 16:00, privado até o áudio em português). Surpresa real: em média os dois pesam quase o
   mesmo (180 kg x 187 kg). Veredito: provavelmente o grizzly. A fila da semana Vingadores segue completa até 21/12.
-- Problema corrigido: legendas com mais de 3 linhas eram cortadas em todos os episódios. Agora viram página; os 19 episódios que
+- Problema corrigido: legendas com mais de 3 linhas eram cortadas em todos os episódios. Agora viram página; os 20 episódios que
   ainda não tinham subido foram refeitos com as mesmas vozes e trocados no Metricool.
 - Primeiros números (contagem pública, sem veredito antes de 48 h): duelo Hipopótamo vs Crocodilo 78 views em 17 h; Poderes da
   Vida Real entre 8 e 55 views. Inscritos: 25 (estável).
