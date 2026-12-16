@@ -370,3 +370,11 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Problema corrigido: o episódio do sofá de plástico (título "Quando...") não entrava na contagem de views; já tem 2.018 em 16,7 h.
 - Aprendizado: episódio com o neto como assunto do título fica na metade de baixo; objeto com segredo ou posto em disputa fica no topo. As partes 3 e 4 da Ceia
   abriram ~35% abaixo da parte 2; a partir da parte 6 o título começa por uma verdade de toda ceia de família.
+
+### 16/12/2026 — Hoot & Zip: Urso-polar vs Hipopótamo e a primeira leitura perto de 48 h
+- Agendado: duelo Urso-polar vs Hipopótamo (17/12 16:00, privado até o áudio em português). Veredito: provavelmente o hipopótamo. Piada nova: o Zip
+  mexe no termostato para ajudar o urso e congela a si mesmo (lagartixa tem sangue frio). A semana Vingadores segue completa até 21/12.
+- Números: 25 inscritos (igual desde 14/12). Duelo Hipopótamo vs Crocodilo 101 views em 41 h; Poderes da Vida Real: Loki 121 (melhor), Thor 42 em 47 h,
+  Homem-Formiga 16, os outros entre 5 e 19.
+- Aprendizado: até aqui o duelo rende mais que os Poderes, e nenhum episódio animado passou de 121 views. O YouTube testa cada Short com um grupo pequeno
+  e para; falta o dado do Studio (assistiu x deslizou) para confirmar se o problema é o primeiro segundo.

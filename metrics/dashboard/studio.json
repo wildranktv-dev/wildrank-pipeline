@@ -328,5 +328,15 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; ep39-41 (2D) for 17/12 (slots empty, no 3D left); subscribers 72 -> 78; 2D median at 48 h 2662 (n=6) vs 3D 1361 (n=9); novela 12546 at 48 h (record); Ceia p3 and p4 ~1030 at 9 h (p2 1617)"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "09:50",
+  "channel": "hootzip",
+  "source": "metricool",
+  "subscribers": 25,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; subscribers 25 (flat since 14/12); public counts: duel hz01 101 views at 40.9 h, hz02 35 at 15.5 h; powers: Thor 42 at 47 h, Ant-Man 16, Loki 121 at 21 h (best), others 5-19; 53 uploads of the last 14 days = 22998 views"
  }
 ]

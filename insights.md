@@ -662,3 +662,20 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   the star is the first one cut); 21:00 fridge, an object with a secret (empty milk carton; loop ending). Every 12:00/21:00 star is an object.
 - Production/QA: 38.1 s, 43.3 s, 41.3 s; audio −16 to −17 dB; no re-render. New in render2d: cast `from` (a character appears only from line N: reveals),
   `dx/dy/dz` nudges, `button_mood`, background props hidden when the same food acts. Voices written to cast.json (Celular = Bunty, Leite = Livia).
+
+## Hoot & Zip — daily run 16/12/2026: near-48 h read and decision
+- Source: metrics/hootzip_velocity.csv (public counts, 16/12 09:24 BRT); Metricool YTEV01 (25 subscribers, flat since 14/12; per-video rows have no
+  Hoot & Zip episode yet). traffic_sources.csv / search_terms.csv still have no Hoot & Zip rows (HZ_REFRESH_TOKEN missing).
+- Powers at ~48 h: Thor 42 (47.3 h), Ant-Man 16 (45.2 h). Not yet 48 h: Invisible Woman 9, Falcon 19, Thing 15, Loki 121 (21 h), Doom 18, Magneto 5.
+  Median 0.45 views/h. Duels: hz01 101 at 40.9 h, hz02 35 at 15.5 h; median 2.4 views/h. At 24 h: duel 85 (n = 1) vs powers median 14 (n = 6).
+  Confounds: n = 2 duels; several powers went public off slot on 14/12; the two formats air at different hours.
+- Heroes: Loki pulls the most (121), then Thor (42). The #AvengersDoomsday tag alone brings nothing measurable: 6 of 8 are under 20 views.
+- Shape, not only size: Loki got 105 views in its first ~3.5 h, then 2 more in 17 h. hz01 got 70-80 in 17 h and then crawled. YouTube tests each Short on a
+  small batch and stops. That points at the first second / retention, but we cannot confirm it: "viewed vs swiped away" needs Studio.
+- Honest comparison with the old footage Shorts: none of the 10 animated episodes has passed 121 views, while the old ones at 60-85 h
+  ranged from 30 to 857 (shark 857, chameleon 287, falcon 70, bat 30). The old ones also rose late, so no verdict on the new format before ~5 days.
+- **Decision:** (1) keep the owner's powers cadence through premiere day (18/12); (2) per yesterday's rule, PROPOSE to the owner that the 6 powers slots of
+  19-21/12 become duels (powers are below half the duel so far; the duel's own 48 h point lands today 16:32); nothing is changed without his yes;
+  (3) duels open with Zip's mischief, not only with the bet (hz04: "I rigged the thermostat"), `exp: opening`; compare hz04 with hz01-hz03 at 24 h and
+  48 h; (4) next Chrome session: read "viewed vs swiped away" and the retention curve for hz01, Loki and Thor first.
+- Production: hz04 = 126 words, 68.2 s (the ~115 cap was missed by 11 words; it still runs under 70 s). No TTS paid twice (2nd render reused audio).

@@ -32,6 +32,8 @@ nunca apagar entradas antigas.
   adicionais; anúncios só no nível completo.
 
 ## Registro
+- 16/12/2026 (Hoot & Zip) — busca rápida: só aparecem as mudanças do YPP já registradas (blog do YouTube e imprensa, ago/2026, valendo em 01/02/2027).
+  Nada novo encontrado; nenhum ajuste. Sino de avisos do Studio não conferido (sem Chrome nesta sessão).
 - 16/12/2026 — busca dos últimos 7 dias: nenhuma regra nova do YPP ou de Shorts encontrada (a lista da SocialBee não traz nada de dezembro). Segue valendo
   01/02/2027: 1.000 inscritos + 8.000 h ou 20 mi de views qualificadas de Shorts/90 d (Search Engine Journal, 11/08/2026).
 - 16/12/2026 — BRASIL (fato de 05/05/2026, ainda não registrado aqui): o Ministério da Justiça subiu a classificação indicativa do YouTube de 14 para 16
