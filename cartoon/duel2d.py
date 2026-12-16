@@ -38,6 +38,14 @@ EN = {"VENCEDOR": "WINNER", "HIPOPÓTAMO": "HIPPO", "CROCODILO": "CROCODILE", "s
       "~3.700 psi": "~3,700 psi", "~1.800 psi": "~1,800 psi", "até ~750 kg": "up to ~750 kg"}
 
 
+
+def _voice_open(t):
+    """True while the current line's voice is loud enough for an open mouth (same envelope as the hosts' lip-sync)."""
+    ev = sys.modules.get("episode_v2")
+    if ev is None or getattr(ev, "CUR_TALK", None) is None:
+        return (t * 7) % 1 < 0.55
+    return ev.CUR_TALK[1] > 0.22
+
 def text(c, s, x, y, size, col, center=True):
     if LANG == "en":
         s = EN.get(s, s)
@@ -198,7 +206,7 @@ def build_shots(tl):
     if len(tl) < 13:
         return build_shots_v1(tl)
     S = lambda i, f=0.0: tl[i]["start"] + f * (tl[i]["end"] - tl[i]["start"])  # noqa: E731
-    talking = lambda i, t: tl[i]["start"] <= t <= tl[i]["end"] and (t * 7) % 1 < 0.55  # noqa: E731
+    talking = lambda i, t: tl[i]["start"] <= t <= tl[i]["end"] and _voice_open(t)  # noqa: E731  (mouth follows the voice, owner 16/12/2026)
     out = []
 
     def hosts(moods):

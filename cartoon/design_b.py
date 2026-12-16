@@ -282,7 +282,10 @@ def controle(c, x, yb, s, expr, seed):
         eye(c, fx - 30 * s, fy - 26 * s, 32 * s, (-0.8, 0.1), 0.2, -0.1, skin=skin, seed=seed + 30, pupil=0.2)
         eye(c, fx + 30 * s, fy - 28 * s, 34 * s, (-0.8, 0.1), 0.2, 0.1, skin=skin, seed=seed + 31, pupil=0.2)
         brow(c, fx - 32 * s, fy - 70 * s, 50 * s, -0.4, 8 * s, seed + 32); brow(c, fx + 32 * s, fy - 74 * s, 50 * s, 0.4, 8 * s, seed + 33)
-        line(c, [(fx - 30 * s, fy + 50 * s), (fx - 15 * s, fy + 42 * s), (fx, fy + 50 * s), (fx + 15 * s, fy + 42 * s), (fx + 30 * s, fy + 50 * s)], 4.5, seed + 34)
+        if TALK is not None and TALK > 0.12:
+            mouth(c, fx, fy + 46 * s, 44 * s, "talk", seed + 34)
+        else:
+            line(c, [(fx - 30 * s, fy + 50 * s), (fx - 15 * s, fy + 42 * s), (fx, fy + 50 * s), (fx + 15 * s, fy + 42 * s), (fx + 30 * s, fy + 50 * s)], 4.5, seed + 34)
         for k in range(2):
             shape(c, [(fx + 72 * s, fy - 60 * s + k * 34 * s), (fx + 82 * s, fy - 38 * s + k * 34 * s), (fx + 72 * s, fy - 30 * s + k * 34 * s), (fx + 62 * s, fy - 38 * s + k * 34 * s)], (0.62, 0.8, 0.95), 2, seed + 35 + k)
         noodle_arm(c, x - w * 0.45, yb - h * 0.45, x - w * 0.8, yb - h * 0.25, -20 * s, seed + 1)
@@ -649,6 +652,8 @@ def face(c, fx, fy, s, mood, skin, seed, er=28):
         brow(c, fx - er, fy - er * 1.6, er * 1.1, -0.45, 6 * s, seed + 2); brow(c, fx + er * 1.1, fy - er * 1.7, er * 1.1, 0.45, 6 * s, seed + 3)
         if mood == "scared":
             mouth(c, fx, fy + er * 1.6, er * 1.3, "scream", seed + 4, open_=0.55)
+        elif TALK is not None and TALK > 0.12:  # speaking while nervous: the mouth must move (owner, 16/12/2026)
+            mouth(c, fx, fy + er * 1.6, er * 1.2, "talk", seed + 4)
         else:
             k = er * 1.1
             line(c, [(fx - k, fy + er * 1.7), (fx - k / 2, fy + er * 1.45), (fx, fy + er * 1.7), (fx + k / 2, fy + er * 1.45), (fx + k, fy + er * 1.7)], 4.5, seed + 4)

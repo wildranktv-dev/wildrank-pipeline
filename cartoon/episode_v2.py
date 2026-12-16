@@ -272,6 +272,10 @@ def sfx(path, tl, total):
 
 
 # ---------------------------------------------------------------- render
+LINE_REF = {}
+CUR_TALK = (None, 0.0)  # (speaker, mouth openness) of the frame being drawn; read by close-up shots
+
+
 def envelope(wav):
     with wave.open(str(wav)) as w:
         sr = w.getframerate()
@@ -346,6 +350,15 @@ def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA
         cur = next((g for g in lines if g["start"] - 0.05 <= t <= g["end"] + 0.05), None)
         speaker = cur["who"] if cur else None
         e = float(env[fi]) if fi < len(env) else 0.0
+        if cur:  # owner, 16/12/2026: mouths must move on every line, whispers too -> normalise by the line's own loudness
+            k0, k1 = int(cur["start"] * FPS), max(int(cur["start"] * FPS) + 1, int(cur["end"] * FPS))
+            ref = LINE_REF.get((cur["start"], cur["end"]))
+            if ref is None:
+                seg = env[k0:k1]
+                ref = LINE_REF[(cur["start"], cur["end"])] = float(np.percentile(seg, 85)) if len(seg) else 1.0
+            e = float(np.clip(e / max(ref, 0.05), 0, 1.2))
+        global CUR_TALK
+        CUR_TALK = (speaker, e)
         shake = ex.get("shake", 0) * e
         if u < 0.08 and i > 0:
             shake += 3

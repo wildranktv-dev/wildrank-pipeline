@@ -17,6 +17,7 @@ from pathlib import Path
 import cairocffi as cairo
 
 sys.path.insert(0, str(Path(__file__).parent))
+import design_b as B  # noqa: E402
 from design_b import (INK, PAPER, SK, ell, line, shape, smooth, eye, mouth, noodle_arm, shaggy, label, paper,  # noqa: E402
                       curls)
 
@@ -155,7 +156,10 @@ def neto3(c, x, yb, s, expr, seed):
     else:  # bored: heavy lids, flat little mouth
         for side, sd in ((-1, 30), (1, 31)):
             eye(c, hx + side * ex, ey, er, (0, 0.3), 0.62, 0.0, bag=True, skin=SK, seed=seed + sd, lw=LW, pupil=0.2)
-        line(c, smooth([(hx - hr * 0.16, hy + hr * 0.55), (hx, hy + hr * 0.52), (hx + hr * 0.14, hy + hr * 0.56)], 4, False), LW, seed + 34)
+        if B.TALK is not None and B.TALK > 0.12:  # speaking while bored: the mouth must move
+            mouth(c, hx, hy + hr * 0.5, hr * 0.5, "talk", seed + 34, lw=LW)
+        else:
+            line(c, smooth([(hx - hr * 0.16, hy + hr * 0.55), (hx, hy + hr * 0.52), (hx + hr * 0.14, hy + hr * 0.56)], 4, False), LW, seed + 34)
     # nose: tiny dot-line
     line(c, smooth([(hx - hr * 0.04, hy + hr * 0.2), (hx + hr * 0.04, hy + hr * 0.26), (hx - hr * 0.02, hy + hr * 0.3)], 3, False), 2.2, seed + 38)
     c.restore()

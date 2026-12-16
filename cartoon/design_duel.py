@@ -15,6 +15,7 @@ import cairocffi as cairo
 
 sys.path.insert(0, str(Path(__file__).parent))
 import design_c as C  # noqa: E402
+import design_b as B  # noqa: E402
 from design_b import INK, ell, line, shape, smooth, eye, mouth, noodle_arm, label, paper, face  # noqa: E402
 
 LW = 3.2
@@ -48,13 +49,21 @@ def owl(c, x, yb, s, expr, seed):
         eye(c, x + side * 48 * s, fy, 34 * s, look, lid, side * (0.12 if expr == "sarcastic" else 0), bag=False, skin=(0.95, 0.9, 0.78), seed=seed + 32 + side, lw=LW, pupil=0.28)
         line(c, ell(x + side * 48 * s, fy, 44 * s, 42 * s, 26), 3, seed + 34 + side)
     line(c, [(x - 6 * s, fy - 2 * s), (x + 6 * s, fy - 2 * s)], 3, seed + 36)
-    shape(c, [(x - 16 * s, fy + 34 * s), (x + 16 * s, fy + 34 * s), (x, fy + 70 * s)], (0.95, 0.7, 0.25), LW, seed + 37)
-    if expr in ("dramatic", "curious"):
+    tk = B.TALK if (B.TALK is not None and B.TALK > 0.12) else 0.0  # owner, 16/12/2026: the beak opens with the voice
+    if not tk:
+        shape(c, [(x - 16 * s, fy + 34 * s), (x + 16 * s, fy + 34 * s), (x, fy + 70 * s)], (0.95, 0.7, 0.25), LW, seed + 37)
+    if expr in ("dramatic", "curious") and not tk:
         shape(c, ell(x, fy + 52 * s, 12 * s, 9 * s, 12), (0.5, 0.15, 0.15), 2, seed + 38)
     # bow tie + tufts
     for side in (-1, 1):
         shape(c, [(x, yb - 192 * s), (x + side * 40 * s, yb - 210 * s), (x + side * 40 * s, yb - 176 * s)], (0.75, 0.2, 0.25), 2.6, seed + 40 + side)
     shape(c, ell(x, yb - 193 * s, 9 * s, 9 * s, 10), (0.75, 0.2, 0.25), 2.4, seed + 43)
+    if tk:  # open beak drawn last, over the bow tie: upper beak + dark mouth + lower beak dropping with the voice
+        gap = (8 + 26 * min(1.0, tk)) * s
+        shape(c, smooth([(x - 15 * s, fy + 40 * s), (x + 15 * s, fy + 40 * s), (x + 12 * s, fy + 44 * s + gap), (x - 12 * s, fy + 44 * s + gap)], 4),
+              (0.45, 0.12, 0.12), 2.4, seed + 39)
+        shape(c, [(x - 18 * s, fy + 32 * s), (x + 18 * s, fy + 32 * s), (x, fy + 52 * s)], (0.95, 0.7, 0.25), LW, seed + 37)
+        shape(c, [(x - 13 * s, fy + 42 * s + gap), (x + 13 * s, fy + 42 * s + gap), (x, fy + 58 * s + gap)], (0.95, 0.7, 0.25), LW, seed + 44)
 
 
 def gecko(c, x, yb, s, expr, seed):
@@ -95,7 +104,10 @@ def gecko(c, x, yb, s, expr, seed):
     if expr == "shout":
         mouth(c, x, hy + 18 * s, 120 * s, "scream", seed + 20, lw=LW, open_=0.75)
     elif expr == "nervous":
-        line(c, [(x - 50 * s, hy + 30 * s), (x - 25 * s, hy + 20 * s), (x, hy + 30 * s), (x + 25 * s, hy + 20 * s), (x + 50 * s, hy + 30 * s)], LW, seed + 20)
+        if B.TALK is not None and B.TALK > 0.12:
+            mouth(c, x, hy + 25 * s, 90 * s, "talk", seed + 20, lw=LW)
+        else:
+            line(c, [(x - 50 * s, hy + 30 * s), (x - 25 * s, hy + 20 * s), (x, hy + 30 * s), (x + 25 * s, hy + 20 * s), (x + 50 * s, hy + 30 * s)], LW, seed + 20)
         C.sweat(c, x + 110 * s, hy - 40 * s, s, 3, seed + 21)
     else:
         mouth(c, x, hy + 25 * s, 130 * s, "grin", seed + 20, lw=LW)

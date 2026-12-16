@@ -17,6 +17,14 @@ from scene_test import Cam, lerp, ease  # noqa: E402
 RED = (0.6, 0.14, 0.12)
 
 
+
+def _voice_open(t):
+    """True while the current line's voice is loud enough for an open mouth (same envelope as the hosts' lip-sync)."""
+    ev = sys.modules.get("episode_v2")
+    if ev is None or getattr(ev, "CUR_TALK", None) is None:
+        return (t * 7) % 1 < 0.55
+    return ev.CUR_TALK[1] > 0.22
+
 def studio(K):
     """Same set as the duels, but the sign reads REAL-LIFE POWERS."""
     def fn(c, cam, t, seed):
@@ -311,7 +319,7 @@ def build(tl, K, CFG):
     hab = HABS[CFG["hab"]](K)
     HOOT, ZIP = K.HOOT, K.ZIP
     S = lambda i: tl[i]["start"]  # noqa: E731
-    talking = lambda i, t: tl[i]["start"] <= t <= tl[i]["end"] and (t * 7) % 1 < 0.55  # noqa: E731
+    talking = lambda i, t: tl[i]["start"] <= t <= tl[i]["end"] and _voice_open(t)  # noqa: E731  (mouth follows the voice, owner 16/12/2026)
 
     def hosts(moods):
         return [{"n": "hoot", "X": HOOT[0], "Y": 0, "Z": HOOT[2], "size": 0.95, "expr": moods[0], "lean": 0, "rot": 0, "extra": {}},

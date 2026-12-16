@@ -376,8 +376,10 @@ def pov_face(c, t, boil, who, mood, rise):
     c.set_source(g); c.paint()
     s = 1.75 if who == "vo" else 2.0
     yb = H + 820 * s / 1.75 - 640 * rise * s / 1.75
-    D.TALK = None
+    spk, e = E.CUR_TALK  # close-ups (vó / neto POV) lip-sync too (owner, 16/12/2026)
+    D.TALK = min(1.0, e * 1.15) if spk == who else None
     E.FN[who](c, W / 2, yb, s, expr(who, mood), 61 + boil)
+    D.TALK = None
 
 
 def phone(c, t, boil, cam, a, size):
