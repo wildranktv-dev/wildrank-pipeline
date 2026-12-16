@@ -109,6 +109,20 @@ def check(new_path):
                 all(e.get("arc") for e in hist[-2:]):
             errs.append("3 standalone episodes in a row: continue an arc")
 
+    # owner, 16/12/2026: when a line says an action (hide, hold a hand, leave, point...), the drawing must do it
+    acts = re.compile(r"\b(escond\w*|atr[aá]s d[eo]|segur\w*|m[aã]o\b|abra[cç]\w*|sai\b|sair|vai embora|entr[ao]\b|"
+                      r"chega\w*|pul\w*|corr[eo]\w*|cai\b|caiu|aponta\w*|olh[ae] ali|pega\w*|levou|leva\b|empurr\w*|"
+                      r"embaixo de mim|esse aqui|ela ali|ele ali)", re.I)
+    allowed = {"esconder", "aparecer", "voltar", "segurar_mao", "abracar", "soltar", "ameacar", "ir_ate", "apontar",
+               "entrar", "sair", "levar", "pular", "tremer", "cair", "luz", "flagra", "apagar"}
+    for i, l in enumerate(new.get("lines", [])):
+        a = l.get("acao")
+        for x in ([a] if isinstance(a, dict) else (a or [])):
+            if x.get("tipo") not in allowed:
+                errs.append(f'line {i}: unknown acao tipo "{x.get("tipo")}" (see SHOTS.md "Ações")')
+        if "text" in l and not a and acts.search(l["text"]):
+            warns.append(f'line {i} describes an action ("{acts.search(l["text"]).group(0)}") but has no "acao": '
+                         f'stage it (SHOTS.md "Ações") or confirm it needs none')
     for w in warns:
         print("WARN:", w)
     for e in errs:

@@ -46,6 +46,26 @@ Qualquer fala ou evento aceita `"shot": {...}`:
 - `anim`: `{"nome": "jump" | "run_in" | "shake" | "fall"}`; `scene`: forçar outra cena.
 Use poucas sobrescritas: a decupagem automática já alterna os planos. Use-as para a reviravolta e o final.
 
+## Ações: o desenho faz o que a fala diz (dono, 16/12/2026)
+Referência: o Short da Rafaella Tuma que o dono mandou (youtube.com/shorts/nAzhC3dWf84). Lá, cada frase vira uma ação:
+o personagem entra deslizando e encosta no outro, sai andando, a ameaça entra pela lateral e se debruça, a vítima grita e
+recua, há abraço e braço no ombro. Toda fala que descreve ou pede uma ação ganha `"acao"` (um objeto ou uma lista);
+`quem` é quem fala, se omitido. A posição continua nas falas seguintes até outra ação mudar (quem se escondeu fica
+escondido; a mão continua dada até `soltar`/`flagra`).
+- `{"tipo": "esconder", "quem": "garrafa", "atras": "pote"}`: pula para trás do outro; quando fala, espia pelo lado e
+  fala de lá. Se quem o escondia for levado ou sair, ele fica exposto (e assustado).
+- `aparecer` / `voltar`: sai do esconderijo, volta ao lugar.
+- `{"tipo": "segurar_mao", "quem": "tomate", "com": "ovo"}`: anda até o outro, os braços se encontram e as mãos se
+  apertam. `abracar` (com `com`): abraço. `soltar`: os dois pulam para longe.
+- `{"tipo": "ameacar", "quem": "x", "alvo": "y"}`: desliza até o outro e se debruça; o alvo recua assustado.
+- `ir_ate` (alvo = personagem ou lugar da cena), `apontar` (alvo = personagem: o braço aponta).
+- `entrar` (`de`: esquerda/direita; fica invisível até essa fala), `sair` (`para`), `levar` (a mão da vó desce e leva).
+- `pular`, `tremer`, `cair`: ação do corpo só naquela fala.
+- `luz` (clarão), `flagra` (clarão + todo mundo se solta assustado, ex.: estavam de mãos dadas e a porta abriu), `apagar`.
+Ações entre dois personagens colocam a câmera num plano a dois automaticamente (se a fala não tiver `"shot"` com `cam`).
+O `variety_check.py` avisa quando uma fala tem verbo de ação ("esconde", "atrás de", "segura", "mão", "sai", "pega"...)
+sem `acao`, e reprova tipos desconhecidos. QA: na grade, conferir que a ação aparece (a mão dada, o escondido espiando).
+
 ## Personagem novo (regra do dono: toda voz tem corpo)
 1. Desenhe a função em `cartoon/design_b.py` no estilo v2 (olhos saltados com pálpebra pesada e pupila pequena,
    boca extrema, corpo que entorta, braços de macarrão com dedinhos, sombreado a grafite), com 3 expressões

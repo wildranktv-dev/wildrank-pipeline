@@ -80,6 +80,9 @@
     "fx": [
      "confetti"
     ]
+   },
+   "acao": {
+    "tipo": "pular"
    }
   },
   {
@@ -113,6 +116,10 @@
     "on": "peru",
     "mood": "nervous",
     "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pudim"
    }
   },
   {
@@ -125,6 +132,10 @@
     "fx": [
      "shake"
     ]
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "peru"
    }
   },
   {

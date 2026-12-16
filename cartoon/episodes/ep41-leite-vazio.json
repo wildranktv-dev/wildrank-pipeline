@@ -58,6 +58,10 @@
     "cam": "close",
     "on": "pote",
     "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "leite"
    }
   },
   {
@@ -70,6 +74,9 @@
     "fx": [
      "shake"
     ]
+   },
+   "acao": {
+    "tipo": "tremer"
    }
   },
   {

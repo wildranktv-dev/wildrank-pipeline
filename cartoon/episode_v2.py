@@ -386,8 +386,18 @@ def main(tl_path, mix, out, room=None, shotfn=None, sfxfn=None, thesis=("NA CASA
             c.save(); c.translate(x, yb); c.rotate(a["lean"] + a["rot"])
             if D.TALK:  # squash and stretch with the voice
                 c.scale(1 - 0.03 * D.TALK, 1 + 0.05 * D.TALK)
+            if a["extra"].get("sq"):  # landing / impact squash (actions)
+                c.scale(1 + 0.6 * a["extra"]["sq"], 1 - a["extra"]["sq"])
             c.translate(-x, -yb)
+            rc = a["extra"].get("reach")  # actions: the character's own arms reach world points (hand, hug, point)
+            if rc:
+                pts = [cam.p(*w) for w in rc["pts"]]
+                cos_, sin_ = math.cos(a["lean"] + a["rot"]), math.sin(a["lean"] + a["rot"])
+                # the body is drawn rotated around (x, yb): bring the targets into the body's frame
+                pts = [(x + (px - x) * cos_ + (py - yb) * sin_, yb - (px - x) * sin_ + (py - yb) * cos_) for px, py in pts]
+                D.ARM_CTX = {"cx": x, "side": rc.get("side", 0), "pts": pts, "max": rc.get("max", 2.2) * 300 * s}
             FN[a["n"]](c, x, yb, s, a["expr"], seed=(sum(map(ord, a["n"])) % 997) + 37 * boil)
+            D.ARM_CTX = None
             c.restore()
             D.TALK = None
             if a["extra"].get("held"):

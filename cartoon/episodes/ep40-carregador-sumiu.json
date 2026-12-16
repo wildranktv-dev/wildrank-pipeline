@@ -59,6 +59,9 @@
     "cam": "close",
     "on": "almofada",
     "move": "push"
+   },
+   "acao": {
+    "tipo": "tremer"
    }
   },
   {
@@ -71,6 +74,10 @@
     "fx": [
      "shake"
     ]
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pilha"
    }
   },
   {
@@ -137,6 +144,9 @@
     "react": {
      "celular": "dead"
     }
+   },
+   "acao": {
+    "tipo": "pular"
    }
   }
  ],

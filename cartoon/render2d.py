@@ -175,12 +175,181 @@ def layout(ep):
     return scene, cast
 
 
+# ---------------------------------------------------------------- actions (owner, 16/12/2026: "as ações acontecem de verdade")
+# A line (or event) may carry "acao": one dict or a list. "quem" defaults to the speaker. Staging persists across lines
+# until another action changes it (someone hidden stays hidden, a held hand stays held until "soltar"/"flagra").
+#   esconder {quem, atras}      hides behind atras; when he speaks he peeks out and talks from there
+#   aparecer {quem}             leaves the hiding place / goes back home        (also: voltar)
+#   segurar_mao {quem, com}     walks next to com, their arms meet in a clasp    soltar {quem}: both jump apart
+#   abracar {quem, com}         hugs com (arms around)                            soltar ends it
+#   ameacar {quem, alvo}        slides close, leans over alvo, alvo recoils scared
+#   ir_ate {quem, alvo}         walks to an actor or a named place               apontar {quem, alvo}: arm points
+#   entrar {quem, de: esquerda|direita}   slides in from off screen (invisible before)
+#   sair {quem, para: esquerda|direita}   walks off screen (gone after)      levar {quem}: lifted out by a hand
+#   pular / tremer / cair {quem}          one-line body action
+#   luz {}  flash of light               flagra {}: flash + every held hand/hug lets go at once, everyone startled
+#   apagar {} lights out
+MOVE_T = {"slide": 0.4, "walk": 0.7, "hop": 0.45, "jump": 0.38, "rise": 0.5, "fly": 0.42}
+
+
+def _acts(it):
+    a = it.get("acao") or []
+    return [a] if isinstance(a, dict) else list(a)
+
+
+def _wid(n, cast):
+    return world_h(n, size_of(n, cast)) * 0.72
+
+
+def action_state(ep, cast):
+    st = {"pos": {n: tuple(a["pos"]) for n, a in cast.items()}, "hide": {}, "hold": {}, "gone": set(), "side": {}}
+    first = {}
+    for l in ep.get("lines", []):
+        for a in _acts(l):
+            q = a.get("quem") or l.get("who")
+            first.setdefault(q, a.get("tipo"))
+    st["gone"] = {n for n, t in first.items() if t == "entrar" and n in cast}
+    return st
+
+
+def apply_actions(s, it, st, cast, scene):
+    """Advance the staging state by this line's actions and store the per-shot motion in s."""
+    p0, gone0 = dict(st["pos"]), set(st["gone"])
+    how, anim, react, fx, two = {}, {}, {}, [], None
+    home = {n: tuple(a["pos"]) for n, a in cast.items()}
+
+    def beside(q, other, side=None):
+        ox, oy, oz = st["pos"][other]
+        if side is None:
+            side = 1 if home[q][0] >= ox else -1
+        return (ox + side * (_wid(q, cast) + _wid(other, cast)) * 0.5, oy, oz - 0.02)
+
+    def release(n):
+        m = st["hold"].pop(n, None)
+        if m:
+            st["hold"].pop(m[0], None)
+            for k in (n, m[0]):
+                st["pos"][k] = home[k]; how[k] = "jump"; react[k] = "scared"
+
+    for a in _acts(it):
+        tipo = a.get("tipo", "")
+        q = a.get("quem") or it.get("who")
+        o = a.get("atras") or a.get("com") or a.get("alvo")
+        if q not in cast and tipo not in ("luz", "flagra", "apagar"):
+            continue
+        if tipo == "esconder" and o in cast:
+            ox, oy, oz = st["pos"][o]
+            sd = 1 if st["pos"][q][0] >= ox else -1
+            st["side"][q] = sd
+            st["pos"][q] = (ox + sd * 0.05, oy, oz + 0.32); st["hide"][q] = o; how[q] = "hop"; two = (q, o)
+        elif tipo in ("aparecer", "voltar"):
+            st["hide"].pop(q, None); release(q); st["pos"][q] = home[q]; how[q] = "hop"
+        elif tipo in ("segurar_mao", "abracar") and o in cast:
+            st["hide"].pop(q, None)
+            st["pos"][q] = beside(q, o); how[q] = "slide"
+            mode = "mao" if tipo == "segurar_mao" else "abraco"
+            st["hold"][q] = (o, mode); st["hold"][o] = (q, mode if mode == "mao" else "abracado"); two = (q, o)
+        elif tipo == "soltar":
+            release(q)
+        elif tipo == "ameacar" and o in cast:
+            st["pos"][q] = beside(q, o); how[q] = "slide"; s.setdefault("threat", {})[q] = o
+            react[o] = "scared"; two = (q, o)
+        elif tipo == "ir_ate":
+            if o in cast:
+                st["pos"][q] = beside(q, o)
+            elif o in SCENES[scene]["places"]:
+                st["pos"][q] = SCENES[scene]["places"][o]
+            how[q] = "walk"
+        elif tipo == "apontar" and o in cast:
+            s.setdefault("point", {})[q] = o
+        elif tipo == "entrar":
+            sd = -1 if a.get("de", "esquerda") == "esquerda" else 1
+            x, y, z = st["pos"][q]
+            p0[q] = (x + sd * 2.2, y, z); st["gone"].discard(q); how[q] = "slide"
+        elif tipo == "sair":
+            sd = -1 if a.get("para", "direita") == "esquerda" else 1
+            x, y, z = st["pos"][q]
+            release(q); st["pos"][q] = (x + sd * 2.4, y, z); st["gone"].add(q); how[q] = "walk"
+        elif tipo == "levar":
+            x, y, z = st["pos"][q]
+            release(q); st["pos"][q] = (x * 0.4, y + 0.25, z - 3.2); st["gone"].add(q); how[q] = "rise"
+        elif tipo in ("pular", "tremer", "cair"):
+            anim[q] = {"pular": "jump", "tremer": "shake", "cair": "fall"}[tipo]
+        elif tipo in ("luz", "flagra"):
+            fx += ["flash", "light"]
+            if tipo == "flagra":
+                for n in list(st["hold"]):
+                    release(n)
+                for n in cast:
+                    react.setdefault(n, "scared")
+        elif tipo == "apagar":
+            fx += ["dark"]
+    for n, o in list(st["hide"].items()):  # what hid him was taken away: he is exposed where he stood
+        if o in st["gone"]:
+            st["hide"].pop(n); react.setdefault(n, "scared")
+    s["mv"] = {n: (p0[n], st["pos"][n], how.get(n, "slide")) for n in cast}
+    s["hide"] = dict(st["hide"]); s["hold"] = dict(st["hold"]); s["hide_side"] = dict(st["side"])
+    s["gone"] = {n for n in cast if n in gone0 and n in st["gone"]}
+    s["gone_end"] = set(st["gone"])
+    if anim:
+        s["anim"] = dict(s.get("anim", {}), **anim)
+    if react:
+        s["react"] = dict(s.get("react", {}), **react)
+    if fx:
+        s["fx"] = s.get("fx", []) + fx
+    if two and "cam" not in (it.get("shot") or {}) and cast[two[0]]["scene"] == s["scene"]:
+        s.update(cam="two", on=two[0], on2=two[1], move="still")
+        s.pop("rays_at", None)
+
+
+def staged(s, cast, n, t):
+    """World position of actor n at time t of shot s + lean (rad) + squash, in the reference's language: a fast move
+    with the body tilted into it (it arrives almost lying down and swings upright), a small overshoot that leans on
+    whoever it arrives at, a squash on landing, then stillness."""
+    p0, p1, how = s.get("mv", {}).get(n, (cast[n]["pos"], cast[n]["pos"], "slide"))
+    if p0 == p1:
+        return p1[0], p1[1], p1[2], 0.0, 0.0
+    dist = math.dist(p0, p1)
+    T = MOVE_T.get(how, 0.45) * (1.0 if how != "walk" else max(0.7, min(1.6, 0.4 + 0.35 * dist)))
+    r = (t - s["t0"] - 0.05) / T
+    d = 1 if p1[0] > p0[0] else -1
+    if r <= 0:
+        return p0[0], p0[1], p0[2], 0.0, 0.0
+    if r < 1:
+        q = 1 - (1 - r) ** 3  # fast start, soft stop
+        X, Y, Z = (lerp(p0[k], p1[k], q) for k in range(3))
+        if how == "walk":  # little hops, rocking side to side
+            Y += abs(math.sin(math.pi * r * max(2, round(dist * 4)))) * 0.07
+            return X, Y, Z, 0.16 * d + 0.12 * math.sin(math.pi * r * max(2, round(dist * 4))), 0.0
+        if how in ("hop", "jump"):
+            Y += (0.16 if how == "hop" else 0.24) * math.sin(math.pi * r)
+            return X, Y, Z, 0.35 * d * (1 - r), -0.12 * math.sin(math.pi * r)
+        if how == "rise":  # yanked out through the door
+            return X, Y, Z, 0.9 * d * r, 0.0
+        return X, Y, Z, 1.25 * d * (1 - r) ** 1.5, 0.0  # slide/fly: arrives tilted and swings upright
+    post = (r - 1) * T
+    lean = 0.16 * d * math.exp(-post * 5) * math.cos(post * 13)  # overshoot and settle
+    sq = 0.2 * math.exp(-post * 11)
+    return p1[0], p1[1], p1[2], lean, sq
+
+
+def peek(s, cast, n, speaking):
+    """A hidden actor shows a sliver beside what hides him; when he talks he leans out to talk from there."""
+    o = s.get("hide", {}).get(n)
+    if not o or o not in cast:
+        return 0.0, 0.0
+    sd = s.get("hide_side", {}).get(n, 1)
+    k = 0.75 if speaking else 0.2
+    return sd * k * _wid(o, cast), sd * (0.22 if speaking else 0.06)
+
+
 # ---------------------------------------------------------------- automatic shot direction
 def direct(ep, tl):
     """One shot per timeline item (line or event). A line's "shot" dict overrides any field."""
     scene, cast = layout(ep)
     shots, open_ = [], False
     prev_speaker = None
+    stage = action_state(ep, cast)
     src = ep.get("lines", [])
     for i, it in enumerate(tl):
         if i < len(src):  # tone and shot hints come from the episode script (the timeline drops the tone)
@@ -234,6 +403,7 @@ def direct(ep, tl):
             if scene == "fridge" and open_:
                 s["fx"] = s["fx"] + ["light"]
             prev_speaker = who
+        apply_actions(s, it, stage, cast, scene)
         s.update(it.get("shot", {}))  # manual override from the episode JSON
         if s.get("closes"):
             open_ = False
@@ -286,17 +456,27 @@ def build_one(ep, cast, s, j, shots, total_end):
 
     def fn(t, u, s=s, t_next=t_next):
         sc = s["scene"]
-        cam = frame_cam(s, cast, u)
+        now, final, squash = {}, {}, {}
+        for n, a in cast.items():
+            X, Y, Z, ln, sq = staged(s, cast, n, t)
+            px, pl = peek(s, cast, n, n == s.get("on"))
+            now[n] = (X + px, Y, Z, ln + pl)
+            squash[n] = sq
+            p1 = s.get("mv", {}).get(n, (None, a["pos"]))[1]
+            final[n] = dict(a, pos=(p1[0] + px, p1[1], p1[2]))
+        cam = frame_cam(s, final, u)
         acts = []
         for n, a in cast.items():
             if a["scene"] != sc or n not in E.FN:
                 continue
             if s["i"] < a.get("from", 0):  # appears only from line N on (a reveal)
                 continue
-            X, Y, Z = a["pos"]
+            if n in s.get("gone", ()):
+                continue
+            X, Y, Z, mlean = now[n]
             mood = s.get("react", {}).get(n) or (s.get("mood") if n == s.get("on") else a.get("idle", "neutral"))
             anim = s.get("anim", {}).get(n)
-            dy, lean, rot = 0.0, 0.0, 0.0
+            dy, lean, rot = 0.0, mlean, 0.0
             if anim == "jump":
                 dy = abs(math.sin(t * 7)) * 0.12
             elif anim == "shake":
@@ -309,8 +489,38 @@ def build_one(ep, cast, s, j, shots, total_end):
                 dy = abs(math.sin(t * 16)) * 0.05 * (q < 1)
             if s.get("look") and n != s["look"] and n in cast and s["look"] in cast:
                 lean = 0.07 * (1 if cast[s["look"]]["pos"][0] > X else -1)
+            extra = {"gy": Y, "sq": squash.get(n, 0.0)}
+            h = world_h(n, size_of(n, cast))
+            hold = s.get("hold", {}).get(n)
+            def arrived(k):
+                return math.dist(now[k][:3], s.get("mv", {}).get(k, (None, now[k][:3]))[1]) < 0.03
+            if hold and hold[0] in now and cast[hold[0]]["scene"] == sc and arrived(n) and arrived(hold[0]):
+                o = hold[0]; ox, oy, oz, _ = now[o]; oh = world_h(o, size_of(o, cast))
+                sd = 1 if ox > X else -1
+                if hold[1] == "mao":
+                    extra["reach"] = {"side": sd, "pts": [hand_point(now, cast, n, o)], "max": 0.7}
+                    lean += 0.1 * sd
+                elif hold[1] == "abraco":
+                    extra["reach"] = {"side": sd, "pts": [(ox - sd * 0.05 * oh, oy + 0.55 * oh, oz - 0.05)], "max": 0.8}
+                    lean += 0.2 * sd
+                else:  # the one being hugged leans into it too
+                    lean += 0.12 * sd
+            tgt = (s.get("point", {}).get(n) or s.get("threat", {}).get(n))
+            if tgt in now:
+                ox, oy, oz, _ = now[tgt]; oh = world_h(tgt, size_of(tgt, cast))
+                sd = 1 if ox > X else -1
+                threat = tgt == s.get("threat", {}).get(n)
+                lunge = ease(max(0.0, min(1.0, (t - s["t0"] - 0.7) / 0.25)))  # holds, then the "bote"
+                if not threat:
+                    extra["reach"] = {"side": sd, "pts": [(ox, oy + 0.7 * oh, oz)], "max": 0.3}
+                lean += ((0.12 + 0.3 * lunge) if threat else 0.1) * sd
+            for qn, tg in s.get("threat", {}).items():  # the victim cringes back when the lunge comes
+                if tg == n and qn in now:
+                    lunge = ease(max(0.0, min(1.0, (t - s["t0"] - 0.75) / 0.25)))
+                    lean -= (0.05 + 0.22 * lunge) * (1 if now[qn][0] > X else -1)
+                    extra["sq"] = extra.get("sq", 0.0) + 0.12 * lunge
             acts.append({"n": n, "X": X, "Y": Y + dy, "Z": Z, "size": size_of(n, cast), "expr": expr(n, mood),
-                         "lean": lean + 0.015 * math.sin(t * 2.2 + X), "rot": rot, "extra": {"gy": Y}})
+                         "lean": lean + 0.015 * math.sin(t * 2.2 + X), "rot": rot, "extra": extra})
         ex = {"kitchen": sc == "cozinha", "sala": sc == "sala", "scene": sc, "fxl": s.get("fx", []), "u": u}
         fx = s.get("fx", [])
         if "shake" in fx:
@@ -325,6 +535,21 @@ def build_one(ep, cast, s, j, shots, total_end):
             posts.append(lambda c, t, b, cam=cam, a=cast[s["on"]], n=s["on"]: phone(c, t, b, cam, a, size_of(n, cast)))
         if "confetti" in fx:
             posts.append(lambda c, t, b: FR.confetti_post(c, t))
+        done = set()
+        for n, hold in s.get("hold", {}).items():  # the clasp where two hands meet
+            if hold[1] == "mao" and n in now and hold[0] in now and cast[n]["scene"] == sc and frozenset((n, hold[0])) not in done:
+                done.add(frozenset((n, hold[0])))
+                if n in s.get("gone", ()) or hold[0] in s.get("gone", ()):
+                    continue
+                if any(math.dist(now[k][:3], s.get("mv", {}).get(k, (None, now[k][:3]))[1]) > 0.03 for k in (n, hold[0])):
+                    continue
+                hp = hand_point(now, cast, n, hold[0])
+                posts.append(lambda c, t, b, hp=hp, cam=cam: clasp(c, cam, hp, b))
+        if s.get("lift") in now and s["lift"] in cast:
+            q = s["lift"]; X, Y, Z, _ = now[q]; hq = world_h(q, size_of(q, cast))
+            posts.append(lambda c, t, b, w=(X, Y + hq * 1.02, Z - 0.02), cam=cam: grab_hand(c, cam, w, b))
+        if "flash" in fx:
+            posts.append(lambda c, t, b, t0=s["t0"]: flash(c, t - t0))
         if "door" in fx or "door_open" in fx:
             who = s.get("on") if s.get("on") in HUMANS else s.get("pov_who", "vo")
             rise = ease(min(1.0, u * 2.5)) if "door" in fx else 1.0
@@ -344,6 +569,36 @@ def build_one(ep, cast, s, j, shots, total_end):
     return fn
 
 
+def hand_point(now, cast, a, b):
+    ax, ay, az, _ = now[a]; bx, by, bz, _ = now[b]
+    h = min(world_h(a, size_of(a, cast)), world_h(b, size_of(b, cast)))
+    return ((ax + bx) / 2, min(ay, by) + 0.34 * h, min(az, bz) - 0.03)
+
+
+def clasp(c, cam, w, boil):
+    x, y = cam.p(*w)
+    r = max(5.0, cam.scale(w[2]) * E.K * 0.47 * 15)
+    D.shape(c, D.ell(x, y, r * 1.25, r, 14), (0.97, 0.95, 0.9), max(2.0, r * 0.28), 515 + boil)
+    D.line(c, [(x - r * 0.3, y - r * 0.8), (x - r * 0.1, y + r * 0.8)], max(1.5, r * 0.2), 517 + boil)
+
+
+def grab_hand(c, cam, w, boil):
+    """The vó's hand (floral sleeve) coming from the top and holding what she takes."""
+    x, y = cam.p(*w)
+    r = max(20.0, cam.scale(w[2]) * 0.16)
+    D.shape(c, [(x - r * 0.7, y - r * 0.4), (x - r * 0.5, -40), (x + r * 0.9, -40), (x + r * 0.7, y - r * 0.5)], (0.62, 0.68, 0.85), 3, 520 + boil)
+    D.shape(c, D.ell(x, y, r * 0.95, r * 0.55, 18), D.SK, 3, 521 + boil)
+    for k in range(4):
+        fx = x - r * 0.75 + k * r * 0.5
+        D.shape(c, D.ell(fx, y + r * 0.55, r * 0.2, r * 0.32, 12), D.SK, 2.5, 522 + k + boil)
+
+
+def flash(c, dt):
+    a = max(0.0, 0.85 * (1 - dt / 0.35))
+    if a > 0:
+        c.identity_matrix(); c.set_source_rgba(1, 0.98, 0.9, a); c.paint()
+
+
 def build(ep, tl):
     scene, cast, shots = direct(ep, tl)
     FR.HIDE_PROPS = set(cast) | ({"leite"} if any(a.get("at") == "mid_l" for a in cast.values()) else set())
@@ -360,6 +615,11 @@ def build(ep, tl):
               "on": star, "mood": bmood, "move": "push", "fx": ["confetti"] if bmood == "happy" else [],
               "react": {n: ("happy" if bmood == "happy" else "scared") for n in cast if n != star},
               "anim": {star: "jump"} if bmood == "happy" else ({star: "shake"} if bmood in ("shout", "scared") else {})}
+        last = shots[-1]
+        for k in ("hide", "hold", "hide_side"):
+            bs[k] = dict(last.get(k, {}))
+        bs["mv"] = {n: (m[1], m[1], "slide") for n, m in last.get("mv", {}).items()}
+        bs["gone"] = set(last.get("gone_end", ()))
         shots.append(bs)
         sub = build_one(ep, cast, bs, len(shots) - 1, shots, total_end)
         out.append((bs["t0"], sub))

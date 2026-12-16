@@ -208,7 +208,20 @@ def mouth(c, x, y, w, kind, seed, lw=4.5, open_=1.0):
         shape(c, pts, (0.2, 0.08, 0.07), lw, seed)
 
 
+# owner, 16/12/2026 (actions follow the line): render2d sets ARM_CTX before drawing a character so its own arms reach a
+# point (hold a hand, hug, point). {"cx": body x, "side": +1 right arm / -1 left / 0 any, "pts": [(x, y)...], "max": px}
+ARM_CTX = None
+
+
 def noodle_arm(c, sx, sy, ex, ey, bend, seed, lw=3.2, fingers=3, splay=1.0):
+    ctx = ARM_CTX
+    if ctx and ctx.get("pts") and (ctx.get("side", 0) == 0 or (sx - ctx["cx"]) * ctx["side"] > 0):
+        ex, ey = ctx["pts"].pop(0)
+        dx, dy = ex - sx, ey - sy
+        L = math.hypot(dx, dy)
+        if L > ctx.get("max", 1e9):
+            ex, ey = sx + dx * ctx["max"] / L, sy + dy * ctx["max"] / L
+        bend = 0.18 * (1 if dx > 0 else -1) * min(L, ctx.get("max", L))
     pts = smooth([(sx, sy), ((sx + ex) / 2 + bend, (sy + ey) / 2 - abs(bend) * 0.3), (ex, ey)], 8, False)
     line(c, pts, lw, seed, amp=0.4)
     a = math.atan2(ey - sy, ex - sx)
