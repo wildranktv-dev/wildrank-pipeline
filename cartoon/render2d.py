@@ -272,7 +272,7 @@ def apply_actions(s, it, st, cast, scene):
             release(q); st["pos"][q] = (x + sd * 2.4, y, z); st["gone"].add(q); how[q] = "walk"
         elif tipo == "levar":
             x, y, z = st["pos"][q]
-            release(q); st["pos"][q] = (x * 0.4, y + 0.25, z - 3.2); st["gone"].add(q); how[q] = "rise"
+            release(q); st["gone"].add(q); s["take"] = {"q": q, "who": a.get("por", "vo")}
         elif tipo in ("pular", "tremer", "cair"):
             anim[q] = {"pular": "jump", "tremer": "shake", "cair": "fall"}[tipo]
         elif tipo in ("luz", "flagra"):
@@ -471,7 +471,7 @@ def build_one(ep, cast, s, j, shots, total_end):
                 continue
             if s["i"] < a.get("from", 0):  # appears only from line N on (a reveal)
                 continue
-            if n in s.get("gone", ()):
+            if n in s.get("gone", ()) or n == s.get("take", {}).get("q"):
                 continue
             X, Y, Z, mlean = now[n]
             mood = s.get("react", {}).get(n) or (s.get("mood") if n == s.get("on") else a.get("idle", "neutral"))
@@ -545,9 +545,12 @@ def build_one(ep, cast, s, j, shots, total_end):
                     continue
                 hp = hand_point(now, cast, n, hold[0])
                 posts.append(lambda c, t, b, hp=hp, cam=cam: clasp(c, cam, hp, b))
-        if s.get("lift") in now and s["lift"] in cast:
-            q = s["lift"]; X, Y, Z, _ = now[q]; hq = world_h(q, size_of(q, cast))
-            posts.append(lambda c, t, b, w=(X, Y + hq * 1.02, Z - 0.02), cam=cam: grab_hand(c, cam, w, b))
+        tk = s.get("take")
+        if tk and tk["q"] in now and tk["who"] in E.FN:
+            q = tk["q"]; X, Y, Z, _ = now[q]
+            sq_ = cam.scale(Z) * E.K * size_of(q, cast)
+            x0, y0 = cam.p(X, Y, Z)
+            posts.append(lambda c, t, b, q=q, x0=x0, y0=y0, sq_=sq_, who=tk["who"], t0=s["t0"]: take_post(c, t - t0, b, q, x0, y0, sq_, who))
         if "flash" in fx:
             posts.append(lambda c, t, b, t0=s["t0"]: flash(c, t - t0))
         if "door" in fx or "door_open" in fx:
@@ -580,6 +583,54 @@ def clasp(c, cam, w, boil):
     r = max(5.0, cam.scale(w[2]) * E.K * 0.47 * 15)
     D.shape(c, D.ell(x, y, r * 1.25, r, 14), (0.97, 0.95, 0.9), max(2.0, r * 0.28), 515 + boil)
     D.line(c, [(x - r * 0.3, y - r * 0.8), (x - r * 0.1, y + r * 0.8)], max(1.5, r * 0.2), 517 + boil)
+
+
+def take_post(c, r, boil, q, x0, y0, sq_, who):
+    """The vó peeks in at the lower corner of the open door (opposite side of the item), reaches across with her
+    floral sleeve, grabs the item (it squeaks), pulls it to herself and goes down with it, out of the frame."""
+    side = 1 if x0 >= W / 2 else -1
+    up = ease(min(1.0, r / 0.3))
+    down = ease(max(0.0, min(1.0, (r - 1.45) / 0.45)))
+    lift = 520 * (up - down)                       # how far her head comes up into the frame
+    S = 1.25
+    vx, vyb = W / 2 - side * 210, H + 560 - lift   # her body, lower corner
+    sh = (vx + side * 120, H - lift * 0.55 + 140)  # her shoulder on the item's side
+    hpx_q = hpx(q) * sq_
+    reach = ease(max(0.0, min(1.0, (r - 0.25) / 0.3)))
+    pull = ease(max(0.0, min(1.0, (r - 0.75) / 0.5)))
+    grab = r > 0.55
+    k = 1.0 + 0.45 * pull
+    ix = lerp(x0, vx + side * 230, pull)
+    iy = lerp(y0, H - lift * 0.55 + 120, pull) if grab else y0
+    sqz = 0.18 * math.exp(-max(0.0, r - 0.55) * 9) if grab else 0.0
+    # 1) the vó (behind her own arm and what she holds)
+    if lift > 1:
+        spk, e = E.CUR_TALK
+        D.TALK = min(1.0, e * 1.15) if spk == who else None
+        E.FN[who](c, vx, vyb, S, expr(who, "happy"), 61 + boil)
+        D.TALK = None
+    # 2) the item
+    spk, e = E.CUR_TALK
+    D.TALK = min(1.0, e * 1.15) if spk == q else None
+    c.save(); c.translate(ix, iy); c.scale(k * (1 + 0.6 * sqz), k * (1 - sqz)); c.rotate(-0.3 * side * math.sin(math.pi * pull)); c.translate(-ix, -iy)
+    E.FN[q](c, ix, iy, sq_, expr(q, "scared" if grab else "neutral"), 71 + boil)
+    c.restore(); D.TALK = None
+    # 3) her sleeve and hand on top
+    if lift > 1 and reach > 0:
+        tx, ty = (x0, y0 - hpx_q * 0.5) if not grab else (ix, iy - hpx_q * k * 0.5)
+        hx, hy = lerp(sh[0], tx, reach), lerp(sh[1], ty, reach)
+        w_ = 40
+        nx, ny = hx - sh[0], hy - sh[1]
+        L = max(1.0, math.hypot(nx, ny)); px_, py_ = -ny / L * w_, nx / L * w_
+        sleeve = [(sh[0] + px_ * 1.4, sh[1] + py_ * 1.4), (hx + px_ * 0.7, hy + py_ * 0.7), (hx - px_ * 0.7, hy - py_ * 0.7), (sh[0] - px_ * 1.4, sh[1] - py_ * 1.4)]
+        D.shape(c, sleeve, (0.55, 0.62, 0.82), 4, 530 + boil)
+        for j in range(6):
+            f = (j + 0.5) / 6
+            D.shape(c, D.ell(lerp(sh[0], hx, f) + px_ * 0.35 * math.sin(j * 2.1), lerp(sh[1], hy, f) + py_ * 0.35 * math.sin(j * 2.1), 6, 6, 8), (0.97, 0.95, 0.88), 1.5, 540 + j)
+        D.shape(c, D.ell(hx, hy, 36, 27, 16), D.SK, 3.5, 550 + boil)
+        for j in range(4):  # open fingers while reaching, wrapped around the item once she grabs it
+            fx = hx - 33 + j * 22
+            D.shape(c, D.ell(fx, hy + (24 if grab else -26), 9, 20, 10), D.SK, 3, 555 + j + boil)
 
 
 def grab_hand(c, cam, w, boil):
