@@ -370,3 +370,18 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
 - No specific December breakout of talking objects in Brazil found by web search; YouTube pages are not readable from this session, so a Studio >
   Investigação scan is still due in the next Chrome session.
 - Adopt today: whodunit among house objects (carregador), secret told straight to the viewer in line 1 (leite). Our own characters and lines.
+
+## 16/12/2026 — Studio > Investigação, Geladeira da Vó ("Valores atípicos no meu nicho", lido no Chrome)
+- Shorts acima do normal: "Pior que isso, impossível!" (Pera Toons Brasil, 60x, 796 mil); "Mãe Nutella X Mãe Raiz
+  (Parte 3)" (Queli Carolina, 45x, 533 mil); "O dia que o Tutuzinho recusou doce" (Tutu e Tutuzinho, 22x, 1 M); "POV
+  arrancaram a planta e deixaram um BILHETE" (Clube das Plantas, 14x); "Será que ela lembrou do lado esquerdo?" (Wetu
+  Anima, 30x); "Como meu filho quer ser tratado depois de fazer o mínimo" (Rafaella Tuma, 13x, 11 M).
+- Vídeos longos acima do normal: "Se a Sua VÓ Disser NÃO… NÃO É ELA" (Regra Quebrada, 92x, 486 mil); "POV: 30 DIAS com
+  sua MÃE no APOCALIPSE ZUMBI | Desenho Animado" (Guerra no Telhado, 69x); "Quando Você Finge Que Sabe Cozinhar…"
+  (Casal Pera, 14x); "5 Coisas que Acontecem na Black Friday" (5 Alguma Coisa, 10x).
+- Temas que estão indo bem: relação de família (mãe/vó vs filho/neto) contada como contraste ("Mãe Nutella x Mãe Raiz",
+  "vó que diz não"); situação do dia a dia exagerada em POV; série com "Parte N" no título; animação brasileira simples
+  com personagens fixos. → Para nós: contraste vó x neto (ou vó de hoje x vó de antigamente) em POV, títulos com o objeto
+  reconhecível, e "parte N" na novela. Copiar só o formato, nunca piada, personagem ou bordão de outro canal.
+- Sino do Studio (16/12): só conquistas (2.000 views, 25 gostos, 50 inscritos), dicas (efeitos de Shorts, Promover) e
+  o resumo do criador. Nenhum aviso de regras, direitos autorais ou monetização.

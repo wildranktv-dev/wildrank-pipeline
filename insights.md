@@ -679,3 +679,24 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
   (3) duels open with Zip's mischief, not only with the bet (hz04: "I rigged the thermostat"), `exp: opening`; compare hz04 with hz01-hz03 at 24 h and
   48 h; (4) next Chrome session: read "viewed vs swiped away" and the retention curve for hz01, Loki and Thor first.
 - Production: hz04 = 126 words, 68.2 s (the ~115 cap was missed by 11 words; it still runs under 70 s). No TTS paid twice (2nd render reused audio).
+
+## Geladeira da Vó — 16/12/2026: Studio "visualizaram x deslizaram" (24 Shorts de 08 a 16/12, lido no Chrome)
+Dados completos em metrics/geladeira_studio_swipe.csv (período "desde a publicação"). Views do Studio aparecem
+arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" nesses painéis: lida só a duração média.
+- Meta: ≥ 70% visualizaram. Só 1 de 24 bateu: "a TV da vó fica ligada na novela pra ninguém" 73,2% (12,9 mil views, +18
+  inscritos). Mediana ≈ 49%.
+- Melhores: TV da novela 73,2% · geladeira da vó às 3 da manhã 67,9% · sofá de plástico 65,6% (lata de biscoito 64,4%).
+- Piores (com ≥ 48 h): limão finalmente foi escolhido 37,4% · neto abriu a geladeira e ficou só olhando 38,5% · acabou a
+  luz e a geladeira desligou 39,3% (fecha essa geladeira 40,9%). O de 16/12 (41,3%) ainda é novo demais para julgar.
+- O que os melhores têm em comum: o título nomeia um OBJETO/SITUAÇÃO da casa da vó que todo brasileiro reconhece na
+  hora (TV ligada pra ninguém, geladeira de madrugada, sofá com plástico, lata de biscoito que guarda linha) — a
+  "verdade universal da casa da vó"; o primeiro quadro mostra esse objeto. Os melhores também trazem os inscritos
+  (TV +18, 3 da manhã +11).
+- O que os piores têm em comum: premissa de um personagem só, sem reconhecimento imediato (o limão ser escolhido), ou
+  começo sem ação (o neto parado olhando) ou começo escuro (acabou a luz). Duração não separa os grupos (0:31–0:46 dos
+  dois lados). Os capítulos da Ceia ficam no meio (56–60%), estáveis.
+- DECISÃO: (1) toda ideia nova precisa passar no teste "todo mundo já viu isso na casa da vó?" e o título nomeia o
+  objeto; (2) o primeiro segundo mostra o objeto reconhecível, bem iluminado, já em ação, com a primeira fala dentro do
+  conflito — nada de quadro escuro, plano parado ou personagem só olhando; (3) premissas de um personagem só
+  (limão, tomate, sorvete novo) só quando o objeto é universal; (4) continuar a Ceia como está (meio da tabela, mas
+  fideliza). Revisar de novo com os números de 23/12.
