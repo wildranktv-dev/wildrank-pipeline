@@ -216,7 +216,87 @@ def hab_split(K):
     return fn
 
 
-HABS = {"mountains": hab_mountains, "split": hab_split, "seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea,
+def hab_arctic(K):
+    """Sea ice under a pale aurora (polar bear)."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.16, 0.26, 0.48); g.add_color_stop_rgb(0.65, 0.62, 0.8, 0.92); g.add_color_stop_rgb(1, 0.8, 0.9, 0.96)
+        c.set_source(g); c.paint()
+        for k in range(3):  # aurora ribbons
+            pts = [(x, 150 + k * 70 + 40 * math.sin(x / 130 + t * 0.6 + k)) for x in range(-40, K.W + 80, 40)]
+            c.new_path(); c.move_to(*pts[0])
+            for q in pts[1:]:
+                c.line_to(*q)
+            c.set_source_rgba(0.45, 0.95, 0.7, 0.22); c.set_line_width(46); c.stroke()
+        for k, (x, h, w) in enumerate(((90, 620, 170), (640, 560, 190), (380, 700, 130))):  # icebergs
+            D.shape(c, [(x - w, 900), (x - w * 0.6, h + 90), (x - w * 0.1, h), (x + w * 0.45, h + 70), (x + w, 900)], (0.8 + 0.04 * k, 0.9, 0.97), 3, s + k)
+        D.shape(c, [(0, 900), (K.W, 885), (K.W, K.H), (0, K.H)], (0.93, 0.96, 0.99), 3, s + 20)
+        for k in range(6):  # cracks in the ice
+            x, y = (k * 211) % K.W, 960 + (k * 83) % 280
+            D.line(c, [(x, y), (x + 45, y + 14), (x + 70, y + 2)], 2.4, s + 30 + k, (0.6, 0.76, 0.88))
+        for k in range(26):  # snow
+            c.new_path(); c.set_source_rgba(1, 1, 1, 0.85); c.arc((k * 137 + 25 * math.sin(t + k)) % K.W, (k * 211 + t * 70) % K.H, 3 + k % 4, 0, 7); c.fill()
+    return fn
+
+
+def hab_opensea(K):
+    """Cold open sea with ice floes (swimming polar bear). Waterline at y = 900; pair it with front_water."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, 900); g.add_color_stop_rgb(0, 0.55, 0.75, 0.9); g.add_color_stop_rgb(1, 0.9, 0.95, 0.97)
+        c.set_source(g); c.paint()
+        for k in range(3):
+            x = (80 + k * 300 - t * 18) % (K.W + 300) - 150
+            D.shape(c, [(x - 90, 880), (x - 50, 800 - 20 * k), (x + 30, 780), (x + 100, 880)], (0.93, 0.97, 1), 3, s + k)
+        c.set_source_rgb(0.2, 0.42, 0.6); c.rectangle(0, 870, K.W, K.H); c.fill()
+    return fn
+
+
+def front_water(K, y0=930):
+    def fn(c, t, s):
+        pts = [(x, y0 + 12 * math.sin(x / 55 + t * 3)) for x in range(-20, K.W + 60, 24)]
+        D.shape(c, pts + [(K.W + 40, K.H + 20), (-20, K.H + 20)], (0.2, 0.46, 0.66), 4, s + 80)
+        for k in range(8):
+            y = y0 + 60 + k * 42
+            x = (k * 173 - t * 60) % (K.W + 200) - 100
+            D.line(c, [(x, y), (x + 60, y - 9), (x + 120, y)], 3, s + 84 + k, (0.6, 0.8, 0.92))
+    return fn
+
+
+def hab_riverbed(K):
+    """Under the river: light shafts, pebbles, weeds and bubbles (hippo walking on the bottom)."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.5, 0.78, 0.72); g.add_color_stop_rgb(1, 0.14, 0.36, 0.4)
+        c.set_source(g); c.paint()
+        for k in range(4):
+            x = 60 + k * 200 + 20 * math.sin(t * 0.7 + k)
+            c.new_path(); c.move_to(x, 0); c.line_to(x + 70, 0); c.line_to(x - 60, 1120); c.line_to(x - 190, 1120); c.close_path()
+            c.set_source_rgba(1, 1, 0.8, 0.1); c.fill()
+        D.shape(c, [(0, 1130), (240, 1110), (500, 1135), (K.W, 1115), (K.W, K.H), (0, K.H)], (0.62, 0.52, 0.36), 3, s)
+        off = -(t * 70) % 120  # the bottom slides by: he is walking
+        for k in range(8):
+            D.shape(c, D.ell(-60 + k * 120 + off, 1190 + (k % 3) * 24, 34, 18, 14), (0.5, 0.48, 0.45), 2.2, s + 5)
+        for k in range(5):
+            x = (40 + k * 170 - t * 70) % (K.W + 120) - 60
+            D.line(c, D.smooth([(x, 1125), (x + 18 * math.sin(t * 2 + k), 1030), (x - 12 + 26 * math.sin(t * 2 + k), 930)], 4, False), 11, s + 20 + k, (0.3, 0.55, 0.28))
+        for k in range(14):
+            y = K.H - (k * 97 + t * 130) % K.H
+            c.new_path(); c.set_source_rgba(1, 1, 1, 0.6); c.set_line_width(3); c.arc(430 + 130 * math.sin(k * 2.1) + 8 * math.sin(t * 3 + k), y, 6 + k % 4 * 4, 0, 7); c.stroke()
+    return fn
+
+
+def hab_split_polar(K):
+    """Split screen: the Arctic (left) and an African savanna (right)."""
+    a, b2 = hab_arctic(K), hab_savanna(K)
+
+    def fn(c, t, s):
+        a(c, t, s)
+        c.save(); c.new_path(); c.move_to(400, 0); c.line_to(K.W, 0); c.line_to(K.W, K.H); c.line_to(320, K.H); c.close_path(); c.clip()
+        b2(c, t, s)
+        c.restore(); c.new_path()
+        D.line(c, [(400, 0), (320, K.H)], 12, s + 90, (0.98, 0.95, 0.85))
+    return fn
+
+
+HABS = {"arctic": hab_arctic, "opensea": hab_opensea, "riverbed": hab_riverbed, "split_polar": hab_split_polar, "mountains": hab_mountains, "split": hab_split, "seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea,
         "cloudforest": hab_cloudforest, "savanna": hab_savanna, "reef": hab_reef}
 
 
@@ -280,6 +360,8 @@ def build(tl, K, CFG):
                         if "move" in a:  # [dx, dy] over the shot
                             ax += a["move"][0] * ease(u); ay += a["move"][1] * ease(u)
                         getattr(lib, a["draw"])(c, ax, ay, asz, ex_, 50 + b + a.get("seed", 0), **kw)
+                    if sp.get("front"):  # foreground layer, e.g. water over a swimming animal
+                        sp["front"](K)(c, t, 70 + b)
                     if z:
                         c.restore()
                     if sp.get("card") is not None and u > sp.get("card_at", 0.25):
@@ -320,6 +402,8 @@ def build(tl, K, CFG):
                     FR.confetti_post(c, t)
                 elif ov == "tears":
                     K.C_tears(c, t, b)
+                elif ov in CFG.get("overlays", {}):  # episode-specific overlay: fn(c, t, t since the line started, boil, K)
+                    CFG["overlays"][ov](c, t, t - S(i), b, K)
                 elif ov == "squeak":  # Zip's tiny chest beat: small, high-pitched "pip!" bubbles
                     px, py = (150, 640) if (t * 5) % 1 < 0.5 else (570, 600)
                     c.set_source_rgba(0.98, 0.95, 0.85, 0.95); c.save(); c.translate(px, py); c.scale(1.6, 1); c.arc(0, 0, 50, 0, 7); c.restore(); c.fill()

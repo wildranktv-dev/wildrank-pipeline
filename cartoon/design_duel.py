@@ -102,13 +102,28 @@ def gecko(c, x, yb, s, expr, seed):
     c.restore()
 
 
-def hippo(c, x, yb, s, expr, seed):
-    """The hippo. expr: calm, yawn (mouth wide open), angry, win."""
+def hippo(c, x, yb, s, expr, seed, t=0.0, walk=False, fly=False):
+    """The hippo. expr: calm, yawn (mouth wide open), angry, win, talk (mouth open, tusks visible), proud.
+    walk=True: legs step; fly=True: trot with an airborne phase (all four feet off the ground, shadow stays down)."""
     col = (0.62, 0.55, 0.62)
+    talk = expr == "talk"
+    swing = [0, 0, 0, 0]
+    if fly:
+        hop = abs(math.sin(t * 5.2)) ** 0.7
+        c.save(); c.translate(x, yb + 12 * s); c.scale(1, 0.12); c.new_path(); c.arc(0, 0, (230 - 60 * hop) * s, 0, 7); c.restore()
+        c.set_source_rgba(0.2, 0.15, 0.1, 0.35); c.fill()
+        yb -= 150 * s * hop
+        swing = [-34, 26, -26, 34]
+    elif walk:
+        swing = [24 * math.sin(t * 5 + k * 1.7) for k in range(4)]
     body = smooth([(x - 230 * s, yb - 20 * s), (x - 250 * s, yb - 160 * s), (x - 170 * s, yb - 250 * s), (x + 40 * s, yb - 260 * s), (x + 150 * s, yb - 200 * s),
                    (x + 170 * s, yb - 40 * s), (x + 120 * s, yb)], 6)
     for k, lx in enumerate((-190, -110, 30, 110)):
-        shape(c, [(x + lx * s - 28 * s, yb - 60 * s), (x + lx * s + 28 * s, yb - 60 * s), (x + lx * s + 30 * s, yb), (x + lx * s - 30 * s, yb)], col, LW, seed + k)
+        f = swing[k] * s
+        shape(c, [(x + lx * s - 28 * s, yb - 110 * s), (x + lx * s + 28 * s, yb - 110 * s), (x + lx * s + 30 * s + f, yb), (x + lx * s - 30 * s + f, yb)], col, LW, seed + k)
+    if walk or fly:  # the belly lifts so the moving legs show
+        yb -= 52 * s
+        body = [(px, py - 52 * s) for px, py in body]
     shape(c, body, col, LW + 0.6, seed + 5)
     C.soft(c, body, (0.25, 0.2, 0.3), 0.2)
     hx, hy = x + 150 * s, yb - 230 * s
@@ -127,11 +142,18 @@ def hippo(c, x, yb, s, expr, seed):
             shape(c, ell(hx + side * s, hy - 92 * s, 14 * s, 18 * s, 12), col, LW, seed + 14 + side)
         for k in range(2):
             shape(c, ell(hx + 130 * s + k * 26 * s, hy - 10 * s, 8 * s, 6 * s, 10), INK, 1.8, seed + 16 + k)
-        lid = {"angry": 0.3, "win": 0.15}.get(expr, 0.5)
+        lid = {"angry": 0.3, "win": 0.15, "talk": 0.1, "proud": 0.2}.get(expr, 0.5)
         for k, ex in enumerate((hx - 10 * s, hx + 50 * s)):
             eye(c, ex, hy - 60 * s, 24 * s, (0.4, 0), lid, (0.2 if expr == "angry" else 0) * (1 if k else -1), bag=False, skin=col, seed=seed + 18 + k, lw=LW, pupil=0.28)
-        kind = {"angry": "sad", "win": "grin"}.get(expr, "smirk")
-        mouth(c, hx + 80 * s, hy + 50 * s, 80 * s, kind, seed + 20, lw=LW)
+        kind = {"angry": "sad", "win": "grin", "proud": "grin"}.get(expr, "smirk")
+        if talk:
+            jaw = smooth([(hx - 40 * s, hy + 50 * s), (hx + 150 * s, hy + 60 * s), (hx + 160 * s, hy + 130 * s), (hx + 60 * s, hy + 165 * s), (hx - 30 * s, hy + 120 * s)], 5)
+            shape(c, jaw, col, LW, seed + 22)
+            shape(c, smooth([(hx - 15 * s, hy + 52 * s), (hx + 140 * s, hy + 58 * s), (hx + 136 * s, hy + 105 * s), (hx + 60 * s, hy + 130 * s), (hx, hy + 100 * s)], 5), (0.8, 0.38, 0.44), 2.6, seed + 23)
+            for tx in (12, 112):  # lower tusks
+                shape(c, smooth([(hx + (tx - 9) * s, hy + 112 * s), (hx + (tx - 4) * s, hy + 70 * s), (hx + (tx + 4) * s, hy + 56 * s), (hx + (tx + 9) * s, hy + 112 * s)], 3), (0.98, 0.96, 0.88), 2.2, seed + 24)
+        else:
+            mouth(c, hx + 80 * s, hy + 50 * s, 80 * s, kind, seed + 20, lw=LW)
         for side in (-1, 1):
             c.set_source_rgba(0.9, 0.5, 0.55, 0.35); c.arc(hx + (40 + side * 50) * s, hy + 20 * s, 18 * s, 0, 7); c.fill()
 
@@ -339,6 +361,95 @@ def grizzly(c, x, yb, s, expr, seed, paw=False, sleep=False, moths=0, t=0.0):
         line(c, [(mx, my_ - 12 * s), (mx, my_ + 16 * s)], 7 * s, seed + 91 + 3 * k, (0.4, 0.32, 0.24))
 
 
+def polar(c, x, yb, s, expr, seed, t=0.0, swim=False, hot=False):
+    """Polar bear (a diva): creamy white coat, long neck, small round ears, long muzzle with a black nose, blue scarf.
+    swim=True: only head, neck and paddling forepaws above the waterline (yb = waterline); hot=True: tongue-out sweat and
+    a little hand fan. expr: talk, smug, proud, scared."""
+    fur, shade, nose = (0.97, 0.95, 0.88), (0.86, 0.85, 0.82), (0.13, 0.12, 0.15)
+    if swim:
+        yb = yb + 250 * s + 10 * s * math.sin(t * 2.2)
+    else:
+        for side in (-1, 1):
+            shape(c, ell(x + side * 160 * s, yb - 52 * s, 105 * s, 58 * s, 26), fur, LW, seed + side)
+            shape(c, ell(x + side * 212 * s, yb - 48 * s, 44 * s, 44 * s, 22), shade, 2.6, seed + 4 + side)
+            shape(c, ell(x + side * 212 * s, yb - 38 * s, 22 * s, 18 * s, 16), nose, 2, seed + 6 + side)
+            for j in (-1, 0, 1):
+                shape(c, ell(x + side * 212 * s + j * 20 * s, yb - 68 * s, 8 * s, 9 * s, 10), nose, 1.6, seed + 8 + j)
+    body = smooth([(x - 170 * s, yb - 15 * s), (x - 215 * s, yb - 170 * s), (x - 165 * s, yb - 330 * s), (x - 85 * s, yb - 440 * s), (x - 75 * s, yb - 560 * s),
+                   (x + 75 * s, yb - 560 * s), (x + 85 * s, yb - 440 * s), (x + 165 * s, yb - 330 * s), (x + 215 * s, yb - 170 * s), (x + 170 * s, yb - 15 * s)], 6)
+    shape(c, body, fur, LW + 0.6, seed + 3)
+    C.soft(c, body, (0.35, 0.45, 0.6), 0.16)
+    r = random.Random(9)
+    for k in range(12):
+        px, py = x + r.uniform(-130, 130) * s, yb - r.uniform(60, 330) * s
+        line(c, smooth([(px - 9 * s, py), (px, py + 9 * s), (px + 9 * s, py)], 3, False), 2.2, seed + 20 + k, (0.74, 0.74, 0.74))
+    for side in (-1, 1):
+        if swim:
+            a = math.sin(t * 4 + (0 if side > 0 else math.pi))
+            pts = smooth([(x + side * 130 * s, yb - 330 * s), (x + side * 215 * s, yb - (330 + 40 * a) * s), (x + side * 270 * s, yb - (285 + 60 * a) * s)], 4, False)
+        elif hot and side == 1:
+            pts = smooth([(x + 135 * s, yb - 340 * s), (x + 235 * s, yb - 330 * s), (x + 225 * s, yb - 450 * s)], 4, False)
+        elif expr == "scared":
+            pts = smooth([(x + side * 140 * s, yb - 340 * s), (x + side * 200 * s, yb - 300 * s), (x + side * 95 * s, yb - 430 * s)], 4, False)
+        else:  # paws on the hips / resting
+            pts = smooth([(x + side * 140 * s, yb - 340 * s), (x + side * 235 * s, yb - 230 * s), (x + side * 120 * s, yb - 150 * s)], 4, False)
+        line(c, pts, 80 * s, seed + 40 + side, INK); line(c, pts, 72 * s, seed + 42 + side, fur)
+        px, py = pts[-1]
+        for j in range(4):
+            shape(c, ell(px + (j - 1.5) * 22 * s, py + 40 * s, 6 * s, 13 * s, 10), nose, 1.8, seed + 50 + j)
+        shape(c, ell(px, py, 50 * s, 42 * s, 24), fur, LW, seed + 44 + side)
+        if hot and side == 1:  # paper hand fan
+            an = 0.35 * math.sin(t * 13)
+            c.save(); c.translate(px, py - 30 * s); c.rotate(an)
+            shape(c, [(0, 0)] + [(120 * s * math.sin(q), -120 * s * math.cos(q)) for q in [-0.9 + 0.2 * m for m in range(10)]], (0.9, 0.4, 0.45), LW, seed + 48)
+            for q in (-0.6, -0.2, 0.2, 0.6):
+                line(c, [(0, 0), (115 * s * math.sin(q), -115 * s * math.cos(q))], 2, seed + 49)
+            c.restore()
+    # scarf
+    sc = (0.25, 0.5, 0.8)
+    shape(c, smooth([(x - 98 * s, yb - 440 * s), (x - 90 * s, yb - 495 * s), (x, yb - 478 * s), (x + 90 * s, yb - 495 * s), (x + 98 * s, yb - 440 * s), (x, yb - 415 * s)], 5), sc, LW, seed + 54)
+    if not swim:
+        shape(c, smooth([(x - 62 * s, yb - 440 * s), (x - 12 * s, yb - 430 * s), (x - 22 * s, yb - 300 * s), (x - 72 * s, yb - 306 * s)], 4), sc, LW, seed + 55)
+        for k in (0, 1):
+            line(c, [(x - 66 * s, yb - (345 + 40 * k) * s), (x - 20 * s, yb - (340 + 40 * k) * s)], 5, seed + 56 + k, (0.95, 0.97, 1))
+    hx, hy = x, yb - 610 * s
+    for side in (-1, 1):
+        shape(c, ell(hx + side * 92 * s, hy - 84 * s, 29 * s, 29 * s, 20), fur, LW, seed + 60 + side)
+        shape(c, ell(hx + side * 92 * s, hy - 81 * s, 14 * s, 15 * s, 14), (0.55, 0.52, 0.55), 2, seed + 62 + side)
+    head = smooth([(hx - 122 * s, hy + 10 * s), (hx - 112 * s, hy - 70 * s), (hx - 55 * s, hy - 112 * s), (hx + 55 * s, hy - 112 * s), (hx + 112 * s, hy - 70 * s), (hx + 122 * s, hy + 10 * s),
+                   (hx + 75 * s, hy + 112 * s), (hx - 75 * s, hy + 112 * s)], 6)
+    shape(c, head, fur, LW + 0.6, seed + 65)
+    shape(c, ell(hx, hy + 58 * s, 68 * s, 70 * s, 28), (1.0, 0.99, 0.95), LW, seed + 66)
+    shape(c, smooth([(hx - 34 * s, hy + 6 * s), (hx + 34 * s, hy + 6 * s), (hx + 16 * s, hy + 38 * s), (hx - 16 * s, hy + 38 * s)], 4), nose, 2.4, seed + 67)
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3}.get(expr, 0.15)
+    for side in (-1, 1):
+        ex_, ey = hx + side * 56 * s, hy - 34 * s
+        eye(c, ex_, ey, 27 * s, (0, 0.15) if expr != "scared" else (-0.5, 0.1), lid, side * 0.15 if expr == "smug" else 0, bag=False, skin=fur, seed=seed + 72 + side, lw=LW, pupil=0.4)
+        for j in (0, 1):  # diva lashes
+            line(c, [(ex_ + side * (20 + 5 * j) * s, ey - (19 - 11 * j) * s), (ex_ + side * (37 + 6 * j) * s, ey - (31 - 13 * j) * s)], 3.4, seed + 74 + j)
+    my = hy + 74 * s
+    if expr == "talk":
+        mouth(c, hx, my, 60 * s, "scream", seed + 75, lw=LW, open_=0.45)
+    else:
+        mouth(c, hx, my, 58 * s, {"smug": "smirk", "proud": "grin", "scared": "sad"}.get(expr, "smirk"), seed + 75, lw=LW)
+    if hot or expr == "scared":
+        C.sweat(c, hx + 135 * s, hy - 50 * s, s, 3, seed + 80)
+
+
+def sheet4(out):
+    W, H = 2000, 1500
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    c.set_source_rgb(0.62, 0.78, 0.86); c.paint()
+    label(c, "HOOT & ZIP — duelo 4: urso-polar + hipopótamo (falando, andando, voando)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    for k, (e, kw) in enumerate((("smug", {}), ("talk", {"hot": True}), ("scared", {}), ("proud", {"swim": True}))):
+        px, py = 260 + k * 490, 740
+        polar(c, px, py, 0.8, e, 1 + 100 * k, t=0.7, **kw); label(c, f"{e} {kw}", px, py + 36, 22)
+    for k, (e, kw) in enumerate((("calm", {}), ("talk", {"walk": True}), ("talk", {"fly": True}), ("proud", {}))):
+        px, py = 250 + k * 480, 1380
+        hippo(c, px, py, 0.85, e, 1 + 100 * k, t=0.3, **kw); label(c, f"{e} {kw}", px, py + 40, 22)
+    surf.write_to_png(out)
+
+
 def sheet3(out):
     W, H = 2000, 1300
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -370,4 +481,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

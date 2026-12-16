@@ -1,0 +1,125 @@
+{
+ "slug": "hz04-polar-bear-vs-hippo",
+ "title": "Polar Bear vs Hippo: Who Would Win? #shorts",
+ "language": "en",
+ "arc": "duels",
+ "ending": "reversal",
+ "names_en": {
+  "polar": "POLAR BEAR",
+  "hippo": "HIPPO"
+ },
+ "note": "Duel 4 (promised at the end of hz03). New gag: Zip rigs the studio thermostat for the bear and, being a cold-blooded gecko, freezes himself. Verdict 'probably' the hippo (weight + tusks); they never meet. Voices: polar bear = Glinda (theatrical diva), hippo = Adam (same as hz01).",
+ "sources": [
+  "San Diego Zoo Wildlife Alliance Library, polar bear fact sheet: adult males typically 350-650 kg (very large males up to 800 kg)",
+  "San Diego Zoo Wildlife Alliance Library, hippopotamus fact sheet: males 1,546 kg on average; male canines up to 50 cm; limbs for propulsion through water 'but not swimming'",
+  "Guinness World Records (2019): longest polar bear swim in one go, 685 km (426 mi) over nine days, 2008",
+  "BBC Wildlife / Discover Wildlife, facts about hippos: hippos sink and run along the river bottom instead of swimming; up to 30 km/h over short distances",
+  "Royal Veterinary College (Hutchinson & Pringle, PeerJ, 2024): the fastest trotting hippos are airborne for about 15% of the stride, or 0.3 seconds"
+ ],
+ "facts": [
+  "Adult male polar bears typically weigh 350-650 kg; male hippos average about 1,500 kg.",
+  "One polar bear swam about 685 km in one go, over nine days.",
+  "Hippos don't really swim: they sink and walk or run along the bottom.",
+  "Hippos can reach about 30 km/h on land over short distances; at their fastest trot all four feet leave the ground for about 0.3 s.",
+  "Male hippo canine tusks can grow to 50 cm."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "polar": {
+   "voice_id": "z9fAnlkpzviPz146aGWa",
+   "speed": 1.06
+  },
+  "hippo": {
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "POLAR BEAR versus HIPPO! My money's on the BEAR! And I rigged the thermostat!",
+   "text_pt": "URSO-POLAR contra HIPOPÓTAMO! Meu dinheiro tá no URSO! E eu mexi no termostato!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs, sarcastic",
+   "text": "You WHAT? Big male polar bear: six hundred and fifty kilos. Average male hippo: fifteen hundred.",
+   "text_pt": "Você O QUÊ? Urso-polar macho grande: seiscentos e cinquenta quilos. Hipopótamo macho médio: mil e quinhentos."
+  },
+  {
+   "who": "polar",
+   "tone": "dramatically, proud",
+   "text": "Weight? Darling, one of us swam six hundred and eighty-five kilometers. In ONE go.",
+   "text_pt": "Peso? Querido, uma de nós nadou seiscentos e oitenta e cinco quilômetros. De UMA vez."
+  },
+  {
+   "who": "hippo",
+   "tone": "cheerfully",
+   "text": "Ooh, lovely! I can't swim.",
+   "text_pt": "Ai, que lindo! Eu não sei nadar."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps, shouts",
+   "text": "You LIVE in a RIVER!",
+   "text_pt": "Você MORA num RIO!"
+  },
+  {
+   "who": "hippo",
+   "tone": "whispers, mischievously",
+   "text": "I walk on the bottom. Nobody ever asked.",
+   "text_pt": "Eu ando pelo fundo. Ninguém nunca perguntou."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious, excited",
+   "text": "On land he hits thirty kilometers an hour. At full trot, all four feet leave the ground.",
+   "text_pt": "Em terra ele chega a trinta por hora. No trote máximo, as quatro patas saem do chão."
+  },
+  {
+   "who": "hippo",
+   "tone": "laughs, shouts",
+   "text": "I'm FLYYYING! For zero point three seconds!",
+   "text_pt": "Eu tô VOAAANDO! Por zero vírgula três segundos!"
+  },
+  {
+   "who": "hippo",
+   "tone": "excited",
+   "text": "Oh! And my tusks? Fifty centimeters! Hug?",
+   "text_pt": "Ah! E as minhas presas? Cinquenta centímetros! Abraço?"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Verdict: probably the hippo. Twice the weight, plus tusks. But Arctic, Africa... they never meet.",
+   "text_pt": "Veredito: provavelmente o hipopótamo. O dobro do peso, mais as presas. Mas Ártico, África... eles nunca se encontram."
+  },
+  {
+   "who": "zip",
+   "tone": "shivering, whining",
+   "text": "N-n-no f-fair... w-why is it s-so c-cold...",
+   "text_pt": "N-n-não v-vale... p-por que t-tá tão f-frio..."
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "You're a gecko, Zip. Cold-blooded. You froze... yourself.",
+   "text_pt": "Você é uma lagartixa, Zip. Sangue frio. Você congelou... você mesmo."
+  },
+  {
+   "who": "polar",
+   "tone": "sighs, happily",
+   "text": "Finally. Room temperature.",
+   "text_pt": "Até que enfim. Temperatura ambiente."
+  }
+ ],
+ "module": "cartoon/duels/hz04-polar-bear-vs-hippo.py"
+}
