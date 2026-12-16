@@ -5,6 +5,10 @@ demand on comparable channels. Each episode's last card announces the next line.
 Owner's rule: the verdict follows the evidence; if it really depends, say so and make that the joke.
 
 ## Real-Life Powers (owner, 14/12/2026: Avengers: Doomsday week, premiere 18/12; heroes only in words, never drawn)
+OWNER, 16/12/2026 17:08 (decision from the numbers: duels ~2.2 views/h vs Powers median ~0.5/h): the Powers END on
+19/12 with Thor vs Doom (12:00; its video now ends before the "Winter Soldier" promise). 18/12 stays as planned
+(premiere). The Powers of 19–21/12 (hzp20 Winter Soldier, hzp21 Gambit, hzp22 Cyclops, hzp23 Professor X, hzp24 quiz)
+are DRAFTS in Metricool (kept, never deleted, never rescheduled) and their slots become DUEL slots (see "Duel slots").
 Owner, 14/12 (later): "coloque mais animais, tem muitos vingadores e o próprio Doom; lance mais durante a semana".
 Cadence: 3 per day at 12:00, 18:00, 21:00 on 15–17/12, 4 on 18/12 (10:00, 12:00, 18:00, 21:00), then 2 per day
 (12:00, 21:00) on 19–21/12 while the queue lasts; set the old-format footage Short in each slot to draft. Only
@@ -32,15 +36,17 @@ Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT co
       powerful characters" rankings (Makeshift Project 1.2M) and "Doom vs Thor" from the trailer
 - [x] hzp19 (19/12 12:00; honest verdict: draw, they never meet) ANALYSIS: "Real-Life Thor vs Real-Life Doom: Electric Eel vs Pangolin — who would win?" (duel format, honest
       verdict: it depends / they would never meet; trend: Doom vs Thor / Magneto vs Doom videos 0.2–0.8M)
-- [x] hzp24 (21/12 21:00; 3 rounds: beetle, beaked whale, glass frog) ANALYSIS: "Guess the Avenger from the animal" quiz Short (Hoot shows the power, pause, answer) — trend: "guess"
+- [draft 16/12, owner: replaced by a duel] hzp24 (21/12 21:00; 3 rounds: beetle, beaked whale, glass frog) ANALYSIS: "Guess the Avenger from the animal" quiz Short (Hoot shows the power, pause, answer) — trend: "guess"
       Shorts
-- [x] hzp20 Winter Soldier (Bucky) → beaver, iron-rich orange enamel (19/12 21:00; added 14/12, confirmed cast)
-- [x] hzp21 Gambit → bombardier beetle, ~100 °C spray in ~370–735 pulses/s (20/12 12:00)
-- [x] hzp22 Cyclops → archerfish, hits targets up to 6x its length (20/12 21:00)
-- [x] hzp23 Professor X → African elephant, rumbles through the ground 6+ km (21/12 12:00)
+- [draft 16/12, owner: replaced by a duel] hzp20 Winter Soldier (Bucky) → beaver, iron-rich orange enamel (19/12 21:00; added 14/12, confirmed cast)
+- [draft 16/12, owner: replaced by a duel] hzp21 Gambit → bombardier beetle, ~100 °C spray in ~370–735 pulses/s (20/12 12:00)
+- [draft 16/12, owner: replaced by a duel] hzp22 Cyclops → archerfish, hits targets up to 6x its length (20/12 21:00)
+- [draft 16/12, owner: replaced by a duel] hzp23 Professor X → African elephant, rumbles through the ground 6+ km (21/12 12:00)
 (After 21/12: only duels unless the owner says otherwise.)
 
 ## Duels
+Duel slots (Metricool time = slot − 2 h, privacy private): every day 16:00, plus from 16/12 owner decision 19/12 21:00,
+20/12 12:00 + 21:00, 21/12 12:00 + 21:00 (ex-Powers). After 21/12: 16:00 daily (more only if the owner says so).
 - [x] hz01 Hippo vs Nile Crocodile (14/12 16:00)
 - [x] hz02 Honey Badger vs Cobra (15/12 16:00; promised next: Gorilla vs Grizzly, "Zip already has a bet")
 - [x] hz03 Gorilla vs Grizzly Bear (16/12 16:00; verdict: probably the grizzly; promised next: Polar Bear vs Hippo, Zip already bet on the polar bear)
