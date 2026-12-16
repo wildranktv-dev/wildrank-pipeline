@@ -47,6 +47,12 @@
 > non-subscribers; (4) channel keywords/description, handle and names consistent with the current channel name;
 > (5) 2–3 relevant hashtags and searched words in each title/description (honesty rules win). Log changes in growth-log.md.
 
+> LIP-SYNC (owner, 16/12/2026: "a boca tem que mexer igual em toda fala, o Ovo é o exemplo"): every drawing that draws
+> its own mouth must open it when `design_b.TALK > 0.12` (use mouth(..., "talk") or an open beak), in every mood. New or
+> redrawn characters: run `cd cartoon && python3 lipsync_check.py` (both channels' hosts/animals too) and fix what it lists.
+> The mouth follows the voice of the line, normalised per line (whispers open too), in close-ups as well. QA: look at 6
+> consecutive frames (0.1 s apart) of one spoken line per episode and confirm the mouth opens and closes.
+
 > POLICY WATCH (owner, 15/12/2026: "sempre avaliar as regras novas do youtube para contornarmos qualquer coisa antes de
 > acontecer erro ou quebra de canal"): read `policy-watch.md` in every run. Every production run does one quick search
 > for YouTube policy/YPP changes of the last 7 days (and checks the Studio notifications bell when Chrome is available);
