@@ -1,0 +1,167 @@
+{
+ "slug": "ep39-ceia-parte6",
+ "title": "POV: na ceia todo mundo só pensa no pudim | A Ceia da Vó, parte 6",
+ "arc": "ceia-da-vo",
+ "part": 6,
+ "ending": "inversao_papeis",
+ "scene": "fridge",
+ "star": "pudim",
+ "thesis": [
+  "QUEM É A ESTRELA:",
+  "O PERU OU O PUDIM?"
+ ],
+ "card": {
+  "text": "CONTINUA..."
+ },
+ "cast": {
+  "peru": {
+   "at": "mid_r",
+   "size": 0.7
+  },
+  "pudim": {
+   "at": "mid_l"
+  },
+  "limao": {
+   "at": "top_c"
+  },
+  "ovo": {
+   "at": "bot_c"
+  }
+ },
+ "lines": [
+  {
+   "who": "pudim",
+   "tone": "shouts, offended",
+   "text": "Na ceia, todo mundo só pensa em MIM!",
+   "shot": {
+    "cam": "close",
+    "on": "pudim",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "laughs, sarcastic",
+   "text": "Querida, sem mim não é ceia. É LANCHE!",
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, excited",
+   "text": "Eita! Vai ter BRIGA!"
+  },
+  {
+   "who": "pudim",
+   "tone": "dramatically, laughs",
+   "text": "Por mim, eles brigam de COLHER!",
+   "shot": {
+    "cam": "close",
+    "on": "pudim",
+    "mood": "happy",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "cheerfully, shouts",
+   "text": "Eu entro na sala e todo mundo bate PALMA!",
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "mood": "happy",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "sighs, sarcastic",
+   "text": "E a estrela... é a PRIMEIRA que a vó corta.",
+   "shot": {
+    "cam": "close",
+    "on": "limao",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "gasps",
+   "text": "...Corta?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "pudim",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "nervous, whispers",
+   "text": "A estrela é ELA. Sempre foi!",
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "mood": "nervous",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "shouts, panicking",
+   "text": "MENTIRA! Eu sou só um DOCINHO! É VOCÊ!",
+   "shot": {
+    "cam": "close",
+    "on": "pudim",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "whispers, mischievously",
+   "text": "Alguém tem que ir na cozinha... ouvir o cardápio."
+  },
+  {
+   "who": "ovo",
+   "tone": "nervous, shouts",
+   "text": "Por que tá todo mundo OLHANDO PRA MIM?!",
+   "shot": {
+    "cam": "close",
+    "on": "ovo",
+    "fx": [
+     "shake"
+    ],
+    "look": "ovo"
+   }
+  }
+ ],
+ "characters": {
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "peru": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  }
+ }
+}

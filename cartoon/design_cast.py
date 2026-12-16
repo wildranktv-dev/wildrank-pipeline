@@ -625,7 +625,12 @@ def production():
     fns["termica"] = actor(O(**dict(by["Garrafa Térmica"].obj_spec, post=base)))
     fns["peru"] = lambda c, x, yb, s, expr, seed: peru(c, x, yb, s, seed, mood=expr)
     fns["tv"] = lambda c, x, yb, s, expr, seed: tv(c, x, yb, s, seed, mood=expr)
+    fns["celular"] = lambda c, x, yb, s, expr, seed: C.celular(c, x, yb, s * 0.8, expr, seed)
+    fns["carregador"] = lambda c, x, yb, s, expr, seed: charger(c, x, yb, s, seed)
     moods = {k: dict(HUMAN_MOODS if k in ACTOR_HUMANS else OBJ_MOODS) for k in fns}
+    # the phone's battery is its mood: by default it lives at 1% (an episode with a full battery uses excited/sneaky)
+    moods["celular"] = dict(neutral="dying", happy="hyper", excited="hyper", sad="dying", scared="panic", shout="panic", sneaky="smug",
+                            sarcastic="smug", nervous="panic", dramatic="panic", love="hyper", dead="off")
     return fns, moods, set(ACTOR_HUMANS)
 
 

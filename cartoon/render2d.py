@@ -41,7 +41,8 @@ for _k, _f in _FN.items():
 E.FN["mesa"] = DC.mesa  # prop for "cozinha": {"mesa": {"at": "mesa"}} + characters "at": "sobre_mesa"
 HUMANS |= _HUM
 for _k, _n in dict(peru="PERU", pudim="PUDIM", tv="TV", termica="GARRAFA TÉRMICA", tia="TIA", vizinha="VIZINHA", pave="PAVÊ", leite="LEITE",
-                   manteiga="MANTEIGA", margarina="MARGARINA", vovo="VÔ", mae="MÃE", pai="PAI", maca="MAÇÃ", pao="PÃO", feijao="FEIJÃO").items():
+                   manteiga="MANTEIGA", margarina="MARGARINA", vovo="VÔ", mae="MÃE", pai="PAI", maca="MAÇÃ", pao="PÃO", feijao="FEIJÃO",
+                   celular="CELULAR", carregador="CARREGADOR").items():
     E.NAMES.setdefault(_k, _n)
 
 # ---------------------------------------------------------------- moods
@@ -111,11 +112,11 @@ def hpx(name):
 
 
 SIZE = {"vo": 0.75, "neto": 0.72, "neta": 0.72, "controle": 0.5, "garrafa": 0.5, "pilha": 0.36,
-        "tia": 0.72, "vizinha": 0.72, "vovo": 0.74, "mae": 0.76, "pai": 0.78, "peru": 0.62, "pudim": 0.6, "tv": 0.95, "termica": 0.5, "mesa": 1.0}
+        "tia": 0.72, "vizinha": 0.72, "vovo": 0.74, "mae": 0.76, "pai": 0.78, "peru": 0.62, "pudim": 0.6, "tv": 0.95, "termica": 0.5, "mesa": 1.0, "celular": 0.5, "carregador": 0.36}
 
 
 # camera distance per character: wide-headed kids need a step back, wide flat objects a step closer
-ZOOM = {"neto": 1.45, "neta": 1.2, "tia": 1.2, "vizinha": 1.2, "tv": 0.58, "peru": 0.72}
+ZOOM = {"neto": 1.45, "neta": 1.2, "tia": 1.2, "vizinha": 1.2, "tv": 0.58, "peru": 0.72, "celular": 0.98, "leite": 0.78}
 
 
 def size_of(name, cast):
@@ -169,6 +170,8 @@ def layout(ep):
         at = v["at"]
         sc, pl = (at.split(":", 1) if ":" in at else (scene, at))
         v["scene"], v["pos"] = sc, SCENES[sc]["places"][pl]
+        if v.get("dx") or v.get("dy") or v.get("dz"):  # nudge from the named place (props, overlaps)
+            v["pos"] = tuple(p + v.get(k, 0) for p, k in zip(v["pos"], ("dx", "dy", "dz")))
     return scene, cast
 
 
@@ -288,6 +291,8 @@ def build_one(ep, cast, s, j, shots, total_end):
         for n, a in cast.items():
             if a["scene"] != sc or n not in E.FN:
                 continue
+            if s["i"] < a.get("from", 0):  # appears only from line N on (a reveal)
+                continue
             X, Y, Z = a["pos"]
             mood = s.get("react", {}).get(n) or (s.get("mood") if n == s.get("on") else a.get("idle", "neutral"))
             anim = s.get("anim", {}).get(n)
@@ -341,6 +346,7 @@ def build_one(ep, cast, s, j, shots, total_end):
 
 def build(ep, tl):
     scene, cast, shots = direct(ep, tl)
+    FR.HIDE_PROPS = set(cast) | ({"leite"} if any(a.get("at") == "mid_l" for a in cast.values()) else set())
     total_end = tl[-1]["end"]
     out = []
     for j, s in enumerate(shots):
@@ -349,6 +355,7 @@ def build(ep, tl):
     star = ep.get("star") if ep.get("star") in cast else None
     if star and cast[star]["scene"] in SCENES:
         bmood = {"plano_falha": "sad", "confissao": "sad", "gancho": "scared", "loop": "shout"}.get(ep.get("ending"), "happy")
+        bmood = ep.get("button_mood", bmood)
         bs = {"i": len(shots), "t0": total_end + 0.25, "scene": cast[star]["scene"], "cam": "xclose" if bmood != "happy" else "close",
               "on": star, "mood": bmood, "move": "push", "fx": ["confetti"] if bmood == "happy" else [],
               "react": {n: ("happy" if bmood == "happy" else "scared") for n in cast if n != star},

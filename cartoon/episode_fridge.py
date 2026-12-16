@@ -32,6 +32,9 @@ def quad(c, pts, fill, lw, seed, alpha=1.0):
     D.path(c, pts); c.set_source_rgba(*fill, alpha); c.fill_preserve(); c.set_source_rgba(*D.INK, 0.9); c.set_line_width(lw); c.stroke()
 
 
+HIDE_PROPS = set()  # background props to leave out (render2d: a character of the episode is not also scenery)
+
+
 def draw_fridge(c, cam, t, seed, ex, t0):
     c.set_source_rgb(0.16, 0.17, 0.2); c.paint()  # outside the opening: the dark kitchen (door closed)
     p = cam.p
@@ -62,6 +65,8 @@ def draw_fridge(c, cam, t, seed, ex, t0):
     D.shape(c, D.ell(hx, hy, 0.3 * cam.scale(FRONT), 0.05 * cam.scale(FRONT), 16), (0.9, 0.95, 0.95), 2, seed + 61)
     # background props on the shelves (behind the cast)
     for (X, Y, kind) in ((-1.0, MID, "leite"), (1.05, TOP, "pote2"), (-0.95, 0.0, "pudim"), (0.6, 0.0, "manteiga")):
+        if kind in HIDE_PROPS:
+            continue
         prop(c, cam, X, Y, BACK - 0.35, kind, seed + 70)
     # glass shelves (top surfaces), drawn before the cast
     for y in SHELVES:

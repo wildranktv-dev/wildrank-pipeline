@@ -1,0 +1,171 @@
+{
+ "slug": "ep40-carregador-sumiu",
+ "title": "POV: o carregador sumiu na casa da vó",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "sala",
+ "star": "celular",
+ "thesis": [
+  "O CARREGADOR SUMIU.",
+  "TODO MUNDO É SUSPEITO:"
+ ],
+ "cast": {
+  "celular": {
+   "at": "sofa_c"
+  },
+  "controle": {
+   "at": "sofa_r"
+  },
+  "almofada": {
+   "at": "sofa_l"
+  },
+  "pilha": {
+   "at": "floor_r",
+   "dx": -0.4
+  },
+  "vo": {
+   "at": "cozinha:c"
+  },
+  "carregador": {
+   "at": "sofa_l",
+   "dx": 0.24,
+   "dz": -0.3,
+   "from": 9
+  }
+ },
+ "lines": [
+  {
+   "who": "celular",
+   "tone": "shouts, panicking",
+   "text": "UM POR CENTO! Cadê o CARREGADOR?!",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "whispers, mischievously",
+   "text": "Ninguém sai dessa sala. Eu sou o detetive."
+  },
+  {
+   "who": "almofada",
+   "tone": "nervous, whispers",
+   "text": "Eu... eu não vi NADA, viu?",
+   "shot": {
+    "cam": "close",
+    "on": "almofada",
+    "move": "push"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "shouts, excited",
+   "text": "Foi a PILHA! Ela tem inveja de tomada!",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "pilha",
+   "tone": "offended, shouts",
+   "text": "EU?! Meu filho, eu já nasci CARREGADA!",
+   "shot": {
+    "cam": "close",
+    "on": "pilha",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, shouts",
+   "text": "Fui eu que tirei da tomada! Pra ligar o PISCA-PISCA!"
+  },
+  {
+   "who": "celular",
+   "tone": "crying, dramatically",
+   "text": "Trocado... por uma LUZINHA de Natal?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "celular",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "sighs, whispers",
+   "text": "Avisem o neto... que a senha do wi-fi... é...",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "mood": "sad",
+    "move": "push"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "gasps, whispers",
+   "text": "Apagou. Mas então... cadê o carregador?",
+   "shot": {
+    "cam": "two",
+    "on": "controle",
+    "on2": "celular",
+    "react": {
+     "celular": "dead"
+    }
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "whispers, nervous",
+   "text": "Tá embaixo de mim. Desde ONTEM.",
+   "shot": {
+    "cam": "high",
+    "on": "almofada",
+    "move": "still",
+    "react": {
+     "celular": "dead"
+    }
+   }
+  }
+ ],
+ "characters": {
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.08,
+   "br": {
+    "gender": "male",
+    "age": "young",
+    "search": "Funny"
+   }
+  },
+  "controle": {
+   "pitch": 0.98,
+   "speed": 1.06
+  },
+  "almofada": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "pilha": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "button_mood": "dead"
+}

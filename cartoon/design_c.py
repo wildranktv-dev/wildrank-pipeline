@@ -163,9 +163,10 @@ def neto3(c, x, yb, s, expr, seed):
 
 def celular(c, x, yb, s, expr, seed):
     """New character for kids-today stories: the neto's phone. Cracked corner, sticker on the back, battery bar on
-    the screen that IS its mood (full = hyper, 1% = dying). Expressions: hyper, dying, smug."""
+    the screen that IS its mood (full = hyper, 1% = dying). Expressions: hyper, dying, smug, panic (1%, screaming),
+    off (screen gone dark)."""
     w, h = 170 * s, 320 * s
-    lean = {"hyper": -0.05, "dying": 0.18, "smug": -0.08}.get(expr, 0.0)
+    lean = {"hyper": -0.05, "dying": 0.18, "smug": -0.08, "panic": -0.04, "off": 0.24}.get(expr, 0.0)
     c.save(); c.translate(x, yb); c.rotate(lean); c.translate(-x, -yb)
     top = yb - h
     body = smooth([(x - w / 2, yb - 20 * s), (x - w / 2, top + 20 * s), (x - w / 2 + 6 * s, top + 4 * s), (x - w / 2 + 24 * s, top),
@@ -173,14 +174,14 @@ def celular(c, x, yb, s, expr, seed):
                    (x + w / 2 - 6 * s, yb - 4 * s), (x + w / 2 - 24 * s, yb), (x - w / 2 + 24 * s, yb), (x - w / 2 + 6 * s, yb - 4 * s)], 2)
     shape(c, body, (0.25, 0.27, 0.32), LW + 0.6, seed)
     scr = [(x - w / 2 + 12 * s, top + 26 * s), (x + w / 2 - 12 * s, top + 26 * s), (x + w / 2 - 12 * s, yb - 26 * s), (x - w / 2 + 12 * s, yb - 26 * s)]
-    col = {"hyper": (0.82, 0.93, 0.98), "dying": (0.55, 0.6, 0.66), "smug": (0.86, 0.95, 0.88)}.get(expr, (0.82, 0.93, 0.98))
+    col = {"hyper": (0.82, 0.93, 0.98), "dying": (0.55, 0.6, 0.66), "panic": (0.95, 0.72, 0.66), "off": (0.13, 0.14, 0.17), "smug": (0.86, 0.95, 0.88)}.get(expr, (0.82, 0.93, 0.98))
     shape(c, scr, col, 2.2, seed + 1)
     # crack in the corner
     cx0, cy0 = x + w / 2 - 22 * s, top + 40 * s
     for k, (dx, dy) in enumerate(((-40, 18), (-22, 44), (-8, 30))):
         line(c, [(cx0, cy0), (cx0 + dx * s * 0.6, cy0 + dy * s * 0.5), (cx0 + dx * s, cy0 + dy * s)], 1.6, seed + 2 + k)
     # battery bar
-    level = {"hyper": 1.0, "dying": 0.04, "smug": 0.7}.get(expr, 0.7)
+    level = {"hyper": 1.0, "dying": 0.04, "smug": 0.7, "panic": 0.04, "off": 0.0}.get(expr, 0.7)
     bx, by = x - 34 * s, top + 46 * s
     shape(c, [(bx, by), (bx + 68 * s, by), (bx + 68 * s, by + 22 * s), (bx, by + 22 * s)], (1, 1, 1), 2, seed + 6)
     c.set_source_rgb(*((0.3, 0.75, 0.35) if level > 0.2 else (0.85, 0.2, 0.2))); c.rectangle(bx + 3 * s, by + 3 * s, (62 * level + 2) * s, 16 * s); c.fill()
@@ -193,18 +194,28 @@ def celular(c, x, yb, s, expr, seed):
         for k in range(4):  # notification dings
             a = -math.pi / 2 + (k - 1.5) * 0.5
             line(c, [(fx + 110 * s * math.cos(a), top - 10 * s + 40 * s * math.sin(a)), (fx + 140 * s * math.cos(a), top - 10 * s + 60 * s * math.sin(a))], 3, seed + 50 + k)
+    elif expr == "panic":
+        for side, sd in ((-1, 30), (1, 31)):
+            eye(c, fx + side * 38 * s, fy, er * 1.15, (0, 0), 0.0, bag=False, seed=seed + sd, lw=LW, pupil=0.2)
+        mouth(c, fx, fy + 62 * s, 48 * s, "scream", seed + 34, lw=LW)
+    elif expr == "off":
+        for side in (-1, 1):  # closed eyes, drawn in grey on the dark screen
+            line(c, smooth([(fx + side * 38 * s - 24 * s, fy), (fx + side * 38 * s, fy + 12 * s), (fx + side * 38 * s + 24 * s, fy)], 4, False), 4, seed + 30 + side, (0.75, 0.77, 0.8))
+        line(c, [(fx - 20 * s, fy + 62 * s), (fx + 20 * s, fy + 62 * s)], 4, seed + 34, (0.75, 0.77, 0.8))
     elif expr == "dying":
         for side, sd in ((-1, 30), (1, 31)):
             eye(c, fx + side * 38 * s, fy, er, (0, 0.5), 0.72, side * -0.2, bag=True, skin=col, seed=seed + sd, lw=LW, pupil=0.2)
         mouth(c, fx, fy + 66 * s, 50 * s, "sad", seed + 34, lw=LW)
+    if expr in ("dying", "panic"):
         c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(26 * s)
-        c.set_source_rgb(0.85, 0.2, 0.2); c.move_to(bx + 74 * s, by + 19 * s); c.show_text("1%")
-    else:
+        c.set_source_rgb(0.85, 0.2, 0.2); c.move_to(x - 18 * s, by + 46 * s); c.show_text("1%")
+    elif expr not in ("hyper", "off"):
         for side, sd in ((-1, 30), (1, 31)):
             eye(c, fx + side * 38 * s, fy, er, (0.6, 0), 0.55, side * 0.15, bag=False, skin=col, seed=seed + sd, lw=LW, pupil=0.22)
         mouth(c, fx + 8 * s, fy + 62 * s, 60 * s, "smirk", seed + 34, lw=LW)
     # charger cable tail
-    line(c, smooth([(x, yb), (x + 10 * s, yb + 20 * s), (x + 60 * s, yb + 14 * s), (x + 90 * s, yb + 30 * s)], 4, False), 3, seed + 60)
+    if expr in ("hyper", "smug"):  # no cable when the battery is dying
+        line(c, smooth([(x, yb), (x + 10 * s, yb + 20 * s), (x + 60 * s, yb + 14 * s), (x + 90 * s, yb + 30 * s)], 4, False), 3, seed + 60)
     noodle_arm(c, x - w / 2, yb - h * 0.45, x - w * 0.95, yb - h * (0.75 if expr == "hyper" else 0.3), -25 * s, seed + 61, lw=LW, fingers=4)
     noodle_arm(c, x + w / 2, yb - h * 0.45, x + w * 0.95, yb - h * (0.75 if expr == "hyper" else 0.3), 25 * s, seed + 62, lw=LW, fingers=4)
     c.restore()

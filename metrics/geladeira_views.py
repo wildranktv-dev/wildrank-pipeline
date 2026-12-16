@@ -17,6 +17,7 @@ Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (public counts);
      GDV_REFRESH_TOKEN (+ GDV_CLIENT_ID / GDV_CLIENT_SECRET if a different OAuth client was used) for Analytics.
 """
 import csv
+import json
 import os
 import statistics
 import sys
@@ -31,6 +32,8 @@ UPLOADS = "UU" + CHANNEL[2:]
 HERE = Path(__file__).parent
 SNAP, VEL, ANA = HERE / "geladeira_views.csv", HERE / "geladeira_velocity.csv", HERE / "geladeira_analytics.csv"
 BRT = timezone(timedelta(hours=-3))
+EP_TITLES = {json.loads(p.read_text()).get("title", "").lower().strip()
+             for p in (HERE.parent / "cartoon" / "episodes").glob("ep*.json")} - {""}
 
 
 def token(cid, secret, refresh):
@@ -67,7 +70,8 @@ def episodes(H):
     for i in range(0, len(ids), 50):
         for v in get(H, f"{API}/videos", part="snippet,statistics", id=",".join(ids[i:i + 50]))["items"]:
             title = v["snippet"]["title"]
-            if not title.startswith("POV"):   # old Setup Rank uploads are not episodes
+            # old Setup Rank uploads are not episodes; titles may start with "Quando..." etc. (ep32 was missed until 16/12/2026)
+            if not (title.startswith("POV") or title.lower().replace("#shorts", "").strip() in EP_TITLES):
                 continue
             st = v["statistics"]
             out.append(dict(id=v["id"], title=title, published=v["snippet"]["publishedAt"],

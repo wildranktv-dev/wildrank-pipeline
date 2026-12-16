@@ -1,0 +1,147 @@
+{
+ "slug": "ep41-leite-vazio",
+ "title": "POV: alguém guardou a caixa de leite VAZIA na geladeira",
+ "arc": "avulso",
+ "ending": "loop",
+ "scene": "fridge",
+ "star": "leite",
+ "thesis": [
+  "TODA CASA TEM ALGUÉM",
+  "QUE FAZ ISSO:"
+ ],
+ "cast": {
+  "leite": {
+   "at": "mid_c"
+  },
+  "ovo": {
+   "at": "mid_l"
+  },
+  "pote": {
+   "at": "mid_r"
+  },
+  "neto": {
+   "at": "cozinha:l"
+  }
+ },
+ "lines": [
+  {
+   "who": "leite",
+   "tone": "whispers, nervous",
+   "text": "Ninguém pode saber... mas eu tô VAZIA.",
+   "shot": {
+    "cam": "close",
+    "on": "leite",
+    "mood": "nervous",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "excited, shouts",
+   "text": "Dona Leite! A vó vai fazer o PAVÊ da ceia com VOCÊ!"
+  },
+  {
+   "who": "leite",
+   "tone": "laughs, nervous",
+   "text": "Que bom! Eu tô... CHEIA de vontade!",
+   "shot": {
+    "cam": "close",
+    "on": "leite",
+    "mood": "nervous"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "whispers, mischievously",
+   "text": "Engraçado... eu ouvi um ECO.",
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "move": "push"
+   }
+  },
+  {
+   "who": "leite",
+   "tone": "crying, shouts",
+   "text": "Tá bom! Me beberam TODA e me guardaram de VOLTA!",
+   "shot": {
+    "cam": "xclose",
+    "on": "leite",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "offended, shouts",
+   "text": "Quem guarda caixa VAZIA na geladeira?!"
+  },
+  {
+   "event": "door",
+   "dur": 1.2,
+   "stay_open": true
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "VÓÓÓ! Acabou o leite! QUEM FOI?!"
+  },
+  {
+   "who": "leite",
+   "tone": "shouts, offended",
+   "text": "FOI VOCÊÊÊ!",
+   "shot": {
+    "cam": "xclose",
+    "on": "leite",
+    "fx": [
+     "shake",
+     "light"
+    ]
+   }
+  },
+  {
+   "event": "close",
+   "dur": 1.0
+  },
+  {
+   "who": "pote",
+   "tone": "sighs, sarcastic",
+   "text": "E ele guardou de volta. DE NOVO."
+  },
+  {
+   "who": "leite",
+   "tone": "whispers, nervous",
+   "text": "Ninguém pode saber... mas eu CONTINUO vazia.",
+   "shot": {
+    "cam": "close",
+    "on": "leite",
+    "mood": "nervous",
+    "move": "push"
+   }
+  }
+ ],
+ "characters": {
+  "leite": {
+   "pitch": 1.0,
+   "speed": 1.08,
+   "br": {
+    "gender": "female",
+    "age": "young",
+    "search": "Expressive"
+   }
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ }
+}
