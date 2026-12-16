@@ -241,7 +241,8 @@ def main():
         vid = videos.get(title)
         if not vid:
             continue
-        pl = series.get(slug) or (series.get("_hzp") if slug.startswith("hzp") else series.get("_hz"))
+        raw_pl = json.loads(Path("playlists.json").read_text())
+        pl = series.get(slug) or (raw_pl.get("_hzp") if slug.startswith("hzp") else raw_pl.get("_hz"))
         if pl:
             add_to_playlist(vid, pl)
     save_state()
