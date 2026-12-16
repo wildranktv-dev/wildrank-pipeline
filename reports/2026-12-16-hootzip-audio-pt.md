@@ -16,3 +16,13 @@ Precisa do dono: nada agora. Se o início atrasado se repetir, vale rever os hor
 - Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
 
 Precisa do dono: nada.
+
+# Hoot & Zip — áudio em português — 16/12/2026, execução das 16:06
+
+- **Real-Life Human Torch** (b198uwhICP0): idioma definido como Inglês, nossa faixa `hzp10-human-torch-pistol-shrimp_pt_audio.m4a` carregada antes
+  de existir dublagem automática em português (nada a eliminar) e "Publicado" por volta das 16:14. Agendado para ficar público hoje às 18:00; data e hora conferidas depois de guardar.
+- **Gorilla vs Grizzly Bear** (M7_WMyjvvTQ): ficou público às 16:00 como agendado, em Inglês, com a nossa faixa "Carregada / Publicado".
+- Os outros Shorts públicos não foram reabertos um a um nesta execução (conferidos às 14:06).
+- Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
+
+Precisa do dono: nada.
