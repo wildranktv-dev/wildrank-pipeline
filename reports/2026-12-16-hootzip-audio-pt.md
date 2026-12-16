@@ -26,3 +26,13 @@ Precisa do dono: nada.
 - Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
 
 Precisa do dono: nada.
+
+# Hoot & Zip — áudio em português — 16/12/2026, execução das 19:06
+
+- **Real-Life Shang-Chi** (Io4CjoCUm0E): idioma definido como Inglês, nossa faixa `hzp11-shang-chi-mantis-shrimp_pt_audio.m4a` carregada antes
+  de existir dublagem automática em português (nada a eliminar) e "Publicado" por volta das 19:15. Agendado para ficar público hoje às 21:00; data e hora conferidas depois de guardar.
+- **Real-Life Human Torch** (b198uwhICP0): já público, em Inglês, com a nossa faixa "Carregada / Publicado". Gorilla vs Grizzly e M'Baku também conferidos, tudo certo.
+- Os Shorts de 14 e 15/12 não foram reabertos um a um nesta execução (conferidos às 14:06).
+- Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
+
+Precisa do dono: nada.
