@@ -8,7 +8,7 @@
   "eel": "ELECTRIC EEL",
   "pangolin": "PANGOLIN"
  },
- "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated. Honest verdict: they live on different continents and would never meet.",
+ "note": "Real-Life Powers mini-series (owner 14/12/2026). Heroes only named in text, never drawn. Not affiliated with or endorsed by Marvel or Disney. Characters and animation are original; voices are AI-generated. Honest verdict: they live on different continents and would never meet. 16/12 (owner): the Powers of 19-21/12 became duels, so the episode ends at 69.9 s, before Zip's 'Next: real-life Winter Soldier' line (no promise of an episode that will not come out).",
  "sources": [
   "de Santana et al., Nature Communications (2019): Electrophorus voltai discharges up to 860 V; electric eels live in South American rivers",
   "Catania, PNAS 113:6979 (2016): 'Leaping eels electrify threats, supporting Humboldt's account of a battle with horses' (Vanderbilt University)",
@@ -111,5 +111,6 @@
    "text_pt": "Próximo: o Soldado Invernal da vida real! Eu aposto num abridor de latas!"
   }
  ],
- "module": "cartoon/duels/hzp19-thor-vs-doom-eel-vs-pangolin.py"
+ "module": "cartoon/duels/hzp19-thor-vs-doom-eel-vs-pangolin.py",
+ "end_at": 69.9
 }

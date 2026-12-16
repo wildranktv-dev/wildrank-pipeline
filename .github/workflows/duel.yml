@@ -64,6 +64,14 @@ jobs:
           else
           python cartoon/dub_pt.py "${{ github.event.inputs.episode }}" aud/${SLUG}_timeline.json out/${SLUG}_en.sfx.wav out/${SLUG}_en.mp4 out/${SLUG}_pt_audio.m4a aud/pt
           fi
+          # optional "end_at" (seconds) in the episode JSON: end the episode there (hold the frame 0.8 s, fade), video and PT track
+          END=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}')).get('end_at',''))")
+          if [ -n "$END" ]; then
+            ST=$(python -c "print(round($END-0.3,2))"); VF=$(python -c "print(round($END+0.3,2))"); TT=$(python -c "print(round($END+0.8,2))")
+            ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -t $END -vf "tpad=stop_mode=clone:stop_duration=0.8,fade=t=out:st=$VF:d=0.5" -af "apad=pad_dur=0.8,afade=t=out:st=$ST:d=1.1" -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 160k -t $TT out/cut.mp4 && mv out/cut.mp4 out/${SLUG}_en.mp4
+            ffmpeg -loglevel error -y -i out/${SLUG}_pt_audio.m4a -t $END -af "apad=pad_dur=0.8,afade=t=out:st=$ST:d=1.1" -c:a aac -b:a 160k -t $TT out/cut.m4a && mv out/cut.m4a out/${SLUG}_pt_audio.m4a
+            ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -vf "fps=1/2,scale=180:-1,tile=8x4" -frames:v 1 out/${SLUG}_grid.jpg
+          fi
           ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -i out/${SLUG}_pt_audio.m4a -map 0:v -map 1:a -c copy out/${SLUG}_pt_preview.mp4
       - name: Upload
         env:
