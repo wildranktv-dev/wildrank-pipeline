@@ -57,6 +57,14 @@
 > youtube.com/shorts/nAzhC3dWf84): every line that describes or asks for an action gets "acao" in the episode JSON
 > (hide behind, peek and talk from there, hold hands, hug, threaten, point, enter, leave, be taken by the vó, flash/flagra;
 > list in cartoon/SHOTS.md "Ações"). variety_check warns on action words without "acao"; QA checks the action is on screen.
+> Owner, 16/12/2026 ("coloque a regra para tudo que temos e ainda será criado"): applies to EVERY episode of BOTH channels,
+> new and already rendered-but-unpublished (re-render with reuse_audio=true and swap the Metricool media). Motion in the
+> reference's language: fast moves with the body tilted into them, a small overshoot and a squash on landing, then still;
+> contact is body against body (no long stretched arms); whoever takes something appears on screen taking it (the vó
+> leans in at the door and reaches with her sleeve, never a hand from nowhere). Hoot & Zip duels: every line where an
+> animal does something (bites, rolls, dives, shoots, hides, lifts...) cuts to that animal DOING it (the shot's
+> "anim"/"state" in the episode .py); a new action gets its animation in the drawing before the render.
+> Scripts are written with actions on purpose (STORY_BIBLE: hide, grab, chase, hug, get taken), not only talking heads.
 
 > POLICY WATCH (owner, 15/12/2026: "sempre avaliar as regras novas do youtube para contornarmos qualquer coisa antes de
 > acontecer erro ou quebra de canal"): read `policy-watch.md` in every run. Every production run does one quick search

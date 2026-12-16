@@ -140,3 +140,9 @@ cheia de frescura (cena nova), o Ovo descobre que a luz da nova é automática (
 os tópicos ainda abertos em `topics-geladeira.md` (gelo em greve, gelatina que treme, o neto que só olha, lista do
 mercado, pote de requeijão que virou copo, sacola de sacolas, sonho do Ovo, geladeira da outra vó) entram nos
 horários de 12:00 e 21:00, sempre com uma subtrama ou callback do arco em andamento.
+
+## Ações que acontecem de verdade (dono, 16/12/2026)
+- Escreva cenas com ação física, não só falas: alguém se esconde atrás de outro e fala de lá, segura a mão no escuro,
+  é flagrado e solta, a vó aparece na porta e leva alguém, um ameaça o outro e a vítima se encolhe, alguém sai de cena.
+- Toda fala que diz ou pede uma ação ganha `"acao"` (lista em SHOTS.md "Ações"); a referência de movimento é o Short da
+  Rafaella Tuma (youtube.com/shorts/nAzhC3dWf84): movimento rápido e inclinado, amassado ao chegar, corpo com corpo.
