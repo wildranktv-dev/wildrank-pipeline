@@ -32,12 +32,12 @@ def thermo(c, x, y, deg, seed):
 
 
 def ov_open(c, t, dt, b, K):
-    if dt < 2.9:
+    if dt < 2.4:
         c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(0, 330, K.W, 230); c.fill()
         K.text(c, "POLAR BEAR vs HIPPO", K.W / 2, 420, 60, P.RED)
         K.text(c, "who would win?", K.W / 2, 510, 38, (0.13, 0.1, 0.1))
         return
-    deg = max(-20, 22 - 24 * (dt - 2.9))
+    deg = max(-20, 22 - 24 * (dt - 2.4))
     thermo(c, 360, 480, deg, 300 + b)
     K.text(c, f"{deg:.0f}\u00b0C", 360, 630, 44, (0.2, 0.4, 0.75))
 
@@ -79,7 +79,7 @@ CFG = {
         {"k": "wide", "moods": ["neutral", "excited"], "ov": "open"},
         {"k": "cut", "hab": "split_polar", "actors": [B("smug", (168, 1215, 0.47)), H("calm", (508, 1215, 0.6))], "card": 0, "card_at": 0.2},
         {"k": "cut", "hab": "opensea", "actors": [B("proud", (360, 1000, 0.82), swim=True)], "front": P.front_water, "card": 1, "card_at": 0.5},
-        {"k": "cut", "hab": "river", "actors": [H("proud")], "zoom": 0.1, "zoom_at": (420, 950)},
+        {"k": "cut", "hab": "river", "actors": [H("proud", (305, 1220, 1.08))]},
         {"k": "zipx", "moods": ["neutral", "shout"], "shake": 8},
         {"k": "cut", "hab": "riverbed", "actors": [H("calm", (300, 1150, 1.05), walk=True)], "card": 2, "card_at": 0.35},
         {"k": "cut", "hab": "savanna", "actors": [H("proud", (150, 1200, 0.9), walk=True, move=[260, 0])], "card": 5, "card_at": 0.15},
