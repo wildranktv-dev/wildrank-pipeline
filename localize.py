@@ -230,6 +230,20 @@ def main():
                      descs_pt[n - 1] if n <= len(descs_pt) else None)
             if slug in series:
                 add_to_playlist(svid, series[slug])
+    # Hoot & Zip episodes (cartoon/duels/*.json): series playlist by slug in playlists.json, else by format
+    # (owner, 16/12/2026: group the channel into playlists every day so search and binge-watching find them).
+    for dp in sorted(Path("cartoon/duels").glob("*.json")):
+        try:
+            ep = json.loads(dp.read_text())
+        except ValueError:
+            continue
+        slug, title = ep.get("slug", dp.stem), (ep.get("title") or "").strip()
+        vid = videos.get(title)
+        if not vid:
+            continue
+        pl = series.get(slug) or (series.get("_hzp") if slug.startswith("hzp") else series.get("_hz"))
+        if pl:
+            add_to_playlist(vid, pl)
     save_state()
     print(f"state: {len(done)} videos done, {len(in_pl)} playlist entries")
 

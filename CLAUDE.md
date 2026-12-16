@@ -35,6 +35,18 @@
 > and pushing it (pull --rebase first). The owner's main conversation reads them every evening and asks him there for
 > anything that needs his decision.
 
+> PLAYLISTS & SEARCH (owner, 16/12/2026: "todos os dias avalie os canais para fazer os agrupamentos de playlists e
+> demais aberturas que forem necessárias para gerar mais engajamento na busca do youtube"): every daily production run
+> (both channels) reviews the channel's playlists and search surfaces and fixes what is missing: (1) every public video
+> is in at least one series playlist with a SEARCHABLE title (the words people type: "who would win", "a ceia da vó",
+> "novela da geladeira") and a 1–2 line description with those words; arc chapters in order; (2) Hoot & Zip:
+> playlists.json (_hz duels, _hzp Real-Life Powers, or a slug of its own) — localize adds the videos automatically;
+> Geladeira da Vó has no write token, so its playlists are made in Studio via Chrome (Conteúdo > select > Adicionar à
+> playlist) whenever a session has the owner's Chrome, otherwise listed in the report; (3) channel page (Studio >
+> Personalização > Separador Início): playlists as featured sections, the newest arc first, channel trailer for
+> non-subscribers; (4) channel keywords/description, handle and names consistent with the current channel name;
+> (5) 2–3 relevant hashtags and searched words in each title/description (honesty rules win). Log changes in growth-log.md.
+
 > POLICY WATCH (owner, 15/12/2026: "sempre avaliar as regras novas do youtube para contornarmos qualquer coisa antes de
 > acontecer erro ou quebra de canal"): read `policy-watch.md` in every run. Every production run does one quick search
 > for YouTube policy/YPP changes of the last 7 days (and checks the Studio notifications bell when Chrome is available);
@@ -65,7 +77,7 @@ Git: before committing, run `git config user.name "daathos-diogenes"` and `git c
 
 Owner communication: ALWAYS write every message, report and answer to the owner in Brazilian Portuguese (scripts/titles of Wild Rank stay in English).
 
-Channel: Wild Rank (@WildRank_TV), YouTube ID UCE6icOTx09L4cguDtRUgyTg. English narration (original language); Portuguese subtitles + pt-BR title. Owner, 02/12/2026: EVERY long video must
+Channel: Hoot & Zip (@HootAndZip since 16/12/2026; ex Wild Rank @WildRank_TV), YouTube ID UCE6icOTx09L4cguDtRUgyTg. English narration (original language); Portuguese subtitles + pt-BR title. Owner, 02/12/2026: EVERY long video must
 also have a Portuguese AUDIO track (videos 1 and 2 had one, from YouTube's automatic dubbing). After publishing, check in
 YouTube Studio > Languages that the pt dub exists/is published (needs the owner's Chrome); if it is missing after 48 h, report it.
 Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paulo, network "youtube".
