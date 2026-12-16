@@ -378,3 +378,4 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   Homem-Formiga 16, os outros entre 5 e 19.
 - Aprendizado: até aqui o duelo rende mais que os Poderes, e nenhum episódio animado passou de 121 views. O YouTube testa cada Short com um grupo pequeno
   e para; falta o dado do Studio (assistiu x deslizou) para confirmar se o problema é o primeiro segundo.
+- 16/12/2026 17:20 — Hoot & Zip: a pedido do dono, os 5 Poderes de 19 a 21/12 viraram rascunho no Metricool e os horários viraram duelos (a tarefa diária produz até 3 por dia). Thor vs Doom (19/12) agora termina antes do "próximo: Soldado Invernal". Novo primeiro quadro dos duelos: os dois bichos frente a frente com "A vs B", porque 80% pulavam no primeiro segundo.
