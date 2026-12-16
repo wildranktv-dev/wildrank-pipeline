@@ -46,6 +46,10 @@
      "ovo": "scared",
      "garrafa": "scared"
     }
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "peru"
    }
   },
   {
@@ -71,7 +75,10 @@
   {
    "who": "garrafa",
    "tone": "nervous, whispers",
-   "text": "Eu não! Eu já tenho DOIS asteriscos!"
+   "text": "Eu não! Eu já tenho DOIS asteriscos!",
+   "acao": {
+    "tipo": "tremer"
+   }
   },
   {
    "who": "peru",
@@ -109,6 +116,9 @@
      "ovo": "scared",
      "garrafa": "scared"
     }
+   },
+   "acao": {
+    "tipo": "tremer"
    }
   },
   {
@@ -135,6 +145,9 @@
     "fx": [
      "shake"
     ]
+   },
+   "acao": {
+    "tipo": "pular"
    }
   }
  ],

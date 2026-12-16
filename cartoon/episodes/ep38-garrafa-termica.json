@@ -89,6 +89,9 @@
     "fx": [
      "confetti"
     ]
+   },
+   "acao": {
+    "tipo": "pular"
    }
   },
   {
