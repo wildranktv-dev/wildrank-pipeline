@@ -362,3 +362,11 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Primeiros números (contagem pública, sem veredito antes de 48 h): duelo Hipopótamo vs Crocodilo 78 views em 17 h; Poderes da
   Vida Real entre 8 e 55 views. Inscritos: 25 (estável).
 - Aprendizado: as vozes mais expressivas falam mais devagar; roteiro de duelo passa a ter no máximo ~115 palavras.
+
+### 16/12/2026 — Geladeira da Vó: o carregador some, o Pudim desiste da fama e o leite guarda um segredo
+- Lote de 17/12: 12:00 ep40 "o carregador sumiu na casa da vó" (estreia do Celular), 18:00 ep39 "A Ceia da Vó, parte 6" (Pudim contra Peru), 21:00 ep41
+  "alguém guardou a caixa de leite VAZIA na geladeira" (estreia da Dona Leite). Não havia 3D para substituir.
+- Números: inscritos 72 → 78. Em 48 h, mediana do 2D 2.662 contra 1.361 do 3D. "A TV da vó ligada na novela" fechou 48 h com 12.546 views, recorde do canal.
+- Problema corrigido: o episódio do sofá de plástico (título "Quando...") não entrava na contagem de views; já tem 2.018 em 16,7 h.
+- Aprendizado: episódio com o neto como assunto do título fica na metade de baixo; objeto com segredo ou posto em disputa fica no topo. As partes 3 e 4 da Ceia
+  abriram ~35% abaixo da parte 2; a partir da parte 6 o título começa por uma verdade de toda ceia de família.

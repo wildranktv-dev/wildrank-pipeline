@@ -186,5 +186,15 @@
   "tone": "laughs",
   "speed_min": 1.1,
   "voice_name": "BR Larissa - Vibrant and Playful"
+ },
+ "celular": {
+  "tone": "dramatically",
+  "speed_min": 1.06,
+  "voice_name": "BR Bunty - Funny Best Friend"
+ },
+ "leite": {
+  "tone": "nervous",
+  "speed_min": 1.06,
+  "voice_name": "BR Livia - Warm, Expressive and C"
  }
 }

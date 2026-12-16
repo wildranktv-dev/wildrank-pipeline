@@ -32,5 +32,11 @@ nunca apagar entradas antigas.
   adicionais; anúncios só no nível completo.
 
 ## Registro
+- 16/12/2026 — busca dos últimos 7 dias: nenhuma regra nova do YPP ou de Shorts encontrada (a lista da SocialBee não traz nada de dezembro). Segue valendo
+  01/02/2027: 1.000 inscritos + 8.000 h ou 20 mi de views qualificadas de Shorts/90 d (Search Engine Journal, 11/08/2026).
+- 16/12/2026 — BRASIL (fato de 05/05/2026, ainda não registrado aqui): o Ministério da Justiça subiu a classificação indicativa do YouTube de 14 para 16
+  anos e citou a "Novela das Frutas" (personagens com cara infantil em histórias de assassinato, violência doméstica, drogas e ferimentos
+  detalhados). Canal: Geladeira da Vó. Risco: médio para o nicho, baixo para nós. O que fazemos: humor limpo, sem violência gráfica, faca, sangue ou
+  drama sensual; na Ceia, "cortar" o pudim/peru fica só na fala, nunca na imagem. Fontes: Olhar Digital e CNN Brasil.
 - 15/12/2026 — arquivo criado. Fontes: TechCrunch 20/07/2026 e Tubefilter 13/07/2026 (conteúdo não autêntico, 3
   grupos); eMarketer e Metricool (mudanças do YPP em fev/2027); AIR Media-Tech (linha do tempo de 2026).

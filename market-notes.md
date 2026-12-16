@@ -358,3 +358,15 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
   readable from this session: a Studio > Investigação scan is due in the next Chrome session).
 - Adopt: numbered parts with a concrete open question; sequel of a proven hit. Avoid: meme audio (breaks the series' voice),
   adult/romantic microdrama tropes, any other channel's characters or lines.
+
+## 16/12/2026 — Geladeira da Vó (daily run)
+- Non-human AI dramas (DataEye via 36Kr, 10/07/2026): 7 in TikTok's top 20 short dramas in the week of 15–21/06, all top 3 on 29/06; hooks are
+  novelty + melodrama (betrayal, revenge). Critics call them "AI slop". → Adopt: serial parts, one open question per chapter. Avoid: betrayal/romance plots.
+- **Brazil, 05/05/2026 (Olhar Digital; also CNN Brasil):** the Ministry of Justice raised YouTube's age rating from 14 to 16 and cited "Novela
+  das Frutas" as an example: child-friendly looking characters with murder, domestic violence, drugs and detailed injuries. → Talking food that LOOKS
+  for kids is under watch in Brazil; our clean family humor is the protection (logged in policy-watch.md).
+- Tool-maker guides (aituber.app, vendor, no external data: weak): stakes said in the first 3 s, 30–60 s, same cast and voices, unresolved ending.
+  Our episodes already follow it.
+- No specific December breakout of talking objects in Brazil found by web search; YouTube pages are not readable from this session, so a Studio >
+  Investigação scan is still due in the next Chrome session.
+- Adopt today: whodunit among house objects (carregador), secret told straight to the viewer in line 1 (leite). Our own characters and lines.

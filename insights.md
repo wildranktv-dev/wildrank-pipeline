@@ -637,3 +637,28 @@ Dashboard: https://claude.ai/artifact/QJ6Yz4mwVgcYyAokSBcjQg (Metricool data lag
 - **Decision:** (1) keep the owner's cadence until the 48 h read; (2) duel scripts are capped at ~115 spoken words (about 65 s);
   (3) on 16/12 and 17/12 compare powers vs duel at 48 h: if powers stay below half the duel's views, propose to the owner that the
   19–21/12 powers slots become duels; (4) keep the duel queue order (proven demand).
+
+## Geladeira da Vó — 2026-12-16 (daily run: ep39–41 for 17/12)
+- Sources: geladeira_velocity.csv / geladeira_views.csv (public counts 16/12 ~07:48 UTC), geladeira_analytics.csv (API, lags), Metricool
+  YTEV01 (subscribers 72 on 15/12 → 78 on 16/12, day still open). No new Studio rows ("viewed vs swiped" refresh still due).
+- **2D vs 3D at 48 h, second read (n = 6 x 9):** 2D median 2,662 vs 3D 1,361 = 2.0x (yesterday 2.5x with n = 3). The range inside 2D is huge
+  (1,244 to 12,546): the style lifts the ceiling, the premise decides.
+- Top at 24 h: novela 9,720, controle 2,893, Ceia p1 2,006, lata 1,966. Bottom: doce escondido 1,022, Ceia p3 1,047, wi-fi 1,128,
+  "leva um pouquinho" 1,220, neto olhando 1,273. Judged at 48 h only: novela 12,546 (best), "leva um pouquinho" 1,244 (worst 2D).
+- **Pattern:** all 3 episodes whose TITLE is about the neto wanting something (ep25, ep29, ep35) are in the bottom half; the top is an
+  object with a job in dispute or a secret. The neto works as the antagonist of an object, not as the subject (small n: 3).
+- Engaged views / views separates them better than average % viewed: novela 0.47, 3 da manhã 0.48, controle 0.48, Ceia p1 0.45 vs neto olhando 0.33.
+  It is not enough alone ("leva" 0.45, tomate 0.47 stayed low). Subs per 1,000 views: novela 1.9, 3 da manhã 1.9, Ceia p1 1.8,
+  controle 0.8, neto 0.8; best converters are still small 3D ones (luz 4.8, pudim 3.6, tomate 2.8).
+- Early, NOT judged (< 48 h): sofá de plástico 2,018 at 16.7 h (title "Quando..."), "fecha essa geladeira" 1,513 at 6 h (4th best of all at
+  that age). ep32 was missing from every table: geladeira_views.py only counted titles starting with "POV". Fixed today (it matches the episode
+  titles); its first hours were not recorded, the 48 h point will be (17/12 12:00).
+- **Arc alarm:** views at 9 h: p1 1,431, p2 1,617, p3 1,041, p4 1,026. Two chapters in a row below ~1,200 → yesterday's plan applied
+  without waiting for p5: from p6 the title and line 1 open with a universal truth of the ceia, arc label only at the end
+  (`exp: verdade-no-título`). If p5–p7 stay below 1,200 at 9 h, shorten: merge the weakest chapters before 24/12.
+- Experiments: `exp: abertura` CLOSED, no winner (48 h: 12,546 / 1,914 / 1,244). `exp: curto` (ep29) 1,137 at 39 h: read at 48 h today, next run.
+  `exp: quando` (ep32) read 17/12. `exp: sequencia` (ep37) airs today 12:00.
+- **Decision (17/12 batch):** 12:00 sala, an object in crisis and a whodunit (carregador; Celular debut); 18:00 Ceia p6 (Pudim vs Peru, twist:
+  the star is the first one cut); 21:00 fridge, an object with a secret (empty milk carton; loop ending). Every 12:00/21:00 star is an object.
+- Production/QA: 38.1 s, 43.3 s, 41.3 s; audio −16 to −17 dB; no re-render. New in render2d: cast `from` (a character appears only from line N: reveals),
+  `dx/dy/dz` nudges, `button_mood`, background props hidden when the same food acts. Voices written to cast.json (Celular = Bunty, Leite = Livia).

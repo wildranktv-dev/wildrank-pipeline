@@ -279,12 +279,13 @@
 "desc": "caixinha nervosa: vive com medo de passar do prazo",
 "group": "Geladeira",
 "img": "img/22.webp",
-"voice": "",
-"audio": "",
-"line": "",
-"ep": "",
-"onair": false,
-"approved": ""
+"voice": "Livia - Warm, Expressive and C",
+"audio": "voz/leite.mp3",
+"line": "Tá bom! Me beberam TODA e me guardaram de VOLTA!",
+"ep": "ep41-leite-vazio",
+"onair": true,
+"approved": "",
+"from": "2026-12-17T21:00:00-03:00"
 },
 {
 "n": 23,
@@ -606,12 +607,13 @@
 "desc": "a bateria é o humor dele: 100% elétrico, 1% morrendo",
 "group": "Crianças de hoje",
 "img": "img/47.webp",
-"voice": "",
-"audio": "",
-"line": "",
-"ep": "",
-"onair": false,
-"approved": ""
+"voice": "Bunty - Funny Best Friend",
+"audio": "voz/celular.mp3",
+"line": "UM POR CENTO! Cadê o CARREGADOR?!",
+"ep": "ep40-carregador-sumiu",
+"onair": true,
+"approved": "",
+"from": "2026-12-17T12:00:00-03:00"
 },
 {
 "n": 48,
@@ -632,7 +634,7 @@
 "desc": "o mais procurado da casa: ninguém sabe onde está",
 "group": "Crianças de hoje",
 "img": "img/49.webp",
-"voice": "",
+"voice": "aparece sem fala no ep40",
 "audio": "",
 "line": "",
 "ep": "",

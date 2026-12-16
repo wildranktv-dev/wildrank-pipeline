@@ -318,5 +318,15 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; subscribers 25 (flat vs 14/12); first Hoot & Zip numbers (public counts): duel hz01 78 views in 17.2 h (4.5/h), powers median 0.7/h (Thor 55 in 23.7 h, Ant-Man 11, Invisible Woman 8, Falcon 11, Thing 9); not judged before 48 h; 49 uploads of the last 14 days = 22758 views"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "04:55",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 78,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep39-41 (2D) for 17/12 (slots empty, no 3D left); subscribers 72 -> 78; 2D median at 48 h 2662 (n=6) vs 3D 1361 (n=9); novela 12546 at 48 h (record); Ceia p3 and p4 ~1030 at 9 h (p2 1617)"
  }
 ]
