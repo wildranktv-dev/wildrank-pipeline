@@ -700,3 +700,11 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   conflito — nada de quadro escuro, plano parado ou personagem só olhando; (3) premissas de um personagem só
   (limão, tomate, sorvete novo) só quando o objeto é universal; (4) continuar a Ceia como está (meio da tabela, mas
   fideliza). Revisar de novo com os números de 23/12.
+
+## Hoot & Zip — 16/12/2026 17:00: Studio "continuaram a ver x ignoraram" (lido no Chrome do dono)
+- Poderes: Thor 46,0%, Homem-Formiga 44,4%, Loki 8,3% (124 views mesmo assim). Duelos: Hipopótamo vs Crocodilo 20,5%,
+  Texugo vs Cobra 19,0%. Antigos: tubarão 15,8% (857 views), avestruz 32,5%. Meta 55%: nenhum chega.
+- Leitura: a taxa de "continuaram" não acompanha as views (o tubarão tem a pior taxa e o maior número). Os duelos rendem
+  mais views por hora (2,0–2,2/h contra mediana ~0,5/h dos Poderes, exceto Loki 4,4/h), mas perdem 80% no 1º segundo:
+  o primeiro quadro do duelo (estúdio com os dois apresentadores) não diz o que é. Decisão: no próximo duelo, o 1º
+  quadro já mostra os dois bichos frente a frente com "X vs Y" grande, sem o estúdio; medir de novo em 48 h.
