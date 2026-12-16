@@ -75,6 +75,13 @@ outros núcleos, cada um com seu elenco (personagens fixos, voz fixa, mesmo tra�
    diva com ciúme de quem chega; o Refri esperando o Natal.
 5. **A vó é força da natureza, não juíza de todo final**: ela pode causar o problema, aparecer no meio, ou nem
    aparecer. Final com veredito da vó: no máximo 1 a cada 4 episódios.
+6. **O assunto dos avulsos é um objeto** (dono aprovou em 16/12/2026): 12:00 e 21:00 giram em torno de um objeto ou
+   alimento com um segredo ou um posto em disputa (TV, controle, lata, leite vazio). O neto e a neta aparecem como quem
+   atrapalha o objeto, não como assunto do título: ep25, ep29 e ep35 fizeram 1.273 / 1.128 / 1.022 views em 24 h.
+7. **Título e 1ª fala dos capítulos de arco** (dono aprovou em 16/12/2026, a partir da parte 6 da Ceia): começam por uma
+   verdade que toda família reconhece ("na ceia todo mundo só pensa no pudim"); o nome do arco e a parte vêm só no fim do
+   título. Rever com os números: se as partes 6 e 7 não passarem de ~1.200 views em 9 h (partes 3 e 4: ~1.030), a revisão
+   diária propõe outra mudança.
 
 ## Finais (o campo "ending" do episódio) — nunca o mesmo tipo de um dos 2 episódios anteriores
 - gancho — a história continua na próxima parte (o normal dentro de um arco)

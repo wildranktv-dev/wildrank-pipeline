@@ -23,3 +23,6 @@ Nenhum 3D foi substituído: os horários estavam vazios.
 **Regras do YouTube:** nada novo nos últimos 7 dias. Registrado o caso brasileiro da "Novela das Frutas" (policy-watch.md): seguimos com humor limpo.
 
 **Precisa do dono:** nada urgente. Quando houver uma sessão com o Chrome, ler no Studio "visualizaram x deslizaram" e a aba Investigação.
+
+**13:15 — o dono respondeu "pode seguir com a sugestão":** as duas decisões viraram regra na bíblia da série (itens 6 e 7). A leitura
+do Studio continua pendente: esta sessão roda na nuvem, sem o Chrome do dono.
