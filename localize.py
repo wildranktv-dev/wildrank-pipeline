@@ -246,6 +246,12 @@ def main():
         pl = series.get(slug) or (raw_pl.get("_hzp") if slug.startswith("hzp") else raw_pl.get("_hz"))
         if pl:
             add_to_playlist(vid, pl)
+    # Videos whose YouTube title differs from the episode JSON (e.g. hz01): exact YouTube title -> "_hz"/"_hzp"/title.
+    raw_pl = json.loads(Path("playlists.json").read_text())
+    for yt_title, key in raw_pl.get("_titles", {}).items():
+        vid = videos.get(yt_title.strip())
+        if vid:
+            add_to_playlist(vid, raw_pl.get(key, key))
     save_state()
     print(f"state: {len(done)} videos done, {len(in_pl)} playlist entries")
 

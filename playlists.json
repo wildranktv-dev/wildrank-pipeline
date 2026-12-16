@@ -8,5 +8,8 @@
  "lion-vs-tiger": "Animal Face-Offs (A vs B)",
  "best-jumpers": "Animal Jump Records",
  "_hz": "Who Would Win? Animal Duels (Hoot & Zip)",
- "_hzp": "Real-Life Superpowers: Animals with Hero Powers"
+ "_hzp": "Real-Life Superpowers: Animals with Hero Powers",
+ "_titles": {
+  "Hippo vs Crocodile: Who Would Win? #shorts": "_hz"
+ }
 }
