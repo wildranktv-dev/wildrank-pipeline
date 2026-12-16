@@ -7,3 +7,12 @@
 - Navegador certo: o mesmo deviceId de antes (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
 
 Precisa do dono: nada agora. Se o início atrasado se repetir, vale rever os horários da tarefa.
+
+# Hoot & Zip — áudio em português — 16/12/2026, execução das 14:06
+
+- **Gorilla vs Grizzly Bear** (M7_WMyjvvTQ): apareceu no Studio por volta das 14:11. Idioma definido como Inglês, nossa faixa `hz03-gorilla-vs-grizzly_pt_audio.m4a` carregada antes
+  de existir dublagem automática em português (nada a eliminar) e "Publicado" às 14:21. Agendado para ficar público hoje às 16:00; data e hora conferidas depois de guardar.
+- Conferidos os 11 Shorts públicos de 14 a 16/12: todos em Inglês, com a nossa faixa "Carregada / Publicado".
+- Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
+
+Precisa do dono: nada.
