@@ -174,6 +174,7 @@ def main():
                               json={"snippet": {"title": title}, "status": {"privacyStatus": "public"}})
             r.raise_for_status()
             pl_ids[title] = r.json()["id"]
+            pl_items[pl_ids[title]] = set()  # brand new: nothing to list yet (listing right away returns 404)
             print(f"   created playlist {title}")
         return pl_ids[title]
 
