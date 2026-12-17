@@ -395,3 +395,7 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
 - YouTube anunciou em 23/09/2026 a função "séries" para Shorts, para canais do Programa de Parcerias (segundo a mesma página; não confirmado em fonte oficial). → Usar na
   novela quando o canal entrar no programa; até lá, playlist em ordem.
 - Evitar: continuação de sucesso sem premissa nova (nossa "novela voltou" fez 1.075 em 15 h contra 8.782 do original).
+
+## 17/12/2026 — Hoot & Zip (busca rápida na web; YouTube não abre nesta sessão)
+- A busca por "who would win" animado em dezembro não trouxe números de views utilizáveis. A ordem dos duelos continua vindo da pesquisa no Studio de 13/12 (Águia vs Coruja 2,8 mi, Onça vs
+  Jacaré 97 mi com filmagem real, Rinoceronte vs Hipopótamo 7,2 mi). Próxima leitura de mercado: sessão com Chrome (Studio > Investigação).

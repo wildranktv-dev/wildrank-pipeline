@@ -381,3 +381,10 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Aprendizado: até aqui o duelo rende mais que os Poderes, e nenhum episódio animado passou de 121 views. O YouTube testa cada Short com um grupo pequeno
   e para; falta o dado do Studio (assistiu x deslizou) para confirmar se o problema é o primeiro segundo.
 - 16/12/2026 17:20 — Hoot & Zip: a pedido do dono, os 5 Poderes de 19 a 21/12 viraram rascunho no Metricool e os horários viraram duelos (a tarefa diária produz até 3 por dia). Thor vs Doom (19/12) agora termina antes do "próximo: Soldado Invernal". Novo primeiro quadro dos duelos: os dois bichos frente a frente com "A vs B", porque 80% pulavam no primeiro segundo.
+
+### 17/12/2026 — Hoot & Zip: três duelos novos e a abertura que mostra os dois bichos
+- Agendados: Águia vs Coruja (18/12 16:00), Onça vs Jacaré (19/12 16:00) e Rinoceronte vs Hipopótamo (19/12 21:00), todos privados até o áudio em português.
+- Mudança: o primeiro quadro já traz os dois animais e "A vs B" grande; os apresentadores só entram na 2ª fala. As ações acontecem na tela (a coruja derruba a águia do poleiro,
+  a onça pula na água, o rinoceronte ataca para o lado errado).
+- Números: 25 inscritos (igual desde 14/12). Duelos 103 views em 48 h (Hipopótamo vs Crocodilo), 53 em 39 h e 28 em 17 h; mediana 1,6 view/h contra 0,5/h dos Poderes.
+- Aprendizado: o duelo rende mais, mas tudo para de crescer depois de 24 a 40 h. O teste do primeiro quadro fecha em 20 e 21/12.

@@ -728,3 +728,17 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Production/QA: 45.5 s, 48.4 s, 44.1 s; audio −16.2 to −16.5 dB. They run longer than planned (v3 creative is slow): next batch aims at ≤ 340 characters.
   ep42 was voiced twice: the first voice found for the Arroz was "Curt – Midwestern Storyteller" (probably not a native accent), replaced by a Brazilian one.
   New in render2d: action `diminuir` (someone leans in and takes a piece; the Bolo shrinks in 3 steps to a crumb), cast `hang`, shot `zoom`.
+
+## Hoot & Zip — daily run 17/12/2026: third duel read and decision
+- Sources: metrics/hootzip_velocity.csv (public counts 17/12 09:14 BRT), Metricool YTEV01 (25 subscribers, flat since 14/12), Studio swipe rows of 16/12 (no Chrome
+  in this session, nothing newer).
+- Duels: hz01 103 at 48 h (85 at 24 h, 1.6/h at 65 h), hz02 46 at 24 h (53 at 39 h, 1.3/h), hz03 28 at 17 h (1.7/h). Median 1.6/h (n = 3).
+- Powers: median 0.5/h (n = 11), median 14 views at 24 h; Loki is the outlier (123 at 24 h, 125 at 45 h: it stopped). hz01 also stopped (101 at 41 h, 103 at 65 h).
+- **Reading:** duels still beat Powers about 3x per hour, but each new duel starts lower than the previous one (85, then 46 at 24 h) and everything stops after ~24-40 h. Only hz01 has
+  closed 48 h, so this is not a trend yet. No animated episode passed 125 views.
+- **Decision:** (1) duels only, as the owner decided; (2) `exp: first frame` starts with hz05: from the first frame both animals and "A vs B", no studio. hz01-hz04 are the
+  control (hz01 20.5% and hz02 19.0% "continued"). Read hz05 at 48 h (20/12 16:00) and hz06-hz07 on 21/12; bar: >= 35% continued. If three duels stay under 25%, the opening was not the
+  problem: next variable is length (<= 35 s); (3) shots are now acted (swoop, knock, leap, charge) through the new "play" shot in powers_common.
+- Production: hz05 61.0 s (115 words), hz06 59.6 s (116), hz07 55.9 s (109). Audio -16.3 to -17.0 dB, PT track same length as the video in all three. Each was voiced once; hz05 and hz07
+  were re-rendered with the same audio (BOO timing, horn at the frame edge).
+- pt-BR title/description: duels now carry `title_pt` / `description_pt` (from hz05 on) and localize sets them once the Short is public, sending the audio language back unchanged.
