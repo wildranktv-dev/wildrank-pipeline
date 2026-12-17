@@ -196,5 +196,15 @@
   "tone": "nervous",
   "speed_min": 1.06,
   "voice_name": "BR Livia - Warm, Expressive and C"
+ },
+ "passa": {
+  "voice_name": "BR Lucinda - Earthy and Wise",
+  "tone": "mischievously",
+  "speed_min": 1.07
+ },
+ "bolo": {
+  "voice_name": "BR Davi - Deep timbre, Natural sp",
+  "tone": "dramatically",
+  "speed_min": 1.07
  }
 }
