@@ -258,10 +258,10 @@ def hab_opensea(K):
     return fn
 
 
-def front_water(K, y0=930):
+def front_water(K, y0=930, col=(0.2, 0.46, 0.66)):
     def fn(c, t, s):
         pts = [(x, y0 + 12 * math.sin(x / 55 + t * 3)) for x in range(-20, K.W + 60, 24)]
-        D.shape(c, pts + [(K.W + 40, K.H + 20), (-20, K.H + 20)], (0.2, 0.46, 0.66), 4, s + 80)
+        D.shape(c, pts + [(K.W + 40, K.H + 20), (-20, K.H + 20)], col, 4, s + 80)
         for k in range(8):
             y = y0 + 60 + k * 42
             x = (k * 173 - t * 60) % (K.W + 200) - 100
