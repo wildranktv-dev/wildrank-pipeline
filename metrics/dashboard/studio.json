@@ -348,5 +348,15 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; ep42-44 (2D) for 18/12 (slots empty, no 3D left); subscribers 78 -> 86; 2D median at 48 h 1618 (n=10) vs 3D 1361 (n=9); sofa de plastico 3007 at 39 h; Ceia p5 1203 at 9 h (p3-p4 ~1030)"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "09:58",
+  "channel": "hootzip",
+  "source": "metricool",
+  "subscribers": 25,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; subscribers 25 (flat since 14/12); public counts 09:14: duels hz01 103 at 48 h, hz02 53 at 39 h, hz03 28 at 17 h (median 1.6/h); powers median 0.5/h; 57 uploads of the last 14 days = 23115 views"
  }
 ]
