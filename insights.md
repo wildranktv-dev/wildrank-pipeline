@@ -708,3 +708,23 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   mais views por hora (2,0–2,2/h contra mediana ~0,5/h dos Poderes, exceto Loki 4,4/h), mas perdem 80% no 1º segundo:
   o primeiro quadro do duelo (estúdio com os dois apresentadores) não diz o que é. Decisão: no próximo duelo, o 1º
   quadro já mostra os dois bichos frente a frente com "X vs Y" grande, sem o estúdio; medir de novo em 48 h.
+
+## Geladeira da Vó — 2026-12-17 (daily run: ep42–44 for 18/12)
+- Sources: geladeira_velocity.csv / geladeira_views.csv (public counts 17/12 ~06:23 UTC), geladeira_analytics.csv (API, lags), Studio swipe rows of
+  16/12, Metricool YTEV01 (subscribers 78 on 16/12 → 86 on 17/12; the day had just started when read).
+- **2D vs 3D at 48 h, third read (n = 10 x 9):** median 1,618 vs 1,361 = 1.2x (2.5x with n = 3, 2.0x with n = 6). The early gap came from three
+  strong premises, not from the style alone. At 24 h: 1,772 (n = 13) vs 1,271 (n = 6). The ceiling is still 2D (12,546); the floor is the same.
+- Judged at 48 h, best: novela 12,546, controle 3,643, Ceia p1 3,410, lata 2,402. Worst 2D: doce escondido 1,038, Ceia p3 1,072, wi-fi 1,137.
+- Retention does not explain reach: wi-fi has 139% average viewed and 1.8 subs/1,000 but stayed at 1.1k; lata has 60% and reached 2.4k. "Viewed vs
+  swiped" (Studio 16/12) does: novela 73%, sofá 66%, lata 64% vs neto olhando 39%. The first second and a recognisable object decide distribution.
+- Subs per 1,000 views (API): doce 4.1, Ceia p3 3.8, Ceia p1 1.7, novela 1.4, controle 0.8. The small videos convert as well or better (tiny counts: 2–6 subs each).
+- Early, NOT judged: sofá de plástico 3,007 at 39 h and still climbing (+823 since 24 h); "fecha essa geladeira" 2,044 at 30 h; "já tô indo" 1,137 at 6 h;
+  novela voltou (sequel) 1,075 at 15 h, 8x below the original at the same age.
+- **Arc:** views at 9 h: p1 1,427, p2 1,613, p3 1,042, p4 1,025, p5 1,203. p5 recovers a little (new character on screen); still under p1–p2. p6 airs today (first with
+  the truth-first title). No merge of chapters yet: decide with p6 and p7 at 9 h (bar: 1,200).
+- Experiments: `exp: curto` CLOSED (1 episode, 1,137 at 48 h, below the 2D median; no sign in favour). `exp: quando`: second test in ep43. `exp: sequencia` closes 18/12.
+- **Decision (18/12 batch):** three universal objects, lit and in action in frame 1, each with a job in dispute: the bag of bags (12:00), raisins in the
+  Christmas rice (18:00, the arc chapter carried by the most argued food of the ceia), the last slice of cake that keeps shrinking (21:00). No sequels until one is proven.
+- Production/QA: 45.5 s, 48.4 s, 44.1 s; audio −16.2 to −16.5 dB. They run longer than planned (v3 creative is slow): next batch aims at ≤ 340 characters.
+  ep42 was voiced twice: the first voice found for the Arroz was "Curt – Midwestern Storyteller" (probably not a native accent), replaced by a Brazilian one.
+  New in render2d: action `diminuir` (someone leans in and takes a piece; the Bolo shrinks in 3 steps to a crumb), cast `hang`, shot `zoom`.

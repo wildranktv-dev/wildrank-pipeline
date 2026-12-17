@@ -32,6 +32,9 @@ nunca apagar entradas antigas.
   adicionais; anúncios só no nível completo.
 
 ## Registro
+- 17/12/2026 (Geladeira da Vó) — busca dos últimos 7 dias: nada novo para Shorts. Linha do tempo da AIR Media-Tech (atualizada em 10/12): desde 04/12/2026 faixas de
+  MÚSICA 100% feitas por IA saem da divisão de receita de assinaturas (anúncios continuam). Risco baixo: não lançamos música; a trilha dos episódios é gerada por código.
+  Quem já é parceiro precisa aceitar os termos novos até 31/01/2027 (não é o nosso caso ainda). Sino do Studio não conferido (sem Chrome).
 - 16/12/2026 (Hoot & Zip) — busca rápida: só aparecem as mudanças do YPP já registradas (blog do YouTube e imprensa, ago/2026, valendo em 01/02/2027).
   Nada novo encontrado; nenhum ajuste. Sino de avisos do Studio não conferido (sem Chrome nesta sessão).
 - 16/12/2026 — busca dos últimos 7 dias: nenhuma regra nova do YPP ou de Shorts encontrada (a lista da SocialBee não traz nada de dezembro). Segue valendo

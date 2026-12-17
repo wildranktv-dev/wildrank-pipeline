@@ -206,5 +206,20 @@
   "voice_name": "BR Davi - Deep timbre, Natural sp",
   "tone": "dramatically",
   "speed_min": 1.07
+ },
+ "arroz": {
+  "voice_name": "BR Sergio - Deep, Resonant and Cl",
+  "tone": "dramatically",
+  "speed_min": 1.07
+ },
+ "sacola": {
+  "voice_name": "BR Bianca - Raspy and Animated",
+  "tone": "cheerfully",
+  "speed_min": 1.07
+ },
+ "chique": {
+  "voice_name": "BR Zara - Elegant and Smooth",
+  "tone": "dramatically",
+  "speed_min": 1.07
  }
 }

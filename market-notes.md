@@ -385,3 +385,13 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
   reconhecível, e "parte N" na novela. Copiar só o formato, nunca piada, personagem ou bordão de outro canal.
 - Sino do Studio (16/12): só conquistas (2.000 views, 25 gostos, 50 inscritos), dicas (efeitos de Shorts, Promover) e
   o resumo do criador. Nenhum aviso de regras, direitos autorais ou monetização.
+
+## 17/12/2026 — Geladeira da Vó (busca na web; YouTube e TikTok não abrem nesta sessão)
+- Natal no Brasil: "uva-passa no arroz" aparece como assunto próprio (páginas de busca do TikTok só para "não coloca uva passa no arroz", "meme uva passa" e "piada
+  da uva passa"; vídeo no YouTube "Por Que o Brasil Briga por Isso Todo Ano"). Não há números de views abertos: é sinal de tema, não de tamanho. → Adotar: a parte 7 da
+  Ceia abre com essa briga, com personagens e piadas nossos.
+- Séries curtas (clip-short.com, guia de 2026): episódio de 60 a 120 s nos apps, gancho nos primeiros 3 a 10 s (conselho comum, não regra medida), final em aberto. A
+  mesma página diz que drama de IA ultra-realista tem a menor disposição a pagar e que um visual ilustrado constante é um começo mais seguro. → Nosso traço 2D fixo segue certo.
+- YouTube anunciou em 23/09/2026 a função "séries" para Shorts, para canais do Programa de Parcerias (segundo a mesma página; não confirmado em fonte oficial). → Usar na
+  novela quando o canal entrar no programa; até lá, playlist em ordem.
+- Evitar: continuação de sucesso sem premissa nova (nossa "novela voltou" fez 1.075 em 15 h contra 8.782 do original).
