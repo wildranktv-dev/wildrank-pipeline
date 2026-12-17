@@ -26,7 +26,7 @@ Precisa do dono: opcional. Para não perder o 12:00, abrir o vídeo no Studio > 
 - **Real-Life Captain America** (7syRBAbXZkI): a nossa faixa, carregada às 10:09, já estava "Publicado". Como o horário das 12:00 tinha passado, ficou **público por volta das 15:00**, cerca de 3 h depois do previsto.
 - **Polar Bear vs Hippo** (sDCRZnVnoPg): idioma definido como Inglês, dublagem automática em português eliminada, nossa faixa `hz04-polar-bear-vs-hippo_pt_audio.m4a`
   carregada por volta das 15:02 e "Publicado" às 15:23 (cerca de 20 minutos). **Agendado para ficar público hoje às 16:00**; data e hora conferidas depois de guardar.
-- Conferidos os 13 Shorts públicos de 14 a 16/12 (horário de Brasília): todos em Inglês, com a nossa faixa "Carregada / Publicado".
+- Conferidos os 14 Shorts públicos de 14 a 16/12 (horário de Brasília): todos em Inglês, com a nossa faixa "Carregada / Publicado".
 - O início atrasou de novo (marcado para 14:06, começou às 14:57; em 16/12 também houve um atraso, de 10:06 para 13:10).
 - Os dois vídeos de hoje aparecem só em SD no Studio, inclusive o Captain America cerca de 5 h depois do upload. A causa não foi verificada.
 - Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
