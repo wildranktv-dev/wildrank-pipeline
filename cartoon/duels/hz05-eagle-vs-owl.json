@@ -1,0 +1,126 @@
+{
+ "slug": "hz05-eagle-vs-owl",
+ "title": "Eagle vs Owl: Who Would Win? #shorts",
+ "title_pt": "Águia vs Coruja: quem venceria? #shorts",
+ "description_pt": "Águia contra coruja: quem venceria? De dia é uma história, de noite é outra. E o Prof. Hoot É uma coruja.\n\nOs fatos:\n• Águia-careca: 3 a 6,3 kg e cerca de 2 m de envergadura. Corujão-orelhudo: cerca de 1 a 1,6 kg (Cornell Lab).\n• Em 22/02/2021, às 21h25, uma câmera em Pittsburgh filmou um corujão derrubando uma águia-careca do poleiro (CBS Pittsburgh). A águia ficou bem.\n• O voo das corujas é quase silencioso (American Bird Conservancy).\n• Corujões costumam usar ninhos feitos por outras espécies (Cornell Lab).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "twist",
+ "names_en": {
+  "eagle": "BALD EAGLE",
+  "owl": "HORNED OWL"
+ },
+ "note": "Duel 5 (promised at the end of hz04). Gag: Hoot swears he is impartial while waving a TEAM OWL flag; night falls and the real owl wins the second half, then moves into Zip's desk as a nest. Honest verdict: it depends (eagle by day, owl by surprise at night). Voices: eagle = Arnold (big, crisp), owl = Callum (husky whisper).",
+ "sources": [
+  "Cornell Lab, All About Birds, Bald Eagle ID: 3000-6300 g, wingspan 204 cm",
+  "Cornell Lab, All About Birds, Great Horned Owl ID: 985-1585 g; life history: usually adopts a nest built by another species, most active at night",
+  "CBS Pittsburgh (28 Feb 2021): Hays bald eagle knocked from roost by great horned owl, video stamp 2/22/2021 21:25:58; the eagle 'seemed to be fine'",
+  "American Bird Conservancy, 'Silent Hunters': the flight of owls is nearly silent",
+  "WTOP (Jan 2020): great horned owls take up residence in a bald eagle nest, Blackwater NWR, Maryland"
+ ],
+ "facts": [
+  "Bald eagles weigh 3-6.3 kg with a wingspan of about 2 m; great horned owls weigh about 1-1.6 kg.",
+  "On 22 Feb 2021 at 9:25 pm a nest camera in Pittsburgh filmed a great horned owl knocking a bald eagle off its roost (the eagle seemed fine).",
+  "Owl flight is nearly silent.",
+  "Great horned owls usually adopt a nest built by another species, sometimes an eagle's."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "eagle": {
+   "voice_id": "VR6AewLTigWG4xSOukaG",
+   "speed": 1.1
+  },
+  "owl": {
+   "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "EAGLE versus OWL! My money's on the EAGLE! Sorry, Professor!",
+   "text_pt": "ÁGUIA contra CORUJA! Meu dinheiro tá na ÁGUIA! Foi mal, Professor!"
+  },
+  {
+   "who": "hoot",
+   "tone": "offended, sarcastic",
+   "text": "I am an owl. And I am COMPLETELY impartial.",
+   "text_pt": "Eu sou uma coruja. E sou TOTALMENTE imparcial."
+  },
+  {
+   "who": "eagle",
+   "tone": "proud, dramatically",
+   "text": "Two METERS of wings! Up to six kilos! Versus... a pillow with eyes.",
+   "text_pt": "Dois METROS de asas! Até seis quilos! Contra... um travesseiro com olhos."
+  },
+  {
+   "who": "owl",
+   "tone": "calm, whispers",
+   "text": "One and a half kilos. Keep talking.",
+   "text_pt": "Um quilo e meio. Continua falando."
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, shouts",
+   "text": "FOUR times heavier! EASY money!",
+   "text_pt": "QUATRO vezes mais pesada! Dinheiro FÁCIL!"
+  },
+  {
+   "who": "hoot",
+   "tone": "mischievously, whispers",
+   "text": "In daylight? Yes, the eagle wins. But Zip... what time is it?",
+   "text_pt": "De dia? Sim, a águia ganha. Mas Zip... que horas são?"
+  },
+  {
+   "who": "eagle",
+   "tone": "gasps, nervous",
+   "text": "Hey! Who turned off the SUN?",
+   "text_pt": "Ei! Quem apagou o SOL?"
+  },
+  {
+   "who": "owl",
+   "tone": "whispers, mischievously",
+   "text": "Owls fly almost silently... [shouts] BOO!",
+   "text_pt": "Coruja voa quase em silêncio... [shouts] BU!"
+  },
+  {
+   "who": "eagle",
+   "tone": "screaming, gasps",
+   "text": "WHOOOA! My PERCH!",
+   "text_pt": "UOOOU! Meu POLEIRO!"
+  },
+  {
+   "who": "hoot",
+   "tone": "excited",
+   "text": "It really happened! Pittsburgh, 2021: a camera filmed an owl knocking an eagle off its roost.",
+   "text_pt": "Aconteceu de verdade! Pittsburgh, 2021: uma câmera filmou uma coruja derrubando uma águia do poleiro."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically, proud",
+   "text": "Verdict: eagle by day, owl by night. And these owls usually move into someone else's nest.",
+   "text_pt": "Veredito: águia de dia, coruja de noite. E essas corujas costumam morar no ninho dos outros."
+  },
+  {
+   "who": "zip",
+   "tone": "crying, confused",
+   "text": "So I HALF won? Then where's... my DESK?",
+   "text_pt": "Então eu ganhei METADE? Então cadê... a minha MESA?"
+  },
+  {
+   "who": "owl",
+   "tone": "calm, smug",
+   "text": "Cozy. I live here now.",
+   "text_pt": "Aconchegante. Eu moro aqui agora."
+  }
+ ],
+ "module": "cartoon/duels/hz05-eagle-vs-owl.py"
+}

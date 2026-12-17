@@ -448,6 +448,364 @@ def polar(c, x, yb, s, expr, seed, t=0.0, swim=False, hot=False):
         C.sweat(c, hx + 135 * s, hy - 50 * s, s, 3, seed + 80)
 
 
+# ---------- duels 5-7 (17/12/2026): bald eagle, great horned owl, jaguar, caiman, white rhino ----------
+def _tk():
+    return min(1.0, B.TALK) if (B.TALK is not None and B.TALK > 0.12) else 0.0
+
+
+def _lerp2(a, b2, k):
+    return [(p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k) for p, q in zip(a, b2)]
+
+
+def _wing(c, x, y, side, k, s, col, tipcol, seed, up=0.0):
+    """Bird wing from the shoulder (x, y): k = 0 folded along the body .. 1 wide open with finger feathers; up lifts the tip."""
+    fold = [(0, -10), (34, 30), (44, 110), (26, 190), (8, 200), (-4, 190), (-8, 170), (-12, 120), (-14, 60), (-10, 20)]
+    wide = [(0, -20), (110, -70), (230, -78), (322, -30), (296, 2), (268, 22), (222, 46), (150, 66), (80, 76), (10, 70)]
+    pts = []
+    for px, py in _lerp2(fold, wide, k):
+        a = -up * (px / 320.0)
+        pts.append((x + side * px * s, y + (py + a * 190) * s))
+    if k > 0.5:  # finger feathers at the tip
+        tx, ty = pts[2]
+        for j in range(4):
+            a = -0.42 + 0.3 * j - up * 0.55
+            L = (112 - 10 * j) * (k - 0.2) * s
+            bx_, by_ = tx + side * (28 - 8 * j) * s, ty + (14 + 24 * j) * s
+            ex_, ey_ = bx_ + side * L * math.cos(a), by_ + L * math.sin(a)
+            nx_, ny_ = -math.sin(a) * 13 * s * side, math.cos(a) * 13 * s
+            shape(c, smooth([(bx_ - nx_, by_ - ny_), (ex_ - nx_ * 0.8, ey_ - ny_ * 0.8), (ex_ + nx_ * 0.4, ey_ + ny_ * 0.4), (bx_ + nx_, by_ + ny_)], 4), tipcol, LW, seed + 40 + j)
+    sm = smooth(pts, 5)
+    shape(c, sm, col, LW + 0.4, seed)
+    C.soft(c, sm, (0.1, 0.06, 0.03), 0.15)
+    for j, i in enumerate((4, 5, 6, 7, 8)):  # flight feathers
+        bx, by = pts[0][0] * 0.55 + pts[i][0] * 0.45, pts[0][1] * 0.55 + pts[i][1] * 0.45
+        line(c, [(bx, by), pts[i]], 2.4, seed + 2 + j, tipcol)
+
+
+def eagle(c, x, yb, s, expr, seed, t=0.0, wing=0.0, up=0.0, feet=True):
+    """Bald eagle (front view): dark brown body, white head, yellow hooked beak and feet. wing 0..1 opens the wings,
+    up (-1..1) lifts / lowers the tips (flapping). expr: proud, smug, scared, laugh, neutral."""
+    col, dark, white, yel = (0.36, 0.24, 0.16), (0.24, 0.15, 0.1), (0.98, 0.97, 0.93), (0.98, 0.76, 0.2)
+    shape(c, smooth([(x - 46 * s, yb - 60 * s), (x + 46 * s, yb - 60 * s), (x + 60 * s, yb + 34 * s), (x, yb + 46 * s), (x - 60 * s, yb + 34 * s)], 4), white, LW, seed)  # tail
+    for side in (-1, 1):
+        if wing > 0.15:
+            _wing(c, x + side * 76 * s, yb - 235 * s, side, wing, s, col, dark, seed + 10 + 8 * side, up)
+    body = smooth([(x - 66 * s, yb - 24 * s), (x - 98 * s, yb - 150 * s), (x - 72 * s, yb - 262 * s), (x + 72 * s, yb - 262 * s), (x + 98 * s, yb - 150 * s), (x + 66 * s, yb - 24 * s), (x, yb)], 6)
+    shape(c, body, col, LW + 0.6, seed + 3)
+    C.soft(c, body, (0.1, 0.05, 0.02), 0.2)
+    for k in range(9):  # chest feathers
+        px, py = x + ((k % 3) - 1) * 40 * s + (10 if k // 3 % 2 else -6) * s, yb - (70 + 48 * (k // 3)) * s
+        line(c, smooth([(px - 12 * s, py), (px, py + 11 * s), (px + 12 * s, py)], 3, False), 2.4, seed + 30 + k, (0.56, 0.4, 0.26))
+    if wing <= 0.15:
+        for side in (-1, 1):
+            _wing(c, x + side * 70 * s, yb - 225 * s, side, 0.0, s, col, dark, seed + 10 + 8 * side)
+    if feet:
+        for side in (-1, 1):
+            for j in (-1, 0, 1):
+                fx = x + side * 36 * s + j * 17 * s
+                line(c, [(x + side * 36 * s, yb - 14 * s), (fx, yb + 10 * s)], 13 * s, seed + 40 + j, INK)
+                line(c, [(x + side * 36 * s, yb - 14 * s), (fx, yb + 10 * s)], 9 * s, seed + 43 + j, yel)
+                shape(c, [(fx - 5 * s, yb + 8 * s), (fx + 5 * s, yb + 8 * s), (fx + 1 * s, yb + 26 * s)], INK, 1.4, seed + 46)
+    hy = yb - 318 * s
+    neck = smooth([(x - 74 * s, hy + 70 * s), (x - 50 * s, hy + 98 * s), (x - 26 * s, hy + 74 * s), (x, hy + 106 * s), (x + 26 * s, hy + 74 * s), (x + 50 * s, hy + 98 * s), (x + 74 * s, hy + 70 * s),
+                   (x + 88 * s, hy), (x + 62 * s, hy - 62 * s), (x, hy - 80 * s), (x - 62 * s, hy - 62 * s), (x - 88 * s, hy)], 5)
+    shape(c, neck, white, LW + 0.6, seed + 50)
+    for j in (-1, 0, 1):  # crest
+        line(c, [(x + j * 16 * s, hy - 76 * s), (x + j * 26 * s, hy - 98 * s)], 4, seed + 51 + j)
+    lid = {"smug": 0.48, "scared": 0.0, "proud": 0.3, "laugh": 0.4}.get(expr, 0.18)
+    look = {"scared": (0.3, -0.4), "smug": (0.5, 0.1)}.get(expr, (0.1, 0.1))
+    for side in (-1, 1):
+        eye(c, x + side * 42 * s, hy - 10 * s, 29 * s, look, lid, side * 0.2 if expr in ("proud", "smug") else 0, bag=False, skin=white, seed=seed + 54 + side, lw=LW, pupil=0.24 if expr == "scared" else 0.36)
+        if expr == "scared":
+            line(c, [(x + side * 20 * s, hy - 56 * s), (x + side * 60 * s, hy - 46 * s)], 5, seed + 58 + side)
+        else:  # the angry eagle brow
+            line(c, [(x + side * 14 * s, hy - 24 * s), (x + side * 74 * s, hy - 44 * s)], 8 * s + 1, seed + 58 + side)
+    k = _tk()
+    gap = (6 + 34 * k) * s if k else 0
+    by = hy + 12 * s
+    if k:
+        shape(c, smooth([(x - 24 * s, by + 14 * s), (x + 24 * s, by + 14 * s), (x + 18 * s, by + 30 * s + gap), (x - 18 * s, by + 30 * s + gap)], 4), (0.45, 0.12, 0.12), 2.4, seed + 60)
+        shape(c, smooth([(x - 21 * s, by + 22 * s + gap), (x + 21 * s, by + 22 * s + gap), (x + 4 * s, by + 46 * s + gap), (x - 4 * s, by + 46 * s + gap)], 4), yel, LW, seed + 61)
+    shape(c, smooth([(x - 32 * s, by + 8 * s), (x - 16 * s, by - 14 * s), (x + 16 * s, by - 14 * s), (x + 32 * s, by + 8 * s), (x + 18 * s, by + 26 * s), (x + 4 * s, by + (46 if k else 66) * s), (x - 8 * s, by + 30 * s), (x - 22 * s, by + 24 * s)], 5), yel, LW, seed + 62)
+    for side in (-1, 1):
+        c.new_path(); c.set_source_rgb(*INK); c.arc(x + side * 10 * s, by + 1 * s, 3.4 * s, 0, 7); c.fill()
+    if expr == "scared":
+        C.sweat(c, x + 108 * s, hy - 40 * s, s, 3, seed + 64)
+
+
+def hornedowl(c, x, yb, s, expr, seed, t=0.0, wing=0.0, up=0.0, glow=False, feet=True):
+    """Great horned owl (front view): grey-brown barred, feather 'horns', big yellow eyes, white bib. glow=True: the eyes
+    shine in the dark. expr: calm, smug, shout, neutral."""
+    col, dark, bel, yel = (0.5, 0.4, 0.32), (0.3, 0.22, 0.17), (0.86, 0.76, 0.6), (1.0, 0.82, 0.2)
+    for side in (-1, 1):
+        if wing > 0.15:
+            _wing(c, x + side * 82 * s, yb - 205 * s, side, wing, s * 0.92, col, dark, seed + 10 + 8 * side, up)
+    body = smooth([(x - 70 * s, yb - 14 * s), (x - 112 * s, yb - 130 * s), (x - 100 * s, yb - 250 * s), (x + 100 * s, yb - 250 * s), (x + 112 * s, yb - 130 * s), (x + 70 * s, yb - 14 * s), (x, yb + 4 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 3)
+    C.soft(c, body, (0.1, 0.06, 0.03), 0.2)
+    shape(c, ell(x, yb - 108 * s, 72 * s, 94 * s, 28), bel, 2.4, seed + 4)
+    for k in range(5):
+        hw = (58 - 7 * abs(k - 2)) * s
+        line(c, smooth([(x - hw, yb - (44 + 30 * k) * s), (x, yb - (36 + 30 * k) * s), (x + hw, yb - (44 + 30 * k) * s)], 4, False), 4, seed + 20 + k, dark)
+    if wing <= 0.15:
+        for side in (-1, 1):
+            _wing(c, x + side * 80 * s, yb - 215 * s, side, 0.0, s, col, dark, seed + 10 + 8 * side)
+    if feet:
+        for side in (-1, 1):
+            shape(c, ell(x + side * 36 * s, yb - 6 * s, 30 * s, 18 * s, 16), bel, LW, seed + 40 + side)
+            for j in (-1, 0, 1):
+                fx = x + side * 36 * s + j * 16 * s
+                shape(c, [(fx - 5 * s, yb + 6 * s), (fx + 5 * s, yb + 6 * s), (fx, yb + 24 * s)], INK, 1.4, seed + 43 + j)
+    hy = yb - 285 * s
+    for side in (-1, 1):  # the horns: feather tufts
+        shape(c, smooth([(x + side * 34 * s, hy - 66 * s), (x + side * 106 * s, hy - 138 * s), (x + side * 104 * s, hy - 40 * s)], 4), dark, LW, seed + 48 + side)
+    head = smooth([(x - 118 * s, hy + 10 * s), (x - 100 * s, hy - 62 * s), (x - 40 * s, hy - 84 * s), (x + 40 * s, hy - 84 * s), (x + 100 * s, hy - 62 * s), (x + 118 * s, hy + 10 * s), (x + 70 * s, hy + 72 * s), (x - 70 * s, hy + 72 * s)], 6)
+    shape(c, head, col, LW + 0.6, seed + 50)
+    shape(c, smooth([(x - 62 * s, hy + 62 * s), (x, hy + 50 * s), (x + 62 * s, hy + 62 * s), (x, hy + 96 * s)], 5), (0.98, 0.96, 0.9), 2.4, seed + 51)  # bib
+    lid = {"calm": 0.42, "smug": 0.5, "shout": 0.0}.get(expr, 0.2)
+    for side in (-1, 1):
+        ex_, ey = x + side * 50 * s, hy - 6 * s
+        shape(c, ell(ex_, ey, 50 * s, 49 * s, 28), (0.78, 0.6, 0.42), LW, seed + 52 + side)
+        if glow:
+            g = cairo.RadialGradient(ex_, ey, 10 * s, ex_, ey, 95 * s); g.add_color_stop_rgba(0, 1, 0.85, 0.2, 0.55); g.add_color_stop_rgba(1, 1, 0.85, 0.2, 0)
+            c.new_path(); c.arc(ex_, ey, 95 * s, 0, 7); c.set_source(g); c.fill()
+        shape(c, ell(ex_, ey, 37 * s, 37 * s, 26), yel, LW, seed + 54 + side)
+        py = ey + (10 if lid > 0.3 else 0) * s
+        c.new_path(); c.set_source_rgb(*INK); c.arc(ex_, py, 16 * s, 0, 7); c.fill()
+        c.new_path(); c.set_source_rgb(1, 1, 1); c.arc(ex_ + 6 * s, py - 6 * s, 5 * s, 0, 7); c.fill()
+        if lid > 0.02:  # flat, unimpressed lid
+            yl = ey - 37 * s + 74 * s * lid * 0.8
+            c.save(); c.new_path(); c.arc(ex_, ey, 37 * s, 0, 7); c.clip(); c.new_path(); c.set_source_rgb(0.62, 0.46, 0.32); c.rectangle(ex_ - 40 * s, ey - 40 * s, 80 * s, yl - ey + 40 * s); c.fill(); c.restore(); c.new_path()
+            line(c, [(ex_ - 36 * s, yl), (ex_ + 36 * s, yl)], LW + 1, seed + 56 + side)
+    for side in (-1, 1):
+        line(c, [(x + side * 8 * s, hy - 26 * s), (x + side * 92 * s, hy - 62 * s)], 10 * s + 1, seed + 58 + side, dark)
+    k = _tk()
+    gap = (6 + 30 * k) * s if k else 0
+    by = hy + 12 * s
+    if k:
+        shape(c, smooth([(x - 15 * s, by + 10 * s), (x + 15 * s, by + 10 * s), (x + 12 * s, by + 22 * s + gap), (x - 12 * s, by + 22 * s + gap)], 4), (0.45, 0.12, 0.12), 2.4, seed + 60)
+        shape(c, [(x - 13 * s, by + 18 * s + gap), (x + 13 * s, by + 18 * s + gap), (x, by + 36 * s + gap)], (0.25, 0.23, 0.25), 2.4, seed + 61)
+    shape(c, smooth([(x - 19 * s, by + 4 * s), (x, by - 10 * s), (x + 19 * s, by + 4 * s), (x + 3 * s, by + (30 if k else 44) * s), (x - 3 * s, by + (30 if k else 44) * s)], 4), (0.25, 0.23, 0.25), LW, seed + 62)
+
+
+def _rosettes(c, pts, n_seed, col, r0, area):
+    r = random.Random(n_seed)
+    c.save(); c.new_path(); c.move_to(*pts[0])
+    for q in pts[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    for (px, py) in area:
+        px += r.uniform(-4, 4); py += r.uniform(-4, 4)
+        a0 = r.uniform(0, 6)
+        for j in range(4):
+            a = a0 + j * 1.57
+            line(c, ell(px, py, r0, r0 * 0.8, 5, a, a + 1.0), r0 * 0.42, n_seed + j, col)
+        c.new_path(); c.set_source_rgb(*col); c.arc(px, py, r0 * 0.2, 0, 7); c.fill()
+    c.restore(); c.new_path()
+
+
+def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, napkin=False, swim=False):
+    """Jaguar (side view, facing right): golden coat with rosettes, stocky, big head. walk: legs step; leap: stretched
+    legs; crouch 0..1: belly to the ground, hips wiggling; napkin: dinner bib; swim: only head and back (yb = waterline)."""
+    col, bel, blk, ros = (0.93, 0.68, 0.3), (0.99, 0.93, 0.78), (0.13, 0.1, 0.1), (0.3, 0.17, 0.08)
+    if swim:
+        yb = yb + 150 * s + 6 * s * math.sin(t * 5)
+    d = 58 * crouch * s
+    wig = 9 * s * math.sin(t * 15) * crouch
+    tail = smooth([(x - 205 * s + wig, yb - 165 * s + d), (x - 280 * s, yb - (190 + 24 * math.sin(t * 3)) * s + d), (x - 318 * s, yb - (265 + 40 * math.sin(t * 3 + 1)) * s + d), (x - 285 * s, yb - (310 + 44 * math.sin(t * 3 + 1.4)) * s + d)], 5, False)
+    line(c, tail, 32 * s + 4, seed, INK); line(c, tail, 32 * s - 2, seed + 1, col)
+    for j in (9, 11, 13):
+        line(c, [tail[j], tail[min(j + 1, len(tail) - 1)]], 30 * s - 2, seed + 2, ros)
+    legs = (-165, -105, 70, 135)
+    if not swim:
+        for k in (1, 3, 0, 2):
+            lx = legs[k]
+            top = yb - 100 * s + d
+            if leap:
+                fx, fy = ((lx - 105) * s, yb + 12 * s) if k < 2 else ((lx + 120) * s, yb - 62 * s)
+            else:
+                f = (34 * math.sin(t * 8 + (0 if k in (0, 3) else math.pi))) if walk else 0
+                fx, fy = (lx + f) * s, yb - (max(0, 14 * math.sin(t * 8 + (0 if k in (0, 3) else math.pi) + 1.4)) if walk else 0) * s
+            lcol = col if k in (0, 2) else (0.82, 0.57, 0.24)
+            mid = ((lx * s + fx) / 2 + x + (-12 if k < 2 else 8) * s, (top + fy) / 2)
+            p_ = smooth([(x + lx * s + (wig if k < 2 else 0), top), mid, (x + fx, fy - 18 * s)], 4, False)
+            line(c, p_, 58 * s + 5, seed + 5 + k, INK); line(c, p_, 58 * s - 1, seed + 9 + k, lcol)
+            shape(c, ell(x + fx + 12 * s, fy - 12 * s, 37 * s, 19 * s, 18), lcol, LW, seed + 13 + k)
+            for j in (0, 1):
+                line(c, [(x + fx + (18 + 13 * j) * s, fy - 12 * s), (x + fx + (20 + 13 * j) * s, fy - 1 * s)], 2.2, seed + 17 + j)
+    body = smooth([(x - 215 * s + wig, yb - 85 * s + d), (x - 222 * s + wig, yb - 190 * s + d * 0.7), (x - 110 * s, yb - 232 * s + d), (x + 60 * s, yb - 236 * s + d), (x + 178 * s, yb - 215 * s + d), (x + 190 * s, yb - 100 * s + d), (x + 60 * s, yb - 72 * s + d), (x - 110 * s, yb - 78 * s + d)], 6)
+    shape(c, body, col, LW + 0.6, seed + 20)
+    area = [(x + (-185 + 52 * i + (26 if j % 2 else 0)) * s, yb + (-206 + 38 * j) * s + d) for j in range(4) for i in range(8)]
+    _rosettes(c, body, 77, ros, 15 * s, area)
+    C.soft(c, body, (0.3, 0.14, 0.02), 0.14)
+    line(c, body, LW + 0.6, seed + 20, closed=True)
+    hx, hy = x + 200 * s, yb - 232 * s + d * 0.9
+    for side in (-1, 1):
+        shape(c, ell(hx + side * 74 * s, hy - 74 * s, 30 * s, 30 * s, 20), col, LW, seed + 24 + side)
+        shape(c, ell(hx + side * 74 * s, hy - 72 * s, 16 * s, 17 * s, 14), blk, 2, seed + 26 + side)
+    head = smooth([(hx - 106 * s, hy + 12 * s), (hx - 94 * s, hy - 58 * s), (hx - 40 * s, hy - 88 * s), (hx + 40 * s, hy - 88 * s), (hx + 94 * s, hy - 58 * s), (hx + 106 * s, hy + 12 * s), (hx + 64 * s, hy + 82 * s), (hx - 64 * s, hy + 82 * s)], 6)
+    shape(c, head, col, LW + 0.6, seed + 30)
+    for (dx, dy) in ((-22, -70), (0, -62), (22, -70), (-40, -52), (40, -52), (0, -42), (-88, 20), (88, 20), (-78, 40), (78, 40), (-92, -6), (92, -6)):
+        c.new_path(); c.set_source_rgb(*ros); c.arc(hx + dx * s, hy + dy * s, 6 * s, 0, 7); c.fill()
+    shape(c, ell(hx, hy + 48 * s, 62 * s, 42 * s, 26), bel, LW, seed + 31)
+    lid = {"smug": 0.46, "scared": 0.0, "proud": 0.3, "hunt": 0.36, "calm": 0.4}.get(expr, 0.15)
+    for side in (-1, 1):
+        eye(c, hx + side * 44 * s, hy - 14 * s, 28 * s, (0.45, 0.1) if expr != "scared" else (-0.4, -0.2), lid, side * 0.22 if expr in ("smug", "hunt") else 0, bag=False, skin=col, seed=seed + 32 + side, lw=LW, pupil=0.34)
+        for j in (0, 1, 2):
+            line(c, [(hx + side * 40 * s, hy + (44 + 9 * j) * s), (hx + side * 116 * s, hy + (34 + 16 * j) * s)], 1.8, seed + 36 + j)
+    shape(c, smooth([(hx - 22 * s, hy + 16 * s), (hx + 22 * s, hy + 16 * s), (hx, hy + 38 * s)], 4), (0.75, 0.35, 0.36), 2.6, seed + 40)
+    k = _tk()
+    if k:
+        mouth(c, hx, hy + 50 * s, 62 * s, "talk", seed + 41, lw=LW)
+        for side in (-1, 1):
+            shape(c, [(hx + side * 20 * s - 5 * s, hy + 50 * s), (hx + side * 20 * s + 5 * s, hy + 50 * s), (hx + side * 20 * s, hy + 66 * s)], (1, 0.99, 0.94), 1.6, seed + 42)
+    else:
+        mouth(c, hx, hy + 52 * s, 58 * s, {"scared": "sad", "proud": "grin"}.get(expr, "smirk"), seed + 41, lw=LW)
+    if napkin:
+        shape(c, smooth([(hx - 66 * s, hy + 80 * s), (hx, hy + 96 * s), (hx + 66 * s, hy + 80 * s), (hx + 50 * s, hy + 150 * s), (hx, hy + 196 * s), (hx - 50 * s, hy + 150 * s)], 4), (1, 0.99, 0.96), LW, seed + 50)
+        line(c, [(hx - 40 * s, hy + 138 * s), (hx, hy + 166 * s), (hx + 40 * s, hy + 138 * s)], 3, seed + 51, (0.8, 0.25, 0.25))
+
+
+def caiman(c, x, yb, s, expr, seed, t=0.0, walk=False, bow=False, swim=False, jaw=None):
+    """Yacare caiman (side view, facing right): olive back with scutes and dark bands, pale belly, long toothy jaws that open
+    with the voice. walk: legs run; bow: dinner bow tie; swim: only the top half above the waterline (yb)."""
+    col, bel, dk = (0.46, 0.5, 0.3), (0.9, 0.86, 0.62), (0.3, 0.34, 0.2)
+    if swim:
+        yb = yb + 62 * s + 5 * s * math.sin(t * 6)
+    sw = math.sin(t * (9 if (walk or swim) else 2.5))
+    if not swim:
+        for k, lx in enumerate((-95, 75, -60, 110)):
+            f = 26 * math.sin(t * 13 + k * 1.6) if walk else 0
+            lc = dk if k < 2 else col
+            p_ = [(x + lx * s, yb - 50 * s), (x + (lx - 14 + f * 0.4) * s, yb - 26 * s), (x + (lx + f) * s, yb - 9 * s)]
+            line(c, p_, 32 * s + 4, seed + k, INK); line(c, p_, 32 * s - 2, seed + 4 + k, lc)
+            for j in range(3):
+                line(c, [(x + (lx + f) * s, yb - 8 * s), (x + (lx + f + 10 + 12 * j) * s, yb - 1 * s)], 6 * s, seed + 8 + j, lc)
+    body = smooth([(x - 300 * s, yb - (58 + 26 * sw) * s), (x - 210 * s, yb - (62 + 12 * sw) * s), (x - 110 * s, yb - 92 * s), (x + 20 * s, yb - 112 * s), (x + 130 * s, yb - 100 * s), (x + 150 * s, yb - 44 * s), (x + 30 * s, yb - 22 * s), (x - 110 * s, yb - 26 * s), (x - 210 * s, yb - (36 - 8 * sw) * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 12)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    shape(c, smooth([(x - 230 * s, yb - 20 * s), (x - 60 * s, yb - 46 * s), (x + 160 * s, yb - 58 * s), (x + 170 * s, yb), (x - 220 * s, yb)], 4), bel, 2.2, seed + 13)
+    for k in range(6):
+        bx = x - (230 - 62 * k) * s
+        line(c, [(bx, yb - 130 * s), (bx - 12 * s, yb - 60 * s)], 13 * s, seed + 14 + k, dk)
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.6, seed + 12, closed=True)
+    for k in range(9):
+        bx = x - (250 - 43 * k) * s
+        rel = -250 + 43 * k
+        prof = ((-300, 58 + 26 * sw), (-210, 62 + 12 * sw), (-110, 92), (20, 112), (130, 100))  # the body's top line
+        by = yb - 94 * s
+        for (xa, ya), (xb, yb2) in zip(prof, prof[1:]):
+            if xa <= rel <= xb:
+                by = yb - (ya + (yb2 - ya) * (rel - xa) / (xb - xa) + 1) * s
+        shape(c, [(bx - 15 * s, by + 8 * s), (bx + 2 * s, by - 17 * s), (bx + 17 * s, by + 8 * s)], dk, 2.2, seed + 21 + k)
+    hx, hy = x + 140 * s, yb - 92 * s
+    k = _tk() if jaw is None else jaw
+    op = 0.05 + 0.5 * k
+    def R(px, py, a):
+        return (hx + (px * math.cos(a) - py * math.sin(a)) * s, hy + (px * math.sin(a) + py * math.cos(a)) * s)
+    lo, hi = op * 0.55, -op
+    if k > 0.05:
+        shape(c, [R(-10, 10, 0), R(176, 6, hi), R(176, 26, lo)], (0.8, 0.4, 0.42), 2, seed + 31)
+    shape(c, smooth([R(-40, 4, lo), R(60, 14, lo), R(180, 16, lo), R(196, 30, lo), R(170, 46, lo), R(40, 52, lo), R(-44, 44, lo)], 5), bel, LW, seed + 32)
+    for j in range(7):
+        a_ = 34 + 22 * j
+        shape(c, [R(a_, 17, lo), R(a_ + 10, 17, lo), R(a_ + 5, 1, lo)], (1, 0.99, 0.94), 1.5, seed + 33 + j)
+    shape(c, smooth([R(-62, 26, 0), R(-66, -30, hi * 0.4), R(-10, -62, hi), R(42, -40, hi), R(120, -22, hi), R(186, -26, hi), R(206, -4, hi), R(186, 12, hi), R(60, 14, hi)], 5), col, LW + 0.6, seed + 41)
+    for j in range(7):
+        a_ = 44 + 21 * j
+        shape(c, [R(a_, 10, hi), R(a_ + 10, 10, hi), R(a_ + 5, 25, hi)], (1, 0.99, 0.94), 1.5, seed + 43 + j)
+    nx, ny = R(188, -20, hi)
+    c.new_path(); c.set_source_rgb(*INK); c.arc(nx, ny, 5 * s, 0, 7); c.fill()
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.25, "puzzled": 0.12}.get(expr, 0.15)
+    look = {"scared": (-0.6, -0.1), "puzzled": (0.1, -0.6)}.get(expr, (0.45, 0))
+    for j, (ex_, ey_) in enumerate(((22, -74), (-24, -70))):
+        px, py = R(ex_, ey_, hi * 0.8)
+        eye(c, px, py, 29 * s, look, lid + (0.22 if expr == "puzzled" and j else 0), 0, bag=False, skin=col, seed=seed + 52 + j, lw=LW, pupil=0.25 if expr == "scared" else 0.34)
+    if bow:
+        bx, by = hx - 24 * s, hy + 62 * s
+        for side in (-1, 1):
+            shape(c, [(bx, by), (bx + side * 44 * s, by - 24 * s), (bx + side * 44 * s, by + 24 * s)], (0.8, 0.18, 0.25), 2.8, seed + 56 + side)
+        shape(c, ell(bx, by, 10 * s, 11 * s, 12), (0.8, 0.18, 0.25), 2.6, seed + 58)
+    if expr == "scared":
+        C.sweat(c, hx - 70 * s, hy - 96 * s, s, 3, seed + 60)
+
+
+def rhino(c, x, yb, s, expr, seed, t=0.0, walk=False, squint=True, dust=False):
+    """White rhino (side view, facing right): big grey body with a shoulder hump, low square-lipped head, two horns. He is
+    short-sighted: squinting eyes. walk: legs gallop; dust: dust cloud behind. expr: angry, proud, calm, happy."""
+    col, dk, horn = (0.66, 0.66, 0.68), (0.5, 0.5, 0.54), (0.9, 0.85, 0.74)
+    if dust:
+        for k in range(8):
+            a = (t * 3 + k * 0.37) % 1.0
+            c.new_path(); c.set_source_rgba(0.9, 0.8, 0.6, 0.75 * (1 - a)); c.arc(x - (210 + 190 * a) * s, yb - (14 + 80 * a * ((k * 7) % 5) / 4) * s, (22 + 44 * a) * s, 0, 7); c.fill()
+    ph = t * 14
+    bob = (9 * abs(math.sin(ph))) * s if walk else 0
+    for k, lx in enumerate((-110, 120, -175, 60)):
+        f = 44 * math.sin(ph + (0, math.pi, 0.6, math.pi + 0.6)[k]) if walk else 0
+        lf = max(0, 18 * math.cos(ph + (0, math.pi, 0.6, math.pi + 0.6)[k])) if walk else 0
+        lc = dk if k < 2 else col
+        X0, X1 = x + lx * s, x + (lx + f) * s
+        shape(c, [(X0 - 36 * s, yb - 130 * s), (X0 + 36 * s, yb - 130 * s), (X1 + 33 * s, yb - lf * s), (X1 - 33 * s, yb - lf * s)], lc, LW, seed + k)
+        for j in (-1, 0, 1):
+            shape(c, ell(X1 + j * 20 * s, yb - (7 + lf) * s, 9 * s, 8 * s, 10), horn, 1.8, seed + 4 + j)
+    yb -= bob
+    line(c, smooth([(x - 232 * s, yb - 215 * s), (x - 262 * s, yb - 180 * s), (x - 258 * s, yb - 130 * s)], 4, False), 9 * s + 2, seed + 8)
+    body = smooth([(x - 225 * s, yb - 95 * s), (x - 240 * s, yb - 220 * s), (x - 130 * s, yb - 275 * s), (x + 10 * s, yb - 262 * s), (x + 110 * s, yb - 305 * s), (x + 190 * s, yb - 230 * s), (x + 175 * s, yb - 100 * s), (x + 60 * s, yb - 68 * s), (x - 110 * s, yb - 66 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 10)
+    C.soft(c, body, (0.2, 0.2, 0.28), 0.16)
+    for (a0, b0, a1, b1) in ((-95, -262, -118, -150), (95, -285, 84, -120)):  # skin folds
+        line(c, smooth([(x + a0 * s, yb + b0 * s), (x + (a0 + a1 + 30) / 2 * s, yb + (b0 + b1) / 2 * s), (x + a1 * s, yb + b1 * s)], 4, False), 3, seed + 12, dk)
+    hx, hy = x + 215 * s, yb - 205 * s
+    for side in (0, 1):  # ears
+        ex_ = hx + (-44 + 40 * side) * s
+        shape(c, smooth([(ex_ - 16 * s, hy - 52 * s), (ex_ - 12 * s, hy - 100 * s), (ex_ + 4 * s, hy - 118 * s), (ex_ + 18 * s, hy - 92 * s), (ex_ + 14 * s, hy - 52 * s)], 4), col, LW, seed + 14 + side)
+        line(c, [(ex_ + 2 * s, hy - 64 * s), (ex_ + 3 * s, hy - 98 * s)], 5 * s, seed + 16, (0.85, 0.6, 0.6))
+    head = smooth([(hx - 80 * s, hy + 40 * s), (hx - 74 * s, hy - 46 * s), (hx - 8 * s, hy - 72 * s), (hx + 70 * s, hy - 34 * s), (hx + 140 * s, hy + 34 * s), (hx + 148 * s, hy + 104 * s), (hx + 90 * s, hy + 124 * s), (hx + 6 * s, hy + 96 * s)], 6)
+    k = _tk()
+    if k:  # lower jaw drops under the square lip
+        g_ = (10 + 40 * k) * s
+        shape(c, smooth([(hx + 14 * s, hy + 88 * s), (hx + 138 * s, hy + 96 * s), (hx + 128 * s, hy + 118 * s + g_), (hx + 60 * s, hy + 124 * s + g_), (hx + 16 * s, hy + 104 * s + g_ * 0.5)], 5), col, LW, seed + 18)
+        shape(c, smooth([(hx + 30 * s, hy + 92 * s), (hx + 130 * s, hy + 100 * s), (hx + 116 * s, hy + 108 * s + g_), (hx + 60 * s, hy + 110 * s + g_)], 4), (0.72, 0.32, 0.36), 2.4, seed + 19)
+    shape(c, head, col, LW + 0.6, seed + 20)
+    C.soft(c, head, (0.2, 0.2, 0.28), 0.12)
+    shape(c, smooth([(hx + 92 * s, hy - 8 * s), (hx + 130 * s, hy - 92 * s), (hx + 182 * s, hy - 178 * s), (hx + 172 * s, hy - 74 * s), (hx + 146 * s, hy + 44 * s)], 5), horn, LW, seed + 21)  # front horn
+    shape(c, smooth([(hx + 38 * s, hy - 46 * s), (hx + 64 * s, hy - 104 * s), (hx + 84 * s, hy - 24 * s)], 4), horn, LW, seed + 22)
+    c.new_path(); c.set_source_rgb(*INK); c.arc(hx + 124 * s, hy + 62 * s, 8 * s, 0, 7); c.fill()
+    lid = 0.5 if squint else 0.0
+    for j, ex_ in enumerate((hx + 46 * s, hx - 4 * s)):
+        eye(c, ex_, hy - 14 * s, 25 * s, (0.5, 0) if squint else (0.5, 0.1), lid, 0.22 * (1 if j else -1) if expr == "angry" else 0, bag=False, skin=col, seed=seed + 24 + j, lw=LW, pupil=0.3)
+        if squint:  # squeezing the lower lid too: he really can't see
+            line(c, smooth([(ex_ - 22 * s, hy + 6 * s), (ex_, hy + 13 * s), (ex_ + 22 * s, hy + 6 * s)], 3, False), 4, seed + 26 + j)
+    if not k:
+        if expr in ("proud", "happy"):
+            line(c, smooth([(hx + 44 * s, hy + 80 * s), (hx + 90 * s, hy + 104 * s), (hx + 138 * s, hy + 84 * s)], 4, False), LW + 1, seed + 28)
+        else:
+            line(c, smooth([(hx + 50 * s, hy + 102 * s), (hx + 92 * s, hy + 88 * s), (hx + 138 * s, hy + 96 * s)], 4, False), LW + 1, seed + 28)
+
+
+def sheet5(out):
+    W, H = 2200, 2350
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    c.set_source_rgb(0.7, 0.82, 0.86); c.paint()
+    rows = [(eagle, 0.8, ((None, "proud", {}), (0.9, "smug", {"wing": 1.0, "up": 0.3}), (0.5, "scared", {"wing": 0.8, "up": 0.9}), (None, "laugh", {}))),
+            (hornedowl, 0.8, ((None, "calm", {}), (0.9, "shout", {"wing": 1.0, "up": 0.4}), (0.4, "smug", {"glow": True}), (None, "neutral", {"wing": 0.6}))),
+            (jaguar, 0.72, ((None, "smug", {"napkin": True}), (0.8, "hunt", {"crouch": 1.0}), (None, "hunt", {"leap": True}), (0.6, "proud", {"walk": True}))),
+            (caiman, 0.8, ((None, "proud", {"bow": True}), (0.9, "scared", {"walk": True}), (0.4, "puzzled", {}), (None, "smug", {}))),
+            (rhino, 0.72, ((None, "angry", {}), (0.9, "angry", {"walk": True, "dust": True}), (None, "proud", {}), (0.5, "happy", {"squint": False})))]
+    for j, (fn, s, cells) in enumerate(rows):
+        for k, (tk, e, kw) in enumerate(cells):
+            px, py = 290 + k * 545, 400 + j * 455
+            B.TALK = tk
+            fn(c, px - (30 if fn in (jaguar, caiman, rhino) else 0), py, s, e, 1 + 100 * k, t=0.7, **kw)
+            B.TALK = None
+            label(c, f"{fn.__name__} {e} {kw or ''}", px, py + 42, 20)
+    surf.write_to_png(out)
+
+
 def sheet4(out):
     W, H = 2000, 1500
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -493,4 +851,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

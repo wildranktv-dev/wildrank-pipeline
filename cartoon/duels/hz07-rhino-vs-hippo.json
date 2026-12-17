@@ -1,0 +1,126 @@
+{
+ "slug": "hz07-rhino-vs-hippo",
+ "title": "Rhino vs Hippo: Who Would Win? #shorts",
+ "title_pt": "Rinoceronte vs Hipopótamo: quem venceria? #shorts",
+ "description_pt": "Rinoceronte contra hipopótamo: quem venceria? O rinoceronte é mais pesado, tem um chifre enorme... e não enxerga com quem está brigando.\n\nOs fatos:\n• Rinoceronte-branco macho: cerca de 2.300 kg. Hipopótamo macho: cerca de 1.500 kg em média (San Diego Zoo Wildlife Alliance).\n• O rinoceronte-branco enxerga mal e percebe melhor o que se mexe (San Diego Zoo Wildlife Alliance). Na investida chega a 40 km/h.\n• O chifre da frente pode chegar a 2 m no recorde (Save the Rhino); os caninos do hipopótamo, a 50 cm.\n• No Grande Kruger, filmaram um hipopótamo provocando um grupo de rinocerontes: o macho grande o espantou e ninguém se machucou (Latest Sightings).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "chase",
+ "names_en": {
+  "rhino": "RHINO",
+  "hippo": "HIPPO"
+ },
+ "note": "Duel 7. Gag: the short-sighted rhino threatens a rock and charges the wrong way; he only notices moving things, so Hoot tells Zip not to move and Zip does his sad dance. Verdict: on land probably the rhino, in deep water the hippo. Voices: rhino = Bill (grumpy old man), hippo = Adam (same as hz01/hz04).",
+ "sources": [
+  "San Diego Zoo Wildlife Alliance Library, white rhino: males c. 2,300 kg; poor eyesight, discerns a moving object more easily than a stationary one; adult males charge up to 40 km/h",
+  "San Diego Zoo Wildlife Alliance Library, hippopotamus: males 1,546 kg on average; male canines up to 50 cm",
+  "Save the Rhino International, white rhinos: southern white rhino front horn can reach 79 in (about 2 m)",
+  "Latest Sightings (Greater Kruger, South Africa): a lone hippo pestered a herd of white rhinos at night, the herd bull chased it off; no injuries"
+ ],
+ "facts": [
+  "Male white rhinos weigh about 2,300 kg; male hippos about 1,500 kg on average.",
+  "White rhinos have poor eyesight and notice moving things more easily than still ones.",
+  "White rhinos can charge at up to 40 km/h.",
+  "The front horn can reach about 2 m (record); male hippo canines up to 50 cm.",
+  "In the Greater Kruger a hippo was filmed pestering rhinos until the big bull chased it off; nobody was hurt."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "rhino": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "speed": 1.12
+  },
+  "hippo": {
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "RHINO versus HIPPO! Hippo's UNDEFEATED on this show! ALL my lunch money!",
+   "text_pt": "RINOCERONTE contra HIPOPÓTAMO! O hipopótamo tá INVICTO no programa! TODO o dinheiro do meu lanche!"
+  },
+  {
+   "who": "rhino",
+   "tone": "angry, shouts",
+   "text": "Prepare to LOSE, hippo!",
+   "text_pt": "Prepare-se pra PERDER, hipopótamo!"
+  },
+  {
+   "who": "hippo",
+   "tone": "cheerfully",
+   "text": "Over here, sweetie. That's a rock.",
+   "text_pt": "Aqui, querido. Isso é uma pedra."
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "White rhinos see badly. Moving things are easier to spot.",
+   "text_pt": "Rinoceronte-branco enxerga mal. O que se mexe é mais fácil de ver."
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, excited",
+   "text": "He can't even SEE? EASY MONEY!",
+   "text_pt": "Ele nem ENXERGA? DINHEIRO FÁCIL!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious, excited",
+   "text": "Easy? About twenty-three hundred kilos, against fifteen hundred. Charging at forty kilometers an hour.",
+   "text_pt": "Fácil? Uns dois mil e trezentos quilos, contra mil e quinhentos. Investindo a quarenta por hora."
+  },
+  {
+   "who": "rhino",
+   "tone": "screaming, determined",
+   "text": "CHAAARGE!",
+   "text_pt": "ATACAAAR!"
+  },
+  {
+   "who": "hippo",
+   "tone": "sarcastic",
+   "text": "Missed. By the way, my tusks: fifty centimeters.",
+   "text_pt": "Errou. Aliás, minhas presas: cinquenta centímetros."
+  },
+  {
+   "who": "rhino",
+   "tone": "proud, laughs",
+   "text": "Cute. Record rhino horn: two METERS!",
+   "text_pt": "Que fofo. Chifre recorde: dois METROS!"
+  },
+  {
+   "who": "hoot",
+   "tone": "excited",
+   "text": "In South Africa, a hippo really did pick on some rhinos. The big bull chased it off!",
+   "text_pt": "Na África do Sul, um hipopótamo provocou mesmo uns rinocerontes. O macho grande botou ele pra correr!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically, whispers",
+   "text": "Verdict: on land, probably the rhino. In deep water, the hippo. And Zip... don't move.",
+   "text_pt": "Veredito: em terra, provavelmente o rinoceronte. Na água funda, o hipopótamo. E Zip... não se mexe."
+  },
+  {
+   "who": "zip",
+   "tone": "crying, whining",
+   "text": "But I ALWAYS do my sad dance...",
+   "text_pt": "Mas eu SEMPRE faço minha dancinha triste..."
+  },
+  {
+   "who": "rhino",
+   "tone": "gasps, excited",
+   "text": "I SEE SOMETHING!",
+   "text_pt": "TÔ VENDO ALGUMA COISA!"
+  }
+ ],
+ "module": "cartoon/duels/hz07-rhino-vs-hippo.py"
+}

@@ -304,7 +304,114 @@ def hab_split_polar(K):
     return fn
 
 
-HABS = {"arctic": hab_arctic, "opensea": hab_opensea, "riverbed": hab_riverbed, "split_polar": hab_split_polar, "mountains": hab_mountains, "split": hab_split, "seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea,
+# ---------- stage for acted shots (owner, 16/12/2026: "as ações acontecem de verdade") ----------
+def act(c, K, name, x, y, s, expr, seed, who=None, flip=False, rot=0.0, sq=0.0, **kw):
+    """Draw a design_duel animal with its feet at (x, y): flip mirrors it, rot tilts it into the move, sq squashes it on a
+    landing (0..0.4). who = the caption speaker: when that voice is on, the mouth opens with the real loudness."""
+    ev = sys.modules.get("episode_v2")
+    cur = getattr(ev, "CUR_TALK", (None, 0.0)) if ev else (None, 0.0)
+    lvl = min(1.0, cur[1] * 1.15) if (who and cur[0] == who) else 0.0
+    c.save(); c.translate(x, y); c.rotate(rot)
+    c.scale((-1 if flip else 1) * (1 + 0.6 * sq), 1 - sq)
+    D.TALK = lvl if lvl > 0.12 else None
+    try:
+        e = expr
+        if name == "hippo" and lvl > 0.22:  # the hippo has its own talking jaw
+            e = "talk"
+        getattr(K.DU, name)(c, 0, 0, s, e, seed, **kw)
+    finally:
+        D.TALK = None
+        c.restore(); c.new_path()
+
+
+def versus(c, K, a, b2, cola, colb, t):
+    """First frame of a duel: both names and a big VS, readable on a phone at t = 0."""
+    for s_, y, col in ((a, 378, cola), (b2, 588, colb)):
+        size = min(116, 1080 / max(1, len(s_)))
+        c.set_source_rgba(0.98, 0.95, 0.85, 0.96); c.rectangle(0, y - size * 0.86, K.W, size * 1.14); c.fill()
+        K.text(c, s_, K.W / 2, y + size * 0.06, size, col)
+    k = 1 + 0.08 * math.sin(t * 9)
+    c.new_path(); c.set_source_rgb(0.6, 0.14, 0.12); c.arc(K.W / 2, 464, 47 * k, 0, 7); c.fill()
+    K.text(c, "VS", K.W / 2, 464 + 19 * k, 54 * k, (1, 0.9, 0.4))
+
+
+def boom(c, K, txt, x, y, size, rot=0.0, col=RED):
+    """Comic impact word with a paper outline."""
+    c.save(); c.translate(x, y); c.rotate(rot)
+    for dx, dy in ((-4, 0), (4, 0), (0, -4), (0, 4), (-3, -3), (3, 3), (-3, 3), (3, -3)):
+        K.text(c, txt, dx, dy, size, (1, 0.98, 0.9))
+    K.text(c, txt, 0, 0, size, col)
+    c.restore(); c.new_path()
+
+
+def back_out(u):
+    """0..1 with a small overshoot, then still."""
+    u = max(0.0, min(1.0, u)) - 1
+    return 1 + 2.4 * u ** 3 + 1.4 * u ** 2
+
+
+def hab_pines(K, night=False):
+    """Lake and pine trees, by day or by night (eagle and owl). Perch branch at y ~ 1090 is drawn by the episode."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H)
+        a, b = ((0.04, 0.06, 0.17), (0.14, 0.17, 0.33)) if night else ((0.4, 0.68, 0.92), (0.88, 0.95, 0.97))
+        g.add_color_stop_rgb(0, *a); g.add_color_stop_rgb(0.75, *b); g.add_color_stop_rgb(1, *b)
+        c.set_source(g); c.paint()
+        if night:
+            for k in range(40):
+                c.new_path(); c.set_source_rgba(1, 1, 1, 0.5 + 0.4 * math.sin(t * 2 + k)); c.arc((k * 197) % K.W, (k * 83) % 800, 2 + k % 2, 0, 7); c.fill()
+            c.new_path(); c.set_source_rgb(0.98, 0.95, 0.8); c.arc(600, 690, 48, 0, 7); c.fill()
+            c.new_path(); c.set_source_rgb(0.112, 0.133, 0.285); c.arc(578, 678, 42, 0, 7); c.fill()
+        else:
+            for k in range(3):
+                x = (k * 300 + t * 14) % (K.W + 300) - 150
+                D.shape(c, D.smooth([(x - 90, 690 + k * 50), (x - 40, 650 + k * 50), (x + 30, 655 + k * 50), (x + 95, 692 + k * 50)], 5), (1, 1, 1), 2, s + k)
+        hill = (0.08, 0.13, 0.2) if night else (0.45, 0.62, 0.5)
+        D.shape(c, D.smooth([(-60, K.H + 60), (-60, 990), (150, 900), (360, 960), (560, 880), (K.W + 60, 950), (K.W + 60, K.H + 60)], 5), hill, 3, s + 10)
+        tc = (0.06, 0.16, 0.16) if night else (0.2, 0.42, 0.3)
+        for k in range(9):
+            x, y = -10 + k * 92, 1060 + (k * 53) % 50
+            for j in range(3):
+                D.shape(c, [(x - 58 + j * 12, y - 40 - j * 52), (x, y - 130 - j * 52), (x + 58 - j * 12, y - 40 - j * 52)], tc, 2.2, s + 20 + 3 * k + j)
+        D.shape(c, [(-20, 1060), (K.W + 20, 1060), (K.W + 20, K.H + 20), (-20, K.H + 20)], (0.05, 0.11, 0.12) if night else (0.34, 0.52, 0.3), 3, s + 60)
+    return fn
+
+
+def hab_pantanal(K, dusk=False):
+    """Brazilian wetland: river with lily pads, a sand bank in front (bank line y ~ 1010)."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, 800)
+        if dusk:
+            g.add_color_stop_rgb(0, 0.42, 0.25, 0.42); g.add_color_stop_rgb(1, 0.99, 0.66, 0.38)
+        else:
+            g.add_color_stop_rgb(0, 0.45, 0.74, 0.9); g.add_color_stop_rgb(1, 0.9, 0.95, 0.85)
+        c.set_source(g); c.paint()
+        if dusk:
+            c.new_path(); c.set_source_rgb(1, 0.85, 0.45); c.arc(520, 730, 74, 0, 7); c.fill()
+        for k in range(6):  # far jungle and palms
+            x = 30 + k * 135
+            D.shape(c, D.ell(x, 780, 105, 66, 22), (0.2, 0.36 + 0.03 * (k % 2), 0.24) if not dusk else (0.26, 0.22, 0.24), 2.4, s + k)
+        for k, x in enumerate((95, 610)):
+            D.line(c, D.smooth([(x, 790), (x + 12, 700), (x + 4, 620)], 4, False), 13, s + 10 + k, (0.42, 0.32, 0.22))
+            for j in range(6):
+                a = -2.9 + j * 0.52
+                D.line(c, D.smooth([(x + 4, 620), (x + 4 + 55 * math.cos(a), 606 + 42 * math.sin(a)), (x + 4 + 92 * math.cos(a), 634 + 34 * math.sin(a))], 4, False), 11, s + 12 + j, (0.22, 0.46, 0.26))
+        c.set_source_rgb(*((0.24, 0.48, 0.5) if not dusk else (0.36, 0.3, 0.42))); c.rectangle(-20, 800, K.W + 40, 260); c.fill()
+        for k in range(8):
+            y = 822 + k * 25
+            x = (k * 173 + t * 22) % (K.W + 160) - 120
+            D.line(c, [(x, y), (x + 55, y - 5), (x + 105, y)], 2.6, s + 20 + k, (0.75, 0.88, 0.85) if not dusk else (0.98, 0.75, 0.55))
+        for k, (x, y) in enumerate(((70, 850), (640, 880), (330, 835))):
+            D.shape(c, D.ell(x, y, 46, 13, 20, 0.3, 6.0), (0.36, 0.62, 0.3), 2.2, s + 30 + k)
+        D.shape(c, D.smooth([(-60, 1015), (160, 992), (400, 1012), (K.W + 60, 990), (K.W + 60, K.H + 60), (-60, K.H + 60)], 5), (0.86, 0.74, 0.5) if not dusk else (0.66, 0.48, 0.4), 3, s + 40)
+        for k in range(16):
+            x, y = (k * 149) % K.W, 1060 + (k * 67) % 200
+            D.line(c, [(x, y), (x + 22, y + 2)], 2.4, s + 50 + k, (0.68, 0.56, 0.36) if not dusk else (0.5, 0.36, 0.32))
+    return fn
+
+
+HABS = {"pines": hab_pines, "pines_night": lambda K: hab_pines(K, True), "pantanal": hab_pantanal, "pantanal_dusk": lambda K: hab_pantanal(K, True),
+        "arctic": hab_arctic, "opensea": hab_opensea, "riverbed": hab_riverbed, "split_polar": hab_split_polar, "mountains": hab_mountains, "split": hab_split, "seafloor": hab_seafloor, "savanna_night": hab_savanna_night, "ocean": hab_ocean, "river": hab_river, "rainforest": hab_rainforest, "sky": hab_sky, "soil": hab_soil, "deepsea": hab_deepsea,
         "cloudforest": hab_cloudforest, "savanna": hab_savanna, "reef": hab_reef}
 
 
@@ -342,15 +449,22 @@ def build(tl, K, CFG):
                 K.text(c, spec["small"], W / 2, 560, min(28, 950 / max(1, len(spec["small"]))), (0.35, 0.33, 0.3))
 
     def banner(c, lines, col=RED):
-        c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(0, 330, W, 230); c.fill()
-        K.text(c, lines[0], W / 2, 420, min(60, 760 / max(1, len(lines[0]))), col)
-        K.text(c, lines[1], W / 2, 510, min(38, 900 / max(1, len(lines[1]))), D.INK)
+        c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(0, 296, W, 186); c.fill()
+        K.text(c, lines[0], W / 2, 372, min(60, 760 / max(1, len(lines[0]))), col)
+        K.text(c, lines[1], W / 2, 446, min(38, 900 / max(1, len(lines[1]))), D.INK)
 
     out = []
     for i, sp in enumerate(CFG["shots"]):
         k = sp["k"]
         t0 = 0.0 if i == 0 else S(i) - sp.get("lead", 0.0)
-        if k == "cut":
+        if k == "play":  # acted shot: fn(c, t, u, dt, b, K) draws everything over the habitat; the card goes on top
+            def playfn(c, t, u, b, i=i, sp=sp, t0=t0):
+                HABS[sp.get("hab", CFG["hab"])](K)(c, t, 40 + b)
+                sp["fn"](c, t, u, t - t0, b, K)
+                if sp.get("card") is not None and u > sp.get("card_at", 0.25):
+                    card(c, CFG["cards"][sp["card"]], (u - sp.get("card_at", 0.25)) / (1 - sp.get("card_at", 0.25)), 60 + b)
+            out.append((t0, (lambda d, sh: (lambda t, u: (Cam(0, 1, 640, 0), [], {"room": "cut", "draw": d, "shake": sh})))(playfn, sp.get("shake", 0))))
+        elif k == "cut":
             def drawfn(c, t, u, b, i=i, sp=sp):
                 (HABS[sp['hab']](K) if sp.get('hab') else hab)(c, t, 40 + b)  # per-shot habitat (rankings)
                 if sp.get("actors"):  # several animals in one shot (duels): [{draw, pos, expr, state, who}]
