@@ -246,6 +246,27 @@ def main():
         pl = series.get(slug) or (raw_pl.get("_hzp") if slug.startswith("hzp") else raw_pl.get("_hz"))
         if pl:
             add_to_playlist(vid, pl)
+        # pt-BR title/description of the duels (17/12/2026): only once public, no SRT files (captions are burned in),
+        # and the audio language set in Studio ("Inglês") is sent back so this update never clears it.
+        if ep.get("title_pt") and vid not in done:
+            try:
+                v = get("videos", part="snippet,localizations,status", id=vid)["items"][0]
+                if v["status"].get("privacyStatus") != "public":
+                    continue
+                loc, sn = v.get("localizations", {}), v["snippet"]
+                if loc.get("pt-BR", {}).get("title") != ep["title_pt"][:100]:
+                    snip = {"title": sn["title"], "description": sn.get("description", ""), "categoryId": sn["categoryId"],
+                            "tags": sn.get("tags", []), "defaultLanguage": sn.get("defaultLanguage") or "en",
+                            "defaultAudioLanguage": sn.get("defaultAudioLanguage") or "en"}
+                    r = requests.put(f"{API}/videos", params={"part": "snippet,localizations"}, headers=H, timeout=60, json={
+                        "id": vid, "snippet": snip,
+                        "localizations": {**loc, "pt-BR": {"title": ep["title_pt"][:100], "description": ep.get("description_pt", "")[:5000]}}})
+                    print(f"== {slug} pt-BR title/description: {r.status_code} {'' if r.ok else r.text[:200]}")
+                    if not r.ok:
+                        continue
+                done.add(vid)
+            except requests.exceptions.RequestException as e:
+                print(f"   WARN {slug}: {e} (will retry on the next run)")
     # Videos whose YouTube title differs from the episode JSON (e.g. hz01): exact YouTube title -> "_hz"/"_hzp"/title.
     raw_pl = json.loads(Path("playlists.json").read_text())
     for yt_title, key in raw_pl.get("_titles", {}).items():

@@ -79,7 +79,7 @@ def s_weight(c, t, u, dt, b, K):
         P.act(c, K, "hippo", 548, 1200, 0.43, "calm", 140 + b, flip=True, t=t)
     else:
         speed(c, t, 640, 1180, 10, 350)
-        P.act(c, K, "rhino", 330 + 10 * math.sin(t * 20), 1200, 0.95, "angry", 120 + b, rot=0.04, t=t, walk=True, dust=True)
+        P.act(c, K, "rhino", 318 + 8 * math.sin(t * 20), 1200, 0.84, "angry", 120 + b, rot=0.04, t=t, walk=True, dust=True)
 
 
 def s_charge(c, t, u, dt, b, K):
@@ -145,14 +145,14 @@ def s_dance(c, t, u, dt, b, K):
 def s_final(c, t, u, dt, b, K):
     """Now he sees something: Zip. Run!"""
     if u < 0.3:
-        z = 1.1 + 0.5 * P.ease(u / 0.3)
+        z = 1.0 + 0.22 * P.ease(u / 0.3)
         c.save(); c.translate(420, 1000); c.scale(z, z); c.translate(-470, -1000)
         P.act(c, K, "rhino", 270, 1220, 1.0, "happy", 120 + b, who="rhino", t=t, squint=False)
         c.restore()
     else:
         speed(c, t, 640, 1200, 12, 350)
-        P.act(c, K, "rhino", 235 + 12 * math.sin(t * 18), 1220, 0.74, "happy", 120 + b, who="rhino", rot=0.05, t=t, walk=True, dust=True, squint=False)
-        P.act(c, K, "gecko", 595 + 10 * math.sin(t * 25), 1205 - 46 * abs(math.sin(t * 15)), 0.66, "shout", 150 + b, rot=0.2)
+        P.act(c, K, "rhino", 218 + 10 * math.sin(t * 18), 1220, 0.7, "happy", 120 + b, who="rhino", rot=0.05, t=t, walk=True, dust=True, squint=False)
+        P.act(c, K, "gecko", 580 + 8 * math.sin(t * 25), 1205 - 46 * abs(math.sin(t * 15)), 0.66, "shout", 150 + b, rot=0.2)
 
 
 CFG = {
