@@ -101,7 +101,7 @@ def s_dark(c, t, u, dt, b, K):
             c.new_path(); c.set_source_rgb(0.08, 0.06, 0.06); c.arc(ex - 8, 800, 14 * k, 0, 7); c.fill()
 
 
-HIT = 0.74  # share of the line at which "BOO!" lands
+HIT = 0.82  # share of the line at which "BOO!" lands
 
 
 def s_swoop(c, t, u, dt, b, K):
@@ -117,7 +117,7 @@ def s_swoop(c, t, u, dt, b, K):
         k = P.back_out(min(1, q * 2.4))
         P.act(c, K, "eagle", 520 + 170 * q, YB - 130 * math.sin(min(1, q * 1.3) * math.pi) + 260 * q * q, 0.9, "scared", 120 + b, rot=1.5 * q, t=t, wing=0.9, up=0.5 * math.sin(t * 25))
         P.act(c, K, "hornedowl", 300 + 60 * k, YB - 20 * (1 - k), 1.0, "shout", 150 + b, who="owl", rot=0.2 * (1 - k), sq=0.2 * max(0, 1 - q * 3), t=t, wing=1.0, up=0.5)
-        feathers(c, 520, 900, q * 1.2, 9, (0.36, 0.24, 0.16), 170 + b)
+        feathers(c, 600, 880, q * 0.9, 7, (0.36, 0.24, 0.16), 170 + b)
         P.boom(c, K, "BOO!", 250, 560, 150, -0.1, (0.75, 0.2, 0.15))
 
 
