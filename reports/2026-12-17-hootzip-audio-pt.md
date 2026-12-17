@@ -32,3 +32,15 @@ Precisa do dono: opcional. Para não perder o 12:00, abrir o vídeo no Studio > 
 - Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
 
 Precisa do dono: decidir se o upload privado passa a ser 3 a 4 h antes do horário real (hoje são 2 h), para absorver atrasos do agendador e do processamento do YouTube.
+
+# Hoot & Zip — áudio em português — 17/12/2026, execução das 16:06
+
+- **Real-Life Mystique** (ZQcQsVuq0mA): idioma definido como Inglês e nossa faixa `hzp13-mystique-cuttlefish_pt_audio.m4a` carregada às 16:09, antes de existir
+  dublagem automática em português (nada a eliminar). "Carregada / Publicado" às 16:20 (cerca de 10 minutos). **Agendado para ficar público hoje às 18:00**;
+  data e hora conferidas depois de guardar.
+- **Polar Bear vs Hippo** (sDCRZnVnoPg): já está público, como agendado para as 16:00; idioma Inglês e áudio em português "Publicado".
+- Os outros Shorts de 14 a 17/12 não foram reabertos (conferidos na execução das 14:06).
+- Próximo upload do Metricool: Mister Fantastic às 19:00 (horário real 21:00).
+- Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
+
+Precisa do dono: nada novo. Continua em aberto a decisão sobre subir os vídeos 3 a 4 h antes do horário real.
