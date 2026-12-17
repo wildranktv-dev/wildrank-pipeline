@@ -44,3 +44,15 @@ Precisa do dono: decidir se o upload privado passa a ser 3 a 4 h antes do horár
 - Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
 
 Precisa do dono: nada novo. Continua em aberto a decisão sobre subir os vídeos 3 a 4 h antes do horário real.
+
+# Hoot & Zip — áudio em português — 17/12/2026, execução das 19:06
+
+- **Real-Life Mister Fantastic** (l8PhFJHMRrQ): idioma definido como Inglês e nossa faixa `hzp14-mister-fantastic-chameleon_pt_audio.m4a` carregada por volta das 19:09, antes de
+  existir dublagem automática em português (nada a eliminar). "Carregada / Publicado" às 19:17. **Agendado para ficar público hoje às 21:00**; data e hora conferidas
+  depois de guardar.
+- **Real-Life Mystique** (ZQcQsVuq0mA): já está público, como agendado para as 18:00; idioma Inglês e áudio em português "Publicado".
+- Polar Bear vs Hippo e Captain America: públicos, em Inglês; a linha em português não foi reaberta nesta execução (conferida às 16:06 e às 14:06).
+- Próximo upload do Metricool: Namor em 18/12 às 08:00 (horário real 10:00); depois Shuri às 10:00 (horário real 12:00).
+- Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
+
+Precisa do dono: nada novo. Continua em aberto a decisão sobre subir os vídeos 3 a 4 h antes do horário real.
