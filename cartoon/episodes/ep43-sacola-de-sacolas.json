@@ -1,0 +1,192 @@
+{
+ "slug": "ep43-sacola-de-sacolas",
+ "title": "Quando a vó procura uma sacola na sacola de sacolas",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "cozinha",
+ "star": "sacola",
+ "thesis": [
+  "TODA VÓ TEM UMA SACOLA",
+  "CHEIA DE SACOLA:"
+ ],
+ "button_mood": "sarcastic",
+ "cast": {
+  "porta": {
+   "at": "c",
+   "size": 0.78,
+   "dz": 0.6
+  },
+  "sacola": {
+   "at": "c",
+   "size": 0.55,
+   "dy": 0.42,
+   "hang": true
+  },
+  "chique": {
+   "at": "c",
+   "dx": 0.78,
+   "dz": -0.2
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.1
+  }
+ },
+ "characters": {
+  "sacola": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "female",
+    "age": "old",
+    "search": "Funny"
+   }
+  },
+  "chique": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "female",
+    "age": "young",
+    "search": "Elegant"
+   }
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "sacola",
+   "tone": "shouts, excited",
+   "text": "Chegou mais UMA! Aperta aí, gente!",
+   "acao": {
+    "tipo": "entrar",
+    "quem": "chique",
+    "de": "direita"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "sacola",
+    "on2": "chique",
+    "move": "push"
+   }
+  },
+  {
+   "who": "chique",
+   "tone": "offended, dramatically",
+   "text": "Licença?! Eu sou sacola de PRESENTE!"
+  },
+  {
+   "who": "sacola",
+   "tone": "laughs, sarcastic",
+   "text": "E eu sou sacola de SACOLA. Entra, meu bem!",
+   "acao": {
+    "tipo": "esconder",
+    "quem": "chique",
+    "atras": "sacola"
+   }
+  },
+  {
+   "who": "chique",
+   "tone": "nervous, whispers",
+   "text": "E quando é que a gente SAI daqui?",
+   "shot": {
+    "cam": "two",
+    "on": "chique",
+    "on2": "sacola"
+   }
+  },
+  {
+   "who": "sacola",
+   "tone": "whispers, sighs",
+   "text": "Tem uma esperando desde mil novecentos e noventa e oito.",
+   "shot": {
+    "cam": "close",
+    "on": "sacola",
+    "move": "push",
+    "zoom": 0.8
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, shouts",
+   "text": "Cadê uma sacola pro presente da TIA?",
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "chique",
+   "tone": "gasps, shouts",
+   "text": "É a MINHA chance! EU! EU! EUUU!",
+   "acao": [
+    {
+     "tipo": "aparecer"
+    },
+    {
+     "tipo": "pular"
+    }
+   ],
+   "shot": {
+    "cam": "close",
+    "on": "chique"
+   }
+  },
+  {
+   "who": "chique",
+   "tone": "laughs, excited",
+   "text": "Fui ESCOLHIDA! Tchau, suas AMASSADAS!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "chique",
+    "on2": "vo",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, whispers",
+   "text": "Não... essa é boa DEMAIS pra usar. Vou guardar.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "mood": "happy",
+    "move": "push"
+   }
+  },
+  {
+   "who": "chique",
+   "tone": "crying, shouts",
+   "text": "GUARDAR?! NÃÃÃO!",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "sacola"
+   }
+  },
+  {
+   "who": "sacola",
+   "tone": "sighs, sarcastic",
+   "text": "Boa demais pra usar... Ela falou isso de MIM também.",
+   "shot": {
+    "cam": "close",
+    "on": "sacola",
+    "move": "push",
+    "zoom": 0.8
+   }
+  }
+ ]
+}

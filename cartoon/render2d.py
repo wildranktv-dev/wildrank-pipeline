@@ -42,7 +42,8 @@ E.FN["mesa"] = DC.mesa  # prop for "cozinha": {"mesa": {"at": "mesa"}} + charact
 HUMANS |= _HUM
 for _k, _n in dict(peru="PERU", pudim="PUDIM", tv="TV", termica="GARRAFA TÉRMICA", tia="TIA", vizinha="VIZINHA", pave="PAVÊ", leite="LEITE",
                    manteiga="MANTEIGA", margarina="MARGARINA", vovo="VÔ", mae="MÃE", pai="PAI", maca="MAÇÃ", pao="PÃO", feijao="FEIJÃO",
-                   celular="CELULAR", carregador="CARREGADOR").items():
+                   celular="CELULAR", carregador="CARREGADOR", arroz="ARROZ", passa="UVA-PASSA",
+                   sacola="SACOLA", chique="SACOLA CHIQUE", bolo="BOLO").items():
     E.NAMES.setdefault(_k, _n)
 
 # ---------------------------------------------------------------- moods
@@ -112,11 +113,12 @@ def hpx(name):
 
 
 SIZE = {"vo": 0.75, "neto": 0.72, "neta": 0.72, "controle": 0.5, "garrafa": 0.5, "pilha": 0.36,
-        "tia": 0.72, "vizinha": 0.72, "vovo": 0.74, "mae": 0.76, "pai": 0.78, "peru": 0.62, "pudim": 0.6, "tv": 0.95, "termica": 0.5, "mesa": 1.0, "celular": 0.5, "carregador": 0.36}
+        "tia": 0.72, "vizinha": 0.72, "vovo": 0.74, "mae": 0.76, "pai": 0.78, "peru": 0.62, "pudim": 0.6, "tv": 0.95, "termica": 0.5, "mesa": 1.0, "celular": 0.5, "carregador": 0.36,
+        "arroz": 0.42, "passa": 0.5, "sacola": 0.62, "chique": 0.5, "porta": 1.35, "bolo": 0.62}
 
 
 # camera distance per character: wide-headed kids need a step back, wide flat objects a step closer
-ZOOM = {"neto": 1.45, "neta": 1.2, "tia": 1.2, "vizinha": 1.2, "tv": 0.58, "peru": 0.72, "celular": 0.98, "leite": 0.78}
+ZOOM = {"neto": 1.45, "neta": 1.2, "tia": 1.2, "vizinha": 1.2, "tv": 0.58, "peru": 0.72, "celular": 0.98, "leite": 0.78, "arroz": 0.85, "passa": 1.35, "sacola": 0.72, "bolo": 0.85, "chique": 0.9}
 
 
 def size_of(name, cast):
@@ -189,6 +191,7 @@ def layout(ep):
 #   pular / tremer / cair {quem}          one-line body action
 #   luz {}  flash of light               flagra {}: flash + every held hand/hug lets go at once, everyone startled
 #   apagar {} lights out
+#   diminuir {quem, por}        "por" (vo | neto) leans in at the lower corner, reaches and takes a piece: the "bolo" gets smaller
 MOVE_T = {"slide": 0.4, "walk": 0.7, "hop": 0.45, "jump": 0.38, "rise": 0.5, "fly": 0.42}
 
 
@@ -202,7 +205,7 @@ def _wid(n, cast):
 
 
 def action_state(ep, cast):
-    st = {"pos": {n: tuple(a["pos"]) for n, a in cast.items()}, "hide": {}, "hold": {}, "gone": set(), "side": {}}
+    st = {"pos": {n: tuple(a["pos"]) for n, a in cast.items()}, "hide": {}, "hold": {}, "gone": set(), "side": {}, "cut": {}}
     first = {}
     for l in ep.get("lines", []):
         for a in _acts(l):
@@ -273,6 +276,9 @@ def apply_actions(s, it, st, cast, scene):
         elif tipo == "levar":
             x, y, z = st["pos"][q]
             release(q); st["gone"].add(q); s["take"] = {"q": q, "who": a.get("por", "vo")}
+        elif tipo == "diminuir":
+            s["bite"] = {"q": q, "por": a.get("por", "neto"), "k0": st["cut"].get(q, 0)}
+            st["cut"][q] = st["cut"].get(q, 0) + 1
         elif tipo in ("pular", "tremer", "cair"):
             anim[q] = {"pular": "jump", "tremer": "shake", "cair": "fall"}[tipo]
         elif tipo in ("luz", "flagra"):
@@ -288,6 +294,7 @@ def apply_actions(s, it, st, cast, scene):
         if o in st["gone"]:
             st["hide"].pop(n); react.setdefault(n, "scared")
     s["mv"] = {n: (p0[n], st["pos"][n], how.get(n, "slide")) for n in cast}
+    s["cut"] = dict(st["cut"])
     s["hide"] = dict(st["hide"]); s["hold"] = dict(st["hold"]); s["hide_side"] = dict(st["side"])
     s["gone"] = {n for n in cast if n in gone0 and n in st["gone"]}
     s["gone_end"] = set(st["gone"])
@@ -434,7 +441,10 @@ def frame_cam(s, cast, u):
         d = hw * {"close": 0.6, "medium": 0.95, "xclose": 0.42, "low": 0.75, "high": 0.8, "two": 0.9}.get(kind, 0.6)
     else:
         d = hw * 3.4 * {"close": 1.0, "medium": 1.8, "xclose": 0.62, "low": 0.95, "high": 1.3, "two": 1.0}.get(kind, 1.0)
-    d *= ZOOM.get(s["on"], 1.0)
+    d *= ZOOM.get(s["on"], 1.0) * s.get("zoom", 1.0)
+    if s.get("cut", {}).get(s["on"], 0) >= 3 and kind != "two":  # only a crumb left: get down to it
+        fy = Y + hw * 0.17
+        d *= 0.5
     cx = X
     if kind == "two" and s.get("on2") in cast:
         X2 = cast[s["on2"]]["pos"][0]
@@ -489,7 +499,7 @@ def build_one(ep, cast, s, j, shots, total_end):
                 dy = abs(math.sin(t * 16)) * 0.05 * (q < 1)
             if s.get("look") and n != s["look"] and n in cast and s["look"] in cast:
                 lean = 0.07 * (1 if cast[s["look"]]["pos"][0] > X else -1)
-            extra = {"gy": Y, "sq": squash.get(n, 0.0)}
+            extra = {"gy": None if a.get("hang") else Y, "sq": squash.get(n, 0.0)}
             h = world_h(n, size_of(n, cast))
             hold = s.get("hold", {}).get(n)
             def arrived(k):
@@ -531,6 +541,11 @@ def build_one(ep, cast, s, j, shots, total_end):
         posts = []
         if sc == "fridge":
             posts.append(lambda c, t, b, cam=cam: FR.draw_trims(c, cam, 900 + 11 * b))
+        bt = s.get("bite")
+        if bt and bt["q"] in now:
+            X, Y, Z, _ = now[bt["q"]]
+            hq = world_h(bt["q"], size_of(bt["q"], cast))
+            posts.append(lambda c, t, b, w=(X + 0.18 * hq, Y + 0.62 * hq, Z), cam=cam, t0=s["t0"], por=bt["por"]: bite_post(c, t - t0, cam, w, b, por))
         if "phone" in fx and s.get("on") in cast:
             posts.append(lambda c, t, b, cam=cam, a=cast[s["on"]], n=s["on"]: phone(c, t, b, cam, a, size_of(n, cast)))
         if "confetti" in fx:
@@ -564,6 +579,12 @@ def build_one(ep, cast, s, j, shots, total_end):
                 a["expr"] = expr(a["n"], "scared")
         elif "light" in fx:
             posts.append(lambda c, t, b: warm(c, 0.35))
+        for a in acts:  # how much of it is left ("shout|2")
+            k = s.get("cut", {}).get(a["n"], 0)
+            if bt and bt["q"] == a["n"] and t - s["t0"] < BITE_T:
+                k = bt["k0"]
+            if k:
+                a["expr"] = f'{a["expr"]}|{k}'
         if "dark" in fx:
             posts.append(lambda c, t, b, u=u: dark(c, 0.75 * math.sin(math.pi * min(1.0, u))))
         if posts:
@@ -644,6 +665,40 @@ def grab_hand(c, cam, w, boil):
         D.shape(c, D.ell(fx, y + r * 0.55, r * 0.2, r * 0.32, 12), D.SK, 2.5, 522 + k + boil)
 
 
+BITE_T = 0.6  # the moment the hand leaves with the piece
+
+
+def bite_post(c, r, cam, w, boil, por):
+    """Whoever takes the piece is seen doing it: leans in at the lower corner, the arm reaches the cake and leaves with a piece."""
+    x, y = cam.p(*w)
+    side = 1 if x >= W / 2 - 40 else -1
+    up = ease(min(1.0, r / 0.22)) * (1 - ease(max(0.0, min(1.0, (r - 0.9) / 0.35))))
+    if up <= 0:
+        return
+    S, rise = (1.0, 470) if por == "vo" else (1.15, 430)
+    vx, vyb = W / 2 - side * 235, H + 560 * S - rise * up
+    D.TALK = None
+    E.FN[por](c, vx, vyb, S, expr(por, "sneaky"), 61 + boil)
+    reach = ease(max(0.0, min(1.0, (r - 0.18) / 0.3))) * (1 - 0.75 * ease(max(0.0, min(1.0, (r - BITE_T) / 0.4))))
+    sx, sy = vx + side * 120, H + 110 - 60 * up
+    hx, hy = lerp(sx, x, reach), lerp(sy, y, reach)
+    nx, ny = hx - sx, hy - sy
+    L = max(1.0, math.hypot(nx, ny)); px_, py_ = -ny / L * 30, nx / L * 30
+    arm = lambda f0, f1, k0, k1: [(lerp(sx, hx, f0) + px_ * k0, lerp(sy, hy, f0) + py_ * k0), (lerp(sx, hx, f1) + px_ * k1, lerp(sy, hy, f1) + py_ * k1),  # noqa: E731
+                                  (lerp(sx, hx, f1) - px_ * k1, lerp(sy, hy, f1) - py_ * k1), (lerp(sx, hx, f0) - px_ * k0, lerp(sy, hy, f0) - py_ * k0)]
+    if por == "vo":
+        D.shape(c, arm(0, 1, 1.4, 0.75), (0.55, 0.62, 0.82), 4, 530 + boil)
+    else:
+        D.shape(c, arm(0.3, 1, 0.7, 0.6), D.SK, 4, 530 + boil)
+        D.shape(c, arm(0, 0.42, 1.35, 1.1), (0.97, 0.79, 0.3), 4, 531 + boil)
+    if r >= BITE_T:  # the piece it took
+        D.shape(c, [(hx - 34, hy - 78), (hx + 32, hy - 84), (hx + 36, hy - 4), (hx - 32, hy)], (0.93, 0.74, 0.42), 3.5, 540 + boil)
+        D.line(c, [(hx - 32, hy - 42), (hx + 34, hy - 46)], 10, 541, (0.99, 0.95, 0.86), 0.3)
+    D.shape(c, D.ell(hx, hy, 36, 27, 16), D.SK, 3.5, 550 + boil)
+    for j in range(4):
+        D.shape(c, D.ell(hx - 30 + j * 20, hy - 24, 9, 19, 10), D.SK, 3, 555 + j + boil)
+
+
 def flash(c, dt):
     a = max(0.0, 0.85 * (1 - dt / 0.35))
     if a > 0:
@@ -667,7 +722,7 @@ def build(ep, tl):
               "react": {n: ("happy" if bmood == "happy" else "scared") for n in cast if n != star},
               "anim": {star: "jump"} if bmood == "happy" else ({star: "shake"} if bmood in ("shout", "scared") else {})}
         last = shots[-1]
-        for k in ("hide", "hold", "hide_side"):
+        for k in ("hide", "hold", "hide_side", "cut"):
             bs[k] = dict(last.get(k, {}))
         bs["mv"] = {n: (m[1], m[1], "slide") for n, m in last.get("mv", {}).items()}
         bs["gone"] = set(last.get("gone_end", ()))

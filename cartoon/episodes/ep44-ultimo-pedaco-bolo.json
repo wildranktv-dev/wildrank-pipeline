@@ -1,0 +1,215 @@
+{
+ "slug": "ep44-ultimo-pedaco-bolo",
+ "title": "POV: o último pedaço de bolo na geladeira da vó",
+ "arc": "avulso",
+ "ending": "inversao_papeis",
+ "scene": "fridge",
+ "star": "bolo",
+ "thesis": [
+  "O ÚLTIMO PEDAÇO DE BOLO",
+  "NINGUÉM PEGA... SERÁ?"
+ ],
+ "cast": {
+  "bolo": {
+   "at": "mid_c"
+  },
+  "pote": {
+   "at": "mid_r"
+  },
+  "tomate": {
+   "at": "mid_l"
+  },
+  "neto": {
+   "at": "cozinha:c"
+  },
+  "vo": {
+   "at": "cozinha:l"
+  }
+ },
+ "characters": {
+  "bolo": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "male",
+    "age": "young",
+    "search": "Theatrical"
+   }
+  },
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "tomate": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "bolo",
+   "tone": "laughs, dramatically",
+   "text": "Eu sou o ÚLTIMO pedaço! Ninguém tem CORAGEM!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "bolo",
+    "mood": "happy",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "sarcastic",
+   "text": "Coragem tem. Ninguém quer é levar a CULPA.",
+   "shot": {
+    "cam": "two",
+    "on": "pote",
+    "on2": "bolo"
+   }
+  },
+  {
+   "event": "door",
+   "dur": 0.7,
+   "stay_open": true
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Só a metade... ninguém vai notar."
+  },
+  {
+   "event": "pega",
+   "dur": 1.1,
+   "target": "bolo",
+   "acao": {
+    "tipo": "diminuir",
+    "quem": "bolo",
+    "por": "neto"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "bolo",
+    "mood": "scared",
+    "move": "still",
+    "zoom": 1.2,
+    "fx": [
+     "whoosh",
+     "light"
+    ]
+   }
+  },
+  {
+   "who": "bolo",
+   "tone": "gasps, shouts",
+   "text": "Cadê a minha METADE?!",
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "tomate",
+   "tone": "nervous",
+   "text": "Calma! Ainda sobrou bastante..."
+  },
+  {
+   "event": "door",
+   "dur": 0.6,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, whispers",
+   "text": "Só uma LASQUINHA... é teste pra ceia."
+  },
+  {
+   "event": "pega",
+   "dur": 1.1,
+   "target": "bolo",
+   "acao": {
+    "tipo": "diminuir",
+    "quem": "bolo",
+    "por": "vo"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "bolo",
+    "mood": "scared",
+    "move": "still",
+    "zoom": 1.2,
+    "fx": [
+     "whoosh",
+     "light"
+    ]
+   }
+  },
+  {
+   "who": "bolo",
+   "tone": "crying, shouts",
+   "text": "LASQUINHA?! Levou a COBERTURA!",
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "sighs, sarcastic",
+   "text": "A metade da metade da... METADE.",
+   "acao": {
+    "tipo": "diminuir",
+    "quem": "bolo",
+    "por": "neto"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "pote",
+    "on2": "bolo",
+    "react": {
+     "bolo": "scared"
+    }
+   }
+  },
+  {
+   "who": "tomate",
+   "tone": "whispers, nervous",
+   "text": "Acabou, gente. Pode lavar o PRATO."
+  },
+  {
+   "who": "bolo",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... sobrou uma MIGALHA.",
+   "shot": {
+    "cam": "close",
+    "on": "bolo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "bolo",
+   "tone": "shouts, excited",
+   "text": "Enquanto tiver migalha, NINGUÉM lava esse prato!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "bolo",
+    "move": "still",
+    "fx": [
+     "rays",
+     "confetti"
+    ]
+   }
+  }
+ ]
+}

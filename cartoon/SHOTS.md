@@ -61,6 +61,8 @@ escondido; a mão continua dada até `soltar`/`flagra`).
 - `ir_ate` (alvo = personagem ou lugar da cena), `apontar` (alvo = personagem: o braço aponta).
 - `entrar` (`de`: esquerda/direita; fica invisível até essa fala), `sair` (`para`), `levar` (a mão da vó desce e leva).
 - `pular`, `tremer`, `cair`: ação do corpo só naquela fala.
+- `{"tipo": "diminuir", "quem": "bolo", "por": "neto"}`: `por` (vo ou neto) se debruça no canto, estica o braço e leva um pedaço; o `bolo` fica menor
+  (inteiro, metade, tira, migalha) até o fim. Elenco: `"hang": true` = pendurado (sem sombra no chão); `"shot": {"zoom": 0.8}` aproxima a câmera.
 - `luz` (clarão), `flagra` (clarão + todo mundo se solta assustado, ex.: estavam de mãos dadas e a porta abriu), `apagar`.
 Ações entre dois personagens colocam a câmera num plano a dois automaticamente (se a fala não tiver `"shot"` com `cam`).
 O `variety_check.py` avisa quando uma fala tem verbo de ação ("esconde", "atrás de", "segura", "mão", "sai", "pega"...)

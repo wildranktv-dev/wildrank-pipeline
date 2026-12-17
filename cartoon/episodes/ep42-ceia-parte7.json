@@ -1,0 +1,201 @@
+{
+ "slug": "ep42-ceia-parte7",
+ "title": "POV: toda ceia tem uva-passa no arroz | A Ceia da Vó, parte 7",
+ "arc": "ceia-da-vo",
+ "part": 7,
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "ovo",
+ "thesis": [
+  "UVA-PASSA NO ARROZ:",
+  "SIM OU NÃO?"
+ ],
+ "card": {
+  "text": "CONTINUA..."
+ },
+ "button_mood": "scared",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "arroz": {
+   "at": "sobre_mesa"
+  },
+  "passa": {
+   "at": "sobre_mesa",
+   "dx": 0.62,
+   "dz": -0.05
+  },
+  "ovo": {
+   "at": "sobre_mesa",
+   "dx": -0.6
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.55
+  },
+  "limao": {
+   "at": "fridge:mid_c"
+  },
+  "pudim": {
+   "at": "fridge:mid_l",
+   "idle": "nervous"
+  }
+ },
+ "characters": {
+  "arroz": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "male",
+    "age": "middle_aged",
+    "search": "Comedic"
+   }
+  },
+  "passa": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "female",
+    "age": "old",
+    "search": "Sassy"
+   }
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "arroz",
+   "tone": "shouts, panicking",
+   "text": "UVA-PASSA de novo NÃO! Todo ano é ISSO!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "passa"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "arroz",
+    "on2": "passa",
+    "move": "push",
+    "fx": [
+     "shake"
+    ],
+    "zoom": 0.8
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "laughs, mischievously",
+   "text": "Todo ano me catam... e todo ano eu VOLTO!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "arroz"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "whispers, nervous",
+   "text": "Psiu! Eu sou o ESPIÃO. Vim ouvir o cardápio da ceia.",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "arroz"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Arroz com passa, salpicão com passa, farofa com PASSA!",
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "arroz",
+   "tone": "crying, dramatically",
+   "text": "Até a FAROFA?!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "arroz",
+    "move": "push"
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "whispers, nervous",
+   "text": "Ovo! O que ela falou da GENTE?",
+   "shot": {
+    "scene": "fridge",
+    "cam": "close",
+    "on": "limao",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "laughs, excited",
+   "text": "Relaxa, Limão! De ovo ela não falou NADA!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "ovo",
+    "on2": "arroz"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Ah! E na farofa... SEIS ovos!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, shouts",
+   "text": "SEIS?! Eu vim espionar e tô no CARDÁPIO?!",
+   "acao": [
+    {
+     "tipo": "aparecer"
+    },
+    {
+     "tipo": "tremer"
+    }
+   ]
+  },
+  {
+   "who": "passa",
+   "tone": "laughs, mischievously",
+   "text": "Bem-vindo à farofa, PARCEIRO!",
+   "acao": {
+    "tipo": "abracar",
+    "com": "ovo"
+   },
+   "shot": {
+    "react": {
+     "ovo": "scared",
+     "arroz": "happy"
+    }
+   }
+  }
+ ]
+}

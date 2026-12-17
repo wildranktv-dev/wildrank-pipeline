@@ -616,6 +616,129 @@ def actor(fn):
     return f
 
 
+# ---------------------------------------------------------------- 17/12/2026: sacola de sacolas, sacola chique, porta, último pedaço de bolo
+def sacola(c, x, yb, s, expr, seed):
+    """The bag full of bags: a fat plastic bag hanging by its handles, other bags bursting out of the top."""
+    w, h = 270 * s, 300 * s
+    top = yb - h
+    for k, (dx, dy, r, col) in enumerate(((-70, 22, 46, (0.95, 0.75, 0.3)), (66, 20, 48, (0.55, 0.75, 0.55)), (-8, 40, 52, (0.9, 0.5, 0.45)),
+                                          (-40, 8, 34, (0.6, 0.72, 0.9)), (36, 6, 34, (0.96, 0.96, 0.92)))):  # crumpled bags peeking out
+        cx, cy = x + dx * s, top - dy * s
+        pts = [(cx + r * s * (1 + 0.22 * (j % 2)) * math.cos(j * math.pi / 5), cy + r * s * (1 + 0.22 * (j % 2)) * math.sin(j * math.pi / 5)) for j in range(10)]
+        shape(c, pts, col, 2.6, seed + 40 + k)
+        line(c, [(cx - 12 * s, cy + 8 * s), (cx + 2 * s, cy - 14 * s), (cx + 14 * s, cy + 4 * s)], 1.8, seed + 50 + k)
+    for side in (-1, 1):  # the two handles stretched up to the hook
+        shape(c, smooth([(x + side * 118 * s, top + 34 * s), (x + side * 96 * s, top - 50 * s), (x + side * 10 * s, top - 142 * s), (x - side * 2 * s, top - 128 * s),
+                         (x + side * 62 * s, top - 40 * s), (x + side * 70 * s, top + 30 * s)], 4), (0.93, 0.95, 0.95), LW, seed + 4 + side)
+    line(c, smooth([(x, top - 178 * s), (x, top - 150 * s), (x + 12 * s, top - 128 * s), (x + 26 * s, top - 142 * s)], 4, False), 6 * s + 1.5, seed + 8, (0.45, 0.45, 0.48))
+    body = smooth([(x - w * 0.3, yb), (x - w * 0.52, yb - h * 0.2), (x - w * 0.56, yb - h * 0.6), (x - w * 0.44, top + 8 * s), (x - w * 0.16, top + 26 * s), (x + w * 0.14, top + 24 * s),
+                   (x + w * 0.44, top + 6 * s), (x + w * 0.56, yb - h * 0.55), (x + w * 0.5, yb - h * 0.18), (x + w * 0.28, yb - 2 * s)], 5)
+    shape(c, body, (0.93, 0.95, 0.95), LW + 0.6, seed)
+    c.save(); B.path(c, body); c.clip()  # the colours inside show through the thin plastic
+    for k, (dx, dy, r, col) in enumerate(((-100, 60, 60, (0.9, 0.5, 0.45)), (95, 70, 64, (0.55, 0.75, 0.55)), (-85, 220, 56, (0.6, 0.72, 0.9)), (90, 225, 58, (0.95, 0.75, 0.3)))):
+        c.set_source_rgba(*col, 0.3); c.arc(x + dx * s, yb - dy * s, r * s, 0, 7); c.fill()
+    c.restore()
+    C.soft(c, body, (0.3, 0.35, 0.4), 0.14)
+    for k in (-1, 1):
+        line(c, [(x + k * w * 0.36, yb - h * 0.82), (x + k * w * 0.42, yb - h * 0.62)], 2, seed + 12 + k, (0.55, 0.6, 0.62))
+        line(c, [(x + k * w * 0.3, yb - h * 0.12), (x + k * w * 0.4, yb - h * 0.26)], 2, seed + 14 + k, (0.55, 0.6, 0.62))
+    face(c, x, yb - h * 0.55, s, expr, (0.93, 0.95, 0.95), seed + 20, er=33 * s)
+    up = expr in ("shout", "scared", "excited", "happy")
+    for side in (-1, 1):
+        ay = yb - h * 0.45
+        noodle_arm(c, x + side * w * 0.54, ay, x + side * (w * 0.54 + (66 if up else 34) * s), ay + (-100 if up else 70) * s, side * 22 * s, seed + 30 + side, lw=LW, fingers=4, splay=1.3)
+
+
+def chique(c, x, yb, s, expr, seed):
+    """The gift bag: pink paper with gold dots, satin ribbon handles and a bow. A snob."""
+    w, h, leg = 190 * s, 230 * s, 34 * s
+    y2, col = yb - leg, (0.95, 0.62, 0.72)
+    for side in (-1, 1):
+        lx = x + side * 36 * s
+        line(c, [(lx, y2 - 3 * s), (lx + side * 3 * s, yb - 10 * s)], LW, seed + 70 + side)
+        shape(c, smooth([(lx - side * 8 * s, yb), (lx - side * 8 * s, yb - 12 * s), (lx + side * 22 * s, yb - 14 * s), (lx + side * 26 * s, yb)], 4), (0.75, 0.2, 0.35), 2.4, seed + 72 + side)
+    line(c, smooth([(x - 46 * s, y2 - h + 6 * s), (x - 40 * s, y2 - h - 66 * s), (x + 40 * s, y2 - h - 66 * s), (x + 46 * s, y2 - h + 6 * s)], 6, False), 6 * s + 1.5, seed + 2, (0.8, 0.62, 0.25))
+    body = [(x - w * 0.47, y2), (x - w * 0.5, y2 - h), (x + w * 0.5, y2 - h), (x + w * 0.47, y2)]
+    shape(c, body, col, LW + 0.6, seed)
+    c.save(); B.path(c, body); c.clip()
+    for i in range(5):
+        for j in range(6):
+            c.set_source_rgba(0.98, 0.86, 0.5, 0.9); c.arc(x + (i - 2 + 0.5 * (j % 2)) * 44 * s, y2 - (j + 0.4) * 42 * s, 5.5 * s, 0, 7); c.fill()
+    c.restore()
+    C.soft(c, body, (0.5, 0.15, 0.3), 0.15)
+    by = y2 - h * 0.93
+    for side in (-1, 1):  # bow
+        shape(c, smooth([(x, by), (x + side * 46 * s, by - 26 * s), (x + side * 52 * s, by + 20 * s)], 5), (0.8, 0.2, 0.36), 2.4, seed + 5 + side)
+    shape(c, ell(x, by, 10 * s, 10 * s, 12), (0.8, 0.2, 0.36), 2.2, seed + 8)
+    face(c, x, y2 - h * 0.52, s, expr, col, seed + 20, er=25 * s)
+    up = expr in ("shout", "scared", "excited", "happy")
+    for side in (-1, 1):
+        ay = y2 - h * 0.4
+        noodle_arm(c, x + side * w * 0.48, ay, x + side * (w * 0.48 + (54 if up else 30) * s), ay + (-86 if up else 56) * s, side * 20 * s, seed + 30 + side, lw=LW, fingers=4, splay=1.3)
+
+
+def porta(c, x, yb, s, expr, seed):
+    """Prop: grandma's kitchen door (the bag of bags hangs behind it)."""
+    w, h = 430 * s, 900 * s
+    shape(c, [(x - w * 0.56, yb), (x - w * 0.56, yb - h * 1.04), (x + w * 0.56, yb - h * 1.04), (x + w * 0.56, yb)], (0.86, 0.8, 0.68), LW, seed)
+    shape(c, [(x - w / 2, yb), (x - w / 2, yb - h), (x + w / 2, yb - h), (x + w / 2, yb)], (0.62, 0.74, 0.72), LW + 0.4, seed + 1)
+    for (y0, y1) in ((0.06, 0.42), (0.5, 0.94)):
+        line(c, [(x - w * 0.36, yb - h * y0), (x - w * 0.36, yb - h * y1), (x + w * 0.36, yb - h * y1), (x + w * 0.36, yb - h * y0)], 2.4, seed + 3, (0.35, 0.46, 0.46), closed=True)
+    shape(c, ell(x + w * 0.42, yb - h * 0.46, 14 * s, 14 * s, 16), (0.85, 0.68, 0.3), 2.4, seed + 6)
+
+
+BOLO_W = (1.0, 0.6, 0.33, 0.0)  # width left after each "só um pedacinho"
+
+
+def bolo(c, x, yb, s, expr, seed):
+    """The last slice of cake on its plate. expr may carry the cuts taken: "shout|2" (0 whole ... 3 only a crumb)."""
+    expr, _, k = expr.partition("|")
+    k = min(3, int(k or 0))
+    sponge, cream, choc = (0.93, 0.74, 0.42), (0.99, 0.95, 0.86), (0.42, 0.24, 0.16)
+    shape(c, ell(x, yb - 12 * s, 190 * s, 24 * s, 36), (0.97, 0.97, 0.96), LW, seed)
+    line(c, ell(x, yb - 15 * s, 150 * s, 15 * s, 30), 1.8, seed + 1, (0.55, 0.65, 0.8), closed=True)
+    r = random.Random(5)
+    for _ in range(3 + 5 * k):  # crumbs on the plate
+        px = x + r.uniform(-135, 135) * s
+        shape(c, ell(px, yb - (14 + r.uniform(0, 12)) * s, 5 * s, 4 * s, 7), sponge, 1.2, seed + 2)
+    y2 = yb - 18 * s
+    if k == 3:  # the crumb
+        pts = [(x + 25 * s * (1 + 0.16 * (j % 2)) * math.cos(j * math.pi / 5), y2 - 24 * s + 22 * s * (1 + 0.16 * (j % 2)) * math.sin(j * math.pi / 5)) for j in range(10)]
+        shape(c, pts, sponge, 2.4, seed + 3)
+        face(c, x, y2 - 29 * s, s * 0.32, expr, sponge, seed + 20, er=9.5 * s)
+        up = expr in ("shout", "scared", "excited", "happy")
+        for side in (-1, 1):
+            noodle_arm(c, x + side * 25 * s, y2 - 20 * s, x + side * 46 * s, y2 - (48 if up else 6) * s, side * 7 * s, seed + 30 + side, lw=2, fingers=3)
+        return
+    w, h = 250 * s * BOLO_W[k], 185 * s
+    cut = [0, 10, 8][k] * s  # the bitten side is uneven
+    L, R_ = x - w / 2, x + w / 2
+    edge = [(R_, y2), (R_ - cut, y2 - h * 0.2), (R_ + cut * 0.4, y2 - h * 0.42), (R_ - cut, y2 - h * 0.65), (R_, y2 - h)]
+    body = [(L, y2 - h), (L, y2)] + edge
+    shape(c, body, sponge, LW + 0.6, seed + 3)
+    c.save(); B.path(c, body); c.clip()
+    for f in (0.3, 0.62):
+        c.set_source_rgb(*cream); c.rectangle(L - 5, y2 - h * f - 10 * s, w + 10, 20 * s); c.fill()
+        line(c, [(L, y2 - h * f - 10 * s), (R_, y2 - h * f - 10 * s)], 1.8, seed + 5); line(c, [(L, y2 - h * f + 10 * s), (R_, y2 - h * f + 10 * s)], 1.8, seed + 6)
+    c.restore()
+    C.soft(c, body, (0.4, 0.22, 0.05), 0.14)
+    line(c, body, LW + 0.6, seed + 3, closed=True)
+    if k < 2:  # chocolate icing with drips (the vó's "lasquinha" takes it)
+        n = 5 if k == 0 else 3
+        drip = [(L - 6 * s, y2 - h + 6 * s), (L - 4 * s, y2 - h - 24 * s), (R_ + 4 * s, y2 - h - 24 * s), (R_ + 6 * s, y2 - h + 6 * s)]
+        for j in range(n, -1, -1):
+            drip.append((L + w * (j + 0.0) / n, y2 - h + (30 if j % 2 else 8) * s))
+        shape(c, smooth(drip, 4), choc, LW, seed + 7)
+        shape(c, ell(x - w * 0.1, y2 - h - 38 * s, 20 * s, 19 * s, 18), (0.85, 0.18, 0.2), 2.6, seed + 8)
+        line(c, smooth([(x - w * 0.1, y2 - h - 54 * s), (x - w * 0.05, y2 - h - 78 * s), (x + 8 * s, y2 - h - 88 * s)], 4, False), 2.4, seed + 9, (0.3, 0.45, 0.2))
+    er = (26, 22, 15)[k] * s
+    face(c, x, y2 - h * 0.55, er / 26, expr, sponge, seed + 20, er=er)
+    up = expr in ("shout", "scared", "excited", "happy")
+    for side in (-1, 1):
+        ay = y2 - h * 0.42
+        noodle_arm(c, x + side * w * 0.48, ay, x + side * (w * 0.48 + (54 if up else 32) * s), ay + (-80 if up else 46) * s, side * 18 * s, seed + 30 + side, lw=LW, fingers=4, splay=1.3)
+
+
 def production():
     """(FN, MOODS, humans) for render2d: every approved drawing of ACTORS + the custom-drawn ones."""
     by = {n: fn for n, _, fn in cast_list()}
@@ -626,6 +749,7 @@ def production():
     fns["peru"] = lambda c, x, yb, s, expr, seed: peru(c, x, yb, s, seed, mood=expr)
     fns["tv"] = lambda c, x, yb, s, expr, seed: tv(c, x, yb, s, seed, mood=expr)
     fns["celular"] = lambda c, x, yb, s, expr, seed: C.celular(c, x, yb, s * 0.8, expr, seed)
+    fns.update(sacola=sacola, chique=chique, porta=porta, bolo=bolo)
     fns["carregador"] = lambda c, x, yb, s, expr, seed: charger(c, x, yb, s, seed)
     moods = {k: dict(HUMAN_MOODS if k in ACTOR_HUMANS else OBJ_MOODS) for k in fns}
     # the phone's battery is its mood: by default it lives at 1% (an episode with a full battery uses excited/sneaky)
