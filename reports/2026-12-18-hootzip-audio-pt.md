@@ -37,3 +37,13 @@ Precisa do dono: nada.
 - Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
 
 Precisa do dono: nada por enquanto. Se a execução das 14:06 ainda encontrar "A processar…", aviso.
+
+# Execução das 14:06
+
+- **Eagle vs Owl: Who Would Win?** (8V8usnZ1ZPQ): a faixa PT que estava "A processar…" às 12:54 já estava **"Publicado"** (conferido no painel: "Carregada" + "Publicado", é a nossa). **Agendado para ficar público hoje às 16:00** (Metricool 12:00 + 4 h); data e hora conferidas depois de guardar.
+- **Ranking the Real-Life Avengers** (DCaTav581Fo): apareceu no Studio por volta das 14:12. O idioma do vídeo estava vazio e foi definido como Inglês. Não havia dublagem automática em português, então não havia nada a eliminar. Nossa faixa `hzp17-ranking-real-life-avengers_pt_audio.m4a` foi carregada por volta das 14:16 e ficou "Publicado" por volta das 14:23. **Agendado para ficar público hoje às 18:00** (Metricool 14:00 + 4 h); data e hora conferidas depois de guardar.
+- Shuri e Namor: públicos.
+- Próximo upload hoje: Beast às 17:00 (horário real 21:00).
+- Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip.
+
+Precisa do dono: nada.
