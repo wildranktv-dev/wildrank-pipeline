@@ -27,3 +27,13 @@ Precisa do dono: nada.
 - Navegador certo: o mesmo deviceId (8f93e680…), Studio aberto direto no canal Hoot & Zip.
 
 Precisa do dono: nada.
+
+# Execução das 12:06
+
+- **Eagle vs Owl: Who Would Win?** (8V8usnZ1ZPQ): apareceu no Studio por volta das 12:10 (o Metricool ainda estava "publishing" às 12:06). O idioma do vídeo estava vazio e foi definido como Inglês. Não havia dublagem automática em português, então não havia nada a eliminar. Nossa faixa `hz05-eagle-vs-owl_pt_audio.m4a` foi carregada e publicada por volta das 12:13.
+- O áudio PT ainda estava **"A processar…" às 12:54** (mais de 40 min; nas execuções anteriores levava menos de 10 min). Pela regra, o vídeo **continua PRIVADO**. A execução das 14:06 confere se ficou "Publicado" e então agenda para o horário real, **16:00 de hoje** (Metricool 12:00 + 4 h; confirmado em topics-hootzip.md).
+- Shuri (2LmrEYoZ4MM) e Namor (E9fU846OYVg): públicos, como agendados (12:00 e 10:00).
+- Próximos uploads hoje: Ranking dos Avengers às 14:00 (horário real 18:00) e Beast às 17:00 (horário real 21:00).
+- Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip + Geladeira da Vó.
+
+Precisa do dono: nada por enquanto. Se a execução das 14:06 ainda encontrar "A processar…", aviso.
