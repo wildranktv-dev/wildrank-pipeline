@@ -43,7 +43,8 @@ HUMANS |= _HUM
 for _k, _n in dict(peru="PERU", pudim="PUDIM", tv="TV", termica="GARRAFA TÉRMICA", tia="TIA", vizinha="VIZINHA", pave="PAVÊ", leite="LEITE",
                    manteiga="MANTEIGA", margarina="MARGARINA", vovo="VÔ", mae="MÃE", pai="PAI", maca="MAÇÃ", pao="PÃO", feijao="FEIJÃO",
                    celular="CELULAR", carregador="CARREGADOR", arroz="ARROZ", passa="UVA-PASSA",
-                   sacola="SACOLA", chique="SACOLA CHIQUE", bolo="BOLO").items():
+                   sacola="SACOLA", chique="SACOLA CHIQUE", bolo="BOLO",
+                   ventilador="VENTILADOR", panetone="PANETONE").items():
     E.NAMES.setdefault(_k, _n)
 
 # ---------------------------------------------------------------- moods

@@ -1,0 +1,148 @@
+{
+ "slug": "ep47-panetone-repassado",
+ "title": "POV: todo Natal a vó ganha panetone de todo mundo",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "panetone",
+ "thesis": [
+  "TODO NATAL A VÓ GANHA",
+  "PANETONE DE TODO MUNDO"
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "panetone": {
+   "at": "sobre_mesa"
+  },
+  "termica": {
+   "at": "sobre_mesa",
+   "dx": -0.62
+  },
+  "passa": {
+   "at": "sobre_mesa",
+   "dx": 0.62,
+   "dz": -0.05
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.55
+  }
+ },
+ "characters": {
+  "panetone": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "male",
+    "age": "old",
+    "search": "Theatrical"
+   }
+  },
+  "termica": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "passa": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "panetone",
+   "tone": "laughs, dramatically",
+   "text": "Cheguei! Presente da VIZINHA! Eu sou ESPECIAL!",
+   "acao": {
+    "tipo": "entrar",
+    "de": "direita"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "panetone",
+    "move": "push"
+   }
+  },
+  {
+   "who": "termica",
+   "tone": "sighs, sarcastic",
+   "text": "Especial... Você é o QUARTO panetone da semana."
+  },
+  {
+   "who": "panetone",
+   "tone": "gasps, offended",
+   "text": "QUARTO?! E cadê os outros três?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "panetone",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "laughs, mischievously",
+   "text": "Sumiram! A vó DÁ de presente pra outra pessoa.",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "panetone"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Esse aqui eu levo pra Tia na ceia!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "panetone"
+   }
+  },
+  {
+   "who": "panetone",
+   "tone": "crying, dramatically",
+   "text": "Eu sou um presente... REPASSADO?!",
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "termica",
+   "tone": "whispers, curious",
+   "text": "Peraí... esse laço aí é o que a vó usou no Natal PASSADO."
+  },
+  {
+   "who": "panetone",
+   "tone": "shouts, panicking",
+   "text": "Até o meu LAÇO é repassado?!",
+   "shot": {
+    "cam": "low",
+    "on": "panetone",
+    "fx": [
+     "rays",
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "laughs, excited",
+   "text": "Bem-vindo à família, PRIMO!",
+   "acao": {
+    "tipo": "abracar",
+    "com": "panetone"
+   },
+   "shot": {
+    "react": {
+     "panetone": "scared",
+     "termica": "happy"
+    }
+   }
+  }
+ ]
+}

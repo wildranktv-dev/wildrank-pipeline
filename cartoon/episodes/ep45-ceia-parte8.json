@@ -1,0 +1,135 @@
+{
+ "slug": "ep45-ceia-parte8",
+ "title": "POV: todo Natal alguém pergunta \"é pavê ou pacomê?\" | A Ceia da Vó, parte 8",
+ "arc": "ceia-da-vo",
+ "part": 8,
+ "ending": "gancho",
+ "scene": "fridge",
+ "star": "pave",
+ "thesis": [
+  "É PAVÊ",
+  "OU É PACOMÊ?"
+ ],
+ "card": {
+  "text": "CONTINUA..."
+ },
+ "cast": {
+  "pave": {
+   "at": "mid_c"
+  },
+  "leite": {
+   "at": "mid_r"
+  },
+  "pudim": {
+   "at": "mid_l"
+  }
+ },
+ "characters": {
+  "pave": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "male",
+    "age": "middle_aged",
+    "search": "Dramatic"
+   }
+  },
+  "leite": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "pave",
+   "tone": "shouts, exhausted",
+   "text": "Mais UM tio perguntar se é pavê ou pacomê... e eu DERRETO!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "pave",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "laughs, sarcastic",
+   "text": "Relaxa. Essa piada só tem uns quarenta anos."
+  },
+  {
+   "who": "leite",
+   "tone": "whispers, crying",
+   "text": "Pavê... eu tô VAZIA. Me guardaram sem NADA!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "pave"
+   }
+  },
+  {
+   "who": "pave",
+   "tone": "gasps, shouts",
+   "text": "Sem leite não tem creme. Sem creme... não tem PAVÊ!",
+   "shot": {
+    "cam": "xclose",
+    "on": "pave",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "event": "door",
+   "dur": 1.2,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Amanhã eu faço o pavê! Cadê o leitinho..."
+  },
+  {
+   "who": "leite",
+   "tone": "whispers, panicking",
+   "text": "Finge que eu tô cheia... finge que tô CHEIA!",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "pudim"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "curious",
+   "text": "Ué... essa caixa tá levinha...",
+   "acao": {
+    "tipo": "levar",
+    "quem": "leite"
+   }
+  },
+  {
+   "who": "pave",
+   "tone": "whispers, dramatically",
+   "text": "Gente... agora é pavê... ou é PÂNICO?",
+   "shot": {
+    "cam": "close",
+    "on": "pave",
+    "move": "push",
+    "react": {
+     "pudim": "scared"
+    }
+   }
+  }
+ ]
+}

@@ -407,7 +407,7 @@ def tv(c, x, yb, s, seed, mood="sarcastic"):
                           post=scr, top=ant), seed)
 
 
-def fan(c, x, yb, s, seed):
+def fan(c, x, yb, s, seed, mood="shout"):
     line(c, [(x, yb - 20 * s), (x, yb - 230 * s)], 8 * s + 2, seed, (0.85, 0.85, 0.88))
     shape(c, ell(x, yb - 10 * s, 70 * s, 16 * s, 20), (0.85, 0.85, 0.88), 2.4, seed + 1)
     cx, cy = x, yb - 330 * s
@@ -417,7 +417,7 @@ def fan(c, x, yb, s, seed):
                          (cx + 120 * s * math.cos(a + 0.35), cy + 120 * s * math.sin(a + 0.35))], 4), (0.55, 0.75, 0.9), 2.4, seed + 2 + k)
     line(c, ell(cx, cy, 150 * s, 150 * s, 40), 2, seed + 6, (0.5, 0.5, 0.55))
     shape(c, ell(cx, cy, 62 * s, 62 * s, 30), (0.95, 0.95, 0.96), LW, seed + 7)
-    face(c, cx, cy - 6 * s, s * 0.8, "shout", (0.95, 0.95, 0.96), seed + 8, er=18 * s)
+    face(c, cx, cy - 6 * s, s * 0.8, mood, (0.95, 0.95, 0.96), seed + 8, er=18 * s)
     for k in range(3):
         line(c, [(cx - 190 * s, cy - 60 * s + k * 50 * s), (cx - 250 * s, cy - 60 * s + k * 50 * s)], 2, seed + 10 + k, (0.5, 0.6, 0.7))
 
@@ -592,7 +592,7 @@ ACTORS = {"pudim": "Pudim", "manteiga": "Manteiga", "margarina": "Pote de Margar
           "queijo": "Queijo", "refri": "Refri (sem marca)", "alface": "Alface", "cenoura": "Cenoura", "banana": "Banana", "maca": "Maçã",
           "abacaxi": "Abacaxi", "laranja": "Laranja", "passa": "Uva-passa", "panela": "Panela de Pressão", "chaleira": "Chaleira",
           "termica": "Garrafa Térmica", "liquidificador": "Liquidificador", "pao": "Pão de Ontem", "cebola": "Cebola", "arroz": "Arroz",
-          "feijao": "Feijão", "pave": "Pavê", "tia": "Tia Fofoqueira", "vizinha": "Vizinha", "vovo": "Vô", "mae": "Mãe", "pai": "Pai"}
+          "feijao": "Feijão", "pave": "Pavê", "ventilador": "Ventilador", "panetone": "Panetone", "tia": "Tia Fofoqueira", "vizinha": "Vizinha", "vovo": "Vô", "mae": "Mãe", "pai": "Pai"}
 ACTOR_HUMANS = {"tia", "vizinha", "vovo", "mae", "pai"}
 OBJ_MOODS = dict(neutral="sarcastic", happy="happy", excited="excited", sad="sad", scared="scared", shout="shout", sneaky="sarcastic",
                  sarcastic="sarcastic", nervous="nervous", dramatic="dramatic", love="happy", dead="sad")
@@ -751,6 +751,7 @@ def production():
     fns["celular"] = lambda c, x, yb, s, expr, seed: C.celular(c, x, yb, s * 0.8, expr, seed)
     fns.update(sacola=sacola, chique=chique, porta=porta, bolo=bolo)
     fns["carregador"] = lambda c, x, yb, s, expr, seed: charger(c, x, yb, s, seed)
+    fns["ventilador"] = lambda c, x, yb, s, expr, seed: fan(c, x, yb, s, seed, mood=expr)  # 18/12: the fan acts (mood-aware face)
     moods = {k: dict(HUMAN_MOODS if k in ACTOR_HUMANS else OBJ_MOODS) for k in fns}
     # the phone's battery is its mood: by default it lives at 1% (an episode with a full battery uses excited/sneaky)
     moods["celular"] = dict(neutral="dying", happy="hyper", excited="hyper", sad="dying", scared="panic", shout="panic", sneaky="smug",

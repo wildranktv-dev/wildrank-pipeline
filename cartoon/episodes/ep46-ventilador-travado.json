@@ -1,0 +1,160 @@
+{
+ "slug": "ep46-ventilador-travado",
+ "title": "Quando dois netos brigam pelo ventilador da vó",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "sala",
+ "star": "ventilador",
+ "thesis": [
+  "CALOR DE DEZEMBRO",
+  "E SÓ UM VENTILADOR"
+ ],
+ "cast": {
+  "ventilador": {
+   "at": "floor_c",
+   "size": 0.68,
+   "dz": -0.5
+  },
+  "neto": {
+   "at": "floor_l"
+  },
+  "neta": {
+   "at": "floor_r"
+  }
+ },
+ "characters": {
+  "ventilador": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "male",
+    "age": "middle_aged",
+    "search": "Raspy"
+   }
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Ventilador! Vira pra MIM! Tô DERRETENDOOO!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "ventilador"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "ventilador",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Sai daí! Agora o vento é MEU!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "sighs, dramatically",
+   "text": "Calma, crianças... eu giro pros dois.",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "move": "push",
+    "zoom": 0.65
+   },
+   "acao": {
+    "tipo": "voltar",
+    "quem": "neta"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "Ahhh... VENTO! Que delícia!",
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whining, shouts",
+   "text": "Passou de mim! Volta, VOLTAAA!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "ventilador"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "whispers, nervous",
+   "text": "Psiu... posso contar um segredo?",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "move": "push",
+    "zoom": 0.6
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "crying, dramatically",
+   "text": "Eu tô TRAVADO desde a ceia do ano passado!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "low",
+    "on": "ventilador",
+    "fx": [
+     "rays"
+    ],
+    "zoom": 0.7
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps",
+   "text": "Então quem tava girando...?",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "react": {
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "laughs, mischievously",
+   "text": "Vocês dois. A tarde INTEIRA.",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "move": "pull",
+    "zoom": 0.7,
+    "react": {
+     "neto": "dead",
+     "neta": "scared"
+    }
+   }
+  }
+ ]
+}
