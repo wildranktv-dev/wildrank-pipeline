@@ -50,3 +50,9 @@
 - Long videos moved 18:00 → 16:00 (both channels); production runs moved 15:17 → 10:43.
 - Shorts: 3/day every day at 12:00, 18:00, 21:00 (21:00 = 2-week test started 01/12).
 - Added "Continuous improvement" section to CLAUDE.md and created the weekly growth review scheduled task (Sundays).
+
+- 18/12/2026 (sessão com o Chrome do dono): Geladeira — 7 episódios novos na playlist "todos os episódios" (26), Ceia partes 5 e 6
+  na playlist da Ceia (6, em ordem), descrição da playlist geral sem "3D" e com termos de busca, seção "A Ceia da Vó" em 2º na
+  página inicial (logo após "Para si"). Capa e foto de perfil novas já estavam no canal. Hoot & Zip — seção "Who Would Win?
+  Animal Duels" em 2º na página inicial; descrição do canal: "a new animal duel every day" e áudio em português.
+

@@ -773,3 +773,14 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   (20/12), hz06–hz07 on 21/12; bar >= 35% continued. If hz04 holds > 3/h at 48 h without the new opening, the next test is the TITLE subject (two giants vs a small-animal surprise).
 - Production: hz08 54.2 s (115 words), hz09 56.5 s (117), hz10 58.7 s (105); audio -16.5 to -16.9 dB; PT track same length as the video in all three. New drawings in design_duel.py:
   tiger (jaguar body + tiger coat), American alligator and American crocodile (caiman body with U / V snouts, the croc's 4th lower tooth), wolf, spotted hyena and striped hyena (canid).
+
+## 18/12/2026 14:30 — Studio "continuaram a ver" (lido no Chrome do dono)
+- Geladeira: os episódios com ações e objeto conhecido no 1º quadro (16–18/12) subiram para 59–67% (Ceia 5 60,3; visita 62,9;
+  carregador 63,4; Ceia 6 59,3; sacola 67,3 com 2 h), contra a mediana de ~49% até 15/12. Os mais fracos continuam sendo os de
+  premissa de um personagem só (fecha a geladeira 41,5; novela 2 49,3; leite 50,7). Decisão: manter objeto/situação da casa no
+  título e no 1º quadro + ações; meta 70% ainda não atingida.
+- Hoot & Zip: duelos com a abertura antiga ficaram em 13–26% (Urso-polar 13,1 com 111 views; Gorila 26,4). Poderes variam
+  10–50% com pouquíssimas views (amostra pequena). Doctor Doom recebe 80% das views recentes pela busca. A abertura nova
+  ("A vs B" com os bichos) estreia hoje com Águia vs Coruja: medir em 20/12.
+- Páginas: playlists e página inicial dos dois canais arrumadas (Ceia em destaque na Geladeira; duelos em destaque no Hoot & Zip).
+
