@@ -45,7 +45,7 @@ Wakanda/Talokan, Doctor Doom) — never rumoured ones (e.g. Spider-Man is NOT co
 (After 21/12: only duels unless the owner says otherwise.)
 
 ## Duels
-Duel slots (Metricool time = slot − 2 h, privacy private): every day 16:00, plus from 16/12 owner decision 19/12 21:00,
+Duel slots (Metricool time = slot − 4 h since 17/12 night, owner; privacy private): every day 16:00, plus from 16/12 owner decision 19/12 21:00,
 20/12 12:00 + 21:00, 21/12 12:00 + 21:00 (ex-Powers). After 21/12: 16:00 daily (more only if the owner says so).
 - [x] hz01 Hippo vs Nile Crocodile (14/12 16:00)
 - [x] hz02 Honey Badger vs Cobra (15/12 16:00; promised next: Gorilla vs Grizzly, "Zip already has a bet")

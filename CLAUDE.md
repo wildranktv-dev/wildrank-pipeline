@@ -15,6 +15,10 @@
 > Metricool 10:00; slots 12:00/16:00/18:00/21:00 -> 10:00/14:00/16:00/19:00). After the PT track shows "Publicado", set
 > Studio > Detalhes > Visibilidade > "Agendar" to the real slot (Metricool time + 2 h) so it goes public exactly at the
 > slot; if that time has already passed, set Público at once.
+> TIMING v2 (owner, 17/12/2026 22:18, approved on the Dell 22:48): 4 HOURS BEFORE, not 2 (YouTube processing + late task
+> starts made Captain America miss 12:00 by 3 h). Slots 10:00/12:00/16:00/18:00/21:00 -> Metricool 06:00/08:00/12:00/
+> 14:00/17:00; real slot = Metricool time + 4 h for every post on 18/12/2026 or later (all moved on 17/12 night). The
+> audio task runs at :06 after 06, 08, 10, 12, 14, 16, 17 and 19 h. This replaces the 2 h numbers above.
 > BROWSER (owner, 15/12/2026: "sempre verificar em todos os navegadores até achar o certo"): the "Browser N" names
 > change with the connection order, so never choose by name or stop at the first wrong one. Call list_connected_browsers,
 > try first the deviceId that worked last (8f93e680-9ce5-4dc3-a917-fdcba2467d38, Windows, confirmed 15/12/2026), then
