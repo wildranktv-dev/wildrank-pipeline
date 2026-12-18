@@ -59,13 +59,14 @@
    "tone": "laughs, dramatically",
    "text": "Cheguei! Presente da VIZINHA! Eu sou ESPECIAL!",
    "acao": {
-    "tipo": "entrar",
-    "de": "direita"
+    "tipo": "pular"
    },
    "shot": {
-    "cam": "medium",
+    "cam": "close",
     "on": "panetone",
-    "move": "push"
+    "move": "push",
+    "zoom": 0.75,
+    "mood": "happy"
    }
   },
   {
