@@ -47,3 +47,13 @@ Precisa do dono: nada por enquanto. Se a execução das 14:06 ainda encontrar "A
 - Navegador certo: o mesmo deviceId (8f93e680…), conta com Hoot & Zip.
 
 Precisa do dono: nada.
+
+# Execução das 16:06
+
+- Nenhum upload novo do Metricool desde as 14:00 (o próximo é Beast às 17:00, horário real 21:00). Nada a fazer.
+- **Eagle vs Owl** (8V8usnZ1ZPQ): público, como agendado para as 16:00.
+- **Ranking the Real-Life Avengers** (DCaTav581Fo): continua agendado para as 18:00.
+- Shuri, Namor e os Shorts de 17/12: públicos.
+- Navegador certo: o mesmo deviceId (8f93e680…), Studio aberto direto no canal Hoot & Zip.
+
+Precisa do dono: nada.
