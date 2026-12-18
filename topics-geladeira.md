@@ -50,7 +50,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] parte 5 (16/12) — O Peru chegou achando que era convidado (ep36-ceia-parte5; 16/12 18:00; estreia do Peru e do Pudim em 2D; final: gancho — o Pudim: "a estrela dessa ceia SOU EU!")
 - [x] parte 6 (17/12) — Pudim vs. Peru: a estrela é a PRIMEIRA que a vó corta, e os dois passam a empurrar o título um pro outro (ep39-ceia-parte6; 17/12 18:00; final: inversao_papeis + CONTINUA; gancho: o Ovo é escolhido pra espionar a cozinha; exp: verdade-no-título)
 - [x] parte 7 (18/12) — Uva-passa no arroz: o Ovo espiona o cardápio atrás do Arroz e descobre que ELE está na farofa (ep42-ceia-parte7; 18/12 18:00; estreia do Arroz e da Uva-passa; final: revelacao + CONTINUA; exp: verdade-no-título)
-- [ ] parte 8 (19/12) — O Pavê, cansado do "é pavê ou é pra comer?" (o desenho já pode atuar: chave `pave`) (final NÃO pode ser loop se o ep41 estiver entre os 2 anteriores; callback: a Dona Leite está VAZIA e a vó conta com ela pro pavê, ep41)
+- [x] parte 8 (19/12) — "É pavê ou pacomê?": o Pavê não aguenta a piada, a Dona Leite confessa que está VAZIA e a vó vai fazer o pavê amanhã; a vó leva a caixa "levinha" (ep45-ceia-parte8; 19/12 18:00; estreia do Pavê; final: gancho + CONTINUA; exp: verdade-no-título) — pagar na parte 9 ou 12: a vó descobre o leite vazio
 - [ ] parte 9 (20/12) — As luzes de Natal e o medo do escuro do Ovo (final: final_feliz; callback: a vó tirou o carregador da tomada pra ligar o pisca-pisca, ep40)
 - [ ] parte 10 (21/12) — (novo) A tia ligou: vem mais gente! (gancho plantado no ep38: "na ceia eu trago TODO MUNDO!") A geladeira entra em pânico (final: gancho)
 - [ ] parte 11 (22/12) — (a Uva-passa do ep42 já foi uva: pode ser a parente do Suco que sabe o que é o asterisco) Operação Suco de Uva: guardado pro Natal desde o ano passado (final: gancho)
@@ -136,3 +136,9 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] POV: o copo de requeijão que virou copo oficial da casa briga com o copo de visita (verdade; cozinha; posto em disputa; substitui "o pote de requeijão virou copo" se for escrito antes)
 - [ ] POV: a louça de visita que nunca saiu do armário (verdade; cozinha; objeto esperando a vez; não repetir o final do ep43)
 - [ ] POV: o pisca-pisca do ano passado saiu da caixa todo enrolado (verdade de Natal; sala; até 23/12; liga com a parte 9 e o ep40)
+
+> 18/12/2026: ep45–47 (2D v2) ocupam 19/12 18:00 (ep45, Ceia parte 8), 12:00 (ep46) e 21:00 (ep47). Slots vazios; nenhum 3D agendado.
+- [x] Quando dois netos brigam pelo ventilador da vó (ep46-ventilador-travado; 19/12 12:00; sala; estreia do Ventilador; final: confissao — ele está travado desde a ceia do ano passado; exp: quando, 3º teste)
+- [x] POV: todo Natal a vó ganha panetone de todo mundo (ep47-panetone-repassado; 19/12 21:00; cozinha com mesa; estreia do Panetone; callback: Uva-passa do ep42, Tia do ep38, vizinha do ep21; final: revelacao — até o laço é repassado)
+- [ ] POV: o amigo secreto da firma do neto deu um panetone... e a vó já tinha QUATRO (sequência do ep47 só se ele passar da mediana; verdade de Natal; até 24/12)
+- [ ] POV: a vó guarda o papel de presente pra usar no ano que vem (verdade de Natal; sala; objeto com segredo; até 25/12)

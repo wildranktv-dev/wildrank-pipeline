@@ -583,12 +583,13 @@
   "desc": "grita no verão, ninguém entende o que ele diz",
   "group": "Sala",
   "img": "img/45.webp",
-  "voice": "",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
-  "approved": ""
+  "voice": "Dantas - Deep, Warm & Slightly",
+  "audio": "voz/ventilador.mp3",
+  "line": "Eu tô TRAVADO desde a ceia do ano passado!",
+  "ep": "ep46-ventilador-travado",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-19T12:00:00-03:00"
  },
  {
   "n": 46,
@@ -663,12 +664,13 @@
   "desc": "cansado do 'é pavê ou pacomê?' todo Natal",
   "group": "Natal",
   "img": "img/51.webp",
-  "voice": "",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
-  "approved": ""
+  "voice": "Victor Power - Wise, Dramatic",
+  "audio": "voz/pave.mp3",
+  "line": "Sem leite não tem creme. Sem creme... não tem PAVÊ!",
+  "ep": "ep45-ceia-parte8",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-19T18:00:00-03:00"
  },
  {
   "n": 52,
@@ -676,12 +678,13 @@
   "desc": "acha que tem fruta cristalizada demais (e tem)",
   "group": "Natal",
   "img": "img/52.webp",
-  "voice": "",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
-  "approved": ""
+  "voice": "Rafael - Expressive and Theatr",
+  "audio": "voz/panetone.mp3",
+  "line": "Cheguei! Presente da VIZINHA! Eu sou ESPECIAL!",
+  "ep": "ep47-panetone-repassado",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-19T21:00:00-03:00"
  },
  {
   "n": 53,

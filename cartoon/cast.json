@@ -221,5 +221,20 @@
   "voice_name": "BR Zara - Elegant and Smooth",
   "tone": "dramatically",
   "speed_min": 1.07
+ },
+ "pave": {
+  "voice_name": "BR Victor Power - Wise, Dramatic ",
+  "tone": "dramatically",
+  "speed_min": 1.07
+ },
+ "ventilador": {
+  "voice_name": "BR Dantas - Deep, Warm & Slightly",
+  "tone": "dramatically",
+  "speed_min": 1.07
+ },
+ "panetone": {
+  "voice_name": "BR Rafael - Expressive and Theatr",
+  "tone": "dramatically",
+  "speed_min": 1.07
  }
 }

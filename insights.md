@@ -742,3 +742,22 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Production: hz05 61.0 s (115 words), hz06 59.6 s (116), hz07 55.9 s (109). Audio -16.3 to -17.0 dB, PT track same length as the video in all three. Each was voiced once; hz05 and hz07
   were re-rendered with the same audio (BOO timing, horn at the frame edge).
 - pt-BR title/description: duels now carry `title_pt` / `description_pt` (from hz05 on) and localize sets them once the Short is public, sending the audio language back unchanged.
+
+## Geladeira da Vó — 2026-12-18 (daily run: ep45–47 for 19/12)
+- Sources: geladeira_velocity.csv (public counts 18/12 ~07:30 UTC), geladeira_analytics.csv (API, lags 2–3 days), Metricool YTEV01 (86 on 17/12 → 99 on 18/12, +13 in a day;
+  per-video Metricool data still lags). No Chrome in this run: "viewed vs swiped" stays at the 16/12 Studio read.
+- **2D vs 3D at 48 h, fourth read (n = 13 x 9):** median 1,914 vs 1,361 = 1.4x; at 24 h 1,481 (n = 16) vs 1,271 (n = 6). Stable small edge for 2D, ceiling only in 2D.
+- Top third at 48 h (2D): novela 12,546 · controle 3,643 · Ceia p1 3,410 · sofá de plástico 3,122 · lata 2,402. Bottom third: Ceia p4 1,035 · doce escondido 1,038 · Ceia p3 1,072 · wi-fi 1,137 · leva um pouquinho 1,244.
+  Top = a household OBJECT everyone recognises, in conflict with a person (TV, controle, sofá, lata) or the arc's opening event. Bottom = the middle arc chapters (p3–p4) and premises
+  whose subject is the neto or a single character's problem. Slot does not separate them (12:00 holds 3 of the top 5, but also wi-fi). Retention again does not explain reach
+  (wi-fi 138% average viewed, 1.1k).
+- Subs per 1,000 views (API, small counts): acabou a luz 4.8, doce 3.8, pudim festa 3.6, Ceia p3 3.7, Ceia p1 1.7. Conversion is spread evenly; reach is the bottleneck.
+- `exp: quando`: sofá (1st test) 3,122 at 48 h = 1.93x the median at that age, the 4th best 2D. 2nd test (ep43) aired 18/12 12:00, read on 20/12. 3rd test scheduled (ep46, 19/12 12:00).
+- `exp: verdade-no-título` (arc): p6 1,193 at 9.2 h ≈ the 1,200 bar, above p3–p4 (~1,030) and level with p5 (1,203). Not a clear win; keep it for p7–p8 and read p6 at 48 h tomorrow.
+- `exp: sequencia` (ep37): 1,173 at 39 h, idx 24 h 0.74, ~10x below the original. Final 48 h read in the next run, but the sign is clearly negative: no sequels of hits.
+- **Decision (19/12 batch):** (1) the two standalones are objects every Brazilian family knows in December (the one fan for two grandchildren in the heat; the vó who gets a panettone from
+  everyone and passes it on) — object in frame 1, lit, already in conflict; (2) the arc chapter opens on the best-known Christmas dad joke in Brazil ("é pavê ou pacomê?") in the
+  title and first line, and pays the ep41 callback (the empty milk carton is what the pavê needs); (3) 3rd "Quando..." title (ep46). Places: sala, fridge, cozinha.
+- Production/QA: 39.2 s, 36.6 s, 38.9 s (dialogue 348 / 294 / 350 characters: the ≤ 340 target was nearly met and runtime dropped ~8 s from the 18/12 batch); audio −16.3 to −16.6 dB.
+  New in the cast: Pavê (voice "Victor Power"), Ventilador (now mood-aware; voice "Dantas") and Panetone (voice "Rafael"); all three pass lipsync_check. ep47 was re-rendered
+  (reuse_audio) so the first second shows the Panetone in close-up instead of a wide table.

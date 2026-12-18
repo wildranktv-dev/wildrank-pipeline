@@ -399,3 +399,10 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
 ## 17/12/2026 — Hoot & Zip (busca rápida na web; YouTube não abre nesta sessão)
 - A busca por "who would win" animado em dezembro não trouxe números de views utilizáveis. A ordem dos duelos continua vindo da pesquisa no Studio de 13/12 (Águia vs Coruja 2,8 mi, Onça vs
   Jacaré 97 mi com filmagem real, Rinoceronte vs Hipopótamo 7,2 mi). Próxima leitura de mercado: sessão com Chrome (Studio > Investigação).
+
+## 18/12/2026 — Geladeira da Vó (busca rápida na web; YouTube e TikTok não abrem nesta sessão)
+- O que aparece: dramas de comida antropomórfica em partes (estudos de caso de "anthropomorphic food drama" com o mesmo elenco e ganchos), séries de elenco fixo e
+  personagem-bordão (Chikn Nuggit) e vídeos de frutas/legumes falantes com IA que viralizam por uma "verdade" da cozinha. Nenhum número novo confiável de dezembro.
+- O que adotamos: tema de dezembro que toda família vive (calor + ventilador, panetone que todo mundo ganha, a piada do pavê) com o objeto no 1º quadro; capítulo com gancho.
+- O que evitamos: frutas "IA realistas" que dão bronca/vergonha (o formato de shaming); romance; copiar bordões de outros canais. A piada "é pavê ou pacomê?" é domínio popular
+  brasileiro, não de um canal.
