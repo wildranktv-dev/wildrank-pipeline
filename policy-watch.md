@@ -32,6 +32,9 @@ nunca apagar entradas antigas.
   adicionais; anúncios só no nível completo.
 
 ## Registro
+- 18/12/2026 (Hoot & Zip) — busca rápida: The Tech Outlook (16/12) repete as mudanças do YPP de 01/02/2027 e traz detalhes que não estavam aqui: as 8.000 h valem nos
+  últimos 365 dias; canal "ativo" = 1.000 h em 365 d, 1 mi de views de Shorts em 90 d, ou 2 vídeos longos / 5 Shorts a cada 90 d; anúncios de Shorts direcionados a até 5 canais
+  pagam 45%. Nada muda para nós (publicamos muito mais que 5 Shorts por 90 dias). Sino do Studio não conferido (sem Chrome).
 - 17/12/2026 (Hoot & Zip) — busca rápida: só aparecem as mudanças do YPP já registradas (blog do YouTube, ago/2026, valendo em 01/02/2027). Nenhum ajuste. Sino do Studio não
   conferido (sem Chrome nesta sessão).
 - 17/12/2026 (Geladeira da Vó) — busca dos últimos 7 dias: nada novo para Shorts. Linha do tempo da AIR Media-Tech (atualizada em 10/12): desde 04/12/2026 faixas de

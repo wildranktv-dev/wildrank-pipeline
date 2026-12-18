@@ -761,3 +761,15 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Production/QA: 39.2 s, 36.6 s, 38.9 s (dialogue 348 / 294 / 350 characters: the ≤ 340 target was nearly met and runtime dropped ~8 s from the 18/12 batch); audio −16.3 to −16.6 dB.
   New in the cast: Pavê (voice "Victor Power"), Ventilador (now mood-aware; voice "Dantas") and Panetone (voice "Rafael"); all three pass lipsync_check. ep47 was re-rendered
   (reuse_audio) so the first second shows the Panetone in close-up instead of a wide table.
+
+## Hoot & Zip — 2026-12-18 (daily run: hz08–hz10 for 20/12)
+- Sources: hootzip_velocity.csv (public counts 18/12 12:16 UTC). No Chrome in this run, so "viewed vs swiped" stays at the 16/12 Studio read (hz01 20.5%, hz02 19.0% continued).
+- Duels (views/h since public): hz04 Polar Bear vs Hippo **90 views in 16.8 h = 5.3/h** (best animated episode ever at that age; hz01 had 85 at 24 h); hz03 53 at 41 h (1.3/h),
+  hz01 103 at 89 h (1.2/h), hz02 53 at 63 h (0.8/h). Median of hz01–hz03 1.2/h, so hz04 runs ~4x the median. Powers: median 0.3/h (n = 15), only Loki (1.8/h) stands out.
+- **Reading:** hz04 still has the old studio opening, so its jump is not the first-frame test. What it has: two giants that everyone knows, a running callback ("the hippo is
+  undefeated"), and the query "polar bear vs" has demand. Not judged before 48 h (19/12 ~19:25 UTC).
+- **Decision:** (1) keep the duel order: the next three are famous heavyweights with search demand (Gorilla vs Tiger 1.7M, Crocodile vs Alligator 352k, Wolf vs Hyena 122k);
+  (2) keep the running callbacks across episodes (the "undefeated hippo" style): Zip's lunch money is the thread, each loss new; (3) first-frame test reads unchanged: hz05 at 48 h
+  (20/12), hz06–hz07 on 21/12; bar >= 35% continued. If hz04 holds > 3/h at 48 h without the new opening, the next test is the TITLE subject (two giants vs a small-animal surprise).
+- Production: hz08 54.2 s (115 words), hz09 56.5 s (117), hz10 58.7 s (105); audio -16.5 to -16.9 dB; PT track same length as the video in all three. New drawings in design_duel.py:
+  tiger (jaguar body + tiger coat), American alligator and American crocodile (caiman body with U / V snouts, the croc's 4th lower tooth), wolf, spotted hyena and striped hyena (canid).
