@@ -57,3 +57,12 @@ Precisa do dono: nada.
 - Navegador certo: o mesmo deviceId (8f93e680…), Studio aberto direto no canal Hoot & Zip.
 
 Precisa do dono: nada.
+
+# Execução das 17:06
+
+- **Real-Life Beast** (w-86a1LxYSo): já estava no Studio quando a tarefa começou (Metricool 17:00). O idioma do vídeo estava vazio e foi definido como Inglês. Não havia dublagem automática em português, então não havia nada a eliminar. Nossa faixa `hzp18-beast-orangutan_pt_audio.m4a` foi carregada por volta das 17:09 e ficou "Publicado" por volta das 17:15. **Agendado para ficar público hoje às 21:00** (Metricool 17:00 + 4 h); data e hora conferidas depois de guardar.
+- Ranking the Real-Life Avengers (DCaTav581Fo): continua agendado para as 18:00. Eagle vs Owl, Shuri e Namor: públicos.
+- Nota: o Metricool marcou o post do Beast como "ERROR – Could not add the first comment" (esperado em Short privado; o comentário fica para o workflow localize via first_comments.json).
+- Navegador certo: o mesmo deviceId (8f93e680…), Studio aberto direto no canal Hoot & Zip.
+
+Precisa do dono: nada.
