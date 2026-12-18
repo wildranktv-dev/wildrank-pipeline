@@ -8,3 +8,13 @@
 
 Precisa do dono: nada.
 
+
+# Execução das 08:06
+
+- **Real-Life Shuri** (2LmrEYoZ4MM): já estava no Studio quando a tarefa começou. O idioma do vídeo estava vazio e foi definido como Inglês. Não havia dublagem automática em português, então não havia nada a eliminar. Nossa faixa `hzp16-shuri-crow_pt_audio.m4a` foi carregada por volta das 08:10 e ficou "Publicado" por volta das 08:20. **Agendado para ficar público hoje às 12:00**; data e hora conferidas depois de guardar.
+- Namor (E9fU846OYVg): continua agendado para as 10:00. Os Shorts de 17/12 estão públicos.
+- Próximos uploads hoje: Eagle vs Owl às 12:00 (horário real 16:00), Ranking dos Avengers às 14:00 (horário real 18:00) e Beast às 17:00 (horário real 21:00).
+- Navegador certo: o mesmo deviceId (8f93e680…).
+- Nota técnica: o upload pelo navegador só aceita arquivos da pasta do repositório (/home/claude/wildrank-pipeline), não da pasta /home/claude. O arquivo foi apagado depois do upload.
+
+Precisa do dono: nada.
