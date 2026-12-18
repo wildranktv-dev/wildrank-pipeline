@@ -18,3 +18,12 @@ Precisa do dono: nada.
 - Nota técnica: o upload pelo navegador só aceita arquivos da pasta do repositório (/home/claude/wildrank-pipeline), não da pasta /home/claude. O arquivo foi apagado depois do upload.
 
 Precisa do dono: nada.
+
+# Execução das 10:06
+
+- Nenhum upload novo do Metricool desde as 08:00 (o próximo é Eagle vs Owl às 12:00, horário real 16:00). Nada a fazer.
+- **Real-Life Namor** (E9fU846OYVg): público, como agendado para as 10:00.
+- **Real-Life Shuri** (2LmrEYoZ4MM): continua agendado para as 12:00.
+- Navegador certo: o mesmo deviceId (8f93e680…), Studio aberto direto no canal Hoot & Zip.
+
+Precisa do dono: nada.
