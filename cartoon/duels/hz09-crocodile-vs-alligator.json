@@ -1,0 +1,119 @@
+{
+ "slug": "hz09-crocodile-vs-alligator",
+ "title": "Crocodile vs Alligator: Who Would Win? #shorts",
+ "title_pt": "Crocodilo vs Jacaré-americano: quem venceria? #shorts",
+ "description_pt": "Crocodilo contra jacaré-americano (aligátor): quem venceria? O Zip não sabe diferenciar os dois... e isso custou caro.\n\nOs fatos:\n• O sul da Flórida é o único lugar do mundo onde crocodilos e aligátores vivem juntos na natureza (National Park Service).\n• Aligátor: focinho largo em U. Crocodilo: focinho fino em V, e o 4º dente de baixo aparece com a boca fechada (National Park Service).\n• A mordida de um aligátor selvagem de 4 m foi medida em cerca de 2.980 libras-força (Erickson et al., PLoS ONE, 2012).\n• Crocodilos têm glândulas de sal na língua e aguentam água salgada; aligátores ficam na água doce (BBC Wildlife; NPS).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "reversal",
+ "names_en": {
+  "gator": "ALLIGATOR",
+  "croc": "CROCODILE"
+ },
+ "note": "Duel 9 (promised by hz08: Zip can't tell them apart). Gag: Zip bets on 'the green one', learns the U/V snout and tooth test, then pays the winnings to the wrong one. Honest verdict: it depends on size and on whose water; they mostly keep to their own habitat. Voices: alligator = Josh (deep young American), crocodile = Fin (salty old sailor), both new.",
+ "sources": [
+  "National Park Service, Everglades: American crocodile species profile (south Florida is the only place both coexist; narrow snout; 4th lower tooth visible with the mouth closed; coastal, brackish and salt-water habitats; grayish-green)",
+  "USGS FAQ: do alligators and crocodiles exist together anywhere in the world? (south Florida)",
+  "Erickson G.M. et al. (2012) PLoS ONE 7(3): e31781; FSU / ScienceDaily: 2,980 lb measured on a 13-ft wild American alligator; 3,700 lb saltwater crocodile",
+  "BBC Wildlife (Discover Wildlife): crocodiles secrete excess salt through glands on the tongue; alligators keep to fresh water; alligators' overbite hides the lower teeth"
+ ],
+ "facts": [
+  "South Florida is the only place where crocodiles and alligators live together in the wild.",
+  "Alligators have a broad U-shaped snout; crocodiles a narrow V-shaped one, and the 4th lower tooth shows with the mouth closed.",
+  "A 13-ft wild American alligator bit with about 2,980 lb of force (Erickson et al., 2012).",
+  "Crocodiles have salt glands on the tongue and handle salt water; alligators live mostly in fresh water."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "gator": {
+   "voice_id": "TxGEqnHWrfWFTfGW9XjX",
+   "speed": 1.06
+  },
+  "croc": {
+   "voice_id": "D38z5RcWu1voky8WS1ja",
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "CROCODILE versus ALLIGATOR! All my lunch money on... uh... the GREEN one!",
+   "text_pt": "CROCODILO contra ALIGÁTOR! Todo o dinheiro do meu lanche no... é... no VERDE!"
+  },
+  {
+   "who": "gator",
+   "tone": "sarcastic, sighs",
+   "text": "Buddy. We're BOTH green.",
+   "text_pt": "Parceiro. Nós dois somos VERDES."
+  },
+  {
+   "who": "croc",
+   "tone": "laughs, mischievously",
+   "text": "I'm the lighter one. He's the dark, grumpy one.",
+   "text_pt": "Eu sou o mais claro. Ele é o escuro e rabugento."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Easy test. Alligator: wide U-shaped snout. Crocodile: narrow V.",
+   "text_pt": "Teste fácil. Aligátor: focinho largo, em U. Crocodilo: fino, em V."
+  },
+  {
+   "who": "croc",
+   "tone": "proud, cheerfully",
+   "text": "And see this lower tooth poking out? Crocodile signature!",
+   "text_pt": "E esse dente de baixo pra fora? Marca registrada de crocodilo!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Got it! I bet on... the TOOTH guy!",
+   "text_pt": "Entendi! Aposto no... cara do DENTE!"
+  },
+  {
+   "who": "hoot",
+   "tone": "excited",
+   "text": "South Florida is the only place where both live together in the wild.",
+   "text_pt": "O sul da Flórida é o único lugar do mundo onde os dois vivem juntos na natureza."
+  },
+  {
+   "who": "gator",
+   "tone": "proud, shouts",
+   "text": "Fresh water is MINE. My bite was measured at almost three thousand pounds of force!",
+   "text_pt": "A água doce é MINHA. Minha mordida foi medida em quase três mil libras de força!"
+  },
+  {
+   "who": "croc",
+   "tone": "sarcastic",
+   "text": "I've got salt glands on my tongue. Salt water is MY home.",
+   "text_pt": "Eu tenho glândula de sal na língua. Água salgada é a MINHA casa."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically, whispers",
+   "text": "Verdict: it depends on size and on whose water. Mostly, they stay on their own side.",
+   "text_pt": "Veredito: depende do tamanho e de quem é a água. Na maioria das vezes, cada um fica no seu lado."
+  },
+  {
+   "who": "zip",
+   "tone": "cheerfully, excited",
+   "text": "Perfect! Here's my money, Mister Crocodile!",
+   "text_pt": "Perfeito! Toma meu dinheiro, seu Crocodilo!"
+  },
+  {
+   "who": "gator",
+   "tone": "laughs, mischievously",
+   "text": "Thanks! I'm the alligator.",
+   "text_pt": "Valeu! Eu sou o aligátor."
+  }
+ ],
+ "module": "cartoon/duels/hz09-crocodile-vs-alligator.py"
+}

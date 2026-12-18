@@ -604,10 +604,13 @@ def _rosettes(c, pts, n_seed, col, r0, area):
     c.restore(); c.new_path()
 
 
-def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, napkin=False, swim=False):
+def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, napkin=False, swim=False, coat="jaguar"):
     """Jaguar (side view, facing right): golden coat with rosettes, stocky, big head. walk: legs step; leap: stretched
     legs; crouch 0..1: belly to the ground, hips wiggling; napkin: dinner bib; swim: only head and back (yb = waterline)."""
     col, bel, blk, ros = (0.93, 0.68, 0.3), (0.99, 0.93, 0.78), (0.13, 0.1, 0.1), (0.3, 0.17, 0.08)
+    tig = coat == "tiger"
+    if tig:  # hz08 (18/12/2026): bright orange, white belly and cheeks, black stripes
+        col, bel, ros = (0.97, 0.55, 0.16), (1, 0.98, 0.94), (0.1, 0.08, 0.08)
     if swim:
         yb = yb + 150 * s + 6 * s * math.sin(t * 5)
     d = 58 * crouch * s
@@ -636,7 +639,19 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
     body = smooth([(x - 215 * s + wig, yb - 85 * s + d), (x - 222 * s + wig, yb - 190 * s + d * 0.7), (x - 110 * s, yb - 232 * s + d), (x + 60 * s, yb - 236 * s + d), (x + 178 * s, yb - 215 * s + d), (x + 190 * s, yb - 100 * s + d), (x + 60 * s, yb - 72 * s + d), (x - 110 * s, yb - 78 * s + d)], 6)
     shape(c, body, col, LW + 0.6, seed + 20)
     area = [(x + (-185 + 52 * i + (26 if j % 2 else 0)) * s, yb + (-206 + 38 * j) * s + d) for j in range(4) for i in range(8)]
-    _rosettes(c, body, 77, ros, 15 * s, area)
+    if tig:
+        c.save(); c.new_path(); c.move_to(*body[0])
+        for q in body[1:]:
+            c.line_to(*q)
+        c.close_path(); c.clip()
+        shape(c, smooth([(x - 200 * s, yb - 70 * s + d), (x - 40 * s, yb - 118 * s + d), (x + 150 * s, yb - 120 * s + d), (x + 190 * s, yb - 60 * s + d)], 4), bel, 2, seed + 70)
+        for k in range(9):
+            bx = x + (-196 + 44 * k) * s + (wig if k < 4 else 0)
+            w_ = (15 - abs(k - 4)) * s
+            line(c, smooth([(bx - 8 * s, yb - 250 * s + d), (bx + 10 * s, yb - 200 * s + d), (bx - 6 * s, yb - 160 * s + d), (bx + 6 * s, yb - 128 * s + d)], 4, False), w_, seed + 71 + k, ros)
+        c.restore(); c.new_path()
+    else:
+        _rosettes(c, body, 77, ros, 15 * s, area)
     C.soft(c, body, (0.3, 0.14, 0.02), 0.14)
     line(c, body, LW + 0.6, seed + 20, closed=True)
     hx, hy = x + 200 * s, yb - 232 * s + d * 0.9
@@ -645,8 +660,18 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
         shape(c, ell(hx + side * 74 * s, hy - 72 * s, 16 * s, 17 * s, 14), blk, 2, seed + 26 + side)
     head = smooth([(hx - 106 * s, hy + 12 * s), (hx - 94 * s, hy - 58 * s), (hx - 40 * s, hy - 88 * s), (hx + 40 * s, hy - 88 * s), (hx + 94 * s, hy - 58 * s), (hx + 106 * s, hy + 12 * s), (hx + 64 * s, hy + 82 * s), (hx - 64 * s, hy + 82 * s)], 6)
     shape(c, head, col, LW + 0.6, seed + 30)
-    for (dx, dy) in ((-22, -70), (0, -62), (22, -70), (-40, -52), (40, -52), (0, -42), (-88, 20), (88, 20), (-78, 40), (78, 40), (-92, -6), (92, -6)):
-        c.new_path(); c.set_source_rgb(*ros); c.arc(hx + dx * s, hy + dy * s, 6 * s, 0, 7); c.fill()
+    if tig:
+        for side in (-1, 1):  # white cheeks + brow spots, forehead and cheek stripes
+            shape(c, smooth([(hx + side * 30 * s, hy + 20 * s), (hx + side * 104 * s, hy + 6 * s), (hx + side * 112 * s, hy + 50 * s), (hx + side * 60 * s, hy + 86 * s)], 4), bel, 1.6, seed + 80 + side)
+            shape(c, ell(hx + side * 42 * s, hy - 48 * s, 15 * s, 9 * s, 12), bel, 1.4, seed + 82 + side)
+            for j in range(3):
+                line(c, [(hx + side * (102 - 4 * j) * s, hy + (14 + 20 * j) * s), (hx + side * (70 - 6 * j) * s, hy + (20 + 22 * j) * s)], 7 * s, seed + 84 + j, ros)
+            line(c, [(hx + side * 94 * s, hy - 40 * s), (hx + side * 66 * s, hy - 28 * s)], 8 * s, seed + 88, ros)
+        for j, w_ in enumerate((52, 40, 28)):
+            line(c, smooth([(hx - w_ * s, hy - (78 - 12 * j) * s), (hx, hy - (68 - 12 * j) * s), (hx + w_ * s, hy - (78 - 12 * j) * s)], 3, False), 7 * s, seed + 90 + j, ros)
+    else:
+        for (dx, dy) in ((-22, -70), (0, -62), (22, -70), (-40, -52), (40, -52), (0, -42), (-88, 20), (88, 20), (-78, 40), (78, 40), (-92, -6), (92, -6)):
+            c.new_path(); c.set_source_rgb(*ros); c.arc(hx + dx * s, hy + dy * s, 6 * s, 0, 7); c.fill()
     shape(c, ell(hx, hy + 48 * s, 62 * s, 42 * s, 26), bel, LW, seed + 31)
     lid = {"smug": 0.46, "scared": 0.0, "proud": 0.3, "hunt": 0.36, "calm": 0.4}.get(expr, 0.15)
     for side in (-1, 1):
@@ -666,10 +691,17 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
         line(c, [(hx - 40 * s, hy + 138 * s), (hx, hy + 166 * s), (hx + 40 * s, hy + 138 * s)], 3, seed + 51, (0.8, 0.25, 0.25))
 
 
-def caiman(c, x, yb, s, expr, seed, t=0.0, walk=False, bow=False, swim=False, jaw=None):
+def caiman(c, x, yb, s, expr, seed, t=0.0, walk=False, bow=False, swim=False, jaw=None, kind="caiman", tear=False, ring=False):
     """Yacare caiman (side view, facing right): olive back with scutes and dark bands, pale belly, long toothy jaws that open
     with the voice. walk: legs run; bow: dinner bow tie; swim: only the top half above the waterline (yb)."""
     col, bel, dk = (0.46, 0.5, 0.3), (0.9, 0.86, 0.62), (0.3, 0.34, 0.2)
+    # hz09 (18/12/2026): kind="gator" = American alligator (dark, broad rounded U snout, lower teeth hidden by the
+    # overbite); kind="croc" = American crocodile (light grey-green, slender pointed V snout, 4th lower tooth showing)
+    SN = {"caiman": (1.0, 1.0), "gator": (0.86, 1.7), "croc": (1.2, 0.7)}[kind]
+    if kind == "gator":
+        col, bel, dk = (0.24, 0.27, 0.22), (0.86, 0.84, 0.7), (0.15, 0.17, 0.14)
+    elif kind == "croc":
+        col, bel, dk = (0.6, 0.62, 0.44), (0.95, 0.92, 0.72), (0.4, 0.42, 0.3)
     if swim:
         yb = yb + 62 * s + 5 * s * math.sin(t * 6)
     sw = math.sin(t * (9 if (walk or swim) else 2.5))
@@ -706,6 +738,9 @@ def caiman(c, x, yb, s, expr, seed, t=0.0, walk=False, bow=False, swim=False, ja
     k = _tk() if jaw is None else jaw
     op = 0.05 + 0.5 * k
     def R(px, py, a):
+        if px > 40:  # snout: longer/shorter and fatter/slimmer by kind (tip rounder for the gator)
+            px = 40 + (px - 40) * SN[0]
+            py = 14 + (py - 14) * (SN[1] if px > 120 else 1 + (SN[1] - 1) * (px - 40) / 80)
         return (hx + (px * math.cos(a) - py * math.sin(a)) * s, hy + (px * math.sin(a) + py * math.cos(a)) * s)
     lo, hi = op * 0.55, -op
     if k > 0.05:
@@ -713,18 +748,30 @@ def caiman(c, x, yb, s, expr, seed, t=0.0, walk=False, bow=False, swim=False, ja
     shape(c, smooth([R(-40, 4, lo), R(60, 14, lo), R(180, 16, lo), R(196, 30, lo), R(170, 46, lo), R(40, 52, lo), R(-44, 44, lo)], 5), bel, LW, seed + 32)
     for j in range(7):
         a_ = 34 + 22 * j
-        shape(c, [R(a_, 17, lo), R(a_ + 10, 17, lo), R(a_ + 5, 1, lo)], (1, 0.99, 0.94), 1.5, seed + 33 + j)
+        if kind == "gator" and k <= 0.05:
+            continue
+        tall = 1 if not (kind == "croc" and j == 3) else 2.4
+        shape(c, [R(a_, 17, lo), R(a_ + 10, 17, lo), R(a_ + 5, 17 - 16 * tall, lo)], (1, 0.99, 0.94), 1.5, seed + 33 + j)
     shape(c, smooth([R(-62, 26, 0), R(-66, -30, hi * 0.4), R(-10, -62, hi), R(42, -40, hi), R(120, -22, hi), R(186, -26, hi), R(206, -4, hi), R(186, 12, hi), R(60, 14, hi)], 5), col, LW + 0.6, seed + 41)
     for j in range(7):
         a_ = 44 + 21 * j
         shape(c, [R(a_, 10, hi), R(a_ + 10, 10, hi), R(a_ + 5, 25, hi)], (1, 0.99, 0.94), 1.5, seed + 43 + j)
     nx, ny = R(188, -20, hi)
     c.new_path(); c.set_source_rgb(*INK); c.arc(nx, ny, 5 * s, 0, 7); c.fill()
+    if kind == "croc" and k <= 0.05:  # the 4th lower tooth sticks up outside the closed jaw (NPS)
+        shape(c, [R(100, 22, lo), R(114, 22, lo), R(108, -12, lo)], (1, 0.99, 0.94), 2, seed + 49)
     lid = {"smug": 0.45, "scared": 0.0, "proud": 0.25, "puzzled": 0.12}.get(expr, 0.15)
     look = {"scared": (-0.6, -0.1), "puzzled": (0.1, -0.6)}.get(expr, (0.45, 0))
     for j, (ex_, ey_) in enumerate(((22, -74), (-24, -70))):
         px, py = R(ex_, ey_, hi * 0.8)
         eye(c, px, py, 29 * s, look, lid + (0.22 if expr == "puzzled" and j else 0), 0, bag=False, skin=col, seed=seed + 52 + j, lw=LW, pupil=0.25 if expr == "scared" else 0.34)
+    if ring:  # QA/teaching ring around the 4th lower tooth (hz09)
+        px, py = R(108, 0, lo)
+        c.new_path(); c.set_source_rgb(0.85, 0.12, 0.1); c.set_line_width(7); c.arc(px, py, 46 * s, 0, 7); c.stroke()
+    if tear:  # the crocodile's salt glands on the tongue: a salty drop
+        px, py = R(90, 26, lo)
+        q = (t * 1.3) % 1
+        shape(c, smooth([(px, py + 40 * q * s), (px + 9 * s, py + (58 + 40 * q) * s), (px, py + (66 + 40 * q) * s), (px - 9 * s, py + (58 + 40 * q) * s)], 4), (0.75, 0.9, 1), 1.6, seed + 59)
     if bow:
         bx, by = hx - 24 * s, hy + 62 * s
         for side in (-1, 1):
@@ -785,6 +832,172 @@ def rhino(c, x, yb, s, expr, seed, t=0.0, walk=False, squint=True, dust=False):
             line(c, smooth([(hx + 44 * s, hy + 80 * s), (hx + 90 * s, hy + 104 * s), (hx + 138 * s, hy + 84 * s)], 4, False), LW + 1, seed + 28)
         else:
             line(c, smooth([(hx + 50 * s, hy + 102 * s), (hx + 92 * s, hy + 88 * s), (hx + 138 * s, hy + 96 * s)], 4, False), LW + 1, seed + 28)
+
+
+def tiger(c, x, yb, s, expr, seed, **kw):
+    """Bengal/Amur tiger: the jaguar body with the tiger coat (hz08)."""
+    jaguar(c, x, yb, s, expr, seed, coat="tiger", **kw)
+
+
+def gator(c, x, yb, s, expr, seed, **kw):
+    caiman(c, x, yb, s, expr, seed, kind="gator", **kw)
+
+
+def amcroc(c, x, yb, s, expr, seed, **kw):
+    caiman(c, x, yb, s, expr, seed, kind="croc", **kw)
+
+
+def gorilla(c, x, yb, s, expr, seed, **kw):
+    import design_powers as DP
+    DP.gorilla(c, x, yb, s, expr, seed, **kw)
+
+
+CANIDS = {  # body, back, belly, marks, muzzle, ear style, back slope (front - hip height), tail
+    "wolf": ((0.64, 0.64, 0.68), (0.4, 0.4, 0.45), (0.94, 0.92, 0.88), None, (0.94, 0.92, 0.88), "point", 0, "bushy"),
+    "hyena": ((0.8, 0.66, 0.44), (0.5, 0.38, 0.24), (0.9, 0.82, 0.64), "spots", (0.24, 0.2, 0.18), "round", 60, "tuft"),
+    "shyena": ((0.84, 0.8, 0.7), (0.3, 0.28, 0.26), (0.92, 0.9, 0.84), "stripes", (0.22, 0.2, 0.19), "point", 50, "tuft"),
+}
+
+
+def canid(c, x, yb, s, expr, seed, t=0.0, kind="wolf", walk=False, run=False, howl=0.0, bone=False):
+    """Wolf / spotted hyena / striped hyena (side body facing right, front-facing head like the jaguar). walk/run: legs
+    step (run = faster, longer); howl 0..1: head tilts up with the muzzle open; bone: a bone in the jaws. expr: calm,
+    smug, angry, scared, laugh, proud."""
+    col, back, bel, marks, muz, ears, slope, tailk = CANIDS[kind]
+    ph = t * (16 if run else 9)
+    bob = (8 * abs(math.sin(ph))) * s if (walk or run) else 0
+    top_f, top_h = 230 + slope * 0.5, 230 - slope * 0.5
+    legs = (-165, -120, 95, 140)
+    for k in (1, 3, 0, 2):
+        lx = legs[k]
+        st = 0 if k in (0, 3) else math.pi
+        amp = 46 if run else 30
+        f = amp * math.sin(ph + st) if (walk or run) else 0
+        lift = max(0, 22 * math.sin(ph + st + 1.4)) if (walk or run) else 0
+        top = yb - (top_h if k < 2 else top_f) * s * 0.52
+        fx, fy = x + (lx + f) * s, yb - lift * s
+        lcol = col if k in (0, 2) else back
+        mid = ((x + lx * s + fx) / 2 + (-10 if k < 2 else 6) * s, (top + fy) / 2)
+        p_ = smooth([(x + lx * s, top), mid, (fx, fy - 14 * s)], 4, False)
+        line(c, p_, 34 * s + 5, seed + 5 + k, INK); line(c, p_, 34 * s - 1, seed + 9 + k, lcol)
+        shape(c, ell(fx + 8 * s, fy - 10 * s, 24 * s, 13 * s, 16), lcol if kind == "wolf" else muz, LW, seed + 13 + k)
+    yb -= bob
+    if tailk == "bushy":
+        tl_ = smooth([(x - 200 * s, yb - 205 * s), (x - 250 * s, yb - (170 + 8 * math.sin(t * 4)) * s), (x - 272 * s, yb - (100 + 12 * math.sin(t * 4 + 1)) * s)], 4, False)
+        line(c, tl_, 40 * s + 5, seed + 1, INK); line(c, tl_, 40 * s - 1, seed + 2, back)
+        shape(c, smooth([(tl_[-1][0] - 20 * s, tl_[-1][1] - 14 * s), (tl_[-1][0] + 20 * s, tl_[-1][1] - 14 * s), (tl_[-1][0], tl_[-1][1] + 36 * s)], 4), INK, 2, seed + 3)
+    else:
+        tl_ = smooth([(x - 205 * s, yb - (top_h - 20) * s), (x - 250 * s, yb - (top_h - 70) * s), (x - 262 * s, yb - (top_h - 120) * s)], 4, False)
+        line(c, tl_, 18 * s + 4, seed + 1, INK); line(c, tl_, 18 * s - 1, seed + 2, col)
+        shape(c, ell(tl_[-1][0], tl_[-1][1] + 18 * s, 18 * s, 30 * s, 14), INK, 2, seed + 3)
+    body = smooth([(x - 205 * s, yb - 120 * s), (x - 215 * s, yb - (top_h - 10) * s), (x - 120 * s, yb - top_h * s), (x + 30 * s, yb - (top_h + top_f) / 2 * s), (x + 130 * s, yb - top_f * s), (x + 185 * s, yb - (top_f - 60) * s), (x + 170 * s, yb - 120 * s), (x + 60 * s, yb - 104 * s), (x - 110 * s, yb - 108 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 20)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    shape(c, smooth([(x - 200 * s, yb - 100 * s), (x - 40 * s, yb - 135 * s), (x + 160 * s, yb - 140 * s), (x + 190 * s, yb - 90 * s)], 4), bel, 2, seed + 21)
+    shape(c, smooth([(x - 230 * s, yb - (top_h + 20) * s), (x - 120 * s, yb - (top_h + 10) * s), (x + 130 * s, yb - (top_f + 20) * s), (x + 120 * s, yb - (top_f - 50) * s), (x - 120 * s, yb - (top_h - 45) * s)], 4), back, 2, seed + 22)
+    if marks == "spots":
+        r = random.Random(seed)
+        for j in range(26):
+            px, py = x + r.uniform(-200, 170) * s, yb - r.uniform(115, top_f - 30) * s
+            c.new_path(); c.set_source_rgb(0.36, 0.25, 0.14); c.arc(px, py, r.uniform(9, 14) * s, 0, 7); c.fill()
+    elif marks == "stripes":
+        for j in range(8):
+            bx = x + (-190 + 48 * j) * s
+            line(c, smooth([(bx, yb - (top_f + 10) * s), (bx + 12 * s, yb - 180 * s), (bx - 4 * s, yb - 120 * s)], 3, False), 11 * s, seed + 23 + j, back)
+    c.restore(); c.new_path()
+    C.soft(c, body, (0.2, 0.15, 0.1), 0.14)
+    line(c, body, LW + 0.6, seed + 20, closed=True)
+    if kind != "wolf":  # the mane along the neck and back
+        for j in range(9):
+            mx = x + (-60 + 28 * j) * s
+            my = yb - ((top_h + top_f) / 2 + (top_f - top_h) * (j / 9) * 0.6) * s
+            hgt = (34 if kind == "shyena" else 20) * s
+            shape(c, [(mx - 12 * s, my + 4 * s), (mx + 4 * s, my - hgt), (mx + 14 * s, my + 4 * s)], back, 2, seed + 30 + j)
+    hx, hy = x + 205 * s, yb - (top_f + 20) * s
+    c.save(); c.translate(hx, hy + 40 * s); c.rotate(-0.5 * howl); c.translate(-hx, -hy - 40 * s)
+    for side in (-1, 1):
+        ex_ = hx + side * 64 * s
+        if ears == "round":
+            shape(c, ell(ex_, hy - 78 * s, 30 * s, 34 * s, 20), col, LW, seed + 40 + side)
+            shape(c, ell(ex_, hy - 76 * s, 16 * s, 20 * s, 14), back, 1.6, seed + 42 + side)
+        else:
+            shape(c, [(ex_ - 30 * s, hy - 46 * s), (ex_ + side * 8 * s, hy - 128 * s), (ex_ + 32 * s, hy - 46 * s)], col, LW, seed + 40 + side)
+            shape(c, [(ex_ - 14 * s, hy - 54 * s), (ex_ + side * 6 * s, hy - 104 * s), (ex_ + 16 * s, hy - 54 * s)], back if kind == "wolf" else (0.3, 0.28, 0.26), 1.6, seed + 42 + side)
+    head = smooth([(hx - 96 * s, hy + 18 * s), (hx - 86 * s, hy - 52 * s), (hx - 36 * s, hy - 80 * s), (hx + 36 * s, hy - 80 * s), (hx + 86 * s, hy - 52 * s), (hx + 96 * s, hy + 18 * s), (hx + 58 * s, hy + 70 * s), (hx - 58 * s, hy + 70 * s)], 6)
+    shape(c, head, col, LW + 0.6, seed + 44)
+    if kind == "wolf":  # pale mask
+        for side in (-1, 1):
+            shape(c, smooth([(hx + side * 20 * s, hy - 10 * s), (hx + side * 92 * s, hy + 6 * s), (hx + side * 80 * s, hy + 50 * s), (hx + side * 30 * s, hy + 66 * s)], 4), bel, 1.4, seed + 46 + side)
+        shape(c, smooth([(hx - 14 * s, hy - 74 * s), (hx + 14 * s, hy - 74 * s), (hx + 22 * s, hy - 10 * s), (hx - 22 * s, hy - 10 * s)], 3), back, 1.4, seed + 48)
+    elif marks == "spots":
+        for (dx, dy) in ((-60, -40), (60, -40), (-74, -8), (74, -8), (-40, -60), (40, -60)):
+            c.new_path(); c.set_source_rgb(0.36, 0.25, 0.14); c.arc(hx + dx * s, hy + dy * s, 7 * s, 0, 7); c.fill()
+    muzzle = smooth([(hx - 50 * s, hy + 6 * s), (hx + 50 * s, hy + 6 * s), (hx + 56 * s, hy + 64 * s), (hx, hy + 96 * s), (hx - 56 * s, hy + 64 * s)], 5)
+    shape(c, muzzle, muz if kind != "wolf" else bel, LW, seed + 49)
+    shape(c, smooth([(hx - 22 * s, hy + 18 * s), (hx + 22 * s, hy + 18 * s), (hx, hy + 40 * s)], 4), INK, 2.4, seed + 50)
+    lid = {"smug": 0.46, "scared": 0.0, "proud": 0.3, "calm": 0.4, "angry": 0.3, "laugh": 0.5}.get(expr, 0.15)
+    skin = col
+    for side in (-1, 1):
+        eye(c, hx + side * 40 * s, hy - 22 * s, 24 * s, (0.4, 0.1) if expr != "scared" else (-0.4, -0.2), lid, side * 0.25 if expr in ("smug", "angry") else 0, bag=False, skin=skin, seed=seed + 52 + side, lw=LW, pupil=0.36)
+    k = _tk()
+    mc = (1, 0.97, 0.9) if kind != "wolf" else INK
+    if k or howl > 0.3:
+        kk = max(k, howl)
+        mp = smooth([(hx - 34 * s, hy + 52 * s), (hx + 34 * s, hy + 52 * s), (hx + 26 * s, hy + (66 + 40 * kk) * s), (hx - 26 * s, hy + (66 + 40 * kk) * s)], 4)
+        shape(c, mp, (0.3, 0.08, 0.08), LW, seed + 54)
+        c.new_path(); c.set_source_rgb(0.85, 0.42, 0.45); c.arc(hx, hy + (62 + 36 * kk) * s, 14 * s, 0, 7); c.fill()
+        for side in (-1, 1):
+            shape(c, [(hx + side * 22 * s - 5 * s, hy + 52 * s), (hx + side * 22 * s + 5 * s, hy + 52 * s), (hx + side * 22 * s, hy + 68 * s)], (1, 0.99, 0.94), 1.6, seed + 55)
+        line(c, mp, LW, seed + 54, closed=True)
+    elif expr == "laugh":
+        mouth(c, hx, hy + 54 * s, 70 * s, "grin", seed + 56, lw=LW)
+    else:
+        mouth(c, hx, hy + 56 * s, 56 * s, {"scared": "sad", "proud": "grin", "angry": "sad"}.get(expr, "smirk"), seed + 56, lw=LW)
+    if bone:
+        by = hy + 62 * s
+        shape(c, [(hx - 110 * s, by - 9 * s), (hx + 110 * s, by - 9 * s), (hx + 110 * s, by + 9 * s), (hx - 110 * s, by + 9 * s)], (0.98, 0.95, 0.86), 2.4, seed + 58)
+        for side in (-1, 1):
+            for dy in (-12, 12):
+                shape(c, ell(hx + side * 114 * s, by + dy * s, 16 * s, 15 * s, 12), (0.98, 0.95, 0.86), 2.2, seed + 59)
+    if expr == "scared":
+        C.sweat(c, hx + 80 * s, hy - 90 * s, s, 3, seed + 60)
+    c.restore(); c.new_path()
+
+
+def wolf(c, x, yb, s, expr, seed, **kw):
+    canid(c, x, yb, s, expr, seed, kind="wolf", **kw)
+
+
+def hyena(c, x, yb, s, expr, seed, **kw):
+    canid(c, x, yb, s, expr, seed, kind="hyena", **kw)
+
+
+def shyena(c, x, yb, s, expr, seed, **kw):
+    canid(c, x, yb, s, expr, seed, kind="shyena", **kw)
+
+
+def sheet6(out):
+    W, H = 2200, 1500
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    rows = [(tiger, 0.72, ((None, "smug", {}), (0.9, "hunt", {"crouch": 1.0}), (None, "hunt", {"leap": True}), (0.6, "scared", {"swim": True}))),
+            (gorilla, 0.55, ((None, "smug", {}), (0.9, "smug", {"beat": True}), (None, "scared", {}), (0.6, "proud", {}))),
+            (gator, 0.78, ((None, "smug", {}), (0.9, "proud", {"walk": True}), (None, "puzzled", {}), (0.5, "scared", {}))),
+            (amcroc, 0.78, ((None, "smug", {}), (0.9, "proud", {"tear": True}), (None, "puzzled", {}), (0.5, "scared", {}))),
+            (wolf, 0.7, ((None, "calm", {}), (0.9, "angry", {"run": True}), (None, "proud", {"howl": 1.0}), (0.6, "scared", {}))),
+            (hyena, 0.7, ((None, "smug", {}), (0.9, "laugh", {"walk": True}), (None, "proud", {"bone": True}), (0.6, "scared", {}))),
+            (shyena, 0.7, ((None, "calm", {}), (0.9, "smug", {"walk": True}), (None, "angry", {}), (0.6, "laugh", {})))]
+    for r, (fn, sc, cells) in enumerate(rows):
+        for k, (talk, e, kw) in enumerate(cells):
+            B.TALK = talk
+            try:
+                fn(c, 260 + k * 540, 200 + r * 205, sc * 0.55, e, 10 * r + k, t=0.3, **kw) if fn is not gorilla else fn(c, 260 + k * 540, 200 + r * 205, sc * 0.4, e, 10 * r + k, t=0.3, **kw)
+            finally:
+                B.TALK = None
+    surf.write_to_png(out)
 
 
 def sheet5(out):
@@ -851,4 +1064,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

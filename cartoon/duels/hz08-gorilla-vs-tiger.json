@@ -1,0 +1,46 @@
+{
+ "slug": "hz08-gorilla-vs-tiger",
+ "title": "Gorilla vs Tiger: Who Would Win? #shorts",
+ "title_pt": "Gorila vs Tigre: quem venceria? #shorts",
+ "description_pt": "Gorila contra tigre: quem venceria? O Zip apostou tudo no gorila... e ainda pagou uma passagem de avião.\n\nOs fatos:\n• O bater no peito dos gorilas-das-montanhas se ouve a mais de 1 km, e os machos maiores soam mais grave (Wright et al., Scientific Reports, 2021).\n• Gorila macho na natureza: cerca de 143 a 169 kg (BBC Wildlife).\n• Machos de tigre-siberiano (Amur): até cerca de 300 kg (660 lb) (Smithsonian's National Zoo).\n• Um tigre salta cerca de 5,5 a 6 m (18 a 20 pés) (Smithsonian's National Zoo).\n• Gorilas vivem na África e tigres na Ásia: eles nunca se encontram na natureza.\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "callback",
+ "names_en": {"gorilla": "GORILLA", "tiger": "TIGER"},
+ "note": "Duel 8 (promised by hz07: Zip bet on the gorilla). Gag: the tiger ambushes from behind while the gorilla drums; they live on different continents, so Zip paid the tiger's plane ticket with his lunch money. Verdict: probably the tiger (ambush predator, up to ~2x the weight); they never meet. Voices: gorilla = Brian (same as hz03), tiger = Clyde (gravelly, new).",
+ "sources": [
+  "Wright E. et al. (2021) Chest beats as an honest signal of body size in male mountain gorillas, Scientific Reports 11:6879 (Max Planck press release: heard over one kilometre away; larger males lower peak frequencies)",
+  "BBC Wildlife (Discover Wildlife), gorilla: wild males around 143-169 kg",
+  "Smithsonian's National Zoo & Conservation Biology Institute, 'Just how big are tigers?': Amur males up to 660 lb; a tiger can jump roughly 18-20 feet",
+  "Gorillas: equatorial Africa; tigers: Asia (no wild overlap)"
+ ],
+ "facts": [
+  "Mountain gorilla chest beats can be heard over 1 km away; bigger males beat at lower frequencies.",
+  "Wild male gorillas weigh around 143-169 kg.",
+  "Male Amur tigers can weigh up to about 300 kg (660 lb).",
+  "A tiger can jump roughly 5.5-6 m (18-20 ft).",
+  "Gorillas live in Africa, tigers in Asia: they never meet in the wild."
+ ],
+ "characters": {
+  "zip": {"voice_id": "IKne3meq5aSn9XLyUdCD", "speed": 1.1},
+  "hoot": {"voice_id": "JBFqnCBsd6RMkjVDRZzb", "speed": 1.08},
+  "gorilla": {"voice_id": "nPczCjzI2devNBz1zQrb", "speed": 1.05},
+  "tiger": {"voice_id": "2EiwWnXFnvU5JabPnv8n", "speed": 1.08}
+ },
+ "lines": [
+  {"who": "zip", "tone": "excited, shouts", "text": "GORILLA versus TIGER! I bet EVERYTHING on the gorilla. Look at those MUSCLES!", "text_pt": "GORILA contra TIGRE! Apostei TUDO no gorila. Olha esses MÚSCULOS!"},
+  {"who": "gorilla", "tone": "proud, shouts", "text": "Listen to THIS!", "text_pt": "Escuta SÓ isso!"},
+  {"who": "hoot", "tone": "curious, excited", "text": "Real study: gorilla chest beats can be heard over a kilometer away. Bigger males sound deeper.", "text_pt": "Estudo de verdade: o peito do gorila se ouve a mais de um quilômetro. Macho maior soa mais grave."},
+  {"who": "tiger", "tone": "whispers, mischievously", "text": "Nice drum. I'm right behind you.", "text_pt": "Bonito tambor. Tô bem atrás de você."},
+  {"who": "zip", "tone": "gasps, shouts", "text": "Behind him?! That's CHEATING!", "text_pt": "Atrás dele?! Isso é TRAPAÇA!"},
+  {"who": "hoot", "tone": "sarcastic", "text": "That's a tiger. Ambush is the whole plan. And big Amur males can weigh up to three hundred kilos.", "text_pt": "É um tigre. Emboscada é o plano todo. E machos grandes do tigre-siberiano chegam a trezentos quilos."},
+  {"who": "gorilla", "tone": "nervous, sighs", "text": "I'm about one sixty. And honestly? I mostly eat leaves.", "text_pt": "Eu tenho uns cento e sessenta. E, sinceramente? Eu como mais é folha."},
+  {"who": "tiger", "tone": "laughs, excited", "text": "And I can jump about six METERS!", "text_pt": "E eu pulo uns seis METROS!"},
+  {"who": "hoot", "tone": "dramatically", "text": "Verdict: probably the tiger. But gorillas live in Africa, tigers in Asia. They never meet.", "text_pt": "Veredito: provavelmente o tigre. Mas gorila vive na África, tigre na Ásia. Eles nunca se encontram."},
+  {"who": "zip", "tone": "shocked, whining", "text": "Never meet?! Then why did I buy him a PLANE ticket?", "text_pt": "Nunca se encontram?! Então por que eu comprei PASSAGEM de avião pra ele?"},
+  {"who": "tiger", "tone": "cheerfully", "text": "Window seat. Thanks, lizard!", "text_pt": "Na janelinha. Valeu, lagartixa!"},
+  {"who": "gorilla", "tone": "laughs, curious", "text": "Was that your lunch money?", "text_pt": "Era o dinheiro do seu lanche?"},
+  {"who": "zip", "tone": "crying, dramatically", "text": "It WAAAS.", "text_pt": "ERAAAA."}
+ ],
+ "module": "cartoon/duels/hz08-gorilla-vs-tiger.py"
+}

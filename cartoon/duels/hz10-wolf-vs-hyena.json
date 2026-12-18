@@ -1,0 +1,43 @@
+{
+ "slug": "hz10-wolf-vs-hyena",
+ "title": "Wolf vs Hyena: Who Would Win? #shorts",
+ "title_pt": "Lobo vs Hiena: quem venceria? #shorts",
+ "description_pt": "Lobo contra hiena: quem venceria? O Zip apostou no lobo... e a ciência mostrou uma reviravolta.\n\nOs fatos:\n• Hiena-malhada: 40 a 86 kg, e as fêmeas costumam ser mais pesadas que os machos (San Diego Zoo Wildlife Alliance).\n• Uma hiena-malhada em cativeiro mordeu com cerca de 4.500 newtons; elas quebram ossos grandes (San Diego Zoo Wildlife Alliance).\n• Lobo-cinzento macho em Yellowstone: cerca de 50 kg em média; as alcateias de lá têm em média 9,8 lobos (National Park Service).\n• No deserto do Negev, em Israel, pesquisadores viram hienas-listradas andando no meio de alcateias de lobos-cinzentos (Dinets & Eligulashvili, Zoology in the Middle East, 2016).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "team-up",
+ "names_en": {"wolf": "WOLF", "hyena": "HYENA"},
+ "note": "Duel 10 (promised by hz09: Zip bet on the wolf). Gag: the wolf is 'the cool one', the hyena cracks bones and the girls run her clan; the honest twist: in the Negev, striped hyenas were seen travelling inside wolf packs, so the 'enemies' team up and share Zip's lunch. Verdict: one on one probably the spotted hyena; a whole pack changes everything. Voices: wolf = Daniel (deep, pompous), hyena = Mimi (giggly), both new.",
+ "sources": [
+  "San Diego Zoo Wildlife Alliance Library, spotted hyena: 40-86 kg; females tend to weigh more than males; max bite force about 4,500 N in one captive individual; can crush large bones",
+  "National Park Service, Yellowstone wolf facts: average body mass males 110 lb (50 kg), females 90 lb; average pack size 9.8",
+  "Dinets V. & Eligulashvili B. (2016) Striped hyaenas (Hyaena hyaena) in grey wolf (Canis lupus) packs: cooperation, commensalism or singular aberration? Zoology in the Middle East (EurekAlert / University of Tennessee release, Negev desert, Israel)"
+ ],
+ "facts": [
+  "Spotted hyenas weigh 40-86 kg and females tend to be heavier than males.",
+  "One captive spotted hyena bit with about 4,500 N; they can crush large bones.",
+  "Male gray wolves in Yellowstone average about 50 kg; packs there average 9.8 wolves.",
+  "In Israel's Negev desert, striped hyenas were seen travelling inside gray wolf packs."
+ ],
+ "characters": {
+  "zip": {"voice_id": "IKne3meq5aSn9XLyUdCD", "speed": 1.1},
+  "hoot": {"voice_id": "JBFqnCBsd6RMkjVDRZzb", "speed": 1.08},
+  "wolf": {"voice_id": "onwK4e9ZLuTAKqWW03F9", "speed": 1.06},
+  "hyena": {"voice_id": "zrHiDhphv9ZnVXBqCLjz", "speed": 1.08}
+ },
+ "lines": [
+  {"who": "zip", "tone": "excited, shouts", "text": "WOLF versus HYENA! My lunch money's on the wolf. Wolves are COOL!", "text_pt": "LOBO contra HIENA! O dinheiro do meu lanche é do lobo. Lobo é MANEIRO!"},
+  {"who": "wolf", "tone": "proud, dramatically", "text": "Ahooooo! Yes. I am the cool one.", "text_pt": "Auuuuu! Sim. Eu sou o maneiro."},
+  {"who": "hyena", "tone": "laughs, mischievously", "text": "Hee-hee! Cool? Sweetie, I crack BONES.", "text_pt": "Ri-ri! Maneiro? Querido, eu quebro OSSO."},
+  {"who": "hoot", "tone": "curious", "text": "True. One spotted hyena was measured biting with about four thousand five hundred newtons.", "text_pt": "É verdade. Uma hiena-malhada mordeu com uns quatro mil e quinhentos newtons, medidos."},
+  {"who": "hyena", "tone": "proud, laughs", "text": "And in my clan, the girls are bigger. Up to eighty-six kilos!", "text_pt": "E no meu clã, as meninas são maiores. Até oitenta e seis quilos!"},
+  {"who": "wolf", "tone": "offended, sighs", "text": "I'm about fifty. But I never come alone.", "text_pt": "Eu tenho uns cinquenta. Mas eu nunca venho sozinho."},
+  {"who": "hoot", "tone": "excited", "text": "In Yellowstone, packs average almost ten wolves.", "text_pt": "Em Yellowstone, as alcateias têm quase dez lobos, em média."},
+  {"who": "zip", "tone": "laughs, shouts", "text": "TEN wolves! EASY money!", "text_pt": "DEZ lobos! Dinheiro FÁCIL!"},
+  {"who": "hoot", "tone": "dramatically", "text": "Verdict: one on one, probably the hyena. A whole pack changes everything.", "text_pt": "Veredito: um contra um, provavelmente a hiena. Uma alcateia inteira muda tudo."},
+  {"who": "hoot", "tone": "whispers, curious", "text": "But in Israel, scientists saw striped hyenas walking INSIDE wolf packs. Together.", "text_pt": "Mas em Israel, cientistas viram hienas-listradas andando DENTRO de alcateias. Juntas."},
+  {"who": "zip", "tone": "shocked, whining", "text": "Together?! Then who wins my bet?", "text_pt": "Juntas?! Então quem ganha minha aposta?"},
+  {"who": "hyena", "tone": "laughs, excited", "text": "We do! Thanks for lunch!", "text_pt": "A gente! Valeu pelo lanche!"}
+ ],
+ "module": "cartoon/duels/hz10-wolf-vs-hyena.py"
+}

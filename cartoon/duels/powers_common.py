@@ -415,6 +415,64 @@ HABS = {"pines": hab_pines, "pines_night": lambda K: hab_pines(K, True), "pantan
         "cloudforest": hab_cloudforest, "savanna": hab_savanna, "reef": hab_reef}
 
 
+def hab_teak(K):
+    """Indian dry forest by day (tiger, hz08): pale trunks, golden tall grass, warm haze."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H); g.add_color_stop_rgb(0, 0.98, 0.86, 0.62); g.add_color_stop_rgb(0.55, 0.92, 0.74, 0.45); g.add_color_stop_rgb(1, 0.66, 0.5, 0.26)
+        c.set_source(g); c.paint()
+        for k in range(6):
+            x = 30 + k * 132 + 18 * math.sin(k * 2.3)
+            D.line(c, [(x, 1040), (x + 8, 150)], 24, s + k, (0.78, 0.7, 0.58))
+            D.shape(c, D.ell(x + 6, 170 + (k % 2) * 70, 120, 64, 22), (0.55 + 0.04 * (k % 3), 0.6, 0.3), 2.4, s + 10 + k)
+        D.shape(c, [(0, 1010), (K.W, 990), (K.W, K.H), (0, K.H)], (0.8, 0.62, 0.3), 3, s + 20)
+        for k in range(34):
+            x, y = (k * 151) % K.W, 990 + (k * 97) % 290
+            sw = 8 * math.sin(t * 2 + k)
+            D.shape(c, [(x - 8, y + 16), (x + sw, y - 70 - (k % 4) * 14), (x + 9, y + 16)], (0.88, 0.7, 0.32), 1.6, s + 30 + k)
+    return fn
+
+
+def hab_split_tiger(K):
+    """Split screen: African mountain forest (left, gorilla) and Indian forest (right, tiger)."""
+    a, b2 = hab_cloudforest(K), hab_teak(K)
+
+    def fn(c, t, s):
+        a(c, t, s)
+        c.save(); c.new_path(); c.move_to(400, 0); c.line_to(K.W, 0); c.line_to(K.W, K.H); c.line_to(320, K.H); c.close_path(); c.clip()
+        b2(c, t, s)
+        c.restore(); c.new_path()
+        D.line(c, [(400, 0), (320, K.H)], 12, s + 90, (0.98, 0.95, 0.85))
+    return fn
+
+
+def hab_desert(K, night=False):
+    """Negev-style desert canyon (striped hyena with wolves, hz10): layered rock walls, sand floor (y ~ 1020)."""
+    def fn(c, t, s):
+        g = cairo.LinearGradient(0, 0, 0, K.H)
+        if night:
+            g.add_color_stop_rgb(0, 0.1, 0.1, 0.24); g.add_color_stop_rgb(1, 0.36, 0.26, 0.3)
+        else:
+            g.add_color_stop_rgb(0, 0.55, 0.75, 0.93); g.add_color_stop_rgb(1, 0.98, 0.88, 0.7)
+        c.set_source(g); c.paint()
+        if night:
+            for k in range(36):
+                c.new_path(); c.set_source_rgba(1, 1, 1, 0.5 + 0.4 * math.sin(t * 2 + k)); c.arc((k * 197) % K.W, (k * 83) % 640, 2, 0, 7); c.fill()
+        rk = ((0.78, 0.5, 0.36), (0.7, 0.42, 0.3), (0.86, 0.6, 0.42)) if not night else ((0.36, 0.26, 0.3), (0.3, 0.22, 0.27), (0.42, 0.3, 0.32))
+        D.shape(c, [(-20, 1040), (-20, 520), (120, 500), (170, 610), (260, 640), (300, 1040)], rk[0], 3, s)
+        D.shape(c, [(K.W + 20, 1040), (K.W + 20, 470), (600, 490), (540, 600), (450, 650), (420, 1040)], rk[1], 3, s + 1)
+        for k in range(5):
+            D.line(c, [(-20, 600 + 80 * k), (230 + 15 * k, 640 + 80 * k)], 3, s + 2 + k, rk[2])
+            D.line(c, [(K.W + 20, 560 + 90 * k), (470 - 10 * k, 620 + 90 * k)], 3, s + 8 + k, rk[2])
+        D.shape(c, [(-20, 1020), (K.W + 20, 1000), (K.W + 20, K.H + 20), (-20, K.H + 20)], (0.93, 0.8, 0.58) if not night else (0.5, 0.4, 0.42), 3, s + 20)
+        for k in range(14):
+            x, y = (k * 173) % K.W, 1060 + (k * 61) % 200
+            D.line(c, [(x, y), (x + 30, y + 3)], 2.4, s + 30 + k, (0.8, 0.66, 0.46) if not night else (0.4, 0.32, 0.34))
+    return fn
+
+
+HABS.update({"teak": hab_teak, "split_tiger": hab_split_tiger, "desert": hab_desert, "desert_night": lambda K: hab_desert(K, True)})
+
+
 def build(tl, K, CFG):
     """CFG: animal (key in tl 'who'), draw (DP function name), pos (x, yb, s), hab, title (2 lines), verdict (2 lines),
     next (2 lines), cards [{title, rows}], shots [one dict per timeline item, see the episode modules]."""
