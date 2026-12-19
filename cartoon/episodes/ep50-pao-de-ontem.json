@@ -5,32 +5,145 @@
  "ending": "inversao_papeis",
  "scene": "cozinha",
  "star": "pao",
- "thesis": ["NA CASA DA VÓ", "NADA VAI PRO LIXO"],
+ "thesis": [
+  "NA CASA DA VÓ",
+  "NADA VAI PRO LIXO"
+ ],
  "cast": {
-  "mesa": {"at": "mesa"},
-  "pao": {"at": "sobre_mesa"},
-  "panetone": {"at": "sobre_mesa", "dx": 0.62, "dz": -0.05},
-  "vo": {"at": "l", "dx": -0.55}
+  "mesa": {
+   "at": "mesa"
+  },
+  "pao": {
+   "at": "sobre_mesa"
+  },
+  "panetone": {
+   "at": "sobre_mesa",
+   "dx": 0.62,
+   "dz": -0.05
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.55
+  }
  },
  "characters": {
-  "pao": {"pitch": 1.0, "speed": 1.08},
-  "panetone": {"pitch": 1.0, "speed": 1.07},
-  "vo": {"pitch": 1.0, "speed": 1.05}
+  "pao": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "panetone": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
  },
  "lines": [
-  {"who": "pao", "tone": "crying, shouts", "text": "Fiquei DURO! Agora a vó me joga FORA!",
-   "acao": {"tipo": "tremer"}, "shot": {"cam": "close", "on": "pao", "move": "push", "fx": ["shake"]}},
-  {"who": "panetone", "tone": "laughs, sarcastic", "text": "Relaxa, pãozinho. No Natal, a estrela da mesa sou EU."},
-  {"who": "pao", "tone": "whispers, crying", "text": "Pão de ontem não vai pra ceia... vai pro saco do lixo."},
-  {"who": "vo", "tone": "curious", "text": "Ué! Olha o pão de ontem aqui!", "acao": {"tipo": "apontar", "alvo": "pao"}},
-  {"who": "pao", "tone": "nervous, shouts", "text": "Eu tô ÓTIMO, vó! Fresquinho! Só um pouquinho... crocante.",
-   "shot": {"cam": "xclose", "on": "pao", "fx": ["shake"]}},
-  {"who": "vo", "tone": "laughs, excited", "text": "Duro assim? PERFEITO pra rabanada da ceia!",
-   "shot": {"cam": "medium", "on": "vo", "move": "push"}},
-  {"who": "pao", "tone": "gasps, excited", "text": "Rabanada? Eu vou pra CEIA?!", "acao": {"tipo": "pular"}},
-  {"who": "panetone", "tone": "shouts, offended", "text": "E EU, vó?!", "shot": {"cam": "close", "on": "panetone", "fx": ["shake"]}},
-  {"who": "vo", "tone": "cheerfully", "text": "Você vai de presente pra Tia, ué."},
-  {"who": "pao", "tone": "laughs, dramatically", "text": "Ontem eu era pão duro. Hoje eu sou a ESTRELA da ceia!",
-   "shot": {"cam": "low", "on": "pao", "fx": ["rays", "confetti"], "react": {"panetone": "sad"}}}
+  {
+   "who": "pao",
+   "tone": "crying, shouts",
+   "text": "Fiquei DURO! Agora a vó me joga FORA!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "pao",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "panetone",
+   "tone": "laughs, sarcastic",
+   "text": "Relaxa, pãozinho. No Natal, a estrela da mesa sou EU."
+  },
+  {
+   "who": "pao",
+   "tone": "whispers, crying",
+   "text": "Pão de ontem não vai pra ceia... vai pro saco do lixo."
+  },
+  {
+   "who": "vo",
+   "tone": "curious",
+   "text": "Ué! Olha o pão de ontem aqui!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pao"
+   }
+  },
+  {
+   "who": "pao",
+   "tone": "nervous, shouts",
+   "text": "Eu tô ÓTIMO, vó! Fresquinho! Só um pouquinho... crocante.",
+   "shot": {
+    "cam": "xclose",
+    "on": "pao",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, excited",
+   "text": "Duro assim? PERFEITO pra rabanada da ceia!",
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pao",
+   "tone": "gasps, excited",
+   "text": "Rabanada? Eu vou pra CEIA?!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "pao",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "panetone",
+   "tone": "shouts, offended",
+   "text": "E EU, vó?!",
+   "shot": {
+    "cam": "close",
+    "on": "panetone",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Você vai de presente pra Tia, ué."
+  },
+  {
+   "who": "pao",
+   "tone": "laughs, dramatically",
+   "text": "Ontem eu era pão duro. Hoje eu sou a ESTRELA da ceia!",
+   "shot": {
+    "cam": "low",
+    "on": "pao",
+    "fx": [
+     "rays",
+     "confetti"
+    ],
+    "react": {
+     "panetone": "sad"
+    },
+    "mood": "happy"
+   }
+  }
  ]
 }

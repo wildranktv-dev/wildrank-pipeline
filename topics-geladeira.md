@@ -51,7 +51,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] parte 6 (17/12) — Pudim vs. Peru: a estrela é a PRIMEIRA que a vó corta, e os dois passam a empurrar o título um pro outro (ep39-ceia-parte6; 17/12 18:00; final: inversao_papeis + CONTINUA; gancho: o Ovo é escolhido pra espionar a cozinha; exp: verdade-no-título)
 - [x] parte 7 (18/12) — Uva-passa no arroz: o Ovo espiona o cardápio atrás do Arroz e descobre que ELE está na farofa (ep42-ceia-parte7; 18/12 18:00; estreia do Arroz e da Uva-passa; final: revelacao + CONTINUA; exp: verdade-no-título)
 - [x] parte 8 (19/12) — "É pavê ou pacomê?": o Pavê não aguenta a piada, a Dona Leite confessa que está VAZIA e a vó vai fazer o pavê amanhã; a vó leva a caixa "levinha" (ep45-ceia-parte8; 19/12 18:00; estreia do Pavê; final: gancho + CONTINUA; exp: verdade-no-título) — pagar na parte 9 ou 12: a vó descobre o leite vazio
-- [ ] parte 9 (20/12) — As luzes de Natal e o medo do escuro do Ovo (final: final_feliz; callback: a vó tirou o carregador da tomada pra ligar o pisca-pisca, ep40)
+- [x] parte 9 (20/12) — "A luz da geladeira apaga quando a porta fecha": o medo do escuro do Ovo; o Pudim (diva) deixa o Ovo e o Pavê (ainda sem leite) no abraço; a porta abre com a vó ao telefone: "Vem MAIS QUANTAS pessoas, Tia?!" (ep48-ceia-parte9; 20/12 18:00; final: final_feliz; exp: verdade-no-título) — abre a parte 10. O pisca-pisca do ep40 fica para a parte 12 ou um avulso.
 - [ ] parte 10 (21/12) — (novo) A tia ligou: vem mais gente! (gancho plantado no ep38: "na ceia eu trago TODO MUNDO!") A geladeira entra em pânico (final: gancho)
 - [ ] parte 11 (22/12) — (a Uva-passa do ep42 já foi uva: pode ser a parente do Suco que sabe o que é o asterisco) Operação Suco de Uva: guardado pro Natal desde o ano passado (final: gancho)
 - [ ] parte 12 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (final: confissao)
@@ -142,3 +142,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: todo Natal a vó ganha panetone de todo mundo (ep47-panetone-repassado; 19/12 21:00; cozinha com mesa; estreia do Panetone; callback: Uva-passa do ep42, Tia do ep38, vizinha do ep21; final: revelacao — até o laço é repassado)
 - [ ] POV: o amigo secreto da firma do neto deu um panetone... e a vó já tinha QUATRO (sequência do ep47 só se ele passar da mediana; verdade de Natal; até 24/12)
 - [ ] POV: a vó guarda o papel de presente pra usar no ano que vem (verdade de Natal; sala; objeto com segredo; até 25/12)
+
+> 19/12/2026: ep48–50 (2D v2) ocupam 20/12 18:00 (ep48, Ceia parte 9), 12:00 (ep49) e 21:00 (ep50). Slots vazios; nenhum 3D agendado.
+> `exp: sequencia` FECHADO negativo (ep37: 1.174 em 48 h, índice 0,74). `exp: quando` avança: sacola 4.257 em 16 h; 3º teste ep46 (19/12), 4º ep49 (20/12).
+- [x] Quando a novela chega na melhor parte e a vó liga o liquidificador (ep49-novela-liquidificador; 20/12 12:00; sala + cozinha; estreia do Liquidificador; callback: TV da novela do ep26/37 e o pudim da ceia; final: plano_falha — o Controle bota no volume CEM e culpa o liquidificador; exp: quando, 4º teste)
+- [x] POV: a vó achou o pão de ontem na semana do Natal (ep50-pao-de-ontem; 20/12 21:00; cozinha com mesa; estreia do Pão de Ontem; callback: o Panetone repassado pra Tia do ep47; final: inversao_papeis — o pão duro vira a rabanada, a estrela da ceia)
+- [ ] Quando a vó fala "vou só lavar essa louça" e a pia vira montanha (verdade; cozinha; Esponja velha nova; pós-ceia 25–26/12)
+- [ ] Quando a visita pergunta "posso ajudar?" e a vó responde "senta aí" (verdade; cozinha/sala; Tia + Garrafa Térmica; até 24/12)

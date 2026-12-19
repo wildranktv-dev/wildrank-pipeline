@@ -5,40 +5,187 @@
  "ending": "plano_falha",
  "scene": "sala",
  "star": "liquidificador",
- "thesis": ["A NOVELA NA MELHOR PARTE", "E A VÓ NA COZINHA..."],
+ "thesis": [
+  "A NOVELA NO FINAL",
+  "E A VÓ NA COZINHA..."
+ ],
  "cast": {
-  "tv": {"at": "tv"},
-  "controle": {"at": "sofa_c"},
-  "mesa": {"at": "cozinha:mesa"},
-  "liquidificador": {"at": "cozinha:sobre_mesa"},
-  "vo": {"at": "cozinha:l", "dx": -0.55}
+  "tv": {
+   "at": "tv"
+  },
+  "controle": {
+   "at": "sofa_c"
+  },
+  "mesa": {
+   "at": "cozinha:mesa"
+  },
+  "liquidificador": {
+   "at": "cozinha:sobre_mesa"
+  },
+  "vo": {
+   "at": "cozinha:l",
+   "dx": -0.55
+  }
  },
  "characters": {
-  "tv": {"pitch": 1.0, "speed": 1.05},
-  "controle": {"pitch": 1.0, "speed": 1.07},
-  "liquidificador": {"pitch": 1.0, "speed": 1.08, "br": {"gender": "male", "age": "middle_aged", "search": "Energetic"}},
-  "vo": {"pitch": 1.0, "speed": 1.05}
+  "tv": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "controle": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "liquidificador": {
+   "pitch": 1.0,
+   "speed": 1.08,
+   "br": {
+    "gender": "male",
+    "age": "middle_aged",
+    "search": "Energetic"
+   }
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
  },
  "lines": [
-  {"who": "tv", "tone": "whispers, dramatically", "text": "Chegou a hora. A verdadeira herdeira da fazenda é...",
-   "shot": {"cam": "close", "on": "tv", "move": "push"}},
-  {"who": "liquidificador", "tone": "shouts, excited", "text": "VRRRRRUUUUUM!",
-   "acao": {"tipo": "tremer"}, "shot": {"cam": "close", "on": "liquidificador", "fx": ["shake"]}},
-  {"who": "controle", "tone": "shouts, offended", "text": "NÃÃÃO! Bem na hora da REVELAÇÃO?!",
-   "shot": {"cam": "xclose", "on": "controle", "fx": ["shake"]}},
-  {"who": "vo", "tone": "cheerfully", "text": "É rapidinho! É só o pudim da ceia!"},
-  {"who": "tv", "tone": "dramatically", "text": "Repito: a herdeira da fazenda é..."},
-  {"who": "liquidificador", "tone": "laughs, mischievously", "text": "VRRRRUUUM! Tá quase!", "acao": {"tipo": "tremer"}},
-  {"who": "controle", "tone": "whispers, mischievously", "text": "Chega. Volume no CEM.",
-   "shot": {"cam": "close", "on": "controle", "move": "push"}},
-  {"who": "liquidificador", "tone": "sighs, cheerfully", "text": "Prontinho. Desliguei."},
-  {"who": "tv", "tone": "shouts", "text": "É A IRMÃ GÊMEAAAA!",
-   "shot": {"cam": "low", "on": "tv", "fx": ["rays", "shake"], "react": {"controle": "scared"}}},
-  {"who": "vo", "tone": "shouts, scared", "text": "AI, que SUSTO! Quem botou no volume CEM?!",
-   "shot": {"cam": "close", "on": "vo", "fx": ["shake"]}},
-  {"who": "controle", "tone": "nervous, whispers", "text": "Foi o liquidificador, vó. Juro.",
-   "shot": {"cam": "close", "on": "controle", "move": "push"}},
-  {"who": "liquidificador", "tone": "gasps, offended", "text": "VRRRUUUM?!",
-   "shot": {"cam": "xclose", "on": "liquidificador", "fx": ["shake"]}}
+  {
+   "who": "tv",
+   "tone": "whispers, dramatically",
+   "text": "Chegou a hora. A verdadeira herdeira da fazenda é...",
+   "shot": {
+    "cam": "close",
+    "on": "tv",
+    "move": "push"
+   }
+  },
+  {
+   "who": "liquidificador",
+   "tone": "shouts, excited",
+   "text": "VRRRRRUUUUUM!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "liquidificador",
+    "fx": [
+     "shake"
+    ],
+    "scene": "cozinha",
+    "move": "push"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "shouts, offended",
+   "text": "NÃÃÃO! Bem na hora da REVELAÇÃO?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "controle",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "É rapidinho! É só o pudim da ceia!"
+  },
+  {
+   "who": "tv",
+   "tone": "dramatically",
+   "text": "Repito: a herdeira da fazenda é..."
+  },
+  {
+   "who": "liquidificador",
+   "tone": "laughs, mischievously",
+   "text": "VRRRRUUUM! Tá quase!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "scene": "cozinha",
+    "on": "liquidificador",
+    "cam": "close",
+    "move": "push"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "whispers, mischievously",
+   "text": "Chega. Volume no CEM.",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "move": "push"
+   }
+  },
+  {
+   "who": "liquidificador",
+   "tone": "sighs, cheerfully",
+   "text": "Prontinho. Desliguei.",
+   "shot": {
+    "scene": "cozinha",
+    "on": "liquidificador",
+    "cam": "close",
+    "move": "push"
+   }
+  },
+  {
+   "who": "tv",
+   "tone": "shouts",
+   "text": "É A IRMÃ GÊMEAAAA!",
+   "shot": {
+    "cam": "low",
+    "on": "tv",
+    "fx": [
+     "rays",
+     "shake"
+    ],
+    "react": {
+     "controle": "scared"
+    }
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, scared",
+   "text": "AI, que SUSTO! Quem botou no volume CEM?!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "nervous, whispers",
+   "text": "Foi o liquidificador, vó. Juro.",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "move": "push"
+   }
+  },
+  {
+   "who": "liquidificador",
+   "tone": "gasps, offended",
+   "text": "VRRRUUUM?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "liquidificador",
+    "fx": [
+     "shake"
+    ],
+    "scene": "cozinha",
+    "move": "push"
+   }
+  }
  ]
 }

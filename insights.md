@@ -784,3 +784,20 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   ("A vs B" com os bichos) estreia hoje com Águia vs Coruja: medir em 20/12.
 - Páginas: playlists e página inicial dos dois canais arrumadas (Ceia em destaque na Geladeira; duelos em destaque no Hoot & Zip).
 
+
+## Geladeira da Vó — 2026-12-19 (daily run: ep48–50 for 20/12)
+- Sources: geladeira_velocity.csv (19/12 ~04:00 UTC), geladeira_analytics.csv (API, lags 2–3 days), Metricool YTEV01 (subscribers 99 -> 109 in one day; 36 on 12/12).
+  No Chrome in this run: "viewed vs swiped" stays at the 18/12 Studio read (59–67% for the episodes with actions + known object).
+- **exp: quando — advancing strongly.** "Quando você senta no sofá de plástico da vó" 3.122 at 48 h (idx 1.93, avg viewed 108%); "Quando a vó procura uma sacola na sacola
+  de sacolas" **4.257 in 16 h** (the best 16 h of the series after the TV novela, ~3x any other 2D at that age). 3rd test = ep46 (19/12 12:00), 4th = ep49 (20/12 12:00).
+- **exp: verdade-no-título (arc) — positive.** Ceia parte 7 "toda ceia tem uva-passa no arroz" 1.487 in 10 h vs ~1.030 of parts 3–4 at 9 h; parte 6 1.215 at 24 h (idx 0.90).
+  Keep the family truth first in every chapter title.
+- **exp: sequencia — CLOSED, negative.** "o neto tirou da novela e ela voltou sozinha" 1.174 at 48 h (idx 0.74) vs 12.546 of the original. A hit's characters can come back
+  (TV in ep49), but as a new household truth, never as "part 2" of the same joke.
+- Top third (48 h): novela 12.546, controle 3.643, Ceia p1 3.410, sofá 3.122, lata 2.402, refri visita 2.114, fecha a geladeira 2.108, Ceia p5 2.034. Shared: an object every
+  Brazilian house has + a habit of the vó everyone recognises, conflict in the 1st line. Bottom third: Ceia p3/p4 (~1.035), doce escondido 1.038, dieta 1.030, wi-fi 1.137,
+  novela voltou 1.174: a single character's wish or a sequel. Subs/1.000 views (API): best "acabou a luz" 4.8, Ceia p3 3.7; 3 da manhã 1.9; average ~2.5.
+- 2D vs 3D at 48 h: 2D median (n = 15) ~1.9k vs 3D ~1.36k = 1.4x, unchanged.
+- **Decision 19/12:** 12:00 = "Quando..." + a vó habit with a house object (novela x liquidificador: TV callback, new truth); 18:00 chapter keeps the truth-first title
+  ("a luz da geladeira apaga quando a porta fecha"); 21:00 = POV object of December (pão de ontem -> rabanada). If ep46 and ep49 also beat the median at 48 h, "Quando" becomes the
+  default title for every standalone from 22/12.

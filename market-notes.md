@@ -406,3 +406,10 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
 - O que adotamos: tema de dezembro que toda família vive (calor + ventilador, panetone que todo mundo ganha, a piada do pavê) com o objeto no 1º quadro; capítulo com gancho.
 - O que evitamos: frutas "IA realistas" que dão bronca/vergonha (o formato de shaming); romance; copiar bordões de outros canais. A piada "é pavê ou pacomê?" é domínio popular
   brasileiro, não de um canal.
+
+## 19/12/2026 — Geladeira da Vó (busca rápida na web; YouTube e TikTok não abrem nesta sessão)
+- O que aparece: guias de dezembro sobre o formato "objeto falante" (talking object) como formato que viraliza por uma verdade do dia a dia, e o YouTube empurrando
+  séries/microdramas em Shorts (Tubefilter, 24/09/2026). Nenhum número novo confiável de dezembro.
+- O que adotamos: a verdade da casa que todo mundo já viveu no título ("Quando a novela chega na melhor parte e a vó liga o liquidificador"), elenco fixo que volta (TV,
+  Controle, Panetone), capítulo diário com pergunta nova (a Tia vem com MAIS gente).
+- O que evitamos: objetos "IA realistas" que dão bronca; continuação do mesmo bit (a sequência da novela falhou); romance; bordões de outros canais.
