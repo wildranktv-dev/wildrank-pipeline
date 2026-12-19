@@ -1,0 +1,123 @@
+{
+ "slug": "hz13-polar-bear-vs-grizzly",
+ "title": "Polar Bear vs Grizzly: Who Would Win? #shorts",
+ "title_pt": "Urso-polar vs Urso-pardo (grizzly): quem venceria? #shorts",
+ "description_pt": "Urso-polar contra urso-pardo (grizzly): quem venceria? O Zip apostou na ursa-polar... e apareceu um parente dos dois.\n\nOs fatos:\n• No Alasca, a maioria dos ursos-polares machos adultos pesa de 273 a 545 kg; machos excepcionais passam de 770 kg (Alaska Department of Fish and Game).\n• Ursos-pardos machos grandes chegam a até 680 kg no litoral do Alasca e a até 227 kg no interior (Alaska Department of Fish and Game).\n• Na pilha de ossos de baleia perto de Kaktovik, no Alasca, os ursos-pardos, muitas vezes menores, dominam e expulsam os ursos-polares, segundo um pesquisador do USGS (Alaska Science Forum, Universidade do Alasca Fairbanks).\n• Em 2006, na Ilha Banks (Canadá), um exame de DNA mostrou o primeiro híbrido selvagem confirmado: mãe ursa-polar, pai urso-pardo (Alaska Science Forum).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "twist-guest",
+ "names_en": {
+  "polar": "POLAR BEAR",
+  "bear": "GRIZZLY",
+  "pizzly": "HYBRID BEAR"
+ },
+ "note": "Duel 13 (promised by hz12: Zip bet on the polar bear). The diva polar bear of hz04 is back. Gag: the real test is the whale-bone pile near Kaktovik, where grizzlies, often smaller, chase polar bears off ('MINE!' / 'Rude!'); twist: the 2006 Banks Island hybrid walks in and splits Zip's lunch 'half for mom, half for dad'. Verdict: at the bone pile the grizzly usually wins; out on the sea ice it's her world. Voices: polar = Glinda (hz04), grizzly = Harry (hz03), hybrid = Liam (new in the duels).",
+ "sources": [
+  "Alaska Department of Fish and Game, Wildlife Notebook Series, polar bear: most mature males weigh 600-1,200 lb (273-545 kg); an exceptionally large male may exceed 1,700 lb (770 kg); hunt ringed seals at breathing holes",
+  "Alaska Department of Fish and Game, Wildlife Notebook Series, brown bear: large males up to 1,500 lb (680 kg) in coastal areas, up to 500 lb (227 kg) in interior areas",
+  "Ned Rozell, Alaska Science Forum (Geophysical Institute, University of Alaska Fairbanks), 'Hybrid grizzly-polar bear a curiosity': at the bowhead whale bone pile near Kaktovik, grizzlies, often smaller than the polar bears, dominate encounters; Geoff York (USGS): a brown bear arriving chases off all the polar bears; the April 2006 Banks Island bear had a polar bear mother and a grizzly father (genetic tests)"
+ ],
+ "facts": [
+  "Most mature male polar bears in Alaska weigh 273-545 kg.",
+  "Large male brown/grizzly bears reach up to 680 kg on the Alaska coast and up to 227 kg in the interior.",
+  "At the whale-bone pile near Kaktovik, grizzlies, often smaller, dominate and chase polar bears off.",
+  "In 2006 on Banks Island (Canada), DNA confirmed the first wild hybrid: polar bear mother, grizzly father."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "polar": {
+   "voice_id": "z9fAnlkpzviPz146aGWa",
+   "speed": 1.04
+  },
+  "bear": {
+   "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+   "speed": 1.04
+  },
+  "pizzly": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "speed": 1.04
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "POLAR BEAR versus GRIZZLY! Lunch money on the polar bear. She's the BIGGEST!",
+   "text_pt": "URSA-POLAR contra URSO-PARDO! O lanche na ursa-polar. Ela é a MAIOR!"
+  },
+  {
+   "who": "polar",
+   "tone": "proud, dramatically",
+   "text": "Sweetheart, I hunt seals on the sea ice. Royalty.",
+   "text_pt": "Querido, eu caço focas no gelo do mar. Realeza."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Alaska males: mostly two hundred seventy to five hundred forty-five kilos.",
+   "text_pt": "Machos do Alasca: quase sempre de duzentos e setenta a quinhentos e quarenta e cinco quilos."
+  },
+  {
+   "who": "bear",
+   "tone": "smug, laughs",
+   "text": "Big coastal grizzlies reach six hundred eighty. My inland cousins? Tiny.",
+   "text_pt": "Pardos grandes do litoral chegam a seiscentos e oitenta. Meus primos do interior? Miudinhos."
+  },
+  {
+   "who": "hoot",
+   "tone": "excited",
+   "text": "The real test: whale bones near Kaktovik, Alaska. Both bears come to eat.",
+   "text_pt": "O teste de verdade: ossos de baleia perto de Kaktovik, no Alasca. Os dois vêm comer."
+  },
+  {
+   "who": "bear",
+   "tone": "angry, shouts",
+   "text": "MINE! Shoo!",
+   "text_pt": "É MEU! Xô!"
+  },
+  {
+   "who": "polar",
+   "tone": "gasps, offended",
+   "text": "RUDE! ...I'm leaving.",
+   "text_pt": "GROSSO! ...Tô indo."
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers, curious",
+   "text": "Researchers say grizzlies, often smaller, dominate the polar bears there.",
+   "text_pt": "Pesquisadores contam que os pardos, muitas vezes menores, mandam nos polares ali."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Verdict: at the bone pile, the grizzly usually wins. Out on the sea ice, it's her world.",
+   "text_pt": "Veredito: na pilha de ossos, o pardo costuma ganhar. Lá no gelo do mar, o mundo é dela."
+  },
+  {
+   "who": "zip",
+   "tone": "shocked, shouts",
+   "text": "Wait. Who is THAT?!",
+   "text_pt": "Peraí. Quem é ESSE?!"
+  },
+  {
+   "who": "pizzly",
+   "tone": "cheerfully, laughs",
+   "text": "Hi! Polar bear mom, grizzly dad. Confirmed by DNA in two thousand six.",
+   "text_pt": "Oi! Mãe ursa-polar, pai urso-pardo. Confirmado por DNA em dois mil e seis."
+  },
+  {
+   "who": "pizzly",
+   "tone": "mischievously",
+   "text": "Relax, I'll split your lunch. Half for mom, half for dad.",
+   "text_pt": "Relaxa, eu divido teu lanche. Metade pra mãe, metade pro pai."
+  }
+ ],
+ "module": "cartoon/duels/hz13-polar-bear-vs-grizzly.py"
+}

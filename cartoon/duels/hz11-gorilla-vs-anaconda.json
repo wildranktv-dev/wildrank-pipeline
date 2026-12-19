@@ -1,0 +1,111 @@
+{
+ "slug": "hz11-gorilla-vs-anaconda",
+ "title": "Gorilla vs Anaconda: Who Would Win? #shorts",
+ "title_pt": "Gorila vs Sucuri: quem venceria? #shorts",
+ "description_pt": "Gorila contra sucuri (anaconda-verde): quem venceria? O Zip apostou na cobra... e o gorila tinha um graveto.\n\nOs fatos:\n• A sucuri-verde pode chegar a cerca de 250 kg, e as fêmeas são bem maiores que os machos (Smithsonian's National Zoo).\n• Gorila macho na natureza: cerca de 143 a 169 kg (BBC Wildlife).\n• Em Mbeli Bai, no Congo, a gorila Leah usou um galho para testar a profundidade de uma poça e depois como bengala: o primeiro uso de ferramenta visto em gorilas selvagens (Breuer et al., PLoS Biology, 2005).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "steal",
+ "names_en": {
+  "gorilla": "GORILLA",
+  "anaconda": "ANACONDA"
+ },
+ "note": "Duel 11 (promised by hz10: Zip bet on the anaconda). Gag: the anaconda offers a 250-kg hug; the real study of Leah testing a pool with a stick; Zip hides the stick, the gorilla snaps a new one ('This is a FOREST'); the anaconda keeps Zip's lunch box in a hug. Verdict: on land probably the gorilla, in deep water the anaconda. Voices: gorilla = Brian (same as hz03/hz08), anaconda = Sarah (new, whispery).",
+ "sources": [
+  "Smithsonian's National Zoo & Conservation Biology Institute, green anaconda: up to 30 ft and 550 lb (250 kg); females considerably larger than males; nonvenomous constrictors; adults eat deer, capybara, caimans",
+  "BBC Wildlife (Discover Wildlife), gorilla: wild males around 143-169 kg",
+  "Breuer T., Ndoundou-Hockemba M., Fishlock V. (2005) First observation of tool use in wild gorillas, PLoS Biology 3(11): e380 (Leah at Mbeli Bai, Nouabale-Ndoki National Park, Republic of Congo: tested water depth with a branch, then used it as a walking stick)"
+ ],
+ "facts": [
+  "Green anacondas can reach about 250 kg; females are much bigger than males.",
+  "Wild male gorillas weigh around 143-169 kg.",
+  "At Mbeli Bai (Republic of Congo) a gorilla named Leah tested a pool's depth with a branch and used it as a walking stick: the first tool use seen in wild gorillas (PLoS Biology, 2005)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "gorilla": {
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "speed": 1.04
+  },
+  "anaconda": {
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "GORILLA versus ANACONDA! Lunch money on the snake. She just HUGS and wins!",
+   "text_pt": "GORILA contra SUCURI! O dinheiro do lanche na cobra. Ela só ABRAÇA e ganha!"
+  },
+  {
+   "who": "anaconda",
+   "tone": "whispers, mischievously",
+   "text": "Sssso nice to meet you. Up to two hundred fifty kilos of hug.",
+   "text_pt": "Muuuito prazer. Até duzentos e cinquenta quilos de abraço."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Top of the range. Females are much bigger than males.",
+   "text_pt": "Isso é o máximo. As fêmeas são bem maiores."
+  },
+  {
+   "who": "gorilla",
+   "tone": "calm, sighs",
+   "text": "Silverback. About a hundred sixty kilos. And deep water? Not my thing.",
+   "text_pt": "Costas-prateadas. Uns cento e sessenta quilos. E água funda? Não é comigo."
+  },
+  {
+   "who": "hoot",
+   "tone": "excited",
+   "text": "Real study, Congo: a gorilla named Leah tested a pool with a stick, then walked in leaning on it.",
+   "text_pt": "Estudo real, no Congo: a gorila Leah testou a água com um galho e entrou apoiada nele."
+  },
+  {
+   "who": "gorilla",
+   "tone": "proud, laughs",
+   "text": "Poke, poke. Waist deep? Nope. Smart ape.",
+   "text_pt": "Cutuca, cutuca. Na cintura? Não. Macaco esperto."
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, mischievously",
+   "text": "No stick, no test. I'm hiding it!",
+   "text_pt": "Sem galho, sem teste. Vou esconder!"
+  },
+  {
+   "who": "gorilla",
+   "tone": "laughs",
+   "text": "Little buddy. This is a FOREST.",
+   "text_pt": "Amiguinho. Isso aqui é uma FLORESTA."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Verdict: on land, probably the gorilla. In deep water, the snake. That's why he checks first.",
+   "text_pt": "Veredito: em terra, provavelmente o gorila. Na água funda, a cobra. Por isso ele testa antes."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous, whining",
+   "text": "Fine. Then I keep my lunch box... where's my lunch box?",
+   "text_pt": "Tá bom. Então eu fico com a lancheira... cadê a minha lancheira?"
+  },
+  {
+   "who": "anaconda",
+   "tone": "laughs, whispers",
+   "text": "Ssstill hugging it.",
+   "text_pt": "Ainda abraçaaando."
+  }
+ ],
+ "module": "cartoon/duels/hz11-gorilla-vs-anaconda.py"
+}

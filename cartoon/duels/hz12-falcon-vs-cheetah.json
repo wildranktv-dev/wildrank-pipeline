@@ -1,0 +1,40 @@
+{
+ "slug": "hz12-falcon-vs-cheetah",
+ "title": "Peregrine Falcon vs Cheetah: Who Would Win? #shorts",
+ "title_pt": "Falcão-peregrino vs Guepardo: quem venceria? #shorts",
+ "description_pt": "Falcão-peregrino contra guepardo: uma corrida, não uma briga. O Zip apostou no guepardo... e esqueceu do freio.\n\nOs fatos:\n• Coleiras em 5 guepardos selvagens em Botsuana registraram 367 corridas; velocidade máxima de 93 km/h, e a corrida média teve 173 m (Wilson et al., Nature, 2013).\n• No mesmo estudo, frear e virar pesaram mais no sucesso da caçada do que a velocidade máxima.\n• No mergulho de caça, o falcão-peregrino passa de 320 km/h, pelas estimativas mais citadas (BioNumbers; Ponitz et al., PLoS ONE, 2014).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "slapstick",
+ "names_en": {"falcon": "FALCON", "cheetah": "CHEETAH"},
+ "note": "Duel 12 (promised by hz11: Zip bet on the cheetah). A race, not a fight. Gag: the falcon flies UP first ('Wrong way, bird!'), then the stoop; the cheetah's real secret is braking; Zip runs to collect, can't brake and splashes into the water hole; the falcon takes his lunch. Verdict: in a dive the falcon by far, on legs the cheetah. Voices: falcon = Patrick (same as hzp4), cheetah = Domi (new, cocky).",
+ "sources": [
+  "Wilson A.M. et al. (2013) Locomotion dynamics of hunting in wild cheetahs, Nature 498: 185-189 (367 runs of 5 wild cheetahs in Botswana; top speed 25.9 m/s = 93 km/h; ScienceDaily/RVC release: average run 173 m; successful hunts had greater deceleration; grip and manoeuvrability rather than top speed key)",
+  "BioNumbers (Harvard) BNID 112867: peregrine falcon stoop speed >320 km/h, citing Ponitz B. et al. (2014) Diving-flight aerodynamics of a peregrine falcon, PLoS ONE 9(2): e86506"
+ ],
+ "facts": [
+  "Collars on 5 wild cheetahs in Botswana recorded 367 runs; top speed 93 km/h; average run 173 m (Nature, 2013).",
+  "In that study, braking and turning mattered more for hunting success than top speed.",
+  "In a hunting dive (stoop), peregrine falcons are estimated to pass 320 km/h."
+ ],
+ "characters": {
+  "zip": {"voice_id": "IKne3meq5aSn9XLyUdCD", "speed": 1.1},
+  "hoot": {"voice_id": "JBFqnCBsd6RMkjVDRZzb", "speed": 1.08},
+  "falcon": {"voice_id": "ODq5zmih8GrVes37Dizd", "speed": 1.06},
+  "cheetah": {"voice_id": "AZnzlk1XvdvUeBnXmlld", "speed": 1.1}
+ },
+ "lines": [
+  {"who": "zip", "tone": "excited, shouts", "text": "FALCON versus CHEETAH! A race! Lunch money on the cheetah. Four legs beat two wings!", "text_pt": "FALCÃO contra GUEPARDO! Uma corrida! O lanche no guepardo. Quatro patas ganham de duas asas!"},
+  {"who": "cheetah", "tone": "proud, excited", "text": "Fastest on land, darling. Ninety-three kilometers an hour. MEASURED!", "text_pt": "A mais rápida em terra, querido. Noventa e três por hora. MEDIDO!"},
+  {"who": "hoot", "tone": "curious", "text": "True. Collars on five wild cheetahs in Botswana recorded it.", "text_pt": "É verdade. Coleiras em cinco guepardos selvagens em Botsuana registraram."},
+  {"who": "falcon", "tone": "smug, sighs", "text": "Cute. Excuse me, I need to go UP first.", "text_pt": "Fofo. Com licença, eu preciso SUBIR primeiro."},
+  {"who": "zip", "tone": "laughs, shouts", "text": "HA! Wrong way, bird! Easy money!", "text_pt": "HA! Lado errado, passarinho! Dinheiro fácil!"},
+  {"who": "hoot", "tone": "whispers, excited", "text": "Then the stoop. Wings tucked, a peregrine dives at over three hundred twenty kilometers an hour, by most estimates.", "text_pt": "Aí vem o mergulho. Asas fechadas, o peregrino desce a mais de trezentos e vinte por hora, pelas estimativas."},
+  {"who": "falcon", "tone": "excited, shouts", "text": "WHOOOOSH! Hi! Bye!", "text_pt": "UUUUSH! Oi! Tchau!"},
+  {"who": "hoot", "tone": "dramatically", "text": "Verdict: in a dive, the falcon, by far. On legs, nothing beats the cheetah.", "text_pt": "Veredito: no mergulho, o falcão, de longe. Sobre patas, ninguém ganha do guepardo."},
+  {"who": "cheetah", "tone": "sarcastic, smug", "text": "And my real secret? Brakes. In the study, braking and turning mattered more than top speed.", "text_pt": "E o meu segredo? Freio. No estudo, frear e virar contou mais que a velocidade."},
+  {"who": "zip", "tone": "panicked, shouts", "text": "Brakes?! Nobody told ME about braaakes!", "text_pt": "Freio?! Ninguém ME falou de freeeio!"},
+  {"who": "falcon", "tone": "laughs", "text": "Nice dive, lizard. Lunch is mine.", "text_pt": "Belo mergulho, lagartixa. O lanche é meu."}
+ ],
+ "module": "cartoon/duels/hz12-falcon-vs-cheetah.py"
+}
