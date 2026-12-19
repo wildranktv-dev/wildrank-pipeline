@@ -1,0 +1,39 @@
+{
+ "slug": "ep48-ceia-parte9",
+ "title": "POV: a luz da geladeira apaga quando a porta fecha | A Ceia da Vó, parte 9",
+ "arc": "ceia-da-vo",
+ "part": 9,
+ "ending": "final_feliz",
+ "scene": "fridge",
+ "star": "ovo",
+ "thesis": ["A LUZ DA GELADEIRA", "APAGA QUANDO FECHA?"],
+ "cast": {
+  "ovo": {"at": "mid_c"},
+  "pudim": {"at": "mid_l"},
+  "pave": {"at": "mid_r"}
+ },
+ "characters": {
+  "ovo": {"pitch": 1.0, "speed": 1.1},
+  "pudim": {"pitch": 1.0, "speed": 1.06},
+  "pave": {"pitch": 1.0, "speed": 1.07},
+  "vo": {"pitch": 1.0, "speed": 1.05}
+ },
+ "lines": [
+  {"who": "ovo", "tone": "shouts, panicking", "text": "A porta vai fechar! Alguém SEGURA essa luz!",
+   "acao": {"tipo": "tremer"}, "shot": {"cam": "close", "on": "ovo", "move": "push", "fx": ["shake"]}},
+  {"who": "pudim", "tone": "laughs, sarcastic", "text": "Ovo, ela apaga toda vez. Faz quarenta anos."},
+  {"who": "ovo", "tone": "gasps, crying", "text": "QUARENTA anos... no ESCURO?!",
+   "shot": {"cam": "xclose", "on": "ovo", "fx": ["shake"]}},
+  {"event": "close", "dur": 1.0},
+  {"who": "ovo", "tone": "whispers, crying", "text": "Pudim... posso ficar do seu lado?",
+   "acao": {"tipo": "ir_ate", "alvo": "pudim"}, "shot": {"fx": ["dark"]}},
+  {"who": "pudim", "tone": "sighs, dramatically", "text": "Só hoje. E não encosta na minha calda.",
+   "acao": {"tipo": "abracar", "com": "ovo"}},
+  {"who": "pave", "tone": "whispers, nervous", "text": "Cabe mais um? Sem leite, eu nem sei se viro pavê...",
+   "acao": {"tipo": "ir_ate", "alvo": "pudim"}, "shot": {"cam": "close", "on": "pave", "move": "push"}},
+  {"event": "door", "dur": 1.2, "stay_open": true},
+  {"who": "vo", "tone": "shouts, surprised", "text": "Alô, Tia? Vem MAIS QUANTAS pessoas?!", "shot": {"fx": ["phone"]}},
+  {"who": "ovo", "tone": "laughs, excited", "text": "LUZ! Gente... foi o melhor escuro da minha VIDA!",
+   "acao": {"tipo": "pular"}, "shot": {"cam": "two", "on": "ovo", "on2": "pudim", "react": {"pudim": "happy", "pave": "scared"}}}
+ ]
+}
