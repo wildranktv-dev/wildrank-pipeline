@@ -57,9 +57,9 @@ Duel slots (Metricool time = slot − 4 h since 17/12 night, owner; privacy priv
 - [x] hz08 Gorilla vs Tiger (20/12 12:00; verdict: probably the tiger, they never meet; gag: Zip paid the tiger's plane ticket; promised next: Crocodile vs Alligator, Zip can't tell them apart) (1.7M)
 - [x] hz09 Crocodile vs Alligator (20/12 16:00; American croc vs American alligator, South Florida; verdict: it depends on size and whose water; gag: Zip learns the snout test and pays the alligator; promised next: Wolf vs Hyena, Zip bet on the wolf) (352k)
 - [x] hz10 Wolf vs Hyena (20/12 21:00; verdict: one on one probably the spotted hyena, a pack changes it; twist: striped hyenas walk inside wolf packs in the Negev; gag: they share Zip's lunch; promised next: Gorilla vs Green Anaconda, Zip bet on the anaconda) (122k)
-- [ ] Gorilla vs Green Anaconda (1M)
-- [ ] Peregrine Falcon vs Cheetah (speed race, not a fight)
-- [ ] Polar Bear vs Grizzly (36k in 1 day)
+- [x] hz11 Gorilla vs Green Anaconda (21/12 12:00; verdict: on land probably the gorilla, deep water the anaconda; gag: Leah's stick, Zip hides it, 'this is a FOREST', the anaconda hugs Zip's lunch box; promised next: Falcon vs Cheetah, Zip bet on the cheetah) (1M)
+- [x] hz12 Peregrine Falcon vs Cheetah (21/12 16:00; speed race; verdict: dive = falcon by far, on legs the cheetah; gag: the falcon flies UP first, the cheetah's secret is brakes, Zip can't brake and splashes; promised next: Polar Bear vs Grizzly, Zip bet on the polar bear)
+- [x] hz13 Polar Bear vs Grizzly (21/12 21:00; verdict: at the Kaktovik bone pile the grizzly usually wins, on the sea ice it's her world; twist: the 2006 Banks Island hybrid splits Zip's lunch; promised next: Lion vs Gorilla, Zip bet on the lion) (36k in 1 day)
 - [ ] Lion vs Gorilla (699k)
 - [ ] Orca vs Great White Shark
 - [ ] Mantis Shrimp vs Crab (small-animal surprise, the format that won our old Shorts)

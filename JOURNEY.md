@@ -394,3 +394,10 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   a onça pula na água, o rinoceronte ataca para o lado errado).
 - Números: 25 inscritos (igual desde 14/12). Duelos 103 views em 48 h (Hipopótamo vs Crocodilo), 53 em 39 h e 28 em 17 h; mediana 1,6 view/h contra 0,5/h dos Poderes.
 - Aprendizado: o duelo rende mais, mas tudo para de crescer depois de 24 a 40 h. O teste do primeiro quadro fecha em 20 e 21/12.
+
+### 19/12/2026 — Hoot & Zip: três duelos para 21/12 e a volta da ursa-polar
+- Agendados (privados até o áudio em português): Gorila vs Sucuri (21/12 12:00), Falcão-peregrino vs Guepardo (21/12 16:00, uma corrida) e Urso-polar vs Urso-pardo (21/12 21:00).
+- Desenhos novos: sucuri (olhos e narinas no alto da cabeça), guepardo (pintas sólidas e "lágrimas" pretas), falcão-peregrino dos duelos e o urso híbrido da Ilha Banks.
+- Números: Urso-polar vs Hipopótamo 286 views em 41 h (7,0 por hora), o melhor do canal animado; mediana dos duelos 0,9 por hora; 25 inscritos, parado desde 14/12.
+  Águia vs Coruja (primeiro com a abertura nova) começou fraco: 4 views em 17 h. Leitura em 48 h.
+- Aprendizado: o que puxou o melhor duelo foi gigante famoso + personagem que o público já conhece; por isso a ursa-polar volta no hz13.

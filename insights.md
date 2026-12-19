@@ -801,3 +801,17 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - **Decision 19/12:** 12:00 = "Quando..." + a vó habit with a house object (novela x liquidificador: TV callback, new truth); 18:00 chapter keeps the truth-first title
   ("a luz da geladeira apaga quando a porta fecha"); 21:00 = POV object of December (pão de ontem -> rabanada). If ep46 and ep49 also beat the median at 48 h, "Quando" becomes the
   default title for every standalone from 22/12.
+
+
+## Hoot & Zip — 2026-12-19 (daily run: hz11–hz13 for 21/12)
+- Sources: hootzip_velocity.csv (public counts 19/12 ~12:45 UTC), Metricool YTEV01 (25 subscribers, flat since 14/12). No Chrome in this run: "viewed vs swiped" stays at the
+  18/12 Studio read (old opening: Polar Bear vs Hippo 13.1% continued, Gorilla vs Grizzly 26.4%).
+- Duels, views per hour since public: Polar Bear vs Hippo **286 in 41 h (7.0/h; 111 at 24 h)**, Gorilla vs Grizzly 65 in 65 h (1.0/h), Hippo vs Croc 104 in 113 h (0.9/h),
+  Badger vs Cobra 53 in 87 h (0.6/h), Eagle vs Owl 4 in 17 h (0.2/h, too early). Duel median 0.9/h; Powers median ~0.2/h (Loki 122 is still the only exception).
+- exp: first frame (both animals + "A vs B"): Eagle vs Owl is the first one and starts weak (4 views at 17 h vs 85 of Hippo vs Croc at 24 h). One episode decides nothing;
+  read at 48 h (20/12 ~16:30 BRT) together with Jaguar vs Caiman and Rhino vs Hippo (public 19/12). Keep the new opening until those three are read.
+- What the best duel has: two famous giants with real search demand + a character people already know (the diva polar bear). Both bird duels (Eagle vs Owl) and small-animal
+  premises have not broken out yet.
+- **Decision 19/12:** keep the topic order (giants with proven search: Gorilla vs Anaconda 1M, Polar Bear vs Grizzly 36k/day) and bring back the diva polar bear in hz13
+  (same voice, same scarf) to test whether a returning animal character lifts the start like hz04 did. Falcon vs Cheetah is the one speed race in the queue; if it is in the
+  bottom third at 48 h, races go behind fights in topics-hootzip.md.
