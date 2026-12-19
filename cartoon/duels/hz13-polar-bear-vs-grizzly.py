@@ -92,7 +92,7 @@ def s_grow(c, t, u, dt, b, K):
     sz = 0.86 + 0.18 * q
     if u > 0.6:
         sz -= 0.4 * P.ease(min(1, (u - 0.6) / 0.15))
-    P.act(c, K, "grizzly", 360, 1240, sz, "proud", 160 + b, who="bear", t=t, paw=u < 0.6)
+    P.act(c, K, "grizzly", 360, 1240, sz, "smug", 160 + b, who="bear", t=t, paw=u < 0.6)
 
 
 def s_arrive(c, t, u, dt, b, K):
@@ -106,7 +106,7 @@ def s_mine(c, t, u, dt, b, K):
     """MINE: the grizzly lunges forward, tilted into it, squash on landing; the polar bear leans back."""
     q = P.back_out(dt / 0.3)
     P.act(c, K, "polar", 165, 1200, 0.62, "scared", 120 + b, t=t, rot=-0.12 * q)
-    P.act(c, K, "grizzly", 600 - 160 * q, 1240, 0.8, "proud", 160 + b, who="bear", t=t, paw=True, rot=-0.12 * (1 - q), sq=0.14 * max(0, 1 - abs(dt - 0.3) / 0.12))
+    P.act(c, K, "grizzly", 600 - 160 * q, 1240, 0.8, "smug", 160 + b, who="bear", t=t, paw=True, rot=-0.12 * (1 - q), sq=0.14 * max(0, 1 - abs(dt - 0.3) / 0.12))
     if dt > 0.2:
         P.boom(c, K, "MINE!", 420, 640, 110, -0.08)
 
@@ -128,7 +128,7 @@ def s_report(c, t, u, dt, b, K):
 def s_pizzly(c, t, u, dt, b, K):
     """The hybrid pops in from the right with a little overshoot and waves."""
     q = P.back_out(dt / 0.45)
-    P.act(c, K, "pizzly", 820 - 460 * q, 1240, 0.9, "proud", 170 + b, who="pizzly", t=t, paw=dt > 0.5, rot=-0.1 * (1 - min(1, dt / 0.45)), sq=0.12 * max(0, 1 - abs(dt - 0.45) / 0.15))
+    P.act(c, K, "pizzly", 820 - 460 * q, 1240, 0.9, "smug", 170 + b, who="pizzly", t=t, paw=dt > 0.5, rot=-0.1 * (1 - min(1, dt / 0.45)), sq=0.12 * max(0, 1 - abs(dt - 0.45) / 0.15))
 
 
 def s_split(c, t, u, dt, b, K):
