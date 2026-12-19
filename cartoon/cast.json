@@ -93,11 +93,8 @@
   "tone": "excited",
   "speed_min": 1.08,
   "retired_voice": "BR Diego - Confident Announcer",
-  "recast": {
-   "gender": "male",
-   "search": "Funny"
-  },
-  "note": "nunca publicado; a voz passou para o Peru em 15/12/2026; ganha voz nova na próxima aparição"
+  "note": "voz nova escolhida no 1º render (ep50-pao-de-ontem, 19/12/2026)",
+  "voice_name": "BR Alan Weslley"
  },
  "banana": {
   "tone": "dramatically",
@@ -236,5 +233,10 @@
   "voice_name": "BR Rafael - Expressive and Theatr",
   "tone": "dramatically",
   "speed_min": 1.07
+ },
+ "liquidificador": {
+  "voice_name": "BR Julio - Shorts & Energetic",
+  "tone": "excited",
+  "speed_min": 1.08
  }
 }

@@ -138,6 +138,10 @@
      "tipo": "voltar"
     },
     {
+     "tipo": "voltar",
+     "quem": "pave"
+    },
+    {
      "tipo": "pular"
     }
    ],

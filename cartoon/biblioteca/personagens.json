@@ -464,12 +464,13 @@
   "desc": "fala alto, treme e acha que está sempre certo",
   "group": "Cozinha",
   "img": "img/36.webp",
-  "voice": "",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
-  "approved": ""
+  "voice": "Julio - Shorts & Energetic",
+  "audio": "voz/liquidificador.mp3",
+  "line": "VRRRRUUUM! Tá quase!",
+  "ep": "ep49-novela-liquidificador",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-20T12:00:00-03:00"
  },
  {
   "n": 37,
@@ -477,12 +478,13 @@
   "desc": "duro, rabugento, jura que ainda está bom",
   "group": "Cozinha",
   "img": "img/37.webp",
-  "voice": "voz nova a definir (a antiga passou para o Peru)",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
-  "approved": ""
+  "voice": "Alan Weslley",
+  "audio": "voz/pao.mp3",
+  "line": "Eu tô ÓTIMO, vó! Fresquinho! Só um pouquinho... crocante.",
+  "ep": "ep50-pao-de-ontem",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-20T21:00:00-03:00"
  },
  {
   "n": 38,

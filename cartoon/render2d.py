@@ -364,6 +364,8 @@ def direct(ep, tl):
             it = dict(src[i], **it)
             if "shot" in src[i] or "shot" in it:  # the script's current shot wins over a stale one in a reused timeline
                 it["shot"] = src[i].get("shot", {})
+            if "acao" in src[i] or "acao" in it:  # 19/12: same for actions (a reused timeline kept the old "acao")
+                it["acao"] = src[i].get("acao", [])
         s = {"i": i, "t0": 0.0 if i == 0 else it["start"] - 0.1, "scene": scene, "fx": [], "react": {}, "anim": {}}
         if it.get("event"):
             ev = it["event"]
