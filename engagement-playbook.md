@@ -62,6 +62,15 @@ do not raise the median, they only widen the spread (more hits AND more flops): 
   character's wish or a one-off event as the premise stays at the plateau. Premise first, then the opening line.
 - Both: a third daily Short slot (21:00) did not lower views per Short once the series is held constant (2-week test).
 
+## Confirmed by our own numbers (weekly review 20/12/2026)
+- Geladeira da Vó standalones: the title "Quando ..." naming a habit of the vó or a fight over ONE object every Brazilian house has (sacola de sacolas,
+  ventilador, sofá de plástico) put 3 of 3 tests in the top quarter (48 h median 6,167 vs 1,361 for "POV:" standalones). Honest by construction: the title
+  names the situation the episode really shows. Sequels of a hit do not repeat it (TV novela 12.5k -> sequel 1.2k).
+- Hoot & Zip: duels of two famous giants beat the hero-power format by ~3.5x per hour (median 0.7/h vs 0.2/h, n = 5 vs 18); trend tags (#AvengersDoomsday)
+  did not lift a weak format.
+- Shorts cover (tool, not a rule): any creator can now set a custom thumbnail on a Short in Studio; it shows on the channel page and in search. Use it on
+  the best Shorts in Chrome sessions: the object or the two animals, 2–4 words, the same promise as the title.
+
 ## Monetization guardrail
 YouTube's July 2026 clarification of "inauthentic content" demonetizes generic/repetitive/template content,
 unsatisfying or off-putting content, and AI personas on sensitive topics. Vary formats (ranking, vs, myth vs truth,

@@ -358,5 +358,105 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; subscribers 25 (flat since 14/12); public counts 09:14: duels hz01 103 at 48 h, hz02 53 at 39 h, hz03 28 at 17 h (median 1.6/h); powers median 0.5/h; 57 uploads of the last 14 days = 23115 views"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "23:55",
+  "channel": "Geladeira da Vó",
+  "source": "studio",
+  "subscribers": 99,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Studio: 28 d = 61.3k views, 323.7 watch h, +85 subs, 48 h = 11,117 views; YPP page: 10k qualified Shorts views/90 d (of 3M early tier / 10M ads), 0 qualified watch h"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "23:55",
+  "channel": "hootzip",
+  "source": "studio",
+  "subscribers": 25,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Studio: 28 d = 25.8k views, 145.6 watch h, +25 subs, 48 h = 305 views; YPP page: 9.6k qualified Shorts views/90 d, 28 qualified watch h (of 3,000 early / 4,000 ads)"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "04:55",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 99,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep45-47 (2D) for 19/12 (slots empty, no 3D left); subscribers 86 -> 99; 2D median at 48 h 1914 (n=13) vs 3D 1361 (n=9); sofa de plastico 3122 at 48 h; Ceia p6 1193 at 9 h"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "10:05",
+  "channel": "hootzip",
+  "source": "public_counts",
+  "subscribers": null,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; no fresh subscriber read in this run (25 on 17/12 Studio); public counts 12:16 UTC: hz04 90 at 17 h (5.3/h), hz03 53 at 41 h, hz01 103, hz02 53; powers median 0.3/h; hz08-hz10 scheduled for 20/12"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "04:55",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 109,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep48-50 (2D) for 20/12 (slots empty); subscribers 99 -> 109; sacola (Quando...) 4257 at 16 h; Ceia p7 1487 at 10 h vs p3-4 ~1030; sequel exp closed negative (1174 at 48 h)"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "09:55",
+  "channel": "hootzip",
+  "source": "metricool",
+  "subscribers": 25,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; subscribers 25 (flat since 14/12); public counts 12:45 UTC: hz04 286 at 41 h (7.0/h), hz05 4 at 17 h, hz03 65, hz01 104, hz02 53; powers median ~0.2/h; hz11-hz13 scheduled for 21/12"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "05:00",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 137,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; ep51-53 (2D) for 21/12 (slots empty); subscribers 109 -> 137; ventilador (Quando...) 8055 at 16 h; sacola 8893 at 40 h; Ceia p8 1290 at 10 h; 2D 48 h median 1484 vs 3D 1361"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "09:55",
+  "channel": "hootzip",
+  "source": "metricool",
+  "subscribers": null,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; subscribers not read; public counts 12:09 UTC: hz04 551 at 65 h (8.5/h), hz05 16 at 41 h, hz03 65, hz01 104, hz02 53; 4 shorts stuck private (PT audio task suspended since 18/12); hz14-hz15 scheduled for 22-23/12"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "10:40",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 137,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "weekly review; +94 subs in 7 d (43->137); ~63k views on 22 new eps; ~1.5 subs/1000; exp quando closed (3/3 top quarter); 28d traffic: Shorts feed 94%, search 3%"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "10:40",
+  "channel": "hootzip",
+  "source": "metricool",
+  "subscribers": 26,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "weekly review; +3 subs in 7 d; ~2.4k views on new animated Shorts; duels 0.7/h vs powers 0.2/h; PT audio task suspended since 18/12: 3 Shorts private past slot"
  }
 ]

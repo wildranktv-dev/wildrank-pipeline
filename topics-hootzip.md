@@ -66,6 +66,12 @@ Duel slots (Metricool time = slot − 4 h since 17/12 night, owner; privacy priv
 - [ ] Komodo Dragon vs King Cobra (added 20/12: giants with search demand, Asia; both new drawings)
 - [ ] Elephant vs Rhino (added 20/12: two land giants; elephant drawing exists in design_powers)
 - [ ] Kangaroo vs Ostrich (added 20/12: kick vs kick, a fun 'it depends')
+- [ ] Lion vs Spotted Hyena (weekly review 20/12: famous rivals with documented real clashes over kills — the "giants everyone knows" pattern of Polar Bear vs Hippo; lion + hyena drawings exist)
+- [ ] Amur Tiger vs Brown Bear (weekly review 20/12: real encounters documented in the Russian Far East, both ways; tiger + bear drawings exist)
+- [ ] Saltwater Crocodile vs Bull Shark (weekly review 20/12: documented in northern Australian rivers; "croc vs shark" giant matchup; croc drawing exists)
+- [ ] Jaguar vs Green Anaconda (weekly review 20/12: jaguars are documented anaconda predators in the Pantanal; the "it depends on water" twist must be new, not hz11's)
+- [ ] Elephant vs Hippo (weekly review 20/12: the two heaviest land animals; real standoffs at waterholes; check the hippo jokes don't repeat hz01/hz04/hz07)
+(Weekly review 20/12: queue = 9. Bird and small-animal duels stay behind the giants: Eagle vs Owl and Badger vs Cobra are the bottom of the duels.)
 
 Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bite Force vs a Car Door" 61M),
 "which animal is worst to meet in the wild" ranking (12–14M on a big channel), three-way battle royale.

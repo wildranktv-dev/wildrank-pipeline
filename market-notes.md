@@ -421,3 +421,24 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
 - Nossos próprios números confirmam o padrão: "Quando..." + um objeto que toda casa tem (ventilador 8.055 em 16 h, sacola 8.893 em 40 h).
 - O que adotamos: "Quando..." nos dois avulsos (pisca-pisca enrolado; tampa da gaveta), capítulo com verdade no título e gancho (outro peru), callback cruzado arco x avulso.
 - O que evitamos: objetos "IA realistas" que dão bronca; continuação do mesmo bit; romance; bordões de outros canais.
+
+## 20/12/2026 — revisão semanal (os dois canais; busca na web; YouTube/TikTok e Studio não abrem nesta sessão)
+Buscas: "who would win" animal shorts animados 2026; canais animados de fatos de animais com personagens fixos; "animal versus" Shorts 2026;
+novela animada de objetos falantes (BR); microdramas/séries em Shorts dez/2026; retenção do 1º segundo em Shorts; tradições de Réveillon no Brasil.
+- Hoot & Zip: a web não traz números novos de canais "who would win" animados em dezembro (os resultados são de batalhas de anime/jogos e perfis
+  de canais de fatos sem dados de vídeo). O dado útil segue sendo o nosso: só o duelo de dois gigantes famosos estourou (Urso-polar vs Hipopótamo 8,5/h),
+  e a pesquisa do Studio de 13/12 (Onça vs Jacaré 97 mi com filmagem real; Gorila vs Tigre 1,7 mi). → Adotar: confrontos de gigantes com encontros reais
+  documentados (leão x hiena, tigre-siberiano x urso-pardo, crocodilo-de-água-salgada x tubarão-cabeça-chata, onça x sucuri, elefante x hipopótamo).
+  Evitar: briga encenada com sangue; veredito inventado.
+- vidIQ (guia do algoritmo de Shorts 2026, citando análise de 35 bi de views): o Short é testado num grupo pequeno primeiro; "visualizaram x deslizaram"
+  é o painel que mostra isso; os 3 primeiros segundos decidem; canais com 200+ Shorts tendem a crescer de forma constante; desde 31/03/2025 cada início ou
+  replay conta view, e o que conta para o YPP são as "visualizações engajadas". → Confirma o foco no 1º quadro e na cadência diária (nada novo a mudar).
+- YouTube (SocialBee, dez/2026; Tubefilter jul/2026): todo criador pode trocar a capa de um Short no Studio. → Para a página do canal e a busca: capa com o
+  objeto/os dois bichos e 2–4 palavras, nos Shorts que mais rendem, quando houver sessão com Chrome (o Metricool não define capa de Short).
+- Microdramas/séries em Shorts: o YouTube segue empurrando "séries" com temporadas e episódios em sequência (Made on YouTube, 24/09/2026; MediaPost, out/2026),
+  liberado para quem está no Programa de Parcerias. → A Ceia em playlist ordenada até a Geladeira entrar no programa.
+- Brasil, Réveillon (SBT News): branco, cores por desejo, pular 7 ondas, lentilha, romã na carteira, 12 uvas à meia-noite, dinheiro no bolso. São verdades de
+  domínio popular que toda família vive. → Adotar na semana 26–31/12 com piadas e personagens nossos (5 temas novos em topics-geladeira.md). Evitar: bebida
+  (champanhe fora), superstição tratada como fato, marca ou time real na tela.
+Fontes: vidiq.com/blog/post/youtube-shorts-algorithm; socialbee.com/blog/youtube-updates; tubefilter.com/2026/07/24/youtube-shorts-custom-thumbnails-neal-mohan-feature-update;
+tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.com (Shorts series subscriptions); sbtnews.sbt.com.br (7 tradições da passagem de ano).

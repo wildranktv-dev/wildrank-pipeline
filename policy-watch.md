@@ -32,6 +32,17 @@ nunca apagar entradas antigas.
   adicionais; anúncios só no nível completo.
 
 ## Registro
+- 20/12/2026 (revisão semanal, varredura completa; sem Chrome, sino do Studio não conferido) — NADA NOVO nos últimos 7 dias que afete os dois canais.
+  Conferido: blog do YouTube / imprensa (YPP 2027), Central de Ajuda (divulgação de IA), Tubefilter, SocialBee (atualizada 14/12), Reaction9 (dez/2026), AIR (linha do tempo).
+  Próximos 90 dias, já registrados: 31/01/2027 = último dia para pedir o YPP pela regra antiga e prazo para PARCEIROS aceitarem os termos novos (não somos parceiros
+  ainda); 01/02/2027 = YPP novo (8.000 h em 365 d ou 20 mi de views de Shorts em 90 d; 10 mi/90 d para receber dos Shorts; canal "ativo" = 1.000 h/365 d,
+  1 mi de views de Shorts/90 d ou 2 longos/5 Shorts a cada 90 d). Risco para nós: nenhum novo; seguimos com o vídeo longo como caminho de horas.
+  Registrado agora (não estava aqui): (a) 27/05/2026 — rótulos de IA mais visíveis e detecção automática SÓ para conteúdo fotorrealista; animação/irrealista
+  fica com a divulgação só na descrição expandida, e o YouTube diz que o rótulo sozinho não muda recomendação nem monetização (blog do YouTube). Canais:
+  os dois. Risco: baixo (desenho 2D). O que fazemos: manter "vozes geradas por IA" na descrição; isAiGeneratedContent=false no Metricool continua correto
+  porque nada é realista; se o Studio mostrar um rótulo automático por engano, corrigir em Studio > Detalhes. (b) dez/2026 — Google enxugou o texto das
+  regras de anúncios do YouTube/Discover ("mesmas regras, menos palavras"): só anunciantes, nada para nós. (c) jul/2026 (SocialBee, dez/2026) — todo
+  criador pode trocar a capa (thumbnail) de um Short; não é regra, é ferramenta: anotada em engagement-playbook.md.
 - 19/12/2026 (Hoot & Zip) — busca rápida (YPP/Shorts, últimos 7 dias): só aparecem as mudanças de 01/02/2027 já registradas (blog do YouTube, ago/2026). Nada novo; nenhum ajuste. Sino do Studio não conferido (sem Chrome).
 - 18/12/2026 (Hoot & Zip) — busca rápida: The Tech Outlook (16/12) repete as mudanças do YPP de 01/02/2027 e traz detalhes que não estavam aqui: as 8.000 h valem nos
   últimos 365 dias; canal "ativo" = 1.000 h em 365 d, 1 mi de views de Shorts em 90 d, ou 2 vídeos longos / 5 Shorts a cada 90 d; anúncios de Shorts direcionados a até 5 canais

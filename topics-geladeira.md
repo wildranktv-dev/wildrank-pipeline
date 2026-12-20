@@ -118,7 +118,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 
 > 15/12/2026: ep36–38 (2D v2) ocupam 16/12 12:00 (ep37), 18:00 (ep36, Ceia parte 5) e 21:00 (ep38). Slots estavam vazios; não há mais
 > nenhum 3D agendado para substituir. 2 de 3 fora da geladeira. Todo o elenco aprovado já pode atuar (chaves em design_cast.ACTORS).
-- [ ] POV: a TV da vó descobriu quem é o pai do bebê e não pode contar (sequência do ep37 se ele passar da mediana da sala; final: confissao)
+- [descartado 20/12, revisão semanal: `exp: sequencia` fechou negativo — continuação do mesmo bit não funciona] POV: a TV da vó descobriu quem é o pai do bebê e não pode contar (sequência do ep37 se ele passar da mediana da sala; final: confissao)
 - [ ] POV: o chinelo da vó só apareceu e a casa ficou em silêncio (verdade; sala; personagem Chinelo, só susto, sem bater em ninguém)
 - [x] POV: o carregador sumiu na casa da vó (ep40-carregador-sumiu; 17/12 12:00; sala; estreia do Celular; Controle detetive; final: confissao; callback: senha do wi-fi do ep29 e o pisca-pisca que prepara a parte 9)
 - [ ] POV: a tomada boa da sala é disputada por todo mundo (verdade; sala; Celular, TV e pisca-pisca; sequência do ep40 se ele passar da mediana)
@@ -153,3 +153,12 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > 20/12/2026: ep51–53 (2D v2) ocupam 21/12 18:00 (ep51, Ceia parte 10), 12:00 (ep52) e 21:00 (ep53). Slots vazios; nenhum 3D agendado.
 > `exp: quando` decidido (o fechamento formal sai com as 48 h do ep46): ventilador 8.055 em 16 h e sacola 8.893 em 40 h. A partir de 21/12 todo avulso usa título "Quando...".
 - [ ] Quando a vó esconde os presentes no guarda-roupa e todo mundo sabe onde (verdade de Natal; quarto; até 24/12; personagem novo Guarda-roupa)
+
+> 20/12/2026 (revisão semanal): `exp: quando` FECHADO e confirmado — 3 de 3 testes no quartil de cima (sofá índice 1,93 em 48 h; sacola 6,25; ventilador 6,08 em
+> 24 h). Mediana em 48 h: "Quando..." 6.167 (n = 2) x capítulos 1.787 x "POV:" avulsos 1.361. Título "Quando..." é o padrão de todo avulso.
+### Semana do Réveillon (26–31/12; avulsos 12:00 e 21:00, título "Quando..."; verdades de toda família brasileira, piadas e personagens nossos)
+- [ ] Quando a vó põe lentilha em tudo na virada "pra dar dinheiro" (verdade; cozinha; personagem novo Lentilha, desenho v2; o Arroz da Ceia volta reclamando da companhia; final: inversao_papeis)
+- [ ] Quando dá meia-noite e ninguém consegue comer as 12 uvas a tempo (verdade; sala; Uva-passa da parte 7 jura que já foi uva; contagem regressiva na tela; final: plano_falha)
+- [ ] Quando a vó guarda a semente de romã na carteira e esquece onde guardou a carteira (verdade; sala; personagem novo Romã; final: revelacao)
+- [ ] Quando a sobra da ceia dura até o Ano Novo (verdade; geladeira; o Peru volta em pedaços cada vez menores, um por dia; personagens do Arco 1; final: confissao)
+- [ ] Quando a vó manda todo mundo vestir branco e o neto só tem a camiseta do time (verdade; sala; neto x vó; sem marca nem time real na tela; final: virada_interna)

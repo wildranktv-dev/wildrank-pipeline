@@ -846,3 +846,39 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - **Decision 20/12:** keep the order (Lion vs Gorilla, Orca vs Great White: both famous giants with search demand, the pattern of the only breakout). Keep the new opening
   until three duels with it have 48 h of public data. Added 3 duel topics so the queue never runs dry (Komodo vs King Cobra, Elephant vs Rhino, Kangaroo vs Ostrich).
   New gag rule kept: Zip loses in a new way each time (hz14: he WINS and still loses the lunch; hz15: his own costume scares his bet away).
+
+## Both channels — 2026-12-20 weekly growth review (public counts 20/12 ~09:00 BRT; Metricool YTEV01; no Chrome → Studio "viewed vs swiped" last read 18/12)
+### Geladeira da Vó
+- Week 13–20/12: 22 new episodes, ~63k views on them; subscribers 43 -> 137 (+94; 100 crossed on 19/12) = ~1.5 subs per 1,000 views (API per-episode
+  average 1.8/1,000). Traffic (28 d, API): Shorts feed 63,150 views (94%), search 2,085 (3%), channel page 687, subscribers 448. Search terms are still noise.
+- Median views at 48 h (2D, n = 19): 1,572. By group: **"Quando..." standalones 6,167 (n = 2; 24 h median 4,906, n = 3)**, arc chapters 1,787 (n = 6),
+  "POV:" standalones 1,361 (n = 21, includes 3D). Top third = universal household object + a habit of the vó / a fight over it (novela 12.5k, sacola 9.2k,
+  ventilador 8.7k at 21 h, controle 3.6k, Ceia p1 3.4k, sofá 3.1k). Bottom third = a single character's wish, the neto as the subject, a sequel, or the middle
+  arc chapters p3–p4 (~1.03k).
+- Slots at 48 h: 12:00 median 3,122 (n = 7) vs 18:00 1,787 vs 21:00 1,392 — confounded: every "Quando" test aired at 12:00 and the arc always at 18:00.
+  No time change (the panetone at 21:00 made 1,433 in 12 h, the best early 21:00).
+- `exp: quando` **CLOSED, confirmed**: 3 of 3 tests in the top quarter (sofá idx 1.93 at 48 h, sacola idx 6.25, ventilador idx 6.08 at 24 h; liquidificador
+  not yet 24 h). Default for every standalone since 21/12. `exp: verdade-no-título` (arc) stays positive but small (p7 1,476 at 24 h, p6 idx 1.13 at 48 h vs p3–p4 ~0.62).
+- Retention (API, lags): average viewed 88.5%; Studio "viewed vs swiped" last read 18/12 (59–67% on the episodes with actions + known object; target 70%). **Studio refresh due.**
+- **Decision 20/12 (weekly):** (1) After the Ceia (24/12) the standalones keep "Quando..." + one object every Brazilian house has; the week 26–31/12 uses the
+  Réveillon truths every family lives (lentilha, 12 uvas, roupa branca, the simpatias of the vó, the leftovers of the ceia) — 5 original topics added to
+  topics-geladeira.md, honest and clean; (2) no sequels of hits (the TV sequel idea is dropped); (3) the 25/12 long compilation is the only route to watch hours
+  this year: keep it; (4) buffer: only 1 day of episodes is scheduled (21/12) — acceptable while the daily run is healthy (7/7 days this week), but one failed
+  run = 3 empty slots.
+### Hoot & Zip
+- Week: ~2.4k public views on the new animated Shorts; subscribers 23 -> 26 (+3) = ~1.2 per 1,000 views. Long-form lifetime watch time (Metricool) ~34 h, of
+  which Lion vs Tiger ~26 h.
+- Duels vs Real-Life Powers (views/h since public): duels median 0.7/h (n = 5; Polar Bear vs Hippo 551 in 65 h = 8.5/h, still climbing), Powers median 0.2/h
+  (n = 18; best Loki 122). The owner's 16/12 decision to end Powers is confirmed by the full series: **Powers CLOSED**. Heroes: Loki > Thor > Namor (34); the
+  #AvengersDoomsday premiere week (18/12) did not lift the Powers (6–34 views).
+- Animals: only the famous-giant duel broke out (Polar Bear vs Hippo); bird and small-animal duels are at the bottom (Eagle vs Owl 16 in 41 h, Badger vs Cobra 53).
+  Studio 18/12: "continued watching" 13–26% on the old-opening duels; `exp: first frame` has only 1 public episode (Eagle vs Owl, weak) — **cannot be read**
+  because Jaguar vs Caiman, Rhino vs Hippo and Gorilla vs Tiger are still private.
+- **Blocker of the week:** the task "Hoot & Zip — áudio em português" is suspended since 18/12 22:06 (device_absent). 3 Shorts are private past their slot
+  (Thor vs Doom 19/12 12:00, Jaguar vs Caiman 19/12 16:00, Rhino vs Hippo 19/12 21:00) and 3 more will be by tonight (Gorilla vs Tiger 12:00, Croc vs
+  Alligator 16:00, Wolf vs Hyena 21:00), 3 more on 21/12. Since 18/12 19:27 UTC the channel has published nothing new. This, not the content, is the main
+  reason the experiment and the channel are stalled.
+- **Decision 20/12 (weekly):** (1) duels only, famous giants with documented real encounters first; 5 duel topics added so the queue has 9 (Lion vs Hyena,
+  Amur Tiger vs Brown Bear, Saltwater Crocodile vs Bull Shark, Jaguar vs Anaconda, Elephant vs Hippo); Mantis Shrimp vs Crab stays next (already promised);
+  (2) keep the new opening until 3 duels with it have 48 h public; (3) the owner must bring the computer back (or choose a fallback) — no change to the MASTER RULE
+  without him.

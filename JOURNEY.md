@@ -18,7 +18,7 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 |---|---|---|
 | 1º vídeo publicado | 27/11/2026 | 28/11/2026 |
 | 1º Short com 1.000 views | 29/11/2026 (besouro, 1.208 em 01/12); 6 Shorts acima de 1.000 em 04/12 | Geladeira da Vó: entre 08 e 10/12/2026 (ep4 "3 da manhã", no ar 08/12 18:00; 5,3 mil em 10/12) |
-| 100 inscritos | — | — |
+| 100 inscritos | — | Geladeira da Vó: 19/12/2026 (99 → 109; 137 em 20/12) |
 | 1.000 inscritos | — | — |
 | 1.000 h de longos | — | — |
 | 4.000 h de longos | — | — |
@@ -28,6 +28,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 | US$ 10.000/mês (soma) | — | — |
 
 ## Linha do tempo
+
+- **20/12/2026 — Revisão semanal (os dois canais).** Geladeira da Vó: 43 → 137 inscritos na semana (passou de 100 em 19/12), ~63 mil views nos 22 episódios novos, ~1,5 inscrito por mil views; o título "Quando..." com um objeto que toda casa tem foi confirmado (3 de 3 no quartil de cima; mediana de 6.167 views em 48 h contra 1.361 dos avulsos "POV:"), e a semana do Réveillon ganhou 5 temas novos. Hoot & Zip: 26 inscritos (+3), duelos 0,7 view/h contra 0,2/h dos Poderes (encerrados pelos números); só o duelo de dois gigantes famosos estourou (Urso-polar vs Hipopótamo, 551 em 65 h); +5 duelos de gigantes na fila. Problema: a tarefa do áudio em português está parada desde 18/12 (computador do dono desligado) e 3 Shorts já perderam o horário. Regras do YouTube: nada novo na semana. Aprendizado: na Geladeira, o título que nomeia a situação real da casa é o que mais alcança; no Hoot & Zip, o gargalo da semana não foi o conteúdo, foi a publicação travada.
 
 - **20/12/2026 — Geladeira da Vó: capítulos de 21/12.** Agendados: 12:00 "Quando a vó tira o pisca-pisca do ano passado da caixa" (neto e neta brigam pra desenrolar; só acende a metade de cima e o Pisca confessa que a de baixo queimou em 2019 e a vó vira ela pra parede), 18:00 "na ceia sempre vem mais gente do que o combinado" (Ceia da Vó, parte 10: 25 pessoas; a vó leva o Pote da vizinha pro armário pra abrir espaço; o Peru comemora... até a vó pedir à Tia que traga o peru DELA), 21:00 "Quando você procura a tampa do pote na gaveta da vó" (a Tampa azul que "serve em todo pote" é do pote da vizinha, lavado naquele dia pra ir embora). Estreiam Pisca-pisca e Tampa (desenhos novos); a Margarina ganhou voz nova. Números: 109 → 137 inscritos (+28, o melhor dia); "Quando dois netos brigam pelo ventilador da vó" fez 8.055 views em 16 h e a sacola 8.893 em 40 h. Aprendizado: título "Quando..." + briga ou costume com um objeto que toda casa tem é o formato mais forte dos avulsos; virou o padrão a partir de 21/12.
 - **19/12/2026 — Geladeira da Vó: capítulos de 20/12.** Agendados: 12:00 "Quando a novela chega na melhor parte e a vó liga o liquidificador" (o Controle bota no volume CEM, a casa inteira ouve "é a IRMÃ GÊMEA" e ele culpa o liquidificador), 18:00 "a luz da geladeira apaga quando a porta fecha" (Ceia da Vó, parte 9: o Ovo com medo do escuro ganha abraço do Pudim e do Pavê; a vó abre a porta ao telefone: a Tia vem com MAIS gente), 21:00 "a vó achou o pão de ontem na semana do Natal" (o pão duro vira a rabanada e o Panetone vai de presente pra Tia). Estreiam Liquidificador e Pão de Ontem. Números: 99 → 109 inscritos; "Quando a vó procura uma sacola na sacola de sacolas" fez 4.257 views em 16 h (o melhor começo do 2D depois da novela); a parte 7 da Ceia fez 1.487 em 10 h contra ~1.030 das partes 3–4; a continuação da novela fechou 48 h com 1.174 (índice 0,74). Aprendizado: o título "Quando..." com um costume da vó e um objeto da casa é o melhor formato dos avulsos até aqui; continuação do mesmo bit não funciona.
@@ -352,6 +354,10 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 8. Shorts de humor: a premissa vencedora é uma verdade universal da casa contada por um objeto que todo mundo
    reconhece (comprovado em 13/12/2026 na Geladeira da Vó, 3 melhores x 3 piores).
 9. Um 3º horário diário de Shorts (21:00) não derruba a média por Short (teste de 2 semanas, 01–13/12/2026).
+10. Shorts de humor, avulsos: título "Quando ..." que nomeia um costume da vó ou a briga por UM objeto que toda casa tem (comprovado em 20/12/2026:
+   3 de 3 no quartil de cima da Geladeira da Vó; continuação de um sucesso não repete o sucesso).
+11. Shorts de fatos animados: duelo de dois animais gigantes e famosos rende ~3,5x mais por hora que um formato de "poderes de heróis", mesmo na semana
+   de estreia do filme (comprovado em 20/12/2026 no Hoot & Zip, 5 duelos x 18 Poderes).
 
 ### 15/12/2026 — Geladeira da Vó: o Peru chega, a TV fala e o 2D tem o 1º veredito
 - Lote de 16/12: 12:00 ep37 "o neto tirou da novela e ela voltou sozinha" (continuação do nosso recorde, estreia da TV de

@@ -1,5 +1,19 @@
 # Growth log — every change made by the weekly growth review (newest first)
 
+## 2026-12-20 — weekly review
+- Policy watch: nothing new in the last 7 days; logged the May 2026 AI-label change (photorealistic only, low risk for 2D) and the Dec 2026 ads-policy trim
+  (advertisers only) in policy-watch.md. No CLAUDE.md or task-prompt change needed for policy.
+- Geladeira: `exp: quando` CLOSED (3 of 3 in the top quarter); topics-geladeira.md gets a Réveillon block of 5 original "Quando..." topics for 26–31/12 and the
+  TV-sequel topic is marked dropped. Reason: "Quando" 48 h median 6,167 vs 1,361 for "POV:" standalones; exp: sequencia closed negative on 19/12.
+- Hoot & Zip: Real-Life Powers formally CLOSED by the numbers (0.2/h vs duels 0.7/h); topics-hootzip.md +5 duels of famous giants with documented real
+  encounters (queue back to 9). Reason: the only breakout is Polar Bear vs Hippo; birds/small animals are the bottom.
+- engagement-playbook.md: new "Confirmed by our own numbers (20/12)" block (Quando + object; giants > hero powers; Shorts custom cover as a tool).
+- JOURNEY.md: milestone "100 inscritos" (Geladeira, 19/12) and Passo a passo items 10–11.
+- Scheduled posts: NO changes (Hoot & Zip all private at slot − 4 h; Geladeira 21/12 filled; no duplicates; Powers drafts untouched).
+- Posting times: NO change (12:00 looks strongest on Geladeira but every "Quando" test aired at 12:00 — confounded).
+- Found (reported, not fixed): task "Hoot & Zip — áudio em português" suspended since 18/12 22:06 (owner's computer absent) → 3 Shorts private past their
+  slot, 6 by tonight. Also: this weekly task's own prompt still says "2 h before the slot"; the rule in force is TIMING v2 (4 h) — followed 4 h.
+
 ## 2026-12-13 — weekly review
 - 21:00 Short slot test (01–15/12) CLOSED, both channels keep 3 Shorts/day (12:00, 18:00, 21:00). CLAUDE.md step 6
   updated. Reason: with the series held constant, 21:00 is not weaker (Wild Rank superpowers 21:00 median 349 vs 18:00
