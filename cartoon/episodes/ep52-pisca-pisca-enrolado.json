@@ -71,6 +71,12 @@
    "acao": {
     "tipo": "ir_ate",
     "alvo": "pisca"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "pisca",
+    "move": "push"
    }
   },
   {
@@ -80,6 +86,13 @@
    "acao": {
     "tipo": "apontar",
     "alvo": "neta"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
    }
   },
   {
@@ -117,13 +130,14 @@
    "tone": "gasps, excited",
    "text": "Eu tô ACESO! Eu tô... meio aceso?",
    "shot": {
-    "cam": "medium",
+    "cam": "close",
     "on": "pisca",
     "move": "push",
     "fx": [
      "light"
     ],
-    "mood": "happy"
+    "mood": "happy",
+    "zoom": 0.75
    }
   },
   {

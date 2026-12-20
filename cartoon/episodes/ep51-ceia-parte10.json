@@ -8,7 +8,7 @@
  "star": "peru",
  "thesis": [
   "NA CEIA SEMPRE VEM",
-  "MAIS GENTE QUE O COMBINADO"
+  "MAIS GENTE!"
  ],
  "cast": {
   "peru": {
@@ -83,22 +83,22 @@
   {
    "who": "vo",
    "tone": "cheerfully",
-   "text": "Preciso de espaço! Esse pote da vizinha vai lavadinho pro armário.",
-   "acao": {
-    "tipo": "levar",
-    "quem": "pote"
-   }
+   "text": "Preciso de espaço! Esse pote da vizinha vai lavadinho pro armário."
   },
   {
    "who": "pote",
    "tone": "crying, shouts",
    "text": "Pro ARMÁRIO?! E o meu FEIJÃÃÃO?!",
    "shot": {
-    "cam": "xclose",
+    "cam": "medium",
     "on": "pote",
     "fx": [
      "shake"
     ]
+   },
+   "acao": {
+    "tipo": "levar",
+    "quem": "pote"
    }
   },
   {
