@@ -83,11 +83,7 @@
   "tone": "excited",
   "speed_min": 1.08,
   "old_voice_name": "BR Scheila - Serious and Direct",
-  "recast": {
-   "gender": "female",
-   "age": "young",
-   "search": "Fun"
-  }
+  "voice_name": "BR Carla - Playful, Spirited and "
  },
  "pao": {
   "tone": "excited",
@@ -238,5 +234,15 @@
   "voice_name": "BR Julio - Shorts & Energetic",
   "tone": "excited",
   "speed_min": 1.08
+ },
+ "pisca": {
+  "voice_name": "BR Mark - Cartoonish, Funny and C",
+  "tone": "dramatically",
+  "speed_min": 1.07
+ },
+ "tampa": {
+  "voice_name": "BR Curt - Midwestern Storyteller",
+  "tone": "excited",
+  "speed_min": 1.07
  }
 }

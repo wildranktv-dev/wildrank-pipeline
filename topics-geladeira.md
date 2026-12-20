@@ -16,7 +16,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 
 ### Avulsos priorizados pela revisão de 13/12 (verdade universal + objeto reconhecível; 12:00 e 21:00)
 - [x] A sacola de sacolas atrás da porta da cozinha (ep43-sacola-de-sacolas; 18/12 12:00; estreia da Sacola e da Sacola Chique; final: plano_falha; exp: quando, 2º teste; callback: presente da Tia)
-- [ ] POV: a gaveta de tampas que não fecha nenhum pote (verdade; novo; cozinha; final sugerido: revelacao — o pote da vizinha tem tampa ali)
+- [x] Quando você procura a tampa do pote na gaveta da vó (ep53-tampa-da-gaveta; 21/12 21:00; cozinha com mesa; estreia da Tampa, desenho novo; a Margarina ganha voz nova; final: revelacao — a tampa é do pote da vizinha, que foi lavado na parte 10 pra ir embora; exp: quando)
 - [ ] POV: o gelo do congelador fez greve (verdade: a forminha vazia que quem bebeu não encheu)
 - [ ] POV: o pote de açúcar do armário que, na verdade, é sal (verdade; núcleo armário; final: confissao)
 - [ ] POV: o pano de prato no ombro da vó, que serve pra tudo (verdade; novo; cozinha; personagem novo Pano, desenho v2)
@@ -52,7 +52,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] parte 7 (18/12) — Uva-passa no arroz: o Ovo espiona o cardápio atrás do Arroz e descobre que ELE está na farofa (ep42-ceia-parte7; 18/12 18:00; estreia do Arroz e da Uva-passa; final: revelacao + CONTINUA; exp: verdade-no-título)
 - [x] parte 8 (19/12) — "É pavê ou pacomê?": o Pavê não aguenta a piada, a Dona Leite confessa que está VAZIA e a vó vai fazer o pavê amanhã; a vó leva a caixa "levinha" (ep45-ceia-parte8; 19/12 18:00; estreia do Pavê; final: gancho + CONTINUA; exp: verdade-no-título) — pagar na parte 9 ou 12: a vó descobre o leite vazio
 - [x] parte 9 (20/12) — "A luz da geladeira apaga quando a porta fecha": o medo do escuro do Ovo; o Pudim (diva) deixa o Ovo e o Pavê (ainda sem leite) no abraço; a porta abre com a vó ao telefone: "Vem MAIS QUANTAS pessoas, Tia?!" (ep48-ceia-parte9; 20/12 18:00; final: final_feliz; exp: verdade-no-título) — abre a parte 10. O pisca-pisca do ep40 fica para a parte 12 ou um avulso.
-- [ ] parte 10 (21/12) — (novo) A tia ligou: vem mais gente! (gancho plantado no ep38: "na ceia eu trago TODO MUNDO!") A geladeira entra em pânico (final: gancho)
+- [x] parte 10 (21/12) — "Na ceia sempre vem mais gente do que o combinado": 25 pessoas; a vó leva o Pote da vizinha lavadinho pro armário pra abrir espaço (o Pote chora pelo feijão); o Peru comemora a prateleira e a vó pede à Tia: "traz o SEU peru também!" (ep51-ceia-parte10; 21/12 18:00; final: gancho + CONTINUA; exp: verdade-no-título) — abre: OUTRO PERU (pagar na parte 11 junto com a Operação Suco de Uva, ou na 12). O Pote volta na parte 12.
 - [ ] parte 11 (22/12) — (a Uva-passa do ep42 já foi uva: pode ser a parente do Suco que sabe o que é o asterisco) Operação Suco de Uva: guardado pro Natal desde o ano passado (final: gancho)
 - [ ] parte 12 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (final: confissao)
 - [ ] parte 13 (24/12) — A Ceia (final: final_feliz)
@@ -135,7 +135,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > `exp: quando` segue: ep32 2.184 em 24 h e 3.007 em 39 h (3º melhor do 2D até aqui). 2º teste = ep43. `exp: sequencia` (ep37): 1.075 em 15 h, fraco; fechar em 18/12 com 48 h.
 - [ ] POV: o copo de requeijão que virou copo oficial da casa briga com o copo de visita (verdade; cozinha; posto em disputa; substitui "o pote de requeijão virou copo" se for escrito antes)
 - [ ] POV: a louça de visita que nunca saiu do armário (verdade; cozinha; objeto esperando a vez; não repetir o final do ep43)
-- [ ] POV: o pisca-pisca do ano passado saiu da caixa todo enrolado (verdade de Natal; sala; até 23/12; liga com a parte 9 e o ep40)
+- [x] Quando a vó tira o pisca-pisca do ano passado da caixa (ep52-pisca-pisca-enrolado; 21/12 12:00; sala; estreia do Pisca-pisca, desenho novo; neto x neta como no ventilador; callback: o Controle "já viu esse capítulo"; final: confissao — a metade de baixo queimou em 2019 e a vó vira ela pra parede; exp: quando)
 
 > 18/12/2026: ep45–47 (2D v2) ocupam 19/12 18:00 (ep45, Ceia parte 8), 12:00 (ep46) e 21:00 (ep47). Slots vazios; nenhum 3D agendado.
 - [x] Quando dois netos brigam pelo ventilador da vó (ep46-ventilador-travado; 19/12 12:00; sala; estreia do Ventilador; final: confissao — ele está travado desde a ceia do ano passado; exp: quando, 3º teste)
@@ -149,3 +149,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: a vó achou o pão de ontem na semana do Natal (ep50-pao-de-ontem; 20/12 21:00; cozinha com mesa; estreia do Pão de Ontem; callback: o Panetone repassado pra Tia do ep47; final: inversao_papeis — o pão duro vira a rabanada, a estrela da ceia)
 - [ ] Quando a vó fala "vou só lavar essa louça" e a pia vira montanha (verdade; cozinha; Esponja velha nova; pós-ceia 25–26/12)
 - [ ] Quando a visita pergunta "posso ajudar?" e a vó responde "senta aí" (verdade; cozinha/sala; Tia + Garrafa Térmica; até 24/12)
+
+> 20/12/2026: ep51–53 (2D v2) ocupam 21/12 18:00 (ep51, Ceia parte 10), 12:00 (ep52) e 21:00 (ep53). Slots vazios; nenhum 3D agendado.
+> `exp: quando` decidido (o fechamento formal sai com as 48 h do ep46): ventilador 8.055 em 16 h e sacola 8.893 em 40 h. A partir de 21/12 todo avulso usa título "Quando...".
+- [ ] Quando a vó esconde os presentes no guarda-roupa e todo mundo sabe onde (verdade de Natal; quarto; até 24/12; personagem novo Guarda-roupa)

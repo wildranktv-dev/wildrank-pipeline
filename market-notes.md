@@ -413,3 +413,11 @@ Animals (Dec 2026); O Imparcial 02/2026 on talking-food/object videos; Know Your
 - O que adotamos: a verdade da casa que todo mundo já viveu no título ("Quando a novela chega na melhor parte e a vó liga o liquidificador"), elenco fixo que volta (TV,
   Controle, Panetone), capítulo diário com pergunta nova (a Tia vem com MAIS gente).
 - O que evitamos: objetos "IA realistas" que dão bronca; continuação do mesmo bit (a sequência da novela falhou); romance; bordões de outros canais.
+
+## 20/12/2026 — Geladeira da Vó (busca rápida na web; YouTube e TikTok não abrem nesta sessão)
+- O que aparece: textos de 2026 sobre séries episódicas curtas (criadores trocando o vídeo avulso por séries com partes e elenco fixo; Medium, Nerdbot) e o YouTube empurrando
+  microdramas/séries em Shorts (Tubefilter, 24/09/2026); guias do formato "objeto falante" que viraliza por uma verdade do dia a dia. Nenhum número novo confiável de dezembro.
+- No Brasil, as piadas de Natal de domínio popular (pavê, peru, uva-passa, panetone, pisca-pisca enrolado, "vem mais gente") seguem sendo o assunto da semana.
+- Nossos próprios números confirmam o padrão: "Quando..." + um objeto que toda casa tem (ventilador 8.055 em 16 h, sacola 8.893 em 40 h).
+- O que adotamos: "Quando..." nos dois avulsos (pisca-pisca enrolado; tampa da gaveta), capítulo com verdade no título e gancho (outro peru), callback cruzado arco x avulso.
+- O que evitamos: objetos "IA realistas" que dão bronca; continuação do mesmo bit; romance; bordões de outros canais.

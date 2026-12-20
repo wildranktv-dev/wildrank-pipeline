@@ -802,6 +802,25 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   ("a luz da geladeira apaga quando a porta fecha"); 21:00 = POV object of December (pão de ontem -> rabanada). If ep46 and ep49 also beat the median at 48 h, "Quando" becomes the
   default title for every standalone from 22/12.
 
+## Geladeira da Vó — 2026-12-20 (daily run: ep51–53 for 21/12)
+- Sources: geladeira_velocity.csv (20/12 ~07:00 UTC), geladeira_analytics.csv (API read 20/12, lags 2–3 days), Metricool YTEV01 (subscribers 109 -> 137 in one day, +28,
+  the best day so far; 36 on 12/12). No Chrome in this run: "viewed vs swiped" stays at the 18/12 Studio read.
+- **exp: quando — winning by a wide margin.** "Quando dois netos brigam pelo ventilador da vó" **8.055 in 16,5 h** (2nd best start of the channel after the TV novela);
+  "Quando a vó procura uma sacola na sacola de sacolas" **8.893 at 40 h** (idx 3.88 at 24 h); sofá de plástico 3.386 (idx 1.93 at 48 h). All three "Quando" standalones are in the
+  top quarter; ep49 (liquidificador, 20/12 12:00) not public long enough. Formal close at 48 h of ep46 (21/12 ~12:00), but the decision is taken now: **"Quando..." is the default
+  title for every standalone from 21/12** (both 12:00 and 21:00).
+- What the two breakouts share: a fight over / a habit with ONE household object everyone owns (ventilador, sacola de sacolas), a twist that turns the object into the one who
+  knew all along (ventilador travado; sacola "boa demais pra usar"), short lines, 2 humans or the vó in the conflict. Both are outside the fridge (sala, cozinha).
+- **exp: verdade-no-título (arc) — holding.** Ceia parte 8 "é pavê ou pacomê?" 1.290 in 10,5 h and parte 7 1.476 at 24 h vs ~1.030 of parts 3–4 at 9 h. Keep it.
+- Panetone repassado (21:00) 1.229 in 7,5 h: the strongest early 21:00 of the 2D.
+- Bottom third (48 h): Ceia p3/p4 (~1.035), doce escondido 1.038, dieta 1.030, leite vazio 1.155, novela voltou 1.174: wish of one character, the neto as the subject, or a sequel.
+- Retention/conversion (API, 25 episodes): average viewed 88,5%; subs per 1.000 views 1,8 overall (best: Ceia p6 6,7/1.000 = 8 subs on 1.199; acabou a luz 4,8; lata 2,3).
+- 2D vs 3D at 48 h (recomputed from the csv, all episodes): 2D median 1.484 (n = 19) vs 3D 1.361 (n = 9) = 1,09x. The median hides the spread: 2D has the 4 breakouts
+  (novela 12.5k, sacola 8.9k, ventilador 8.1k, controle 3.6k); the floor (~1.0k) is the same in both styles. The style raises the ceiling, the premise sets the floor.
+- **Decision 20/12:** 12:00 "Quando a vó tira o pisca-pisca do ano passado da caixa" (sala, neto x neta over one object = the ventilador pattern, new twist: half of it burnt in
+  2019 and the vó turns it to the wall); 18:00 Ceia parte 10 with the truth-first title "na ceia sempre vem mais gente do que o combinado" (gancho: the Tia brings ANOTHER peru);
+  21:00 "Quando você procura a tampa do pote na gaveta da vó" (cozinha, the lid belongs to the vizinha's pote that the vó just washed in parte 10: cross-callback arc x avulso).
+
 
 ## Hoot & Zip — 2026-12-19 (daily run: hz11–hz13 for 21/12)
 - Sources: hootzip_velocity.csv (public counts 19/12 ~12:45 UTC), Metricool YTEV01 (25 subscribers, flat since 14/12). No Chrome in this run: "viewed vs swiped" stays at the
