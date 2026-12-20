@@ -227,12 +227,13 @@
   "desc": "faz 3 anos que não vê margarina; hoje guarda feijão",
   "group": "Geladeira",
   "img": "img/18.webp",
-  "voice": "voz nova a definir (a antiga será trocada)",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
-  "approved": ""
+  "voice": "Carla - Playful, Spirited and",
+  "audio": "voz/margarina.mp3",
+  "line": "O pote da vizinha? Foi lavado HOJE pra ir embora!",
+  "ep": "ep53-tampa-da-gaveta",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-21T21:00:00-03:00"
  },
  {
   "n": 19,
@@ -755,5 +756,33 @@
   "ep": "ep44-ultimo-pedaco-bolo",
   "onair": true,
   "from": "2026-12-18T21:00:00-03:00"
+ },
+ {
+  "n": 58,
+  "name": "Pisca-pisca",
+  "desc": "sai da caixa todo ano enrolado; metade dele queimou em 2019",
+  "group": "Natal",
+  "img": "img/58.webp",
+  "approved": "",
+  "voice": "Mark - Cartoonish, Funny and C",
+  "audio": "voz/pisca.mp3",
+  "line": "Eu tô ACESO! Eu tô... meio aceso?",
+  "ep": "ep52-pisca-pisca-enrolado",
+  "onair": true,
+  "from": "2026-12-21T12:00:00-03:00"
+ },
+ {
+  "n": 59,
+  "name": "Tampa",
+  "desc": "a tampa azul da gaveta: jura que serve em todo pote (é do pote da vizinha)",
+  "group": "Cozinha",
+  "img": "img/59.webp",
+  "approved": "",
+  "voice": "Curt - Midwestern Storyteller",
+  "audio": "voz/tampa.mp3",
+  "line": "Normal. Na gaveta tem quarenta tampas e nenhuma serve.",
+  "ep": "ep53-tampa-da-gaveta",
+  "onair": true,
+  "from": "2026-12-21T21:00:00-03:00"
  }
 ]

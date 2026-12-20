@@ -621,8 +621,6 @@ def cast_list():
         ("Pilha", "a fiel escudeira, se sacrifica toda vez", old_b(B.pilha, "heroic", 0.9)),
         ("TV de Tubo", "a anciã da sala: 'no meu tempo eu tinha 4 canais'", tv),
         ("Ventilador", "grita no verão, ninguém entende o que ele diz", fan),
-        ("Pisca-pisca", "sai da caixa todo ano enrolado; metade dele queimou em 2019", lambda c, x, yb, s, seed: pisca(c, x, yb, s, seed)),
-        ("Tampa", "a tampa azul da gaveta: jura que serve em todo pote", lambda c, x, yb, s, seed: tampa(c, x, yb, s, seed)),
         ("Chinelo da Vó", "a arma secreta; só aparece em emergência", chinelo),
         # CRIANÇAS DE HOJE
         ("Celular", "a bateria é o humor dele: 100% elétrico, 1% morrendo", celular_d("hyper")),
@@ -635,6 +633,8 @@ def cast_list():
         ("Panetone", "acha que tem fruta cristalizada demais (e tem)", O(kind="dome", w=220, h=230, col=(0.88, 0.62, 0.3), mood="excited", face=0.5, er=22, legs=30, tex=dots((0.85, 0.25, 0.2), 10, 6, 0.8),
                                                                   under=lambda c, x, yb, w, h, s, seed: shape(c, [(x - w * 0.52, yb), (x + w * 0.52, yb), (x + w * 0.52, yb - h * 0.45), (x - w * 0.52, yb - h * 0.45)], (0.9, 0.85, 0.7), 2.4, seed))),
         ("Farofa", "se mete em tudo, gruda em todo mundo", O(kind="pot", w=230, h=120, col=(0.93, 0.78, 0.45), mood="sly", face=0.5, er=20, legs=24, tex=dots((0.6, 0.4, 0.2), 30, 2.5, 0.7))),
+        ("Pisca-pisca", "sai da caixa todo ano enrolado; metade dele queimou em 2019", lambda c, x, yb, s, seed: pisca(c, x, yb, s, seed)),
+        ("Tampa", "a tampa azul da gaveta: jura que serve em todo pote", lambda c, x, yb, s, seed: tampa(c, x, yb, s, seed)),
     ]
     return L
 

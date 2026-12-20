@@ -123,7 +123,7 @@ chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retu
 document.getElementById('q').addEventListener('input',e=>{q=e.target.value;render()});
 document.addEventListener('play',e=>{for(const a of document.querySelectorAll('audio'))if(a!==e.target)a.pause()},true);
 drawChips();
-fetch('personagens.json').then(r=>r.json()).then(d=>{data=d;render();document.getElementById('foot').textContent='Vozes: fala real do último episódio de cada personagem (no ar ou já agendado). Atualizado em 19/12/2026.'}).catch(()=>{document.getElementById('foot').textContent='Não consegui carregar o elenco. Recarregue a página.'});
+fetch('personagens.json').then(r=>r.json()).then(d=>{data=d;render();document.getElementById('foot').textContent='Vozes: fala real do último episódio de cada personagem (no ar ou já agendado). Atualizado em 20/12/2026.'}).catch(()=>{document.getElementById('foot').textContent='Não consegui carregar o elenco. Recarregue a página.'});
 }
 </script>
 </body>
