@@ -402,3 +402,11 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Números: Urso-polar vs Hipopótamo 286 views em 41 h (7,0 por hora), o melhor do canal animado; mediana dos duelos 0,9 por hora; 25 inscritos, parado desde 14/12.
   Águia vs Coruja (primeiro com a abertura nova) começou fraco: 4 views em 17 h. Leitura em 48 h.
 - Aprendizado: o que puxou o melhor duelo foi gigante famoso + personagem que o público já conhece; por isso a ursa-polar volta no hz13.
+
+### 20/12/2026 — Hoot & Zip (produção diária)
+- Agendados (privados até o áudio em português): Leão vs Gorila (22/12 16:00) e Orca vs Tubarão-branco (23/12 16:00).
+- Desenhos novos: leão (juba), leoa, orca, tubarão-branco e a fantasia de orca do Zip.
+- Problema: a tarefa do áudio em português está suspensa desde 18/12 à noite (computador do dono desligado). Thor vs Doom, Onça vs Jacaré e Rinoceronte vs Hipopótamo
+  perderam o horário e seguem privados; Gorila vs Tigre também. Dono avisado.
+- Números: Urso-polar vs Hipopótamo 551 views em 65 h (8,5 por hora), ainda subindo; mediana dos duelos 0,7 por hora.
+- Aprendizado: a trava "sem áudio PT não publica" protege o canal, mas depende de um computador ligado; sem ele, o canal fica 2 dias sem Short novo.

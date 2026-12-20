@@ -834,3 +834,15 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - **Decision 19/12:** keep the topic order (giants with proven search: Gorilla vs Anaconda 1M, Polar Bear vs Grizzly 36k/day) and bring back the diva polar bear in hz13
   (same voice, same scarf) to test whether a returning animal character lifts the start like hz04 did. Falcon vs Cheetah is the one speed race in the queue; if it is in the
   bottom third at 48 h, races go behind fights in topics-hootzip.md.
+
+## Hoot & Zip — 2026-12-20 (daily run: hz14–hz15 for 22–23/12)
+- Sources: hootzip_velocity.csv (public counts, file updated 20/12 12:09 UTC). No Chrome in this run; no new Studio swipe read since 18/12.
+- **Blocker found:** the scheduled task "Hoot & Zip — áudio em português" has been suspended since 18/12 22:06 BRT (the owner's computer is absent, `device_absent`).
+  Thor vs Doom (19/12 12:00), Jaguar vs Caiman (19/12 16:00) and Rhino vs Hippo (19/12 21:00) never went public; Gorilla vs Tiger (20/12 12:00) is uploaded private;
+  Croc vs Alligator, Wolf vs Hyena (today) and the three of 21/12 will join them. The gate is working as designed (private = safe), but every missed slot is lost reach.
+- Duels, views per hour since public: Polar Bear vs Hippo **551 in 65 h (8.5/h; 111 at 24 h, 472 at 48 h)** — still growing after 48 h; Hippo vs Croc 104 in 137 h (0.8/h),
+  Gorilla vs Grizzly 65 in 89 h (0.7/h), Badger vs Cobra 53 in 111 h (0.5/h), Eagle vs Owl 16 in 41 h (0.4/h). Duel median 0.7/h; Powers median ~0.2/h.
+- exp: first frame: only one read (Eagle vs Owl, 0.4/h, below the median). Jaguar vs Caiman and Rhino vs Hippo can't be read: they are still private. No verdict yet.
+- **Decision 20/12:** keep the order (Lion vs Gorilla, Orca vs Great White: both famous giants with search demand, the pattern of the only breakout). Keep the new opening
+  until three duels with it have 48 h of public data. Added 3 duel topics so the queue never runs dry (Komodo vs King Cobra, Elephant vs Rhino, Kangaroo vs Ostrich).
+  New gag rule kept: Zip loses in a new way each time (hz14: he WINS and still loses the lunch; hz15: his own costume scares his bet away).

@@ -60,9 +60,12 @@ Duel slots (Metricool time = slot − 4 h since 17/12 night, owner; privacy priv
 - [x] hz11 Gorilla vs Green Anaconda (21/12 12:00; verdict: on land probably the gorilla, deep water the anaconda; gag: Leah's stick, Zip hides it, 'this is a FOREST', the anaconda hugs Zip's lunch box; promised next: Falcon vs Cheetah, Zip bet on the cheetah) (1M)
 - [x] hz12 Peregrine Falcon vs Cheetah (21/12 16:00; speed race; verdict: dive = falcon by far, on legs the cheetah; gag: the falcon flies UP first, the cheetah's secret is brakes, Zip can't brake and splashes; promised next: Polar Bear vs Grizzly, Zip bet on the polar bear)
 - [x] hz13 Polar Bear vs Grizzly (21/12 21:00; verdict: at the Kaktovik bone pile the grizzly usually wins, on the sea ice it's her world; twist: the 2006 Banks Island hybrid splits Zip's lunch; promised next: Lion vs Gorilla, Zip bet on the lion) (36k in 1 day)
-- [ ] Lion vs Gorilla (699k)
-- [ ] Orca vs Great White Shark
-- [ ] Mantis Shrimp vs Crab (small-animal surprise, the format that won our old Shorts)
+- [x] hz14 Lion vs Gorilla (22/12 16:00; verdict: in open country probably the lion, they'd almost never meet — lions stay out of wet tropical forest; gag: the 'king of the jungle' doesn't do jungle, the lioness corrects 'born hunter', Zip WINS for the first time and the lionesses take his lunch; promised next: Orca vs Great White, Zip bet on the shark) (699k)
+- [x] hz15 Orca vs Great White Shark (23/12 16:00; no fight: 165 tagged white sharks at SE Farallon left within minutes when orcas came, up to a year away — Jorgensen et al. 2019; verdict: the orca; gag: 'dentist appointment', Zip's orca costume 'for safety' scares his own shark off for another year; promised next: Mantis Shrimp vs Crab, Zip bet on the crab)
+- [ ] Mantis Shrimp vs Crab (small-animal surprise, the format that won our old Shorts) — PROMISED by hz15 (24/12 16:00), Zip bet on the crab
+- [ ] Komodo Dragon vs King Cobra (added 20/12: giants with search demand, Asia; both new drawings)
+- [ ] Elephant vs Rhino (added 20/12: two land giants; elephant drawing exists in design_powers)
+- [ ] Kangaroo vs Ostrich (added 20/12: kick vs kick, a fun 'it depends')
 
 Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bite Force vs a Car Door" 61M),
 "which animal is worst to meet in the wild" ranking (12–14M on a big channel), three-way battle royale.
