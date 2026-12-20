@@ -1,0 +1,45 @@
+{
+ "slug": "hz15-orca-vs-great-white",
+ "title": "Orca vs Great White Shark: Who Would Win? #shorts",
+ "title_pt": "Orca vs Tubarão-branco: quem venceria? #shorts",
+ "description_pt": "Orca contra tubarão-branco: quem venceria? O Zip apostou no tubarão... e depois vestiu uma fantasia de orca.\n\nOs fatos:\n• O tubarão-branco chega a cerca de 6,4 m e até ~2 toneladas (NOAA Fisheries).\n• A orca chega a até ~9,8 m (NOAA Fisheries).\n• Na Ilha Southeast Farallon, na Califórnia, cientistas marcaram 165 tubarões-brancos entre 2006 e 2013 (Jorgensen et al., Scientific Reports, 2019).\n• Quando as orcas apareceram, os tubarões começaram a ir embora em minutos e só voltaram na temporada seguinte, até um ano depois (Jorgensen et al., 2019).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "zip-backfire",
+ "names_en": {
+  "orca": "ORCA",
+  "shark": "GREAT WHITE"
+ },
+ "note": "Duel 15 (promised by hz14: Zip bet on the shark). No fight: the real study (Jorgensen et al. 2019, 165 tagged white sharks at Southeast Farallon Island) shows white sharks leave within minutes when orcas visit and stay away up to a year. Gag: the shark 'remembers a dentist appointment'; Zip calls 'that's not a fight, that's a VACATION'; Zip comes back wearing an orca costume (for safety) to call his shark back, and scares it away for another year. Verdict: the orca. Voices: orca = Thomas (new, calm and polite), shark = Sam (new, raspy tough guy).",
+ "sources": [
+  "NOAA Fisheries, white shark species page: up to 21 feet (adult) and up to 4,500 pounds",
+  "NOAA Fisheries, killer whale species page: up to 32 feet (about 9.8 m); offshore killer whales eat fish including sharks",
+  "Jorgensen S.J. et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9: 6153 (doi 10.1038/s41598-019-39356-2); press release via ScienceDaily (Monterey Bay Aquarium, 16/04/2019): 165 white sharks tagged at Southeast Farallon Island 2006-2013; after brief orca visits the sharks began leaving within minutes and did not return until the next season (up to a year)"
+ ],
+ "facts": [
+  "White sharks reach up to about 6.4 m and about 2 tonnes (NOAA).",
+  "Orcas reach up to about 9.8 m (NOAA).",
+  "165 white sharks were tagged at Southeast Farallon Island, California, 2006-2013.",
+  "When orcas showed up, the sharks left within minutes and stayed away up to a year."
+ ],
+ "characters": {
+  "zip": {"voice_id": "IKne3meq5aSn9XLyUdCD", "speed": 1.1},
+  "hoot": {"voice_id": "JBFqnCBsd6RMkjVDRZzb", "speed": 1.08},
+  "orca": {"voice_id": "GBv7mTt0atIp3Br8iCZE", "speed": 1.04},
+  "shark": {"voice_id": "yoZ06aMxZJJ28mfd3POQ", "speed": 1.06}
+ },
+ "lines": [
+  {"who": "zip", "tone": "excited, shouts", "text": "ORCA versus GREAT WHITE! Lunch money on the shark. Have you SEEN those teeth?!", "text_pt": "ORCA contra TUBARÃO-BRANCO! O lanche no tubarão. Você VIU esses dentes?!"},
+  {"who": "shark", "tone": "smug, laughs", "text": "Up to six point four meters, two tonnes. This island is MINE.", "text_pt": "Até seis vírgula quatro metros, duas toneladas. Esta ilha é MINHA."},
+  {"who": "hoot", "tone": "curious", "text": "Southeast Farallon Island, California. Scientists tagged one hundred sixty-five white sharks.", "text_pt": "Ilha Southeast Farallon, Califórnia. Cientistas marcaram cento e sessenta e cinco tubarões-brancos."},
+  {"who": "orca", "tone": "cheerfully, calm", "text": "Knock knock! Just passing through.", "text_pt": "Toc toc! Só de passagem."},
+  {"who": "shark", "tone": "panicked, shouts", "text": "ORCA?! I just remembered... a DENTIST appointment!", "text_pt": "ORCA?! Lembrei agora... tenho DENTISTA!"},
+  {"who": "hoot", "tone": "excited", "text": "The tags showed it: the sharks left within minutes. Some stayed away up to a year.", "text_pt": "As marcas mostraram: os tubarões saíram em minutos. Alguns sumiram por até um ano."},
+  {"who": "zip", "tone": "whining, shouts", "text": "A YEAR?! That's not a fight, that's a VACATION!", "text_pt": "UM ANO?! Isso não é briga, é FÉRIAS!"},
+  {"who": "orca", "tone": "proud, calm", "text": "Up to nearly ten meters. And I never travel alone.", "text_pt": "Até quase dez metros. E eu nunca viajo sozinha."},
+  {"who": "hoot", "tone": "dramatically", "text": "Verdict: the orca. The sharks don't even stay to find out.", "text_pt": "Veredito: a orca. Os tubarões nem ficam pra descobrir."},
+  {"who": "zip", "tone": "nervous, shouts", "text": "Shark, come BACK! I'm wearing this for safety!", "text_pt": "Tubarão, VOLTA! Tô vestido assim por segurança!"},
+  {"who": "shark", "tone": "screams, crying", "text": "ANOTHER ORCA?! See you next YEAR!", "text_pt": "OUTRA ORCA?! Até o ano QUE VEM!"}
+ ],
+ "module": "cartoon/duels/hz15-orca-vs-great-white.py"
+}

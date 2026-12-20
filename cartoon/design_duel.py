@@ -615,6 +615,9 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
     col, bel, blk, ros = (0.93, 0.68, 0.3), (0.99, 0.93, 0.78), (0.13, 0.1, 0.1), (0.3, 0.17, 0.08)
     tig = coat == "tiger"
     chee = coat == "cheetah"
+    leo = coat in ("lion", "lioness")
+    if leo:  # hz14 (20/12/2026): plain tawny coat, pale belly, dark tail tuft; the male gets a big mane
+        col, bel, ros = (0.87, 0.67, 0.38), (0.98, 0.91, 0.76), (0.36, 0.22, 0.12)
     if tig:  # hz08 (18/12/2026): bright orange, white belly and cheeks, black stripes
         col, bel, ros = (0.97, 0.55, 0.16), (1, 0.98, 0.94), (0.1, 0.08, 0.08)
     yf = yb  # feet line
@@ -629,8 +632,11 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
     wig = 9 * s * math.sin(t * 15) * crouch
     tail = smooth([(x - 205 * s + wig, yb - 165 * s + d), (x - 280 * s, yb - (190 + 24 * math.sin(t * 3)) * s + d), (x - 318 * s, yb - (265 + 40 * math.sin(t * 3 + 1)) * s + d), (x - 285 * s, yb - (310 + 44 * math.sin(t * 3 + 1.4)) * s + d)], 5, False)
     line(c, tail, 32 * s + 4, seed, INK); line(c, tail, 32 * s - 2, seed + 1, col)
-    for j in (9, 11, 13):
-        line(c, [tail[j], tail[min(j + 1, len(tail) - 1)]], 30 * s - 2, seed + 2, ros)
+    if leo:
+        shape(c, ell(tail[-1][0], tail[-1][1], 26 * s, 34 * s, 14), ros, LW, seed + 3)
+    else:
+        for j in (9, 11, 13):
+            line(c, [tail[j], tail[min(j + 1, len(tail) - 1)]], 30 * s - 2, seed + 2, ros)
     legs = (-165, -105, 70, 135)
     if not swim:
         for k in (1, 3, 0, 2):
@@ -666,6 +672,13 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
             w_ = (15 - abs(k - 4)) * s
             line(c, smooth([(bx - 8 * s, yb - 250 * s + d), (bx + 10 * s, yb - 200 * s + d), (bx - 6 * s, yb - 160 * s + d), (bx + 6 * s, yb - 128 * s + d)], 4, False), w_, seed + 71 + k, ros)
         c.restore(); c.new_path()
+    elif leo:
+        c.save(); c.new_path(); c.move_to(*body[0])
+        for q in body[1:]:
+            c.line_to(*q)
+        c.close_path(); c.clip()
+        shape(c, smooth([(x - 200 * s, yb - 70 * s + d), (x - 40 * s, yb - 112 * s + d), (x + 150 * s, yb - 114 * s + d), (x + 190 * s, yb - 60 * s + d)], 4), bel, 2, seed + 70)
+        c.restore(); c.new_path()
     elif chee:
         c.save(); c.new_path(); c.move_to(*body[0])
         for q in body[1:]:
@@ -684,6 +697,14 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
     if chee:
         hx, hy = hx - 14 * s, hy - 14 * s
     c.save(); c.translate(hx, hy); c.scale(hs, hs); c.translate(-hx, -hy)
+    if coat == "lion":  # the mane: a ring of shaggy brown tufts behind the head
+        mane = []
+        for k in range(22):
+            a = k * 2 * math.pi / 22
+            r_ = (158 if k % 2 else 132) * s
+            mane.append((hx + r_ * math.cos(a), hy + 10 * s + r_ * 1.05 * math.sin(a)))
+        shape(c, smooth(mane, 4), (0.62, 0.36, 0.14), LW + 0.6, seed + 22)
+        shape(c, ell(hx, hy + 10 * s, 122 * s, 126 * s, 26), (0.74, 0.46, 0.2), 2, seed + 23)
     for side in (-1, 1):
         shape(c, ell(hx + side * 74 * s, hy - 74 * s, 30 * s, 30 * s, 20), col, LW, seed + 24 + side)
         shape(c, ell(hx + side * 74 * s, hy - 72 * s, 16 * s, 17 * s, 14), blk, 2, seed + 26 + side)
@@ -698,6 +719,8 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
             line(c, [(hx + side * 94 * s, hy - 40 * s), (hx + side * 66 * s, hy - 28 * s)], 8 * s, seed + 88, ros)
         for j, w_ in enumerate((52, 40, 28)):
             line(c, smooth([(hx - w_ * s, hy - (78 - 12 * j) * s), (hx, hy - (68 - 12 * j) * s), (hx + w_ * s, hy - (78 - 12 * j) * s)], 3, False), 7 * s, seed + 90 + j, ros)
+    elif leo:
+        pass
     elif chee:
         for (dx, dy) in ((-22, -70), (0, -62), (22, -70), (-46, -56), (46, -56), (0, -44)):
             c.new_path(); c.set_source_rgb(*ros); c.arc(hx + dx * s, hy + dy * s, 5 * s, 0, 7); c.fill()
@@ -1025,6 +1048,16 @@ def cheetah(c, x, yb, s, expr, seed, **kw):
     jaguar(c, x, yb, s, expr, seed, coat="cheetah", **kw)
 
 
+def lion(c, x, yb, s, expr, seed, **kw):
+    """Male African lion (hz14, 20/12/2026): the jaguar build, plain tawny coat, big brown mane, dark tail tuft."""
+    jaguar(c, x, yb, s, expr, seed, coat="lion", **kw)
+
+
+def lioness(c, x, yb, s, expr, seed, **kw):
+    """Lioness (hz14): the lion without the mane."""
+    jaguar(c, x, yb, s, expr, seed, coat="lioness", **kw)
+
+
 def _rope(c, pts, w, col, bel, spot, seed, belly=(0.0, 0.28), spots=True):
     """A thick snake body along pts: ink outline, body colour, belly stripe offset by belly*w, black oval spots."""
     line(c, pts, w + 5, seed, INK)
@@ -1150,6 +1183,127 @@ def peregrine(c, x, yb, s, expr, seed, t=0.0, wing=0.0, up=0.0, feet=True):
         C.sweat(c, x + 96 * s, hy - 40 * s, s, 3, seed + 64)
 
 
+# ---------- hz15 (20/12/2026): orca and great white shark (side view, facing right, yb = belly line) ----------
+def _sea_mouth(c, x0, y0, x1, y1, k, seed, teeth, s=1.0, gum=(0.55, 0.16, 0.18)):
+    """A long side mouth from the snout (x1, y1) back to the corner (x0, y0); k 0..1 drops the lower jaw."""
+    gap = (14 + 46 * k) * s
+    if k:
+        pts = smooth([(x1 + 4 * s, y1), (x0, y0), (x0 + 30 * s, y0 + gap * 0.7), (x1 - 20 * s, y1 + gap)], 4)
+        shape(c, pts, gum, LW, seed)
+        for j in range(teeth):
+            u = (j + 0.5) / teeth
+            px, py = x1 + (x0 - x1) * u * 0.9, y1 + (y0 - y1) * u * 0.9
+            shape(c, [(px - 7 * s, py), (px + 7 * s, py), (px, py + 15 * s)], (1, 0.99, 0.94), 1.4, seed + 1 + j)
+            qx, qy = px + 10 * s * u, py + gap * (1 - u * 0.4)
+            shape(c, [(qx - 6 * s, qy), (qx + 6 * s, qy), (qx, qy - 12 * s)], (1, 0.99, 0.94), 1.2, seed + 9 + j)
+    else:
+        line(c, smooth([(x1, y1), ((x0 + x1) / 2, y1 + 10 * s), (x0, y0)], 3, False), LW + 0.6, seed)
+        for j in range(teeth):
+            u = (j + 0.5) / teeth
+            px, py = x1 + (x0 - x1) * u * 0.85, y1 + 4 * s + (y0 - y1) * u * 0.85
+            shape(c, [(px - 6 * s, py), (px + 6 * s, py), (px, py + 11 * s)], (1, 0.99, 0.94), 1.2, seed + 1 + j)
+
+
+def orca(c, x, yb, s, expr, seed, t=0.0):
+    """Orca (killer whale), side view facing right: black body, white eye patch, white chin and belly, grey saddle,
+    tall dorsal fin; big cartoon eye with a visible pupil; the jaw opens with the voice (teeth)."""
+    blk, wht, grey = (0.1, 0.1, 0.13), (0.98, 0.98, 0.96), (0.55, 0.56, 0.6)
+    w = 14 * math.sin(t * 3)
+    fl = smooth([(x - 330 * s, yb - 120 * s), (x - 450 * s, yb - (200 + w) * s), (x - 470 * s, yb - (170 + w) * s), (x - 420 * s, yb - 115 * s), (x - 470 * s, yb - (55 - w) * s), (x - 450 * s, yb - (30 - w) * s)], 3)
+    shape(c, fl, blk, LW, seed)
+    shape(c, smooth([(x - 90 * s, yb - 200 * s), (x - 60 * s, yb - 330 * s), (x - 30 * s, yb - 440 * s), (x + 20 * s, yb - 300 * s), (x + 60 * s, yb - 200 * s)], 4), blk, LW, seed + 1)
+    body = smooth([(x - 340 * s, yb - 110 * s), (x - 200 * s, yb - 185 * s), (x + 60 * s, yb - 215 * s), (x + 250 * s, yb - 190 * s), (x + 345 * s, yb - 120 * s),
+                   (x + 330 * s, yb - 70 * s), (x + 180 * s, yb - 10 * s), (x - 100 * s, yb - 15 * s), (x - 300 * s, yb - 70 * s)], 6)
+    shape(c, body, blk, LW + 0.6, seed + 2)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    shape(c, smooth([(x + 340 * s, yb - 95 * s), (x + 200 * s, yb - 70 * s), (x + 40 * s, yb - 60 * s), (x - 60 * s, yb - 80 * s), (x - 30 * s, yb), (x + 340 * s, yb)], 4), wht, 2.2, seed + 3)
+    shape(c, smooth([(x - 120 * s, yb - 120 * s), (x - 160 * s, yb - 60 * s), (x - 250 * s, yb - 40 * s), (x - 140 * s, yb - 20 * s), (x - 60 * s, yb - 60 * s)], 3), wht, 2, seed + 4)  # flank flash
+    shape(c, smooth([(x - 120 * s, yb - 200 * s), (x - 40 * s, yb - 215 * s), (x + 60 * s, yb - 205 * s), (x + 30 * s, yb - 180 * s), (x - 90 * s, yb - 178 * s)], 3), grey, 1.6, seed + 5)  # saddle
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.6, seed + 2, closed=True)
+    shape(c, ell(x + 170 * s, yb - 160 * s, 52 * s, 24 * s, 18, -0.15), wht, 2.4, seed + 6)  # eye patch
+    shape(c, smooth([(x + 60 * s, yb - 60 * s), (x + 20 * s, yb + 30 * s), (x - 30 * s, yb + 40 * s), (x + 10 * s, yb - 50 * s)], 3), blk, LW, seed + 7)  # flipper
+    lid = {"smug": 0.42, "scared": 0.0, "proud": 0.28, "laugh": 0.4}.get(expr, 0.1)
+    shape(c, ell(x + 255 * s, yb - 145 * s, 38 * s, 38 * s, 18), wht, 2.4, seed + 8)
+    eye(c, x + 255 * s, yb - 145 * s, 32 * s, (0.5, 0.1) if expr != "scared" else (-0.3, -0.4), lid, -0.2 if expr == "smug" else 0, bag=False, skin=blk, seed=seed + 9, lw=LW, pupil=0.42)
+    _sea_mouth(c, x + 230 * s, yb - 86 * s, x + 340 * s, yb - 100 * s, _tk(), seed + 10, 5, s)
+    if expr == "scared":
+        C.sweat(c, x + 330 * s, yb - 220 * s, s, 3, seed + 20)
+
+
+def shark(c, x, yb, s, expr, seed, t=0.0):
+    """Great white shark, side view facing right: slate-grey back, sharp white belly line, tall triangular dorsal fin,
+    crescent tail, five gill slits, pointed snout; big eye with a visible pupil; the jaw opens with the voice."""
+    top, wht = (0.47, 0.53, 0.6), (0.98, 0.97, 0.95)
+    w = 16 * math.sin(t * 4)
+    shape(c, smooth([(x - 300 * s, yb - 120 * s), (x - 400 * s, yb - (290 + w) * s), (x - 380 * s, yb - 125 * s), (x - 430 * s, yb - (10 - w) * s)], 3), top, LW, seed)
+    shape(c, smooth([(x - 80 * s, yb - 190 * s), (x - 60 * s, yb - 300 * s), (x - 40 * s, yb - 390 * s), (x + 30 * s, yb - 280 * s), (x + 70 * s, yb - 195 * s)], 3), top, LW, seed + 1)
+    body = smooth([(x - 320 * s, yb - 120 * s), (x - 180 * s, yb - 175 * s), (x + 60 * s, yb - 205 * s), (x + 250 * s, yb - 180 * s), (x + 370 * s, yb - 125 * s),
+                   (x + 330 * s, yb - 85 * s), (x + 180 * s, yb - 30 * s), (x - 100 * s, yb - 30 * s), (x - 300 * s, yb - 95 * s)], 6)
+    shape(c, body, top, LW + 0.6, seed + 2)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    rr = random.Random(seed)
+    zz = [(x + 360 * s, yb - 110 * s)] + [(x + (300 - 70 * k) * s, yb - (95 + rr.uniform(-8, 8) + (8 if k % 2 else -6)) * s) for k in range(9)] + [(x - 340 * s, yb - 100 * s), (x - 340 * s, yb + 10 * s), (x + 380 * s, yb + 10 * s)]
+    shape(c, zz, wht, 2.2, seed + 3)
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.6, seed + 2, closed=True)
+    for k in range(5):
+        gx = x + (120 - 18 * k) * s
+        line(c, smooth([(gx, yb - 160 * s), (gx - 8 * s, yb - 130 * s), (gx, yb - 100 * s)], 3, False), 2.4, seed + 4 + k)
+    shape(c, smooth([(x + 40 * s, yb - 80 * s), (x - 20 * s, yb + 30 * s), (x - 70 * s, yb + 35 * s), (x - 20 * s, yb - 60 * s)], 3), top, LW, seed + 10)  # pectoral fin
+    lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3, "laugh": 0.4}.get(expr, 0.12)
+    shape(c, ell(x + 245 * s, yb - 148 * s, 36 * s, 36 * s, 18), wht, 2.4, seed + 11)
+    eye(c, x + 245 * s, yb - 148 * s, 30 * s, (0.5, 0.1) if expr != "scared" else (-0.4, -0.4), lid, -0.25 if expr in ("smug", "proud") else 0, bag=False, skin=top, seed=seed + 12, lw=LW, pupil=0.42)
+    _sea_mouth(c, x + 215 * s, yb - 78 * s, x + 335 * s, yb - 92 * s, _tk(), seed + 13, 6, s)
+    if expr == "scared":
+        C.sweat(c, x + 330 * s, yb - 230 * s, s, 3, seed + 20)
+
+
+def zip_orca_fin(c, x, yb, s, seed):
+    """Zip's orca costume, back layer: a cardboard dorsal fin strapped behind him (draw BEFORE gecko)."""
+    shape(c, smooth([(x - 30 * s, yb - 170 * s), (x + 10 * s, yb - 330 * s), (x + 30 * s, yb - 420 * s), (x + 80 * s, yb - 300 * s), (x + 70 * s, yb - 170 * s)], 3), (0.1, 0.1, 0.13), LW, seed)
+
+
+def zip_orca_suit(c, x, yb, s, seed):
+    """Zip's orca costume, front layer (draw AFTER gecko): black vest with a white belly patch and a string."""
+    vest = smooth([(x - 58 * s, yb - 5 * s), (x - 72 * s, yb - 120 * s), (x - 48 * s, yb - 195 * s), (x + 48 * s, yb - 195 * s), (x + 72 * s, yb - 120 * s), (x + 58 * s, yb - 5 * s)], 5)
+    shape(c, vest, (0.1, 0.1, 0.13), LW, seed)
+    shape(c, ell(x, yb - 80 * s, 34 * s, 60 * s, 20), (0.98, 0.98, 0.96), 2, seed + 1)
+    shape(c, ell(x + 40 * s, yb - 160 * s, 16 * s, 8 * s, 12), (0.98, 0.98, 0.96), 1.6, seed + 2)
+
+
+def sheet8(out):
+    """hz14-hz15 (20/12/2026): lion, lioness, gorilla, orca, shark, Zip in the orca costume."""
+    W, H = 2200, 1900
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    rows = [(lion, 0.72, ((None, "smug", {}), (0.9, "proud", {"walk": True}), (None, "scared", {}), (0.6, "hunt", {"leap": True}))),
+            (lioness, 0.72, ((None, "smug", {}), (0.9, "proud", {"walk": True}), (None, "hunt", {"crouch": 1.0}), (0.6, "scared", {}))),
+            (orca, 0.6, ((None, "smug", {}), (0.9, "proud", {}), (None, "scared", {}), (0.6, "laugh", {}))),
+            (shark, 0.6, ((None, "smug", {}), (0.9, "proud", {}), (None, "scared", {}), (0.6, "laugh", {})))]
+    for r, (fn, sc, cells) in enumerate(rows):
+        for k, (talk, e, kw) in enumerate(cells):
+            B.TALK = talk
+            try:
+                fn(c, 280 + k * 540, 330 + r * 400, sc * 0.6, e, 10 * r + k, t=0.3, **kw)
+            finally:
+                B.TALK = None
+    for k, e in enumerate(("excited", "shout", "nervous")):
+        zip_orca_fin(c, 300 + k * 400, 1850, 0.7, 5)
+        gecko(c, 300 + k * 400, 1850, 0.7, e, 6)
+        zip_orca_suit(c, 300 + k * 400, 1850, 0.7, 7)
+    B.TALK = 0.9
+    gorilla(c, 1700, 1850, 0.42, "smug", 3, t=0.3)
+    B.TALK = None
+    surf.write_to_png(out)
+
+
 def sheet7(out):
     """hz11-hz13 (19/12/2026): anaconda, cheetah, peregrine (+ gorilla, polar, grizzly as used)."""
     W, H = 2200, 2050
@@ -1256,4 +1410,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
