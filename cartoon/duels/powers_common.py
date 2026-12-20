@@ -324,10 +324,11 @@ def act(c, K, name, x, y, s, expr, seed, who=None, flip=False, rot=0.0, sq=0.0, 
         c.restore(); c.new_path()
 
 
-def versus(c, K, a, b2, cola, colb, t):
-    """First frame of a duel: both names and a big VS, readable on a phone at t = 0."""
+def versus(c, K, a, b2, cola, colb, t, fit=1080):
+    """First frame of a duel: both names and a big VS, readable on a phone at t = 0. fit: lower it for long names
+    (hz15 'GREAT WHITE' touched the 720-px edges at the default)."""
     for s_, y, col in ((a, 378, cola), (b2, 588, colb)):
-        size = min(116, 1080 / max(1, len(s_)))
+        size = min(116, fit / max(1, len(s_)))
         c.set_source_rgba(0.98, 0.95, 0.85, 0.96); c.rectangle(0, y - size * 0.86, K.W, size * 1.14); c.fill()
         K.text(c, s_, K.W / 2, y + size * 0.06, size, col)
     k = 1 + 0.08 * math.sin(t * 9)

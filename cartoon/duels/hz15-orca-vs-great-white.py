@@ -62,7 +62,7 @@ def s_open(c, t, u, dt, b, K):
     k = max(0, math.sin(dt * 4.4)) ** 3
     P.act(c, K, "orca", 320 + 12 * k, 1010, 0.6, "smug", 120 + b, t=t, rot=-0.03 * k)
     P.act(c, K, "shark", 400 - 12 * k, 1270, 0.6, "smug", 160 + b, t=t, flip=True, rot=0.03 * k)
-    P.versus(c, K, "ORCA", "GREAT WHITE", BLACK, SLATE, t)
+    P.versus(c, K, "ORCA", "GREAT WHITE", BLACK, SLATE, t, fit=930)
 
 
 def s_boss(c, t, u, dt, b, K):
