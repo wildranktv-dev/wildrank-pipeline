@@ -1,0 +1,147 @@
+{
+ "slug": "ep51-ceia-parte10",
+ "title": "POV: na ceia sempre vem mais gente do que o combinado | A Ceia da Vó, parte 10",
+ "arc": "ceia-da-vo",
+ "part": 10,
+ "ending": "gancho",
+ "scene": "fridge",
+ "star": "peru",
+ "thesis": [
+  "NA CEIA SEMPRE VEM",
+  "MAIS GENTE QUE O COMBINADO"
+ ],
+ "cast": {
+  "peru": {
+   "at": "mid_c",
+   "size": 0.72
+  },
+  "pote": {
+   "at": "mid_l"
+  },
+  "pudim": {
+   "at": "top_c"
+  }
+ },
+ "characters": {
+  "peru": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "pote": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "card": {
+  "text": "CONTINUA..."
+ },
+ "lines": [
+  {
+   "who": "peru",
+   "tone": "shouts, panicking",
+   "text": "VINTE E CINCO pessoas?! Eu sou UM peru só!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "laughs, sarcastic",
+   "text": "Calma. Com tanta gente, a estrela continua sendo EU."
+  },
+  {
+   "who": "pote",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... e a comida extra vai morar ONDE?",
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "move": "push"
+   }
+  },
+  {
+   "event": "door",
+   "dur": 1.2,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Preciso de espaço! Esse pote da vizinha vai lavadinho pro armário.",
+   "acao": {
+    "tipo": "levar",
+    "quem": "pote"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "crying, shouts",
+   "text": "Pro ARMÁRIO?! E o meu FEIJÃÃÃO?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "pote",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "laughs, excited",
+   "text": "Mais espaço pra MIM! Eu sou o rei da prateleira!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "peru",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, shouts",
+   "text": "Tia? Pode trazer o SEU peru também!",
+   "shot": {
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "gasps, offended",
+   "text": "OUTRO PERU?!",
+   "shot": {
+    "cam": "low",
+    "on": "peru",
+    "fx": [
+     "rays",
+     "shake"
+    ],
+    "react": {
+     "pudim": "happy"
+    }
+   }
+  }
+ ]
+}

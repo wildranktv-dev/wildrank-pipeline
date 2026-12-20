@@ -422,6 +422,57 @@ def fan(c, x, yb, s, seed, mood="shout"):
         line(c, [(cx - 190 * s, cy - 60 * s + k * 50 * s), (cx - 250 * s, cy - 60 * s + k * 50 * s)], 2, seed + 10 + k, (0.5, 0.6, 0.7))
 
 
+def pisca(c, x, yb, s, seed, mood="nervous"):
+    """Pisca-pisca do ano passado (21/12/2026): a ball of tangled green wire with coloured bulbs; the lower half of the
+    bulbs is burnt (grey) unless the mood is happy/excited, where the top half glows."""
+    r = random.Random(seed)
+    cx, cy, R = x, yb - 150 * s, 135 * s
+    shape(c, ell(cx, cy, R, R * 0.95, 40), (0.22, 0.45, 0.25), LW + 0.6, seed)
+    C.soft(c, ell(cx, cy, R, R * 0.95, 40), (0.1, 0.2, 0.1), 0.2)
+    glow = mood in ("happy", "excited", "dramatic")
+    cols = [(0.95, 0.25, 0.25), (0.98, 0.85, 0.25), (0.3, 0.55, 0.95), (0.95, 0.5, 0.85)]
+    for k in range(5):  # loose loops of wire around the ball
+        a0 = r.uniform(0, 6.28)
+        pts = [(cx + (R + r.uniform(-8, 22) * s) * math.cos(a0 + t * 0.35), cy + (R * 0.95 + r.uniform(-8, 22) * s) * math.sin(a0 + t * 0.35)) for t in range(7)]
+        line(c, smooth(pts, 4, False), 5 * s + 1, seed + 3 + k, (0.15, 0.35, 0.18))
+        for j, (bx, by) in enumerate(pts[1::2]):
+            col = cols[(k + j) % 4] if (by < cy + 10 * s and glow) or (by < cy + 10 * s and r.random() < 0.6) else (0.62, 0.62, 0.6)
+            shape(c, ell(bx, by, 11 * s, 16 * s, 12), col, 2.2, seed + 20 + k * 5 + j)
+            if glow and by < cy + 10 * s:
+                for q in range(4):
+                    a = q * 1.57 + 0.6
+                    line(c, [(bx + 20 * s * math.cos(a), by + 20 * s * math.sin(a)), (bx + 30 * s * math.cos(a), by + 30 * s * math.sin(a))], 2, seed + 60 + q, col)
+    # the plug sticking out (with a little tail of wire to the floor)
+    line(c, smooth([(cx + R * 0.7, cy + R * 0.6), (cx + R * 1.05, yb - 20 * s), (cx + R * 1.35, yb - 12 * s)], 4, False), 5 * s + 1, seed + 40, (0.15, 0.35, 0.18))
+    shape(c, [(cx + R * 1.3, yb - 30 * s), (cx + R * 1.6, yb - 30 * s), (cx + R * 1.6, yb - 2 * s), (cx + R * 1.3, yb - 2 * s)], (0.95, 0.95, 0.93), 2.4, seed + 41)
+    for d in (-8, 8):
+        line(c, [(cx + R * 1.6, yb - 16 * s + d * s), (cx + R * 1.6 + 22 * s, yb - 16 * s + d * s)], 4 * s + 1, seed + 42 + d)
+    face(c, cx, cy - 6 * s, s * 0.95, mood, (0.4, 0.68, 0.42), seed + 50, er=24 * s)
+    up = mood in ("shout", "scared", "excited", "happy")
+    for side in (-1, 1):
+        ax = cx + side * R * 0.92
+        if up:
+            noodle_arm(c, ax, cy, ax + side * 60 * s, cy - 90 * s, side * 25 * s, seed + 70 + side, lw=LW, fingers=4, splay=1.4)
+        else:
+            noodle_arm(c, ax, cy + 10 * s, ax + side * 35 * s, cy + 70 * s, side * 12 * s, seed + 70 + side, lw=LW, fingers=4)
+    for side in (-1, 1):  # short legs
+        lx = cx + side * R * 0.35
+        line(c, [(lx, cy + R * 0.9), (lx + side * 4 * s, yb - 10 * s)], LW, seed + 80 + side)
+        shape(c, smooth([(lx - side * 8 * s, yb), (lx - side * 8 * s, yb - 12 * s), (lx + side * 26 * s, yb - 14 * s), (lx + side * 28 * s, yb)], 4), (0.3, 0.25, 0.22), 2.4, seed + 82 + side)
+
+
+def tampa(c, x, yb, s, seed, mood="excited"):
+    """Tampa azul da gaveta (21/12/2026): a round plastic lid standing on its edge, with a rim and a little pull tab."""
+    def rim(c, x, yb, w, h, s, seed):
+        line(c, ell(x, yb - h / 2, w * 0.4, h * 0.4, 36), 4 * s + 1, seed + 3, (0.2, 0.4, 0.65), 0.7)
+        line(c, ell(x, yb - h / 2, w * 0.46, h * 0.46, 36), 2, seed + 4, (0.2, 0.4, 0.65), 0.5)
+
+    def tab(c, x, yb, w, h, s, seed):
+        shape(c, smooth([(x + w * 0.3, yb - h * 0.9), (x + w * 0.42, yb - h * 1.04), (x + w * 0.55, yb - h * 0.95), (x + w * 0.44, yb - h * 0.8)], 3), (0.45, 0.7, 0.95), 2.4, seed + 6)
+    obj(c, x, yb, s, dict(kind="round", w=250, h=250, col=(0.45, 0.7, 0.95), mood=mood, face=0.52, er=24, legs=30,
+                          arms="up" if mood in ("shout", "scared", "excited", "happy") else "down", arm_y=0.45, post=rim, top=tab), seed)
+
+
 def chinelo(c, x, yb, s, seed):
     sole = smooth([(x - 150 * s, yb - 10 * s), (x - 140 * s, yb - 70 * s), (x + 100 * s, yb - 80 * s), (x + 160 * s, yb - 40 * s), (x + 150 * s, yb)], 5)
     shape(c, sole, (0.3, 0.45, 0.75), LW + 0.4, seed)
@@ -570,6 +621,8 @@ def cast_list():
         ("Pilha", "a fiel escudeira, se sacrifica toda vez", old_b(B.pilha, "heroic", 0.9)),
         ("TV de Tubo", "a anciã da sala: 'no meu tempo eu tinha 4 canais'", tv),
         ("Ventilador", "grita no verão, ninguém entende o que ele diz", fan),
+        ("Pisca-pisca", "sai da caixa todo ano enrolado; metade dele queimou em 2019", lambda c, x, yb, s, seed: pisca(c, x, yb, s, seed)),
+        ("Tampa", "a tampa azul da gaveta: jura que serve em todo pote", lambda c, x, yb, s, seed: tampa(c, x, yb, s, seed)),
         ("Chinelo da Vó", "a arma secreta; só aparece em emergência", chinelo),
         # CRIANÇAS DE HOJE
         ("Celular", "a bateria é o humor dele: 100% elétrico, 1% morrendo", celular_d("hyper")),
@@ -752,6 +805,8 @@ def production():
     fns.update(sacola=sacola, chique=chique, porta=porta, bolo=bolo)
     fns["carregador"] = lambda c, x, yb, s, expr, seed: charger(c, x, yb, s, seed)
     fns["ventilador"] = lambda c, x, yb, s, expr, seed: fan(c, x, yb, s, seed, mood=expr)  # 18/12: the fan acts (mood-aware face)
+    fns["pisca"] = lambda c, x, yb, s, expr, seed: pisca(c, x, yb, s, seed, mood=expr)  # 21/12: pisca-pisca do ano passado
+    fns["tampa"] = lambda c, x, yb, s, expr, seed: tampa(c, x, yb, s, seed, mood=expr)  # 21/12: tampa azul da gaveta
     moods = {k: dict(HUMAN_MOODS if k in ACTOR_HUMANS else OBJ_MOODS) for k in fns}
     # the phone's battery is its mood: by default it lives at 1% (an episode with a full battery uses excited/sneaky)
     moods["celular"] = dict(neutral="dying", happy="hyper", excited="hyper", sad="dying", scared="panic", shout="panic", sneaky="smug",

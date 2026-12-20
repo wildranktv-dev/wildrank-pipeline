@@ -1,0 +1,170 @@
+{
+ "slug": "ep52-pisca-pisca-enrolado",
+ "title": "Quando a vó tira o pisca-pisca do ano passado da caixa",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "sala",
+ "star": "pisca",
+ "thesis": [
+  "TODO ANO O PISCA-PISCA",
+  "SAI DA CAIXA ASSIM:"
+ ],
+ "cast": {
+  "pisca": {
+   "at": "floor_c",
+   "size": 0.62
+  },
+  "neto": {
+   "at": "floor_l"
+  },
+  "neta": {
+   "at": "floor_r"
+  },
+  "controle": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "pisca": {
+   "pitch": 1.0,
+   "speed": 1.08,
+   "br": {
+    "gender": "male",
+    "age": "young",
+    "search": "Funny"
+   }
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "controle": {
+   "pitch": 1.0,
+   "speed": 1.07
+  }
+ },
+ "lines": [
+  {
+   "who": "pisca",
+   "tone": "shouts, panicking",
+   "text": "Devagar! Eu tô enrolado desde o Natal PASSADO!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "pisca",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Eu desenrolo desse lado! Você, do outro!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "pisca"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Fez outro NÓ! Você enrolou ERRADO!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neta"
+   }
+  },
+  {
+   "who": "pisca",
+   "tone": "crying, dramatically",
+   "text": "Eu não sou corda, gente!",
+   "shot": {
+    "cam": "low",
+    "on": "pisca",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "laughs, sarcastic",
+   "text": "Todo ano a mesma novela. Eu já vi esse capítulo.",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, excited",
+   "text": "Desenrolou! Liga, liga, LIGA!",
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "pisca",
+   "tone": "gasps, excited",
+   "text": "Eu tô ACESO! Eu tô... meio aceso?",
+   "shot": {
+    "cam": "medium",
+    "on": "pisca",
+    "move": "push",
+    "fx": [
+     "light"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps",
+   "text": "Só a metade de cima acendeu!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "react": {
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "pisca",
+   "tone": "whispers, nervous",
+   "text": "Psiu... a metade de baixo queimou em dois mil e dezenove.",
+   "shot": {
+    "cam": "close",
+    "on": "pisca",
+    "move": "push",
+    "zoom": 0.7
+   }
+  },
+  {
+   "who": "pisca",
+   "tone": "laughs, mischievously",
+   "text": "A vó vira ela pra parede. NINGUÉM nunca percebeu.",
+   "shot": {
+    "cam": "close",
+    "on": "pisca",
+    "move": "pull",
+    "zoom": 0.75,
+    "react": {
+     "neto": "scared",
+     "neta": "scared",
+     "controle": "happy"
+    }
+   }
+  }
+ ]
+}

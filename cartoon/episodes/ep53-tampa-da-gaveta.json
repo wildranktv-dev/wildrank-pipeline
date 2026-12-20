@@ -1,0 +1,174 @@
+{
+ "slug": "ep53-tampa-da-gaveta",
+ "title": "Quando você procura a tampa do pote na gaveta da vó",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "tampa",
+ "thesis": [
+  "NA GAVETA DA VÓ TEM 40 TAMPAS",
+  "E NENHUMA SERVE"
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "margarina": {
+   "at": "sobre_mesa",
+   "dx": -0.4
+  },
+  "tampa": {
+   "at": "sobre_mesa",
+   "dx": 0.5,
+   "size": 0.5
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.55
+  }
+ },
+ "characters": {
+  "margarina": {
+   "pitch": 1.0,
+   "speed": 1.08,
+   "br": {
+    "gender": "female",
+    "age": "young",
+    "search": "Fun"
+   }
+  },
+  "tampa": {
+   "pitch": 1.0,
+   "speed": 1.08,
+   "br": {
+    "gender": "male",
+    "age": "middle_aged",
+    "search": "Comedic"
+   }
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "margarina",
+   "tone": "shouts, panicking",
+   "text": "Cadê a minha TAMPA?! A vó vai guardar arroz em mim!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "margarina",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "tampa",
+   "tone": "laughs, excited",
+   "text": "Cheguei! Tampa da gaveta! Sirvo em TODO pote!",
+   "acao": [
+    {
+     "tipo": "entrar",
+     "de": "direita"
+    },
+    {
+     "tipo": "pular"
+    }
+   ]
+  },
+  {
+   "who": "margarina",
+   "tone": "gasps, excited",
+   "text": "Então serve em MIM!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "tampa"
+   }
+  },
+  {
+   "who": "tampa",
+   "tone": "nervous, whispers",
+   "text": "Hã... quase. Aperta um pouco...",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "tampa",
+    "on2": "margarina"
+   }
+  },
+  {
+   "who": "margarina",
+   "tone": "shouts, offended",
+   "text": "Você é GRANDE demais! Parece um CHAPÉU!",
+   "shot": {
+    "cam": "xclose",
+    "on": "margarina",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "tampa",
+   "tone": "sighs, sarcastic",
+   "text": "Normal. Na gaveta tem quarenta tampas e nenhuma serve."
+  },
+  {
+   "who": "vo",
+   "tone": "curious",
+   "text": "Ué... essa tampa azul é de qual pote?",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "tampa"
+   }
+  },
+  {
+   "who": "tampa",
+   "tone": "crying, dramatically",
+   "text": "Do pote da VIZINHA! Eu espero ele faz TRÊS anos!",
+   "shot": {
+    "cam": "low",
+    "on": "tampa",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "margarina",
+   "tone": "gasps",
+   "text": "O pote da vizinha? Foi lavado HOJE pra ir embora!",
+   "shot": {
+    "cam": "close",
+    "on": "margarina",
+    "move": "push"
+   }
+  },
+  {
+   "who": "tampa",
+   "tone": "crying, shouts",
+   "text": "Ele vai embora SEM MIM?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "tampa",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "margarina": "sad"
+    }
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  }
+ ]
+}
