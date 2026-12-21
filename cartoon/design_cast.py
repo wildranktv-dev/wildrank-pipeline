@@ -635,6 +635,7 @@ def cast_list():
         ("Farofa", "se mete em tudo, gruda em todo mundo", O(kind="pot", w=230, h=120, col=(0.93, 0.78, 0.45), mood="sly", face=0.5, er=20, legs=24, tex=dots((0.6, 0.4, 0.2), 30, 2.5, 0.7))),
         ("Pisca-pisca", "sai da caixa todo ano enrolado; metade dele queimou em 2019", lambda c, x, yb, s, seed: pisca(c, x, yb, s, seed)),
         ("Tampa", "a tampa azul da gaveta: jura que serve em todo pote", lambda c, x, yb, s, seed: tampa(c, x, yb, s, seed)),
+        ("Guarda-roupa", "a vó jura que esconde os presentes nele; ele é só a isca", lambda c, x, yb, s, seed: guarda(c, x, yb, s, "nervous", seed)),
     ]
     return L
 
@@ -672,6 +673,7 @@ def actor(fn):
 # ---------------------------------------------------------------- 17/12/2026: sacola de sacolas, sacola chique, porta, último pedaço de bolo
 def sacola(c, x, yb, s, expr, seed):
     """The bag full of bags: a fat plastic bag hanging by its handles, other bags bursting out of the top."""
+    expr, _, gift = expr.partition("|")  # "|1" (acao "abrir"): the hidden present shows on top of the bags (22/12/2026)
     w, h = 270 * s, 300 * s
     top = yb - h
     for k, (dx, dy, r, col) in enumerate(((-70, 22, 46, (0.95, 0.75, 0.3)), (66, 20, 48, (0.55, 0.75, 0.55)), (-8, 40, 52, (0.9, 0.5, 0.45)),
@@ -684,6 +686,12 @@ def sacola(c, x, yb, s, expr, seed):
         shape(c, smooth([(x + side * 118 * s, top + 34 * s), (x + side * 96 * s, top - 50 * s), (x + side * 10 * s, top - 142 * s), (x - side * 2 * s, top - 128 * s),
                          (x + side * 62 * s, top - 40 * s), (x + side * 70 * s, top + 30 * s)], 4), (0.93, 0.95, 0.95), LW, seed + 4 + side)
     line(c, smooth([(x, top - 178 * s), (x, top - 150 * s), (x + 12 * s, top - 128 * s), (x + 26 * s, top - 142 * s)], 4, False), 6 * s + 1.5, seed + 8, (0.45, 0.45, 0.48))
+    if int(gift or 0):
+        gx, gy, g = x - 30 * s, top - 50 * s, 66 * s
+        shape(c, [(gx - g, gy + g), (gx - g, gy - g * 0.75), (gx + g, gy - g * 0.75), (gx + g, gy + g)], (0.85, 0.22, 0.25), LW, seed + 90)
+        shape(c, [(gx - 11 * s, gy + g), (gx - 11 * s, gy - g * 0.75), (gx + 11 * s, gy - g * 0.75), (gx + 11 * s, gy + g)], (0.98, 0.85, 0.35), 2.2, seed + 91)
+        for side in (-1, 1):
+            shape(c, smooth([(gx, gy - g * 0.75), (gx + side * 40 * s, gy - g * 1.35), (gx + side * 56 * s, gy - g * 0.85)], 5), (0.98, 0.85, 0.35), 2.6, seed + 92 + side)
     body = smooth([(x - w * 0.3, yb), (x - w * 0.52, yb - h * 0.2), (x - w * 0.56, yb - h * 0.6), (x - w * 0.44, top + 8 * s), (x - w * 0.16, top + 26 * s), (x + w * 0.14, top + 24 * s),
                    (x + w * 0.44, top + 6 * s), (x + w * 0.56, yb - h * 0.55), (x + w * 0.5, yb - h * 0.18), (x + w * 0.28, yb - 2 * s)], 5)
     shape(c, body, (0.93, 0.95, 0.95), LW + 0.6, seed)
@@ -792,6 +800,76 @@ def bolo(c, x, yb, s, expr, seed):
         noodle_arm(c, x + side * w * 0.48, ay, x + side * (w * 0.48 + (54 if up else 32) * s), ay + (-80 if up else 46) * s, side * 18 * s, seed + 30 + side, lw=LW, fingers=4, splay=1.3)
 
 
+def louca(c, x, yb, s, expr, seed):
+    """Prop: the pile of dishes on the vó's table (22/12/2026)."""
+    r = random.Random(4)
+    for k in range(6):
+        cx, cy = x + r.uniform(-9, 9) * s, yb - (12 + k * 21) * s
+        rx = (112 - k * 4) * s
+        shape(c, smooth([(cx - rx, cy - 12 * s), (cx - rx * 0.55, cy + 8 * s), (cx + rx * 0.55, cy + 8 * s), (cx + rx, cy - 12 * s)], 4), (0.96, 0.96, 0.95), 2.6, seed + k)
+        shape(c, ell(cx, cy - 12 * s, rx, 13 * s, 30), (0.99, 0.99, 0.98), 2.6, seed + 10 + k)
+        line(c, ell(cx, cy - 12 * s, rx * 0.72, 8 * s, 26), 1.6, seed + 20 + k, (0.45, 0.6, 0.8), closed=True)
+    cy = yb - 142 * s
+    shape(c, smooth([(x - 38 * s, cy - 58 * s), (x - 28 * s, cy), (x + 28 * s, cy), (x + 38 * s, cy - 58 * s)], 3), (0.85, 0.5, 0.42), 2.6, seed + 40)
+    line(c, ell(x + 44 * s, cy - 32 * s, 16 * s, 16 * s, 14), 2.8, seed + 41)
+
+
+def guarda(c, x, yb, s, expr, seed):
+    """The vó's old wardrobe (22/12/2026): solid wood, the face on the top panel, two doors below. expr may carry "|1" =
+    doors open (acao "abrir"): coats on the rail and only a note pinned inside, signed by the vó."""
+    expr, _, k = expr.partition("|")
+    is_open = int(k or 0) > 0
+    wood, dark, light = (0.72, 0.5, 0.32), (0.5, 0.33, 0.2), (0.82, 0.62, 0.42)
+    w, h, leg = 380 * s, 620 * s, 34 * s
+    y2, top = yb - leg, yb - h
+    ph = 205 * s  # the top panel, where the face lives
+    for side in (-1, 1):  # turned feet
+        lx = x + side * w * 0.38
+        shape(c, smooth([(lx - 18 * s, y2 - 2 * s), (lx - 24 * s, yb - 14 * s), (lx - 12 * s, yb), (lx + 12 * s, yb), (lx + 24 * s, yb - 14 * s), (lx + 18 * s, y2 - 2 * s)], 3), dark, 2.6, seed + 1 + side)
+    body = [(x - w / 2, y2), (x - w / 2, top), (x + w / 2, top), (x + w / 2, y2)]
+    shape(c, body, wood, LW + 1, seed)
+    C.soft(c, body, (0.3, 0.17, 0.08), 0.16)
+    shape(c, smooth([(x - w * 0.55, top + 14 * s), (x - w * 0.53, top - 12 * s), (x - w * 0.2, top - 16 * s), (x, top - 44 * s), (x + w * 0.2, top - 16 * s), (x + w * 0.53, top - 12 * s), (x + w * 0.55, top + 14 * s)], 4), dark, LW, seed + 5)  # cornice
+    for j in range(5):  # grain on the panel's edges
+        for side in (-1, 1):
+            gx = x + side * (w * 0.33 + j * 9 * s)
+            line(c, [(gx, top + 34 * s), (gx + 3 * s, top + ph - 14 * s)], 1.3, seed + 10 + j + side, dark, 0.8)
+    dy0, dy1 = top + ph, y2 - 16 * s
+    L, R_ = x - w * 0.46, x + w * 0.46
+    if is_open:
+        shape(c, [(L, dy1), (L, dy0), (R_, dy0), (R_, dy1)], (0.3, 0.2, 0.14), LW, seed + 20)
+        line(c, [(L, dy0 + 26 * s), (R_, dy0 + 26 * s)], 5 * s + 1, seed + 21, (0.75, 0.72, 0.65))
+        for j, col in enumerate(((0.62, 0.3, 0.36), (0.42, 0.52, 0.66), (0.62, 0.62, 0.4), (0.7, 0.55, 0.7))):  # coats
+            cx = L + (0.13 + 0.245 * j) * (R_ - L)
+            if j in (1, 2):
+                cx += (-14 if j == 1 else 14) * s
+            line(c, smooth([(cx, dy0 + 26 * s), (cx + 7 * s, dy0 + 14 * s), (cx + 2 * s, dy0 + 8 * s)], 3, False), 2.4, seed + 24 + j)
+            shape(c, smooth([(cx - 12 * s, dy0 + 34 * s), (cx - 40 * s, dy0 + 62 * s), (cx - 36 * s, dy0 + 230 * s), (cx + 36 * s, dy0 + 232 * s), (cx + 40 * s, dy0 + 62 * s), (cx + 12 * s, dy0 + 34 * s)], 3), col, 2.8, seed + 30 + j)
+            line(c, [(cx, dy0 + 40 * s), (cx, dy0 + 228 * s)], 1.8, seed + 40 + j)
+        nx, ny = x, dy0 + 120 * s  # the note
+        c.save(); c.translate(nx, ny); c.rotate(-0.06); c.translate(-nx, -ny)
+        shape(c, [(nx - 74 * s, ny - 50 * s), (nx + 74 * s, ny - 50 * s), (nx + 74 * s, ny + 58 * s), (nx - 74 * s, ny + 58 * s)], (1, 0.98, 0.86), 3, seed + 50)
+        label(c, "EU SABIA!", nx, ny + 0 * s, 23 * s, (0.6, 0.14, 0.12))
+        label(c, "ass: VÓ", nx, ny + 36 * s, 21 * s, (0.2, 0.2, 0.25))
+        c.restore()
+        for side in (-1, 1):  # doors swung outwards (foreshortened)
+            ex = L if side < 0 else R_
+            d = [(ex, dy0), (ex + side * 86 * s, dy0 - 26 * s), (ex + side * 86 * s, dy1 + 30 * s), (ex, dy1)]
+            shape(c, d, light, LW, seed + 60 + side)
+            line(c, [(ex + side * 18 * s, dy0 + 26 * s), (ex + side * 68 * s, dy0 + 12 * s), (ex + side * 68 * s, dy1 - 14 * s), (ex + side * 18 * s, dy1 - 24 * s)], 2, seed + 64 + side, dark, 0.6, closed=True)
+    else:
+        for side in (-1, 1):
+            a, b = (L, x - 2 * s) if side < 0 else (x + 2 * s, R_)
+            shape(c, [(a, dy1), (a, dy0), (b, dy0), (b, dy1)], light, LW, seed + 60 + side)
+            line(c, [(a + 20 * s, dy0 + 22 * s), (b - 20 * s, dy0 + 22 * s), (b - 20 * s, dy1 - 22 * s), (a + 20 * s, dy1 - 22 * s)], 2.2, seed + 64 + side, dark, 0.6, closed=True)
+            shape(c, ell(x + side * 17 * s, (dy0 + dy1) / 2, 8 * s, 11 * s, 14), (0.9, 0.75, 0.35), 2.4, seed + 68 + side)
+    face(c, x, top + ph * 0.42, s, expr, light, seed + 80, er=38 * s)
+    up = expr in ("shout", "scared", "excited", "happy")
+    for side in (-1, 1):
+        ay = top + ph * 0.75
+        noodle_arm(c, x + side * w * 0.5, ay, x + side * (w * 0.5 + (74 if up else 44) * s), ay + (-110 if up else 96) * s, side * 24 * s, seed + 90 + side, lw=LW + 0.4, fingers=4, splay=1.3)
+
+
 def production():
     """(FN, MOODS, humans) for render2d: every approved drawing of ACTORS + the custom-drawn ones."""
     by = {n: fn for n, _, fn in cast_list()}
@@ -802,7 +880,7 @@ def production():
     fns["peru"] = lambda c, x, yb, s, expr, seed: peru(c, x, yb, s, seed, mood=expr)
     fns["tv"] = lambda c, x, yb, s, expr, seed: tv(c, x, yb, s, seed, mood=expr)
     fns["celular"] = lambda c, x, yb, s, expr, seed: C.celular(c, x, yb, s * 0.8, expr, seed)
-    fns.update(sacola=sacola, chique=chique, porta=porta, bolo=bolo)
+    fns.update(sacola=sacola, chique=chique, porta=porta, bolo=bolo, guarda=guarda, louca=louca)
     fns["carregador"] = lambda c, x, yb, s, expr, seed: charger(c, x, yb, s, seed)
     fns["ventilador"] = lambda c, x, yb, s, expr, seed: fan(c, x, yb, s, seed, mood=expr)  # 18/12: the fan acts (mood-aware face)
     fns["pisca"] = lambda c, x, yb, s, expr, seed: pisca(c, x, yb, s, seed, mood=expr)  # 21/12: pisca-pisca do ano passado

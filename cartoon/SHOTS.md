@@ -11,7 +11,7 @@ Referências aprovadas: `ep23-controle-remoto` (sala) e `ep24-ceia-parte1` (gela
 Campos de sempre (slug, title, arc, part, ending, scene, star, characters, lines com tone), mais:
 - `thesis`: 2 linhas curtas na tela nos primeiros 6 s (a verdade universal / o gancho), ex.
   `["TODO NETO QUE ABRE", "A GELADEIRA FAZ ISSO:"]`.
-- `scene`: `fridge` (geladeira por dentro), `sala` (sala da vó) ou `cozinha` (cozinha, vista de fora da geladeira).
+- `scene`: `fridge` (geladeira por dentro), `sala` (sala da vó), `quarto` (quarto da vó, 22/12/2026: lugares `c l r front cama`) ou `cozinha` (cozinha, vista de fora da geladeira).
 - `cast`: onde cada um fica. Lugares:
   - fridge: `top_l top_c top_r` (prateleira de cima), `mid_l mid_c mid_r` (meio), `bot_l bot_c bot_r` (de baixo);
   - sala: `sofa_l sofa_c sofa_r floor_l floor_c floor_r back`;
@@ -63,6 +63,7 @@ escondido; a mão continua dada até `soltar`/`flagra`).
 - `pular`, `tremer`, `cair`: ação do corpo só naquela fala.
 - `{"tipo": "diminuir", "quem": "bolo", "por": "neto"}`: `por` (vo ou neto) se debruça no canto, estica o braço e leva um pedaço; o `bolo` fica menor
   (inteiro, metade, tira, migalha) até o fim. Elenco: `"hang": true` = pendurado (sem sombra no chão); `"shot": {"zoom": 0.8}` aproxima a câmera.
+- `abrir` / `fechar` (`quem`: `guarda`): abre as portas do guarda-roupa (casacos e bilhete da vó dentro) até `fechar`; na `sacola`, mostra o presente escondido em cima.
 - `luz` (clarão), `flagra` (clarão + todo mundo se solta assustado, ex.: estavam de mãos dadas e a porta abriu), `apagar`.
 Ações entre dois personagens colocam a câmera num plano a dois automaticamente (se a fala não tiver `"shot"` com `cam`).
 O `variety_check.py` avisa quando uma fala tem verbo de ação ("esconde", "atrás de", "segura", "mão", "sai", "pega"...)

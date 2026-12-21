@@ -45,7 +45,7 @@ for _k, _n in dict(peru="PERU", pudim="PUDIM", tv="TV", termica="GARRAFA TÉRMIC
                    celular="CELULAR", carregador="CARREGADOR", arroz="ARROZ", passa="UVA-PASSA",
                    sacola="SACOLA", chique="SACOLA CHIQUE", bolo="BOLO",
                    ventilador="VENTILADOR", panetone="PANETONE", liquidificador="LIQUIDIFICADOR",
-                   pisca="PISCA-PISCA", tampa="TAMPA").items():
+                   pisca="PISCA-PISCA", tampa="TAMPA", guarda="GUARDA-ROUPA").items():
     E.NAMES.setdefault(_k, _n)
 
 # ---------------------------------------------------------------- moods
@@ -116,11 +116,12 @@ def hpx(name):
 
 SIZE = {"vo": 0.75, "neto": 0.72, "neta": 0.72, "controle": 0.5, "garrafa": 0.5, "pilha": 0.36,
         "tia": 0.72, "vizinha": 0.72, "vovo": 0.74, "mae": 0.76, "pai": 0.78, "peru": 0.62, "pudim": 0.6, "tv": 0.95, "termica": 0.5, "mesa": 1.0, "celular": 0.5, "carregador": 0.36,
-        "arroz": 0.42, "passa": 0.5, "sacola": 0.62, "chique": 0.5, "porta": 1.35, "bolo": 0.62}
+        "arroz": 0.42, "passa": 0.5, "sacola": 0.62, "chique": 0.5, "porta": 1.35, "bolo": 0.62, "guarda": 0.95, "louca": 0.5}
 
 
 # camera distance per character: wide-headed kids need a step back, wide flat objects a step closer
-ZOOM = {"neto": 1.45, "neta": 1.2, "tia": 1.2, "vizinha": 1.2, "tv": 0.58, "peru": 0.72, "celular": 0.98, "leite": 0.78, "arroz": 0.85, "passa": 1.35, "sacola": 0.72, "bolo": 0.85, "chique": 0.9}
+ZOOM = {"neto": 1.45, "neta": 1.2, "tia": 1.2, "vizinha": 1.2, "tv": 0.58, "peru": 0.72, "celular": 0.98, "leite": 0.78, "arroz": 0.85, "passa": 1.35, "sacola": 0.72, "bolo": 0.85, "chique": 0.9, "guarda": 0.36}
+FACE_Y = {"guarda": 0.84}  # tall objects whose face is not in the middle
 
 
 def size_of(name, cast):
@@ -146,6 +147,9 @@ SCENES = {
     "cozinha": {"places": {"c": (1.0, 0.0, 7.6), "l": (-0.3, 0.0, 7.2), "r": (2.0, 0.0, 8.2), "front": (0.6, 0.0, 6.0),
                            "mesa": (0.9, 0.0, 6.9), "sobre_mesa": (0.75, 1.03, 6.85)},
                 "order": ["c", "l", "r", "front"], "wide": (1.0, 1.3, 3.0, 640), "zmax": 99},
+    # the vó's bedroom (22/12/2026): wardrobe against the wall ("c"), bed on the right, window on the left
+    "quarto": {"places": {"c": (0.0, 0.0, 7.0), "l": (-1.0, 0.0, 5.6), "r": (1.0, 0.0, 5.7), "cama": (2.3, 0.62, 6.6), "front": (0.0, 0.0, 4.6)},
+               "order": ["c", "l", "r", "front"], "wide": (0.0, 1.05, 1.6, 690), "zmax": 99},
 }
 
 
@@ -193,6 +197,7 @@ def layout(ep):
 #   pular / tremer / cair {quem}          one-line body action
 #   luz {}  flash of light               flagra {}: flash + every held hand/hug lets go at once, everyone startled
 #   apagar {} lights out
+#   abrir / fechar {quem}       opens / closes the doors of a piece of furniture ("guarda"); stays until the other one
 #   diminuir {quem, por}        "por" (vo | neto) leans in at the lower corner, reaches and takes a piece: the "bolo" gets smaller
 MOVE_T = {"slide": 0.4, "walk": 0.7, "hop": 0.45, "jump": 0.38, "rise": 0.5, "fly": 0.42}
 
@@ -281,6 +286,9 @@ def apply_actions(s, it, st, cast, scene):
         elif tipo == "diminuir":
             s["bite"] = {"q": q, "por": a.get("por", "neto"), "k0": st["cut"].get(q, 0)}
             st["cut"][q] = st["cut"].get(q, 0) + 1
+        elif tipo in ("abrir", "fechar"):  # doors of a piece of furniture (the drawing reads "mood|1")
+            st["cut"][q] = 1 if tipo == "abrir" else 0
+            anim[q] = "shake" if tipo == "abrir" else anim.get(q)
         elif tipo in ("pular", "tremer", "cair"):
             anim[q] = {"pular": "jump", "tremer": "shake", "cair": "fall"}[tipo]
         elif tipo in ("luz", "flagra"):
@@ -439,7 +447,7 @@ def frame_cam(s, cast, u):
     X, Y, Z = a["pos"]
     hw = world_h(s["on"], size_of(s["on"], cast))
     human = s["on"] in HUMANS
-    fy = Y + hw * (0.8 if human else 0.55)
+    fy = Y + hw * (0.8 if human else FACE_Y.get(s["on"], 0.55))
     if human:
         fy = Y + hw * 0.78
         d = hw * {"close": 0.6, "medium": 0.95, "xclose": 0.42, "low": 0.75, "high": 0.8, "two": 0.9}.get(kind, 0.6)
@@ -804,6 +812,55 @@ def card_shot(card, last):
     return shot
 
 
+# ---------------------------------------------------------------- the vó's bedroom (22/12/2026)
+def draw_quarto(c, cam, t, seed):
+    WZ = 8.2
+    yf = cam.p(0, 0, WZ)[1]; sc = cam.scale(WZ)
+    c.set_source_rgb(0.86, 0.88, 0.9); c.rectangle(0, -50, W, yf + 50); c.fill()
+    for i in range(-14, 15):  # little flowers on the wallpaper
+        for j in range(0, 10):
+            fx, fy = cam.p(i * 0.5 + (0.25 if j % 2 else 0), 0.45 + j * 0.45, WZ)
+            if -20 < fx < W + 20 and -20 < fy < yf:
+                D.shape(c, D.ell(fx, fy, 0.045 * sc, 0.045 * sc, 8), (0.88, 0.66, 0.68), 1.2, seed + i * 11 + j, amp=0.3)
+    D.line(c, [(0, yf - 0.14 * sc), (W, yf - 0.14 * sc)], 3, seed + 70)
+    x0, y0 = cam.p(-2.7, 2.7, WZ); x1, y1 = cam.p(-1.45, 1.3, WZ)  # window with curtains (night, a star)
+    D.shape(c, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], (0.25, 0.3, 0.45), 3.5, seed + 71)
+    D.line(c, [((x0 + x1) / 2, y0), ((x0 + x1) / 2, y1)], 3, seed + 72)
+    D.shape(c, D.ell(x0 + (x1 - x0) * 0.72, y0 + (y1 - y0) * 0.3, 0.1 * sc, 0.1 * sc, 14), (0.97, 0.93, 0.75), 2, seed + 73)
+    D.line(c, [(x0 - 0.45 * sc, y0 - 0.12 * sc), (x1 + 0.45 * sc, y0 - 0.12 * sc)], 5, seed + 74, (0.5, 0.35, 0.22))
+    for side, xx in ((-1, x0), (1, x1)):  # straight curtains with folds
+        a, b = sorted((xx + side * 0.38 * sc, xx - side * 0.12 * sc))
+        ct, cb, n = y0 - 0.12 * sc, y1 + 0.42 * sc, 5
+        D.shape(c, [(a, ct), (b, ct), (b, cb)] + [(b + (a - b) * q / (2 * n), cb + (0.05 * sc if q % 2 else 0)) for q in range(1, 2 * n)] + [(a, cb)], (0.8, 0.45, 0.42), 3, seed + 75 + side)
+        for q in range(1, n):
+            D.line(c, [(a + (b - a) * q / n, ct + 0.05 * sc), (a + (b - a) * q / n, cb - 0.03 * sc)], 1.8, seed + 78 + q, (0.55, 0.28, 0.27), 0.6)
+    c.save(); c.rectangle(0, yf, W, H - yf + 60); c.clip()  # floor boards
+    c.set_source_rgb(0.7, 0.53, 0.4); c.paint()
+    zn = max(cam.z0 + 0.25, 0.3)
+    for i in range(-40, 41):
+        if i % 3 == 0:
+            D.path(c, [cam.p(i * 0.3, 0, zn), cam.p((i + 1) * 0.3, 0, zn), cam.p((i + 1) * 0.3, 0, WZ), cam.p(i * 0.3, 0, WZ)])
+            c.set_source_rgba(0.58, 0.42, 0.3, 0.55); c.fill()
+        D.line(c, [cam.p(i * 0.3, 0, zn), cam.p(i * 0.3, 0, WZ)], 1.2, seed + 100 + i, (0.4, 0.28, 0.2), 0.3)
+    if 4.4 > cam.z0 + 0.3:  # crochet rug
+        for k, (rx, rz, col) in enumerate(((1.5, 0.8, (0.93, 0.9, 0.82)), (1.1, 0.56, (0.62, 0.72, 0.8)), (0.65, 0.32, (0.93, 0.9, 0.82)))):
+            D.shape(c, [cam.p(rx * math.cos(q), 0, 5.2 + rz * math.sin(q)) for q in [2 * math.pi * n / 44 for n in range(44)]], col, 2.5, seed + 200 + k)
+    c.restore()
+    D.line(c, [(0, yf), (W, yf)], 3, seed + 201)
+    if 6.0 > cam.z0 + 0.3:  # the bed on the right with a patchwork quilt
+        f, tp = E.box(cam, 1.75, 3.6, 0.6, 1.35, 7.7, 7.85); D.shape(c, f, (0.55, 0.37, 0.24), 4, seed + 210)
+        f, tp = E.box(cam, 1.75, 3.6, 0.15, 0.62, 6.0, 7.7)
+        D.shape(c, tp, (0.9, 0.86, 0.78), 3.5, seed + 211); D.shape(c, f, (0.8, 0.5, 0.48), 3.5, seed + 212)
+        for a in range(6):
+            for b in range(2):
+                qx0, qx1 = 1.75 + a * 0.308, 1.75 + (a + 1) * 0.308
+                qy0, qy1 = 0.15 + b * 0.235, 0.15 + (b + 1) * 0.235
+                D.shape(c, [cam.p(qx0, qy1, 5.99), cam.p(qx1, qy1, 5.99), cam.p(qx1, qy0, 5.99), cam.p(qx0, qy0, 5.99)],
+                        ((0.85, 0.55, 0.5), (0.95, 0.88, 0.7), (0.55, 0.68, 0.75))[(a + b) % 3], 2, seed + 213 + a * 2 + b)
+        px, py = cam.p(2.5, 0.75, 7.4); ps = cam.scale(7.4)
+        D.shape(c, D.ell(px, py, 0.5 * ps, 0.16 * ps, 24), (0.97, 0.96, 0.93), 3, seed + 230)
+
+
 # ---------------------------------------------------------------- set dispatch
 def room(c, cam, t, seed, ex, t0):
     sc = ex.get("scene", "fridge")
@@ -811,6 +868,8 @@ def room(c, cam, t, seed, ex, t0):
         ST.draw_set(c, cam, seed)
     elif sc == "sala":
         E.draw_room(c, cam, t, seed)
+    elif sc == "quarto":
+        draw_quarto(c, cam, t, seed)
     else:
         FR.draw_fridge(c, cam, t, seed, ex, t0)
     if ex.get("rays_at"):

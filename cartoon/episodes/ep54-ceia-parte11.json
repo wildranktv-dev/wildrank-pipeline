@@ -1,0 +1,182 @@
+{
+ "slug": "ep54-ceia-parte11",
+ "title": "POV: a vó guarda o suco de uva pro Natal e ninguém abre | A Ceia da Vó, parte 11",
+ "arc": "ceia-da-vo",
+ "part": 11,
+ "ending": "gancho",
+ "scene": "fridge",
+ "star": "garrafa",
+ "thesis": [
+  "TODA VÓ GUARDA UM",
+  "SUCO \"PRO NATAL\":"
+ ],
+ "card": {
+  "text": "CONTINUA..."
+ },
+ "cast": {
+  "garrafa": {
+   "at": "mid_c"
+  },
+  "passa": {
+   "at": "mid_l"
+  },
+  "limao": {
+   "at": "mid_r"
+  }
+ },
+ "characters": {
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.1
+  },
+  "passa": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "limao": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "garrafa",
+   "tone": "shouts, offended",
+   "text": "Todo ano é \"guarda pro Natal\"! E NUNCA me abrem!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "garrafa",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "laughs, mischievously",
+   "text": "Calma, primo. Eu esperei TANTO que virei passa."
+  },
+  {
+   "who": "garrafa",
+   "tone": "gasps, panicking",
+   "text": "E os DOIS asteriscos na lista?! O que é AQUILO?!",
+   "shot": {
+    "cam": "close",
+    "on": "garrafa",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... dá pra ler. Asterisco um: \"abrir na CEIA\".",
+   "shot": {
+    "cam": "close",
+    "on": "passa",
+    "move": "push"
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "laughs, excited",
+   "text": "Eu vou pra MESA! Pra MESAAA!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "garrafa",
+    "zoom": 1.15,
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy",
+    "react": {
+     "passa": "happy"
+    }
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "sarcastic, sighs",
+   "text": "Sei. E o asterisco DOIS?"
+  },
+  {
+   "who": "passa",
+   "tone": "whispers, nervous",
+   "text": "\"ESCONDER da Tia. Ela toma TUDO\".",
+   "shot": {
+    "cam": "close",
+    "on": "passa",
+    "move": "push",
+    "react": {
+     "garrafa": "scared"
+    }
+   }
+  },
+  {
+   "event": "door",
+   "dur": 1.2,
+   "stay_open": true
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, surprised",
+   "text": "Tia?! Já CHEGOU?! E trouxe o OUTRO PERU!"
+  },
+  {
+   "who": "garrafa",
+   "tone": "shouts, panicking",
+   "text": "ME ESCONDE! Cadê o POTE?!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "garrafa",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "sarcastic",
+   "text": "Foi pro ARMÁRIO ontem. Só tem eu.",
+   "shot": {
+    "cam": "close",
+    "on": "limao",
+    "move": "push"
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "whispers, panicking",
+   "text": "Então vai você MESMO! ...Dá pra me ver?",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "limao"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "garrafa",
+    "on2": "limao",
+    "move": "push",
+    "mood": "scared",
+    "react": {
+     "limao": "sarcastic"
+    }
+   }
+  }
+ ]
+}

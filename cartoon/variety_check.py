@@ -114,7 +114,7 @@ def check(new_path):
                       r"chega\w*|pul\w*|corr[eo]\w*|cai\b|caiu|aponta\w*|olh[ae] ali|pega\w*|levou|leva\b|empurr\w*|"
                       r"embaixo de mim|esse aqui|ela ali|ele ali)", re.I)
     allowed = {"esconder", "aparecer", "voltar", "segurar_mao", "abracar", "soltar", "ameacar", "ir_ate", "apontar",
-               "entrar", "sair", "levar", "pular", "tremer", "cair", "luz", "flagra", "apagar", "diminuir"}
+               "entrar", "sair", "levar", "pular", "tremer", "cair", "luz", "flagra", "apagar", "diminuir", "abrir", "fechar"}
     for i, l in enumerate(new.get("lines", [])):
         a = l.get("acao")
         for x in ([a] if isinstance(a, dict) else (a or [])):

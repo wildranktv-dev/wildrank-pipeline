@@ -1,0 +1,245 @@
+{
+ "slug": "ep55-presente-guarda-roupa",
+ "title": "Quando a vó esconde os presentes no guarda-roupa e todo mundo sabe onde",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "quarto",
+ "star": "guarda",
+ "button_mood": "happy",
+ "thesis": [
+  "TODA VÓ ESCONDE",
+  "OS PRESENTES AQUI:"
+ ],
+ "cast": {
+  "guarda": {
+   "at": "c"
+  },
+  "neto": {
+   "at": "l"
+  },
+  "neta": {
+   "at": "r"
+  },
+  "porta": {
+   "at": "cozinha:c",
+   "size": 0.78,
+   "dz": 0.6
+  },
+  "sacola": {
+   "at": "cozinha:c",
+   "size": 0.55,
+   "dy": 0.42,
+   "hang": true
+  }
+ },
+ "characters": {
+  "guarda": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "male",
+    "age": "old",
+    "search": "Funny"
+   }
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "sacola": {
+   "pitch": 1.0,
+   "speed": 1.07
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "ACHEI! O presente tá no guarda-roupa da VÓ!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "guarda"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "guarda",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whispers, bossy",
+   "text": "Fala BAIXO! Ela esconde aí TODO ano!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "guarda",
+   "tone": "gasps, panicking",
+   "text": "Aqui?! Aqui só tem CASACO! Casaco e COBERTOR!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "guarda",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, bossy",
+   "text": "Eu puxo desse lado! Você puxa do outro!",
+   "acao": [
+    {
+     "tipo": "ir_ate",
+     "alvo": "guarda"
+    },
+    {
+     "tipo": "ir_ate",
+     "quem": "neto",
+     "alvo": "guarda"
+    }
+   ],
+   "shot": {
+    "cam": "medium",
+    "on": "guarda",
+    "move": "push",
+    "mood": "scared",
+    "zoom": 0.8,
+    "react": {
+     "neto": "happy",
+     "neta": "happy"
+    }
+   }
+  },
+  {
+   "who": "guarda",
+   "tone": "laughs, shouts",
+   "text": "Não! Para! Faz CÓCEGAAA!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "guarda",
+    "fx": [
+     "shake"
+    ],
+    "mood": "happy",
+    "zoom": 0.8,
+    "react": {
+     "neto": "happy",
+     "neta": "happy"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, excited",
+   "text": "ABRIU! Ué... cadê o meu PRESENTE?!",
+   "acao": {
+    "tipo": "abrir",
+    "quem": "guarda"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "guarda",
+    "move": "push",
+    "zoom": 0.9,
+    "mood": "scared",
+    "react": {
+     "neto": "excited",
+     "neta": "excited"
+    }
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, offended",
+   "text": "Só tem um BILHETE: \"Eu sabia. Assinado: VÓ\"!",
+   "shot": {
+    "cam": "medium",
+    "on": "guarda",
+    "move": "push",
+    "zoom": 0.8,
+    "mood": "nervous",
+    "react": {
+     "neto": "shout",
+     "neta": "shout"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "crying, shouts",
+   "text": "Ela SABIAAA?!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "guarda",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... faz anos que eu sou só a ISCA.",
+   "shot": {
+    "cam": "close",
+    "on": "guarda",
+    "move": "push"
+   }
+  },
+  {
+   "who": "guarda",
+   "tone": "laughs, mischievously",
+   "text": "O presente tá onde ninguém acha NADA nessa casa...",
+   "shot": {
+    "cam": "medium",
+    "on": "guarda",
+    "move": "push",
+    "zoom": 0.8,
+    "react": {
+     "neto": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "sacola",
+   "tone": "laughs, cheerfully",
+   "text": "Na sacola de SACOLAS, meu bem!",
+   "acao": [
+    {
+     "tipo": "abrir"
+    },
+    {
+     "tipo": "pular"
+    }
+   ],
+   "shot": {
+    "scene": "cozinha",
+    "cam": "close",
+    "on": "sacola",
+    "zoom": 0.9,
+    "move": "push",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy"
+   }
+  }
+ ]
+}

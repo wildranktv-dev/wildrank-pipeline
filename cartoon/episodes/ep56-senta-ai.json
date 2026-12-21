@@ -1,0 +1,202 @@
+{
+ "slug": "ep56-senta-ai",
+ "title": "Quando a visita pergunta \"posso ajudar?\" e a vó responde \"senta aí\"",
+ "arc": "avulso",
+ "ending": "loop",
+ "scene": "cozinha",
+ "star": "termica",
+ "button_mood": "happy",
+ "thesis": [
+  "VISITA NA CASA DA VÓ",
+  "NÃO PODE LEVANTAR:"
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "termica": {
+   "at": "sobre_mesa",
+   "dx": -0.3
+  },
+  "louca": {
+   "at": "sobre_mesa",
+   "dx": 0.42,
+   "dz": 0.04
+  },
+  "tia": {
+   "at": "r"
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.35
+  }
+ },
+ "characters": {
+  "termica": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.1
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "tia",
+   "tone": "cheerfully, shouts",
+   "text": "Cheguei! Deixa que eu lavo a LOUÇA!",
+   "acao": {
+    "tipo": "entrar",
+    "de": "direita"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "tia",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, cheerfully",
+   "text": "Não precisa! SENTA AÍ!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "tia"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "termica",
+   "tone": "whispers, nervous",
+   "text": "Regra da casa: visita que levanta leva BRONCA.",
+   "shot": {
+    "cam": "close",
+    "on": "termica",
+    "move": "push"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "whispers, mischievously",
+   "text": "Vou só secar um pratinho... ela nem vai ver.",
+   "acao": [
+    {
+     "tipo": "ir_ate",
+     "alvo": "mesa"
+    },
+    {
+     "tipo": "apontar",
+     "alvo": "louca"
+    }
+   ],
+   "shot": {
+    "cam": "two",
+    "on": "tia",
+    "on2": "louca",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, bossy",
+   "text": "LARGA esse prato! Senta e DESCANSA!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "tia"
+   },
+   "shot": {
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "whining, offended",
+   "text": "Já sentei CINCO vezes!",
+   "acao": [
+    {
+     "tipo": "voltar"
+    },
+    {
+     "tipo": "voltar",
+     "quem": "vo"
+    }
+   ],
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "move": "push"
+   }
+  },
+  {
+   "who": "termica",
+   "tone": "laughs, sarcastic",
+   "text": "Espera... agora vem a melhor parte.",
+   "shot": {
+    "cam": "close",
+    "on": "termica",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "crying, dramatically",
+   "text": "Eu faço TUDO sozinha! NINGUÉM me ajuda nessa casa!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "gasps, offended",
+   "text": "COMO É QUE É?!",
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "sighs, sarcastic",
+   "text": "Tá bom. Então vou só pegar o SUCO DE UVA na geladeira.",
+   "shot": {
+    "cam": "medium",
+    "on": "tia",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "screaming, panicking",
+   "text": "O SUCO NÃO! Quer dizer... SENTA AÍ!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ]
+}
