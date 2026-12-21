@@ -75,3 +75,7 @@ Duel slots (Metricool time = slot − 4 h since 17/12 night, owner; privacy priv
 
 Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bite Force vs a Car Door" 61M),
 "which animal is worst to meet in the wild" ranking (12–14M on a big channel), three-way battle royale.
+
+## Duelos (português) — Quem Venceria? (desde 21/12/2026)
+- [x] qv01 Onça vs Jacaré — 21/12 18:00 (público; Zeca fala com o público no fim, pede o próximo duelo)
+- [x] qv02 Urso-polar vs Hipopótamo — 21/12 21:00 (público; card final "PRÓXIMO DUELO: AMANHÃ!")
