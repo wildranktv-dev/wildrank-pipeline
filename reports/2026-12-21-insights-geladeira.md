@@ -67,3 +67,5 @@ Studio lido no Chrome do dono (só leitura). Abas lidas: Visão geral, Conteúdo
 - Nenhuma ideia de episódio nos comentários ainda.
 
 Fonte da definição de público: https://support.google.com/youtube/answer/10246996
+
+**Resposta do dono (21/12, fim da tarde):** aprovado ("pode seguir as recomendações"). Nada mais pendente.

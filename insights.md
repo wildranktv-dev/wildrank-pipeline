@@ -925,3 +925,4 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - **Decisão 21/12 (insights):** abrir com dois personagens em disputa ou uma ordem, não com autoapresentação; `exp: abertura-acao` (previsões do ep54–56 em recomendacoes.md, ler em 24/12);
   `exp: disputa-as-21` em 26 e 28/12; premissa novela/TV em pausa; Arco 2 "Férias na casa da vó" proposto ao dono (só com o "sim").
 - Correção: "99,7% novos" é efeito de canal recente (definição do YouTube por meses), não prova de que ninguém volta.
+- **Dono, 21/12 (fim da tarde): aprovado.** Arco 2 = "Férias na casa da vó" (25/12–06/01); "A Geladeira Nova" vai para fevereiro/2027.

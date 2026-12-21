@@ -9,7 +9,7 @@ Números: 7 dias (14–20/12) = 66,5 mil views, 400,5 h, +88 inscritos; 28 dias 
 "Continuaram a ver" em 28 dias: 59,9% (meta 70%). Feed de Shorts 96%, busca 2,8%. TV 47,9% do tempo, celular 42,2%.
 Nos 33 episódios com 48 h ou mais, quem segura o dedo no 1º segundo ganha o feed: **70% ou mais = 9,3 a 16,7 mil views em
 48 h (3 de 3)**; 65–69% = mediana 2,3 mil; 55–64% = 1,9 mil; abaixo de 55% = 1,3 mil (nenhum passou de 2,1 mil).
-### Aplicar já (para a produção de 22/12 em diante)
+### Aplicar já (para a produção de 22/12 em diante; aprovado também pelo dono em 21/12/2026)
 1. **1ª fala = alguém já em ação, dando ordem ou disputando com OUTRO personagem.** Nunca o personagem se apresentando
    ou dizendo o que sente ("Eu sou especial!", "Fiquei duro!", "Tô vazia", "Eu sou o último pedaço!"): 14 aberturas
    assim = mediana 48% e nenhuma chegou a 65%; as outras 25 = 56%, com todas as 7 acima de 65% ("Chegou mais UMA!
@@ -26,8 +26,8 @@ Nos 33 episódios com 48 h ou mais, quem segura o dedo no 1º segundo ganha o fe
 6. **Teste de horário** `exp: disputa-as-21`: todos os 3 estouros saíram às 12:00, mas nunca pusemos o nosso episódio
    mais forte às 21:00. Em 26/12 e 28/12, o avulso de netos em disputa vai às 21:00 e o outro às 12:00. Continuam 3 por
    dia. (Público on-line: pico das 18 às 20 h em dia de semana; 21 h ainda acima de 12 h; no fim de semana, 12 h também é pico.)
-7. **Próximos temas**: bloco "insights 21/12" em topics-geladeira.md (dormir, comer e se esconder atrás da vó; colchão;
-   tomada). "Casa da vó" é das buscas mais fortes do nicho: usar essas palavras no título ou na 1ª linha quando couber.
+7. **Próximos temas**: bloco "insights 21/12" em topics-geladeira.md (colchão e tomada nos avulsos; dormir, comer,
+   água e bronca viraram capítulos do Arco 2). "Casa da vó" é das buscas mais fortes do nicho: usar essas palavras no título ou na 1ª linha quando couber.
 8. **Não usar** a premissa novela/TV de novo por enquanto (liquidificador: 32,2%, o pior dos 39 lidos; continuação perde).
 9. Playlist nova na próxima sessão com Chrome: "Coisas que só acontecem na casa da vó" (ventilador, sacola de sacolas,
    sofá de plástico, controle, lata de biscoito, carregador).
@@ -43,11 +43,11 @@ Nos 33 episódios com 48 h ou mais, quem segura o dedo no 1º segundo ganha o fe
 ### Previsões registradas (para provar ou derrubar os itens 1 e 2; ler com 48 h, em 24/12)
 - ep55 guarda-roupa (22/12 12:00; dois em cena, "ACHEI!"): 65% ou mais. ep56 "senta aí" (22/12 21:00; ação, plano médio com um só personagem): 55–65%.
   ep54 Ceia 11 (22/12 18:00; suco se queixando de si mesmo): abaixo de 55%.
-### Para o dono decidir
+### Para o dono decidir — APROVADO pelo dono em 21/12/2026, fim da tarde ("pode seguir as recomendações")
 1. **Arco 2 (começa em 25/12): "Férias na casa da vó" no lugar de "A Geladeira Nova".** Os netos passam as férias lá:
    colchão na sala, barulhos à noite, um ventilador só, almoço que não acaba. Evidência: dormir/comer na casa da vó tem
    Shorts de 3 a 17 milhões no nicho; é época de férias; e nossos episódios de sala rendem mais que os de dentro da geladeira
-   (58,7% x 48,6%). "A Geladeira Nova" ficaria para fevereiro. Sem o seu "sim", segue "A Geladeira Nova".
+   (58,7% x 48,6%). "A Geladeira Nova" ficaria para fevereiro. Roteiro dos 13 capítulos em topics-geladeira.md.
 ### Já decididos pelo dono em 21/12/2026 14:47 (aprovados)
 1. Vídeo longo semanal (8–15 min), domingo 16:00; "A Ceia da Vó completa" em 25/12.
 2. Série semanal "Vó Raiz x Vó Moderna", quarta 21:00 (parte 1 em 23/12). Reforço de hoje: "Vó de antigamente x vó de hoje

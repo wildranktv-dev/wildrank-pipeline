@@ -132,7 +132,17 @@ de outra vó). Lugares: geladeira, congelador, forno, bancada, fruteira, sacola 
     reais); cada um tem seu momento e as subtramas se resolvem. Final: final_feliz com a última piada de quem menos se
     espera (aqui o "Eu sou feijão!" pode voltar como recompensa).
 
-## Arco 2 — "A Geladeira Nova" (capítulos diários de 25/12 a 06/01)
+## Arco 2 — "Férias na casa da vó" (13 capítulos, 18:00, de 25/12 a 06/01; aprovado pelo dono em 21/12/2026)
+Depois da ceia, os netos ficam na casa da vó até o Dia de Reis. A casa inteira (sala, cozinha, quarto e geladeira) tem
+de aguentar os dois. **Pergunta do arco:** a casa sobrevive às férias, e por que ela fica triste quando acabam?
+- Todo capítulo abre com DOIS personagens já em disputa ou numa ordem, e o conflito gira em volta de UM objeto da casa.
+- Lugares alternados: no máximo 2 capítulos seguidos no mesmo cenário; 1 em cada 3 passa pela geladeira (o elenco dela
+  comenta e se mete). Cada capítulo se entende sozinho e abre uma pergunta para o próximo.
+- Título: a verdade do capítulo + " | Férias na Casa da Vó, parte N" (regra TÍTULOS E FORMATO; estrutura nunca repetida).
+- Sem piada sobre corpo ou peso, bronca só falada, ninguém bate em ninguém, sem marcas.
+- Os 13 capítulos e finais estão em `topics-geladeira.md`; a produção pode ajustar piadas, não a ordem dos ganchos.
+
+## Arco 3 — "A Geladeira Nova" (adiado para fevereiro/2027; era o Arco 2)
 A vó ganha uma geladeira nova: quem vai de mudança e quem fica? Promessas de Ano Novo de cada um, a geladeira nova
 cheia de frescura (cena nova), o Ovo descobre que a luz da nova é automática (fim do medo do escuro?), reencontro final.
 

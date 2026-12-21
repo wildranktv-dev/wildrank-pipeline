@@ -59,6 +59,21 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] **25/12 16:00 — vídeo LONGO "A Ceia da Vó — o arco completo"** (dono, 13/12/2026: "sim"): as 13 partes em sequência
   num vídeo horizontal 16:9 de 8–12 min, com abertura nova, cenas-ponte inéditas entre capítulos e um final extra que só
   existe no longo (não é colagem: o YouTube exige valor novo). Conta para as 8.000 h de vídeo longo. Feito pela tarefa de 24/12.
+### Arco 2 — Férias na casa da vó (capítulo das 18:00, 25/12 a 06/01; dono, 21/12/2026: aprovado)
+> Título: verdade do capítulo + " | Férias na Casa da Vó, parte N". Regras em cartoon/STORY_BIBLE.md.
+- [ ] parte 1 (25/12) — As malas: os netos iam embora depois da ceia, mas a vó já guardou as malas; o Pote conta quantos dias a sobra aguenta (cozinha + geladeira; final: gancho — "eles ficam até QUANDO?!")
+- [ ] parte 2 (26/12) — Quem dorme no sofá: neto x neta pelo lado sem a capa de plástico; a Almofada tenta fugir (sala; final: inversao_papeis — quem dorme no sofá é a vó, vendo novela)
+- [ ] parte 3 (27/12) — A casa faz barulho à noite: os netos no escuro ouvem um ronco; geladeira e ventilador culpam um ao outro (sala + geladeira; final: revelacao)
+- [ ] parte 4 (28/12) — "Tá bom de comida?": o prato enche sozinho; os dois tentam passar comida um pro prato do outro (cozinha; final: plano_falha)
+- [ ] parte 5 (29/12) — A água da geladeira: a garrafa que parece de refri e é água; a neta avisa tarde (cozinha + geladeira; sem marca; final: loop)
+- [ ] parte 6 (30/12) — "Entra que vai chover": a vó prevê a chuva pelo joelho e a TV discorda; os netos apostam (sala; final: virada_interna)
+- [ ] parte 7 (31/12) — A virada: ninguém pode dormir antes da meia-noite; todo mundo dorme, menos o Ovo (sala + geladeira; final: final_feliz; não repetir a piada das 12 uvas do avulso)
+- [ ] parte 8 (01/01) — Silêncio, a vó está dormindo: o primeiro que fizer barulho lava a louça; o Liquidificador é convocado (cozinha; final: plano_falha)
+- [ ] parte 9 (02/01) — A mãe liga pra dar bronca e o neto se esconde atrás da vó: ela defende... até saber o que ele fez (sala; final: virada_interna)
+- [ ] parte 10 (03/01) — O que quebrou? Um objeto da vó aparece colado com fita e cada morador da casa tem um álibi; o Limão investiga (sala + cozinha; final: revelacao — foi a própria vó, em 1998)
+- [ ] parte 11 (04/01) — A casa em greve: ventilador, controle e celular pedem férias DAS férias (sala; final: inversao_papeis)
+- [ ] parte 12 (05/01) — Arrumar a mala: ela não fecha porque a vó encheu de pote; o Pote da vizinha tenta ir junto (quarto; final: confissao)
+- [ ] parte 13 (06/01) — A casa quieta demais: os netos vão embora, ninguém comemora; o telefone toca (casa toda; final: final_feliz + gancho — "Carnaval é aqui, né, vó?")
 ### Avulsos (12:00 e 21:00; cada um com uma subtrama ou callback do arco)
 - [x] POV: a TV da vó fica ligada na novela pra ninguém (ep26-novela-da-vo; 13/12 12:00; sala; callback ep23 "plano B" + vó treinando a ceia; final: plano_falha; exp: abertura)
 - [x] POV: a vó falou pra visita "leva um pouquinho" (ep28-leva-um-pouquinho; 13/12 21:00; callback ep21 o Pote é da vizinha + "devolve na ceia"; final: virada_interna; exp: abertura)
@@ -99,7 +114,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] POV: a geladeira fez amigo secreto (virou o Arco 1, parte 3)
 - [ ] POV: a gelatina chegou e não para de tremer (o Ovo finalmente acha alguém mais nervoso que ele)
 - [x] POV: o neto abriu a geladeira e ficou só olhando (ep25-neto-olhando; 12/12 21:00; estilo 2D v2; final: loop)
-- [ ] POV: a vó ganhou uma geladeira nova (vira o Arco 2 "A Geladeira Nova", capítulos diários de 25/12 a 06/01)
+- [ ] POV: a vó ganhou uma geladeira nova (vira o Arco 3 "A Geladeira Nova"; adiado para fevereiro/2027, dono 21/12/2026)
 > 09/12/2026: ep14–16 ocupam 12/12 12:00/18:00/21:00. Pulei o Natal (publicar perto de 20–24/12) e o pote de margarina
 > (mesma premissa do ep13 "sorvete novo", 3 dias antes; fica para a semana que vem).
 > 10/12/2026: ep17–19 ocupam 13/12 12:00/18:00/21:00. Pulei de novo o Natal (perto de 20–24/12) e o pote de margarina
@@ -171,10 +186,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 
 ### Insights 21/12/2026 (Studio > Investigação; demanda provada no nicho, só a premissa; piadas e personagens nossos)
 > Prioridade para os avulsos de 26/12 em diante. Abrir com DOIS personagens já em disputa (recomendacoes.md, itens 1 e 2).
-- [ ] (insights) Os netos vão dormir na casa da vó e a casa começa a fazer barulho (sala à noite; geladeira, relógio e torneira discutem quem está roncando; os netos no escuro; "quando você dorme na casa da vó" 6,8 mi e 14 mi no nicho; final: inversao_papeis)
-- [ ] (insights) A vó pergunta "tá bom de comida?" e o prato enche sozinho (cozinha; neto x neta tentando passar comida um pro prato do outro; "comer na casa da vó" 15 mi e 17 mi; sem piada sobre corpo ou peso; final: plano_falha)
-- [ ] (insights) A mãe vem dar bronca e o neto se esconde atrás da vó (sala; a vó defende... até descobrir o que ele fez; bronca só falada, ninguém bate em ninguém; premissa com 10 mi; final: virada_interna; personagem novo Mãe, desenho e voz antes)
-- [ ] (insights) A água da geladeira da vó mora numa garrafa de refri e alguém não sabia (cozinha; neto x neta; objeto com segredo; sem marca; "água da geladeira da casa da vó" 1,2 mi, 15x)
+- [virou a parte 3 do Arco 2; não fazer como avulso] (insights) Os netos vão dormir na casa da vó e a casa começa a fazer barulho (sala à noite; geladeira, relógio e torneira discutem quem está roncando; os netos no escuro; "quando você dorme na casa da vó" 6,8 mi e 14 mi no nicho; final: inversao_papeis)
+- [virou a parte 4 do Arco 2; não fazer como avulso] (insights) A vó pergunta "tá bom de comida?" e o prato enche sozinho (cozinha; neto x neta tentando passar comida um pro prato do outro; "comer na casa da vó" 15 mi e 17 mi; sem piada sobre corpo ou peso; final: plano_falha)
+- [virou a parte 9 do Arco 2; não fazer como avulso] (insights) A mãe vem dar bronca e o neto se esconde atrás da vó (sala; a vó defende... até descobrir o que ele fez; bronca só falada, ninguém bate em ninguém; premissa com 10 mi; final: virada_interna; personagem novo Mãe, desenho e voz antes)
+- [virou a parte 5 do Arco 2; não fazer como avulso] (insights) A água da geladeira da vó mora numa garrafa de refri e alguém não sabia (cozinha; neto x neta; objeto com segredo; sem marca; "água da geladeira da casa da vó" 1,2 mi, 15x)
 - [ ] (insights) Subir na fila: "Quando dois netos disputam quem dorme no colchão da sala da vó" e "a tomada boa da sala" (já listados; mesma receita do ventilador: 2 netos + 1 objeto) — candidatos ao teste `exp: disputa-as-21` em 26/12 e 28/12
 
 ## Série semanal "Vó Raiz x Vó Moderna" (dono, 21/12/2026: aprovado) — toda quarta, 21:00, "Parte N"

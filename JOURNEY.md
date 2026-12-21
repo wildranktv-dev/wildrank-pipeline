@@ -431,3 +431,4 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Números: 66,5 mil views e +88 inscritos em 7 dias; 152 inscritos. "Continuaram a ver" lido em 14 Shorts (de 32% a 80%).
 - Aprendizado: só os Shorts com 70% ou mais no 1º segundo estouraram (9,3 a 16,7 mil em 48 h). Abertura com disputa segura mais que personagem se apresentando.
 - Mudou: nova regra de abertura em teste, teste do episódio mais forte às 21:00 e 4 temas "casa da vó" na fila. Arco 2 "Férias na casa da vó" aguarda o dono.
+- Dono aprovou no mesmo dia: Arco 2 "Férias na casa da vó", 13 capítulos de 25/12 a 06/01.

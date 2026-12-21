@@ -84,6 +84,12 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > — nunca aplicado sem o "sim" do dono; o resumo das 20:40 leva essas decisões a ele. Sem Chrome: usa a API/Metricool e
 > diz no relatório que o Studio ficou pendente. Relatório em `reports/<data>-insights-<canal>.md`.
 
+> **DECISÃO DO DONO 21/12/2026, fim da tarde ("pode seguir as recomendações", 2ª leitura de Insights da Geladeira):**
+> (1) **Arco 2 da Geladeira = "Férias na casa da vó"** (capítulos diários às 18:00, de 25/12 a 06/01; roteiro em
+> cartoon/STORY_BIBLE.md e topics-geladeira.md), no lugar de "A Geladeira Nova", que fica para fevereiro/2027.
+> (2) Os itens "Aplicar já" de recomendacoes.md (Geladeira) valem: 1ª fala em ação ou disputa, 1º quadro com dois
+> personagens, abertura variada, mais sala e cozinha, teste do episódio mais forte às 21:00 em 26 e 28/12 (3 por dia).
+
 > **DECISÕES DO DONO 21/12/2026 14:47 ("Pode aplicar todas as recomendações" dos agentes de Insights):**
 > (1) **Geladeira — série semanal "Vó Raiz x Vó Moderna"** (Shorts com "Parte N", uma parte por semana, toda quarta no
 > slot das 21:00; duas vós com jeitos opostos diante da mesma situação; personagens novos desenhados antes, voz nova no
@@ -352,7 +358,7 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
   "generic, repetitive or template-based" content. `cartoon/STORY_BIBLE.md` is now the series bible: read it before
   writing any episode; it wins over older habits in this file.
 - Daily chapter: every day the 18:00 episode is the next chapter of the running arc (topics-geladeira.md, Arc 1 "A Ceia
-  da Vó" 12–24/12, then Arc 2 "A Geladeira Nova"); 12:00 and 21:00 may be standalone but carry a subplot or callback.
+  da Vó" 12–24/12, then Arc 2 "Férias na casa da vó" 25/12–06/01, owner 21/12/2026; "A Geladeira Nova" moved to February 2027); 12:00 and 21:00 may be standalone but carry a subplot or callback.
   Characters remember earlier episodes. Each chapter resolves a small conflict AND opens a new question.
 - Every episode JSON declares "arc" (slug or "avulso"), "part" (arc chapters), "ending" (type from the bible), "scene",
   and gives every spoken line a "tone" (acting direction for Eleven v3: excited, whispers, shouts, sarcastic, nervous,
