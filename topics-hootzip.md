@@ -62,15 +62,15 @@ Duel slots (Metricool time = slot − 4 h since 17/12 night, owner; privacy priv
 - [x] hz13 Polar Bear vs Grizzly (21/12 21:00; verdict: at the Kaktovik bone pile the grizzly usually wins, on the sea ice it's her world; twist: the 2006 Banks Island hybrid splits Zip's lunch; promised next: Lion vs Gorilla, Zip bet on the lion) (36k in 1 day)
 - [x] hz14 Lion vs Gorilla (22/12 16:00; verdict: in open country probably the lion, they'd almost never meet — lions stay out of wet tropical forest; gag: the 'king of the jungle' doesn't do jungle, the lioness corrects 'born hunter', Zip WINS for the first time and the lionesses take his lunch; promised next: Orca vs Great White, Zip bet on the shark) (699k)
 - [x] hz15 Orca vs Great White Shark (23/12 16:00; no fight: 165 tagged white sharks at SE Farallon left within minutes when orcas came, up to a year away — Jorgensen et al. 2019; verdict: the orca; gag: 'dentist appointment', Zip's orca costume 'for safety' scares his own shark off for another year; promised next: Mantis Shrimp vs Crab, Zip bet on the crab)
-- [ ] Mantis Shrimp vs Crab (small-animal surprise, the format that won our old Shorts) — PROMISED by hz15 (24/12 16:00), Zip bet on the crab
-- [ ] Komodo Dragon vs King Cobra (added 20/12: giants with search demand, Asia; both new drawings)
+- [x] hz16 Mantis Shrimp vs Crab (24/12 16:00; verdict: the mantis shrimp, IF the crab stays; twist: the crab drops a claw to escape and regrows it in ~3 molts; gag: 'are you CRUNCHY?', Zip blinks and misses the fight, the crab runs off with Zip's lunch, a BOO makes Zip drop his own tail; promised next: Komodo Dragon vs King Cobra, Zip bet on the cobra again)
+- [ ] Komodo Dragon vs King Cobra — PROMISED by hz16 (25/12 16:00), Zip bet on the cobra (added 20/12: giants with search demand, Asia; both new drawings)
 - [ ] Elephant vs Rhino (added 20/12: two land giants; elephant drawing exists in design_powers)
-- [ ] Kangaroo vs Ostrich (added 20/12: kick vs kick, a fun 'it depends')
 - [ ] Lion vs Spotted Hyena (weekly review 20/12: famous rivals with documented real clashes over kills — the "giants everyone knows" pattern of Polar Bear vs Hippo; lion + hyena drawings exist)
 - [ ] Amur Tiger vs Brown Bear (weekly review 20/12: real encounters documented in the Russian Far East, both ways; tiger + bear drawings exist)
 - [ ] Saltwater Crocodile vs Bull Shark (weekly review 20/12: documented in northern Australian rivers; "croc vs shark" giant matchup; croc drawing exists)
 - [ ] Jaguar vs Green Anaconda (weekly review 20/12: jaguars are documented anaconda predators in the Pantanal; the "it depends on water" twist must be new, not hz11's)
 - [ ] Elephant vs Hippo (weekly review 20/12: the two heaviest land animals; real standoffs at waterholes; check the hippo jokes don't repeat hz01/hz04/hz07)
+- [ ] Kangaroo vs Ostrich (added 20/12: kick vs kick, a fun 'it depends')
 (Weekly review 20/12: queue = 9. Bird and small-animal duels stay behind the giants: Eagle vs Owl and Badger vs Cobra are the bottom of the duels.)
 
 Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bite Force vs a Car Door" 61M),

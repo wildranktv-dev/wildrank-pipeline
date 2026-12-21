@@ -899,3 +899,14 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   Weakest retention: uva-passa p7 44% viewed (5 voices in 2 places: kitchen and fridge) -> arc chapters keep 3–4 voices on screen.
 - **Decision 21/12:** 12:00 neto + neta around one object with a secret (guarda-roupa; new place: the vó's bedroom; callback to the sacola hit); 18:00 Ceia p11 with 4 voices, truth-first title and the
   asterisks of p2–p3 finally paid; 21:00 Tia x vó in a dispute (louça). Two of three are "two people in a dispute", to read the new exp by 24/12.
+
+## Hoot & Zip — 2026-12-21 (daily run: hz16 for 24/12)
+- Sources: hootzip_velocity.csv (public counts 21/12 ~12:26 UTC), Metricool YTEV01 (27 subscribers, +1). No Chrome: "continued watching" last read 18/12.
+- **Nothing new went public since 18/12 (21:10 BRT)**: 7 Shorts wait private for the PT track (Thor vs Doom, Jaguar vs Caiman, Rhino vs Hippo, Gorilla vs Tiger, Croc vs Alligator,
+  Wolf vs Hyena, Gorilla vs Anaconda); Falcon vs Cheetah and Polar Bear vs Grizzly join them today. The audio task is still disabled (device_absent).
+- Polar Bear vs Hippo has **stopped growing: 555 at 89 h, +4 in the last 24 h** (472 at 48 h). Its burst was hours 24-65. Lifetime views/h now 6.2, still ~10x the duel median (0.6/h, n = 5).
+- exp: first frame: the only public episode (Eagle vs Owl) closed 48 h at **18 views, the lowest of the 5 duels** (Hippo-Croc 103, Badger-Cobra 53, Gorilla-Grizzly 62, Polar-Hippo 472).
+  n = 1 and a bird duel, so no verdict: it needs 3 public duels and a Studio read of "continued watching" against the 19-20% baseline.
+- **Decision 21/12:** (1) one new duel per run while the backlog exists (only the 16:00 slot is open from 22/12; coverage is 3 days); (2) keep the promised order (Komodo vs King Cobra next), then the
+  famous giants of the weekly review go ahead of Kangaroo vs Ostrich; (3) when the PT task returns, ask the owner to spread the overdue Shorts (max 3 a day) instead of releasing 9 at once: each one
+  needs its own test in the feed, and the first-frame experiment can only be read if they don't compete with each other.

@@ -417,3 +417,10 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
   perderam o horário e seguem privados; Gorila vs Tigre também. Dono avisado.
 - Números: Urso-polar vs Hipopótamo 551 views em 65 h (8,5 por hora), ainda subindo; mediana dos duelos 0,7 por hora.
 - Aprendizado: a trava "sem áudio PT não publica" protege o canal, mas depende de um computador ligado; sem ele, o canal fica 2 dias sem Short novo.
+
+### 21/12/2026 — Hoot & Zip (produção diária)
+- Agendado (privado até o áudio em português): Tamarutaca vs Caranguejo (24/12 16:00).
+- Desenhos novos: caranguejo (garras que abrem, soltam e crescem de novo), tamarutaca-pavão refeita (dois porretes, olhos grandes), rabo solto do Zip e o canto do aquário no estúdio.
+- Números: 27 inscritos (+1). Urso-polar vs Hipopótamo parou em 555 views (89 h). Águia vs Coruja fechou 48 h com 18, o duelo mais fraco.
+- Problema: nada novo público desde 18/12 à noite; 7 Shorts privados esperando a faixa em português (9 até o fim do dia). A tarefa do áudio segue suspensa (computador ausente).
+- Aprendizado: o único estouro cresceu entre 24 e 65 h e depois parou; sem Shorts novos públicos o canal não tem o que aprender nem o que mostrar.
