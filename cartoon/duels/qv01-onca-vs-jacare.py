@@ -136,7 +136,7 @@ def s_pounce(c, t, u, dt, b, K):
         q = P.back_out((u - 0.62) / 0.06)
         P.boom(c, K, "DENTES", 572, 770, 62 * max(0.1, q), 0.05, GREEN)
         line(c, [(590, 790), (594, 855)], 9, 360, GREEN); shape(c, [(576, 850), (612, 850), (594, 882)], GREEN, 2, 361)
-        P.boom(c, K, "ELA MORDE AQUI", 290, 680, 62 * max(0.1, q), -0.04, P.RED)
+        P.boom(c, K, "ELA MORDE AQUI", 316, 680, 62 * max(0.1, q), -0.04, P.RED)
         line(c, [(330, 705), (392, 842)], 9, 362, P.RED); shape(c, [(372, 846), (410, 830), (404, 874)], P.RED, 2, 363)
 
 
