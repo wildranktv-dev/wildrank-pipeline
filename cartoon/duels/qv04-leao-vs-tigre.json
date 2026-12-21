@@ -1,0 +1,134 @@
+{
+ "slug": "qv04-leao-vs-tigre",
+ "title": "O tigre é maior. Mas o leão nunca vem sozinho #shorts",
+ "description_pt": "Leão vs tigre: quem venceria? Um contra um, a balança pesa para um lado. Mas o leão chegou com a família.\n\nOs fatos:\n• O tigre é o maior felino do mundo: o tigre-siberiano (amur) macho chega a cerca de 300 kg e pode pular de 5,5 a 6 m (Smithsonian's National Zoo; BBC Wildlife).\n• Leão macho: 150 a 250 kg; o rugido se ouve a até 8 km (Smithsonian's National Zoo).\n• Leões vivem em grupos de fêmeas aparentadas; as fêmeas são as principais caçadoras. Tigres vivem sozinhos e evitam uns aos outros fora da época de acasalamento (Smithsonian's National Zoo; Live Science).\n• Na natureza, quase nunca se encontram: o tigre vive nas florestas da Ásia, o leão nas savanas da África, e a Índia é o único país com os dois soltos (Live Science; BBC Wildlife).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "reversal",
+ "note": "Quem Venceria? #4 (22/12/2026 18:00). exp: abertura-bicho (o leão abre ameaçando, rugindo na cara do tigre). Final com reviravolta (a família do leão) e o Zeca tentando trocar a aposta. Sem fala ao público.",
+ "exp": [
+  "abertura-bicho"
+ ],
+ "sources": [
+  "Smithsonian's National Zoo, 'Just how big are tigers?': Amur males up to 660 lb (~300 kg); a tiger can jump roughly 18-20 feet",
+  "Smithsonian's National Zoo, African lion: males 330-550 lb (150-250 kg); females are the primary hunters; roars heard up to 5 miles (8 km)",
+  "BBC Wildlife (Discover Wildlife), tiger vs lion differences: the tiger is the largest cat; tigers are solitary, lions live in prides; 'Can tigers and lions co-exist?': India is the only country with both in the wild",
+  "Live Science, 'What's the difference between a lion and a tiger?': lions in social groups, tigers avoid each other except to breed; tigers in Asian forests, lions in African savannas; unlikely to meet in the wild"
+ ],
+ "facts": [
+  "Male Amur tigers reach about 300 kg; male lions 150-250 kg (Smithsonian).",
+  "A lion's roar carries up to 8 km (Smithsonian).",
+  "A tiger can jump roughly 5.5-6 m (Smithsonian).",
+  "Lions live in groups and the females are the main hunters; tigers live alone (Smithsonian, Live Science).",
+  "India is the only country with both in the wild (BBC Wildlife)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "lion": {
+   "voice_id": "29vD33N1CtxCmqQRPOHJ",
+   "speed": 1.04
+  },
+  "tiger": {
+   "voice_id": "2EiwWnXFnvU5JabPnv8n",
+   "speed": 1.08
+  },
+  "lioness": {
+   "voice_id": "jsCqWAovK2LkecY7zXl4",
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "lion",
+   "tone": "proud, threatening",
+   "text": "Um contra um? Eu NUNCA ando sozinho.",
+   "text_pt": "Um contra um? Eu NUNCA ando sozinho."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Aí sim! Meu lanche tá no LEÃO!",
+   "text_pt": "Aí sim! Meu lanche tá no LEÃO!"
+  },
+  {
+   "who": "tiger",
+   "tone": "whispers, smug",
+   "text": "Sozinho, eu sou o MAIOR gato do mundo.",
+   "text_pt": "Sozinho, eu sou o MAIOR gato do mundo."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "É verdade. Tigre-siberiano: até trezentos quilos. Leão: até duzentos e cinquenta.",
+   "text_pt": "É verdade. Tigre-siberiano: até trezentos quilos. Leão: até duzentos e cinquenta."
+  },
+  {
+   "who": "lion",
+   "tone": "shouts, proud",
+   "text": "Mas o meu rugido se ouve a OITO quilômetros!",
+   "text_pt": "Mas o meu rugido se ouve a OITO quilômetros!"
+  },
+  {
+   "who": "tiger",
+   "tone": "sighs, unimpressed",
+   "text": "E eu pulo quase seis metros. Ouvi daqui.",
+   "text_pt": "E eu pulo quase seis metros. Ouvi daqui."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "Corujão... e aquele \"nunca ando sozinho\"?",
+   "text_pt": "Corujão... e aquele \"nunca ando sozinho\"?"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Leões vivem em grupo. Tigres, quase sempre sozinhos.",
+   "text_pt": "Leões vivem em grupo. Tigres, quase sempre sozinhos."
+  },
+  {
+   "who": "lioness",
+   "tone": "sweetly, mischievously",
+   "text": "Oi, amor. Quem caça na família somos NÓS.",
+   "text_pt": "Oi, amor. Quem caça na família somos NÓS."
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, dramatically",
+   "text": "Um contra um: o tigre. Contra a família inteira... ninguém aposta.",
+   "text_pt": "Um contra um: o tigre. Contra a família inteira... ninguém aposta."
+  },
+  {
+   "who": "tiger",
+   "tone": "deadpan",
+   "text": "Relaxa. Eu moro na Ásia.",
+   "text_pt": "Relaxa. Eu moro na Ásia."
+  },
+  {
+   "who": "zip",
+   "tone": "whining, hopeful",
+   "text": "Posso trocar minha aposta pra FAMÍLIA?",
+   "text_pt": "Posso trocar minha aposta pra FAMÍLIA?"
+  }
+ ],
+ "module": "cartoon/duels/qv04-leao-vs-tigre.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "lion": "LEÃO",
+  "tiger": "TIGRE",
+  "lioness": "LEOA"
+ }
+}

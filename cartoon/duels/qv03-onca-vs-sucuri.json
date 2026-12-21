@@ -1,0 +1,134 @@
+{
+ "slug": "qv03-onca-vs-sucuri",
+ "title": "Onça vs sucuri: cada uma pode virar o almoço da outra #shorts",
+ "description_pt": "Onça vs sucuri: quem venceria? A sucuri caiu do galho bem em cima do almoço. O problema: o almoço era ela.\n\nOs fatos:\n• Sucuri-verde: até cerca de 9 m e 250 kg; as fêmeas são bem maiores que os machos. Olhos e narinas ficam no topo da cabeça, para ver e respirar nadando. Ela pode derrubar presas grandes, inclusive onças (Smithsonian's National Zoo).\n• A onça tem sucuris no cardápio, junto com jacarés e tartarugas, e usa a mordida para perfurar o crânio das presas (Panthera).\n• Onças do Pantanal são as maiores: os machos têm em média 100 kg (Animal Diversity Web, Universidade de Michigan).\n• Em outubro de 2025, no Parque Estadual Encontro das Águas (Pantanal, MT), a onça Âmbar venceu uma sucuri; registro do fotógrafo Fabiano Oliveira (O Globo).\n\nNo papel, depende de onde a briga começa: em terra, vantagem da onça; no rio fundo, da sucuri.\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "rounds",
+ "note": "Quem Venceria? #3 (22/12/2026 12:00). exp: abertura-bicho (a sucuri abre, caindo do galho na frente da onça). Final rodada por rodada com placar. Sem fala ao público.",
+ "exp": [
+  "abertura-bicho"
+ ],
+ "sources": [
+  "Smithsonian's National Zoo & Conservation Biology Institute, green anaconda: up to 30 ft (9 m) and 550 lb (250 kg); females considerably larger; eyes and nostrils on top of the head to see and breathe while swimming; can take down large prey, including jaguars",
+  "Panthera, jaguar: diet includes large aquatic reptiles such as crocodilians, turtles and anacondas; powerful jaws pierce the skulls of prey",
+  "Animal Diversity Web (University of Michigan), Panthera onca: 68-136 kg; largest in the Brazilian Pantanal, males average 100 kg, females 76 kg",
+  "O Globo (20/10/2025) via Meteored and O Antagonista: jaguar Amber defeats a sucuri at Parque Estadual Encontro das Aguas, Pantanal, 18/10/2025, photographed by Fabiano Oliveira; O Antagonista (2026): a yellow anaconda fell from a branch in front of a jaguar in the Pantanal (guide Duda Fernandes Falcao)"
+ ],
+ "facts": [
+  "Green anacondas reach about 9 m and 250 kg; eyes and nostrils on top of the head; can take down jaguars (Smithsonian).",
+  "Jaguars eat anacondas and pierce the skulls of prey (Panthera).",
+  "Pantanal jaguar males average 100 kg (ADW).",
+  "October 2025, Pantanal: the jaguar Amber defeated an anaconda (O Globo)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "jaguar": {
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "speed": 1.06
+  },
+  "anaconda": {
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "anaconda",
+   "tone": "gasps, embarrassed",
+   "text": "Opa! Caí do galho... bem em cima do almoço!",
+   "text_pt": "Opa! Caí do galho... bem em cima do almoço!"
+  },
+  {
+   "who": "jaguar",
+   "tone": "laughs, mischievously",
+   "text": "Almoço? Querida, o almoço aqui é VOCÊ.",
+   "text_pt": "Almoço? Querida, o almoço aqui é VOCÊ."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Meu lanche tá na SUCURI! Cobra grande ganha TUDO!",
+   "text_pt": "Meu lanche tá na SUCURI! Cobra grande ganha TUDO!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Grande ela é. Sucuri-verde: até duzentos e cinquenta quilos.",
+   "text_pt": "Grande ela é. Sucuri-verde: até duzentos e cinquenta quilos."
+  },
+  {
+   "who": "anaconda",
+   "tone": "whispers, proud",
+   "text": "E eu engulo inteiro. Até... onça.",
+   "text_pt": "E eu engulo inteiro. Até... onça."
+  },
+  {
+   "who": "hoot",
+   "tone": "serious",
+   "text": "É sério. O Zoológico Smithsonian diz que ela pode derrubar uma onça.",
+   "text_pt": "É sério. O Zoológico Smithsonian diz que ela pode derrubar uma onça."
+  },
+  {
+   "who": "jaguar",
+   "tone": "shouts, offended",
+   "text": "E eu como SUCURI! Tá no meu cardápio!",
+   "text_pt": "E eu como SUCURI! Tá no meu cardápio!"
+  },
+  {
+   "who": "zip",
+   "tone": "confused, shouts",
+   "text": "Pera. Uma come a OUTRA?!",
+   "text_pt": "Pera. Uma come a OUTRA?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Rodada um, em terra: a onça morde a cabeça. Ponto pra ONÇA.",
+   "text_pt": "Rodada um, em terra: a onça morde a cabeça. Ponto pra ONÇA."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Rodada dois, no rio fundo: ela respira pelo topo da cabeça. Ponto pra SUCURI.",
+   "text_pt": "Rodada dois, no rio fundo: ela respira pelo topo da cabeça. Ponto pra SUCURI."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Rodada três, a vida real: Pantanal, outubro de 2025. A onça venceu.",
+   "text_pt": "Rodada três, a vida real: Pantanal, outubro de 2025. A onça venceu."
+  },
+  {
+   "who": "anaconda",
+   "tone": "whining, sighs",
+   "text": "Eu só tava cochilando no galho...",
+   "text_pt": "Eu só tava cochilando no galho..."
+  },
+  {
+   "who": "zip",
+   "tone": "crying, dramatically",
+   "text": "E o meu lanche caiu JUNTO!",
+   "text_pt": "E o meu lanche caiu JUNTO!"
+  }
+ ],
+ "module": "cartoon/duels/qv03-onca-vs-sucuri.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "jaguar": "ONÇA",
+  "anaconda": "SUCURI"
+ }
+}

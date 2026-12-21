@@ -1,0 +1,127 @@
+{
+ "slug": "qv05-orca-vs-tubarao-branco",
+ "title": "Quanto tempo o tubarão-branco some quando a orca aparece? #shorts",
+ "description_pt": "Orca vs tubarão-branco: quem venceria? A resposta da ciência é estranha: quase não teve briga. O tubarão fez as malas.\n\nOs fatos:\n• Tubarão-branco adulto: até cerca de 6,4 m e 2 toneladas (NOAA Fisheries).\n• Orca: até cerca de 9,8 m (NOAA Fisheries).\n• Na ilha Southeast Farallon, na Califórnia, cientistas marcaram 165 tubarões-brancos entre 2006 e 2013. Quando as orcas apareciam, os tubarões começavam a ir embora em minutos e só voltavam na temporada seguinte, até um ano depois (Jorgensen et al., Scientific Reports, 2019; Monterey Bay Aquarium).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "quiz",
+ "note": "Quem Venceria? #5 (23/12/2026 12:00). exp: abertura-bicho (o tubarão abre fugindo com a mala: o final primeiro). Final em quiz; o Corujão pergunta ao público dentro da história (1 em 3: qv01 e qv05).",
+ "exp": [
+  "abertura-bicho"
+ ],
+ "sources": [
+  "NOAA Fisheries, white shark species page: up to 21 feet (adult) and up to 4,500 pounds",
+  "NOAA Fisheries, killer whale species page: up to 32 feet (about 9.8 m)",
+  "Jorgensen S.J. et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9: 6153; Monterey Bay Aquarium press release via ScienceDaily (16/04/2019): 165 white sharks tagged at Southeast Farallon Island 2006-2013; after orca visits the sharks left within minutes and did not return until the next season (up to a year)"
+ ],
+ "facts": [
+  "White sharks reach about 6.4 m and 2 tonnes (NOAA).",
+  "Orcas reach about 9.8 m (NOAA).",
+  "165 white sharks tagged at Southeast Farallon, 2006-2013.",
+  "When orcas showed up, the sharks left within minutes and stayed away up to a year (Scientific Reports, 2019)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "orca": {
+   "voice_id": "GBv7mTt0atIp3Br8iCZE",
+   "speed": 1.04
+  },
+  "shark": {
+   "voice_id": "yoZ06aMxZJJ28mfd3POQ",
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "shark",
+   "tone": "nervous, whispers",
+   "text": "Eu fugi. E só volto no ano que vem.",
+   "text_pt": "Eu fugi. E só volto no ano que vem."
+  },
+  {
+   "who": "orca",
+   "tone": "cheerfully",
+   "text": "Ué, vizinho! Eu só vim dar um oi!",
+   "text_pt": "Ué, vizinho! Eu só vim dar um oi!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Tubarão-branco! Olha os DENTES! Meu lanche tá no TUBARÃO!",
+   "text_pt": "Tubarão-branco! Olha os DENTES! Meu lanche tá no TUBARÃO!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Tubarão-branco: até seis metros e meio. Orca: quase dez.",
+   "text_pt": "Tubarão-branco: até seis metros e meio. Orca: quase dez."
+  },
+  {
+   "who": "shark",
+   "tone": "offended, shouts",
+   "text": "Tamanho não é DOCUMENTO!",
+   "text_pt": "Tamanho não é DOCUMENTO!"
+  },
+  {
+   "who": "hoot",
+   "tone": "serious",
+   "text": "Na Califórnia, cientistas puseram etiqueta em cento e sessenta e cinco tubarões.",
+   "text_pt": "Na Califórnia, cientistas puseram etiqueta em cento e sessenta e cinco tubarões."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Quando as orcas apareciam, os tubarões iam embora em MINUTOS.",
+   "text_pt": "Quando as orcas apareciam, os tubarões iam embora em MINUTOS."
+  },
+  {
+   "who": "shark",
+   "tone": "nervous, fast",
+   "text": "Lembrei que tenho um compromisso. Em OUTRO oceano.",
+   "text_pt": "Lembrei que tenho um compromisso. Em OUTRO oceano."
+  },
+  {
+   "who": "hoot",
+   "tone": "mischievously, to the camera",
+   "text": "Valendo! Quanto tempo eles ficavam longe? Um dia, um mês... ou até um ano?",
+   "text_pt": "Valendo! Quanto tempo eles ficavam longe? Um dia, um mês... ou até um ano?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Um dia! Fechado!",
+   "text_pt": "Um dia! Fechado!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, dramatically",
+   "text": "Até UM ANO. Veredito: a orca. Sem nem encostar.",
+   "text_pt": "Até UM ANO. Veredito: a orca. Sem nem encostar."
+  },
+  {
+   "who": "zip",
+   "tone": "whining",
+   "text": "E o meu lanche foi na mala dele!",
+   "text_pt": "E o meu lanche foi na mala dele!"
+  }
+ ],
+ "module": "cartoon/duels/qv05-orca-vs-tubarao-branco.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "orca": "ORCA",
+  "shark": "TUBARÃO"
+ }
+}
