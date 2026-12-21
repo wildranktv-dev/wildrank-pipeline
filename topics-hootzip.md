@@ -85,7 +85,7 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [ ] Humano vs animal: quem ganha no cabo de guerra? (números reais de força)
 - [ ] Quantas pessoas para vencer um gorila no cabo de guerra?
 ## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
-- [ ] 27/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz)
-- [ ] 03/01: "Torneio: 8 animais brasileiros, quem vence?"
+- [ ] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz)
+- [ ] 02/01: "Torneio: 8 animais brasileiros, quem vence?"
 ## Insights 21/12 — duelos com demanda comprovada (priorizar)
 - [ ] Onça vs sucuri · [ ] Tamanduá-bandeira vs onça · [ ] Leão vs tigre · [ ] Orca vs tubarão-branco · [ ] Sucuri vs jacaré · [ ] Urso-de-kodiak vs tigre

@@ -170,10 +170,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] Quando a vó manda todo mundo vestir branco e o neto só tem a camiseta do time (verdade; sala; neto x vó; sem marca nem time real na tela; final: virada_interna)
 
 ## Série semanal "Vó Raiz x Vó Moderna" (dono, 21/12/2026: aprovado) — toda quarta, 21:00, "Parte N"
-- [ ] Parte 1 — 24/12 (quarta): a ceia (vó raiz faz tudo do zero; vó moderna encomenda e tira foto)
-- [ ] Parte 2 — 31/12: a virada (lentilha e romã x lista de metas no celular)
-- [ ] Parte 3 — 07/01: a geladeira (pote de sorvete com feijão x tudo etiquetado)
-- [ ] Parte 4 — 14/01: o neto doente (chá e canja x aplicativo e delivery)
+- [ ] Parte 1 — 23/12 (quarta): a ceia (vó raiz faz tudo do zero; vó moderna encomenda e tira foto)
+- [ ] Parte 2 — 30/12: a virada (lentilha e romã x lista de metas no celular)
+- [ ] Parte 3 — 06/01: a geladeira (pote de sorvete com feijão x tudo etiquetado)
+- [ ] Parte 4 — 13/01: o neto doente (chá e canja x aplicativo e delivery)
 ## Vídeo longo semanal (domingo 16:00, 8–15 min) — aprovado 21/12/2026
-- [ ] 25/12 (especial, quinta) A Ceia da Vó completa (tarefa já agendada)
-- [ ] 28/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas"
+- [ ] 25/12 (especial, sexta) A Ceia da Vó completa (tarefa já agendada)
+- [ ] 27/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas"
