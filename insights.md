@@ -910,3 +910,7 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - **Decision 21/12:** (1) one new duel per run while the backlog exists (only the 16:00 slot is open from 22/12; coverage is 3 days); (2) keep the promised order (Komodo vs King Cobra next), then the
   famous giants of the weekly review go ahead of Kangaroo vs Ostrich; (3) when the PT task returns, ask the owner to spread the overdue Shorts (max 3 a day) instead of releasing 9 at once: each one
   needs its own test in the feed, and the first-frame experiment can only be read if they don't compete with each other.
+
+## 21/12/2026 — Insights do Canal (1ª leitura do Studio)
+- Geladeira: 99,7% do público é novo e 47,9% do tempo é na TV -> decisões: premissas de família que todo mundo reconhece, legível na TV, ganchos para voltar, 1ª fala no meio da ação (retenção 59,9% < 70%). Ver recomendacoes.md.
+- Quem Venceria?: nicho brasileiro com demanda enorme por onça, "o único animal que...", "escolha N animais", humano vs animal -> priorizar esses duelos. Ver recomendacoes.md.
