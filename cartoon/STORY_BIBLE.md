@@ -146,3 +146,11 @@ horários de 12:00 e 21:00, sempre com uma subtrama ou callback do arco em andam
   é flagrado e solta, a vó aparece na porta e leva alguém, um ameaça o outro e a vítima se encolhe, alguém sai de cena.
 - Toda fala que diz ou pede uma ação ganha `"acao"` (lista em SHOTS.md "Ações"); a referência de movimento é o Short da
   Rafaella Tuma (youtube.com/shorts/nAzhC3dWf84): movimento rápido e inclinado, amassado ao chegar, corpo com corpo.
+
+## Falar com o público e ideias do público (dono, 21/12/2026)
+- De vez em quando (no máximo 1 em cada 3 episódios) um personagem quebra a quarta parede: para, olha para a câmera e fala
+  com quem assiste, no jeito dele (o Ovo nervoso pergunta "e aí, você contaria pra vó?"; o Limão resmunga "fala aí embaixo
+  o que você ia fazer"). Faz parte da cena, não é anúncio. Nunca "comenta 1 se...".
+- O personagem pode pedir ideias ("me conta que comida você quer ver aqui na geladeira"). A revisão semanal escolhe a ideia
+  com mais curtidas que caiba nas regras da casa e ela vira episódio com crédito ("ideia de @fulano"); no máximo 1 em cada
+  4–5 episódios; o resto continua sendo as nossas histórias e arcos. Registro em ideias-publico.md.

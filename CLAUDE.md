@@ -1,5 +1,33 @@
 # Wild Rank pipeline — rules for every production run
 
+> **CANAL BRASILEIRO (dono, 21/12/2026 12:32; "pode seguir" 12:37):** o Hoot & Zip deixa de ser em inglês e vira um canal
+> BRASILEIRO como a Geladeira da Vó. Nome novo **"Quem Venceria?"** (recomendado e aceito; o dono pode trocar). Duelos de
+> animais com ÁUDIO PRINCIPAL EM PORTUGUÊS (sem faixa dublada, sem trabalho dobrado). Os apresentadores viram o **Professor
+> Corujão** (a coruja séria) e a **Lagartixa Zica** (a zoeira que sempre aposta errado). Episódio: `"language": "pt"` no JSON
+> -> duel.yml grava `text_pt` direto e solta `<slug>_pt.mp4` (sem _en.mp4, sem _pt_audio.m4a); `"handle"` = @ do canal na tela.
+> Título em português com as palavras de busca ("Onça vs Jacaré: quem venceria? #shorts"), descrição e fontes em português,
+> "Personagens e animação originais; vozes geradas por IA.", categoria FILM_ANIMATION, madeForKids false, publicado PÚBLICO
+> no horário real. Não há mais etapa de áudio: as regras MASTER RULE / TIMING / FIRST COMMENT de inglês + faixa PT abaixo
+> ficam só como histórico. Todos os vídeos antigos (inglês) ficaram PRIVADOS em 21/12; o dono autorizou apagar de vez depois
+> de ~7 dias com o canal novo rodando (confirmar com ele antes de apagar). A tarefa "áudio em português" foi desligada em
+> 21/12; os posts em inglês do Metricool viraram rascunho. Tudo é refeito no formato brasileiro (duelos antigos podem voltar
+> como roteiros novos em português, nunca re-upload).
+> Produtos do dono (Hub de IA, "o Patrão"): NÃO entram na Geladeira nem no Quem Venceria? (público família); ficam para um
+> canal próprio de tecnologia no futuro (dono, 21/12/2026).
+
+> **PÚBLICO NA HISTÓRIA (dono, 21/12/2026, os dois canais):** de vez em quando um personagem para, olha para a câmera e fala
+> com quem assiste, DENTRO da história (ex.: o Ovo pergunta o que a pessoa acha, pede um tema para a próxima vez).
+> No máximo 1 em cada 3 episódios, no fim ou numa pausa natural, na voz e no jeito do personagem; nunca "comenta 1 se...",
+> nunca promessa falsa. **Ideias do público viram episódio de verdade:** o personagem pede ideias; a revisão semanal lê os
+> comentários e escolhe a ideia com MAIS CURTIDAS que caiba nas regras da casa (limpa, sem marcas, sem pessoas reais); ela
+> vira episódio com crédito na tela e na descrição ("ideia de @fulano"). Mistura: no máximo 1 em cada 4–5 episódios é ideia
+> do público; o resto segue as nossas histórias e arcos. Registro em `ideias-publico.md`.
+
+> **PLAYLISTS TODA SEMANA (dono, 21/12/2026):** além da checagem diária, a revisão semanal de domingo reorganiza as
+> playlists dos dois canais: nome com as palavras que as pessoas buscam, descrição de 1–2 linhas com essas palavras,
+> episódios em ordem, playlists novas para séries/temas que surgiram, seções da página inicial atualizadas. Registrar em
+> growth-log.md.
+
 > **MASTER RULE (owner, 14/12/2026) — Hoot & Zip:** every video goes up with ENGLISH as the original language
 > ("Idioma do vídeo: Inglês" in Studio) AND ALWAYS gets our PORTUGUESE (Brasil) audio track `<slug>_pt_audio.m4a`
 > (character voices), replacing YouTube's generic automatic Portuguese dub. Review it every time.

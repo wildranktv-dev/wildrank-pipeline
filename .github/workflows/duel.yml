@@ -38,6 +38,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           ep="${{ github.event.inputs.episode }}"
+          # "language": "pt" in the episode JSON (owner, 21/12/2026: the channel is now Brazilian, "Quem Venceria?"):
+          # Portuguese is the MAIN audio (text_pt voiced directly, Portuguese captions); no English video, no dub step.
+          EPLANG=$(python -c "import json;print(json.load(open('$ep')).get('language','en'))")
+          mkdir -p aud
+          if [ "$EPLANG" = "pt" ]; then
+            python -c "import json;e=json.load(open('$ep'));e['lines']=[dict(l,text=l.get('text_pt',l.get('text',''))) if l.get('who') else l for l in e['lines']];json.dump(e,open('aud/ep_main.json','w'),ensure_ascii=False)"
+            ep=aud/ep_main.json
+          fi
+          echo "EPLANG=$EPLANG" >> "$GITHUB_ENV"; echo "EP=$ep" >> "$GITHUB_ENV"
           slug=$(python -c "import json;print(json.load(open('$ep'))['slug'])")
           echo "SLUG=$slug" >> "$GITHUB_ENV"; echo "TAG=${{ github.event.inputs.release }}" >> "$GITHUB_ENV"
           mkdir -p aud
@@ -51,15 +60,17 @@ jobs:
       - name: Render
         run: |
           mkdir -p out
-          python cartoon/duel2d.py "${{ github.event.inputs.episode }}" aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav out/${SLUG}_en.mp4 en | tail -3
-          ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -vf "fps=1/2,scale=180:-1,tile=8x4" -frames:v 1 out/${SLUG}_grid.jpg
+          python cartoon/duel2d.py "$EP" aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav out/${SLUG}_${EPLANG}.mp4 $EPLANG | tail -3
+          ffmpeg -loglevel error -y -i out/${SLUG}_${EPLANG}.mp4 -vf "fps=1/2,scale=180:-1,tile=8x4" -frames:v 1 out/${SLUG}_grid.jpg
       - name: Portuguese audio track
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           GH_TOKEN: ${{ github.token }}
         run: |
           af="${{ github.event.inputs.audio_from }}"
-          if [ -n "$af" ] && gh release download "${af%%/*}" -p "${af#*/}_pt_audio.m4a" -D /tmp/ptprev 2>/dev/null; then
+          if [ "$EPLANG" = "pt" ]; then
+            :  # Portuguese is already the main audio
+          elif [ -n "$af" ] && gh release download "${af%%/*}" -p "${af#*/}_pt_audio.m4a" -D /tmp/ptprev 2>/dev/null; then
             cp /tmp/ptprev/${af#*/}_pt_audio.m4a out/${SLUG}_pt_audio.m4a  # never pay TTS twice
           else
           python cartoon/dub_pt.py "${{ github.event.inputs.episode }}" aud/${SLUG}_timeline.json out/${SLUG}_en.sfx.wav out/${SLUG}_en.mp4 out/${SLUG}_pt_audio.m4a aud/pt
@@ -68,17 +79,18 @@ jobs:
           END=$(python -c "import json;print(json.load(open('${{ github.event.inputs.episode }}')).get('end_at',''))")
           if [ -n "$END" ]; then
             ST=$(python -c "print(round($END-0.3,2))"); VF=$(python -c "print(round($END+0.3,2))"); TT=$(python -c "print(round($END+0.8,2))")
-            ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -t $END -vf "tpad=stop_mode=clone:stop_duration=0.8,fade=t=out:st=$VF:d=0.5" -af "apad=pad_dur=0.8,afade=t=out:st=$ST:d=1.1" -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 160k -t $TT out/cut.mp4 && mv out/cut.mp4 out/${SLUG}_en.mp4
-            ffmpeg -loglevel error -y -i out/${SLUG}_pt_audio.m4a -t $END -af "apad=pad_dur=0.8,afade=t=out:st=$ST:d=1.1" -c:a aac -b:a 160k -t $TT out/cut.m4a && mv out/cut.m4a out/${SLUG}_pt_audio.m4a
-            ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -vf "fps=1/2,scale=180:-1,tile=8x4" -frames:v 1 out/${SLUG}_grid.jpg
+            ffmpeg -loglevel error -y -i out/${SLUG}_${EPLANG}.mp4 -t $END -vf "tpad=stop_mode=clone:stop_duration=0.8,fade=t=out:st=$VF:d=0.5" -af "apad=pad_dur=0.8,afade=t=out:st=$ST:d=1.1" -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 160k -t $TT out/cut.mp4 && mv out/cut.mp4 out/${SLUG}_${EPLANG}.mp4
+            [ "$EPLANG" = "pt" ] || ffmpeg -loglevel error -y -i out/${SLUG}_pt_audio.m4a -t $END -af "apad=pad_dur=0.8,afade=t=out:st=$ST:d=1.1" -c:a aac -b:a 160k -t $TT out/cut.m4a && mv out/cut.m4a out/${SLUG}_pt_audio.m4a
+            ffmpeg -loglevel error -y -i out/${SLUG}_${EPLANG}.mp4 -vf "fps=1/2,scale=180:-1,tile=8x4" -frames:v 1 out/${SLUG}_grid.jpg
           fi
-          ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -i out/${SLUG}_pt_audio.m4a -map 0:v -map 1:a -c copy out/${SLUG}_pt_preview.mp4
+          [ "$EPLANG" = "pt" ] || ffmpeg -loglevel error -y -i out/${SLUG}_en.mp4 -i out/${SLUG}_pt_audio.m4a -map 0:v -map 1:a -c copy out/${SLUG}_pt_preview.mp4
       - name: Upload
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for i in 1 2 3 4 5; do
             (gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Hoot & Zip duel") && \
-            gh release upload "$TAG" out/${SLUG}_en.mp4 out/${SLUG}_grid.jpg out/${SLUG}_pt_audio.m4a out/${SLUG}_pt_preview.mp4 aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav --clobber && break
+            if [ "$EPLANG" = "pt" ]; then FILES="out/${SLUG}_pt.mp4 out/${SLUG}_grid.jpg"; else FILES="out/${SLUG}_en.mp4 out/${SLUG}_grid.jpg out/${SLUG}_pt_audio.m4a out/${SLUG}_pt_preview.mp4"; fi
+            gh release upload "$TAG" $FILES aud/${SLUG}_timeline.json aud/${SLUG}_mix.wav --clobber && break
             sleep 15
           done

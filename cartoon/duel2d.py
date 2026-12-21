@@ -402,7 +402,7 @@ def main(ep_path, tl_path, mix, out, lang="pt"):
             ex["_u"] = u
             return cam, acts, ex
         wrapped.append((t0, w))
-    E.main(str(tl2), mix, out, room=room, shotfn=lambda _tl: wrapped, sfxfn=(mod.sfx(tl, K) if mod and hasattr(mod, "sfx") else sfx_fn(tl)), thesis=("", ""), tail=3.0, hz_shift=0, handle="@HootAndZip" if LANG == "pt" else "Hoot & Zip")
+    E.main(str(tl2), mix, out, room=room, shotfn=lambda _tl: wrapped, sfxfn=(mod.sfx(tl, K) if mod and hasattr(mod, "sfx") else sfx_fn(tl)), thesis=("", ""), tail=3.0, hz_shift=0, handle=ep.get("handle", "@HootAndZip" if LANG == "pt" else "Hoot & Zip"))
 
 
 if __name__ == "__main__":
