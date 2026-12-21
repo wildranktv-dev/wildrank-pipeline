@@ -16,7 +16,8 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > no horário real. Não há mais etapa de áudio: as regras MASTER RULE / TIMING / FIRST COMMENT de inglês + faixa PT abaixo
 > ficam só como histórico. Todos os vídeos antigos (inglês) ficaram PRIVADOS em 21/12; o dono autorizou apagar de vez depois
 > de ~7 dias com o canal novo rodando (confirmar com ele antes de apagar). A tarefa "áudio em português" foi desligada em
-> 21/12; os posts em inglês do Metricool viraram rascunho. Tudo é refeito no formato brasileiro (duelos antigos podem voltar
+> 21/12; os posts em inglês do Metricool viraram rascunho. ATUALIZAÇÃO 21/12/2026 20:50: o dono confirmou ("sim") e os 79
+> vídeos em inglês (73 Shorts + 6 longos) foram EXCLUÍDOS de vez no Studio; o canal só tem conteúdo em português. Tudo é refeito no formato brasileiro (duelos antigos podem voltar
 > como roteiros novos em português, nunca re-upload).
 > Produtos do dono (Hub de IA, "o Patrão"): NÃO entram na Geladeira nem no Quem Venceria? (público família); ficam para um
 > canal próprio de tecnologia no futuro (dono, 21/12/2026).
@@ -257,7 +258,7 @@ Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Por
   upload; use it before Metricool, whose per-video data lags days. Compare only the Portuguese episodes (qv*) with each
   other. Duel scripts: max ~115 spoken words (v3 creative voices are slow).
 - Capa: cartoon/quemvenceria_art.py (cartoon/branding/banner_quemvenceria.jpg). Vídeos antigos em inglês: privados desde
-  21/12/2026, apagar só com o "sim" do dono (lembrete 28/12).
+  21/12/2026 e EXCLUÍDOS de vez em 21/12/2026 20:50 com o "sim" do dono (lembrete de 28/12 desligado).
 
 # Geladeira da Vó — second channel (replaces Setup Rank since 07/12/2026), Portuguese (Brazil)
 Same YouTube channel as the old Setup Rank (ID UC0yBf_m6h0EnOBoijVSM2Lg), Metricool brand/blogId 8422245, timezone
