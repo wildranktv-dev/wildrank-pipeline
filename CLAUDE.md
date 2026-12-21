@@ -95,6 +95,10 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > 16:00**: ex. "Os animais que fazem a onça fugir", "Torneio: 8 animais brasileiros, quem vence?" (1920x1080, Corujão e
 > Zeca, cenas novas, fontes). Os vídeos longos são feitos pelas tarefas semanais "Geladeira — vídeo longo semanal" e
 > "Quem Venceria? — vídeo longo semanal". Horas de vídeo longo = caminho da monetização a partir de 01/02/2027.
+> PONTE SHORTS -> LONGO (dono, 21/12/2026 15:24, aprovado): depois que o vídeo longo da semana sair, TODO Short novo do
+> canal ganha o "Vídeo relacionado" = esse vídeo longo (Studio > Short > Detalhes > Vídeo relacionado; sem API, precisa
+> do Chrome do dono: feito pelos agentes de Insights e pela revisão semanal). O vídeo longo também entra no topo da página
+> do canal e numa playlist com nome de busca. Frequência: NÃO reduzir os Shorts sem prova nos nossos números.
 
 ## Regras gerais (os dois canais)
 
