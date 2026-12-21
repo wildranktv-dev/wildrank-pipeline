@@ -1,0 +1,137 @@
+{
+ "slug": "qv01-onca-vs-jacare",
+ "title": "Onça vs Jacaré: quem venceria? #shorts",
+ "description_pt": "Onça-pintada contra jacaré, no Pantanal: quem venceria? O jacaré foi convidado para jantar. Ele só não leu o cardápio.\n\nOs fatos:\n• Em 138 amostras de fezes de onça na Estação Ecológica de Taiamã, 55% tinham répteis aquáticos, como jacarés e tartarugas, e 46% tinham peixe (Science News, sobre o estudo publicado na Ecology em 2021).\n• Para o tamanho dela, a onça tem a mordida mais forte entre os felinos selvagens, e ataca a parte de trás da cabeça do jacaré (Panthera).\n• Jacaré-do-pantanal adulto: cerca de 2,5 a 3 m (Live Science).\n• Um jacaré-açu grande pode pesar até 4 vezes mais que uma onça (BBC Wildlife).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "bill",
+ "note": "Quem Venceria? #1 (21/12/2026): remake em português do duelo onça vs jacaré (Pantanal), com fala ao público no fim (dono 21/12: a ideia mais curtida vira episódio).",
+ "sources": [
+  "Science News on Eriksson et al., Ecology (2021), Taiama Ecological Station, Pantanal: 138 scats, 55% with aquatic reptiles such as caiman or turtles, 46% with fish (corrected figures)",
+  "Panthera, 'Why jaguars hunt caimans': strongest bite of any wild cat species relative to size; bite to the back of the head; spring into the water",
+  "Live Science (2017): yacare caiman adults 2.5-3 m; bite to the back of the skull",
+  "BBC Wildlife / Discover Wildlife: the black caiman can grow to three times the length and four times the weight of a jaguar"
+ ],
+ "facts": [
+  "In 138 jaguar droppings from the Pantanal (Taiama), 55% contained aquatic reptiles such as caimans and turtles; 46% contained fish.",
+  "Jaguars have the strongest bite of any wild cat for their size, and bite the back of the caiman's head.",
+  "Adult yacare caimans are about 2.5-3 m long.",
+  "A black caiman can reach four times a jaguar's weight."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "jaguar": {
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "speed": 1.06
+  },
+  "caiman": {
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "speed": 1.12
+  }
+ },
+ "lines": [
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "ONÇA contra JACARÉ! Olha esses DENTES! O dinheiro do meu lanche tá no JACARÉ!",
+   "text_pt": "ONÇA contra JACARÉ! Olha esses DENTES! O dinheiro do meu lanche tá no JACARÉ!"
+  },
+  {
+   "who": "caiman",
+   "tone": "laughs, proud",
+   "text": "Três metros de armadura, meu bem! E a onça me convidou pra JANTAR!",
+   "text_pt": "Três metros de armadura, meu bem! E a onça me convidou pra JANTAR!"
+  },
+  {
+   "who": "jaguar",
+   "tone": "whispers, mischievously",
+   "text": "Boa noite. Mesa pra UM.",
+   "text_pt": "Boa noite. Mesa pra UM."
+  },
+  {
+   "who": "caiman",
+   "tone": "confused",
+   "text": "Um? Mas... nós somos dois.",
+   "text_pt": "Um? Mas... nós somos dois."
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Sobre isso. Cientistas analisaram cento e trinta e oito cocôs de onça.",
+   "text_pt": "Sobre isso. Cientistas analisaram cento e trinta e oito cocôs de onça."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts, disgusted",
+   "text": "Analisaram O QUÊ?!",
+   "text_pt": "Analisaram O QUÊ?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Cinquenta e cinco por cento tinham répteis aquáticos. Tipo... jacaré.",
+   "text_pt": "Cinquenta e cinco por cento tinham répteis aquáticos. Tipo... jacaré."
+  },
+  {
+   "who": "caiman",
+   "tone": "gasps, panicked",
+   "text": "Pera. Eu tô no CARDÁPIO?!",
+   "text_pt": "Pera. Eu tô no CARDÁPIO?!"
+  },
+  {
+   "who": "jaguar",
+   "tone": "proud",
+   "text": "Pro meu tamanho, a mordida mais forte dos felinos.",
+   "text_pt": "Pro meu tamanho, a mordida mais forte dos felinos."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Ela pula na água e vai direto na nuca. Os dentes dele? Do lado errado!",
+   "text_pt": "Ela pula na água e vai direto na nuca. Os dentes dele? Do lado errado!"
+  },
+  {
+   "who": "caiman",
+   "tone": "screams",
+   "text": "A CONTA, POR FAVOOOR!",
+   "text_pt": "A CONTA, POR FAVOOOR!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, dramatically",
+   "text": "Veredito: a onça. Mas um jacaré-açu gigante pesa até quatro vezes mais. Aí ela pulava a sobremesa.",
+   "text_pt": "Veredito: a onça. Mas um jacaré-açu gigante pesa até quatro vezes mais. Aí ela pulava a sobremesa."
+  },
+  {
+   "who": "zip",
+   "tone": "whining",
+   "text": "Por que o garçom deu a conta pra MIM?",
+   "text_pt": "Por que o garçom deu a conta pra MIM?"
+  },
+  {
+   "who": "zip",
+   "tone": "mischievously, to the camera",
+   "text": "E você, apostava em quem? Conta aí embaixo! E me manda o próximo duelo: o mais curtido vira episódio!",
+   "text_pt": "E você, apostava em quem? Conta aí embaixo! E me manda o próximo duelo: o mais curtido vira episódio!"
+  }
+ ],
+ "module": "cartoon/duels/qv01-onca-vs-jacare.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "jaguar": "ONÇA",
+  "caiman": "JACARÉ"
+ }
+}

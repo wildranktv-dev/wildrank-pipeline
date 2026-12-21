@@ -29,6 +29,7 @@ E.NAMES.update({"hoot": "PROF. HOOT", "zip": "ZIP", "croc": "CROCODILO", "hippo"
 HOOT, ZIP = (-0.55, 0.0, 4.0), (0.62, 0.0, 4.0)
 
 
+SIGN = ["HOOT & ZIP", "WHO WOULD WIN?"]  # studio sign; episode "sign_text" overrides (Quem Venceria?, 21/12/2026)
 LANG = "pt"  # on-screen text language: "pt" for the owner's preview, "en" for the channel
 EN = {"VENCEDOR": "WINNER", "HIPOPÓTAMO": "HIPPO", "CROCODILO": "CROCODILE", "semana passada": "last week",
       "VENCEDOR: HIPOPÓTAMO": "WINNER: HIPPO", "PERDEDOR: o lanche do Zip": "LOSER: Zip's lunch", "PRÓXIMO DUELO:": "NEXT DUEL:",
@@ -64,8 +65,8 @@ def studio(c, cam, t, seed):
     D.shape(c, [(sx, sy), (ex_, sy), (ex_, ey), (sx, ey)], (0.95, 0.85, 0.35), 4, seed)
     sc = cam.scale(7) / 300
     c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
-    text(c, "HOOT & ZIP", (sx + ex_) / 2, sy + (ey - sy) * 0.45, 120 * sc, (0.6, 0.14, 0.12))
-    text(c, "WHO WOULD WIN?", (sx + ex_) / 2, sy + (ey - sy) * 0.85, 60 * sc, D.INK)
+    text(c, SIGN[0], (sx + ex_) / 2, sy + (ey - sy) * 0.45, 120 * sc * min(1.0, 10 / max(10, len(SIGN[0]))), (0.6, 0.14, 0.12))
+    text(c, SIGN[1], (sx + ex_) / 2, sy + (ey - sy) * 0.85, 60 * sc, D.INK)
     # floor
     yf = cam.p(0, 0, 7)[1]
     c.set_source_rgb(0.3, 0.25, 0.32); c.rectangle(0, yf, W, H); c.fill()
@@ -374,9 +375,10 @@ def sfx_fn(tl):
 
 
 def main(ep_path, tl_path, mix, out, lang="pt"):
-    global LANG
+    global LANG, SIGN
     LANG = lang
     ep = json.loads(Path(ep_path).read_text())
+    SIGN = ep.get("sign_text", SIGN)
     tl = json.loads(Path(tl_path).read_text())
     if lang == "pt":  # owner's preview: Portuguese captions over the English voices
         for it, src in zip([x for x in tl if x.get("who")], [l for l in ep["lines"] if l.get("who")]):
