@@ -19,6 +19,7 @@ import design_b as B  # noqa: E402
 from design_b import INK, ell, line, shape, smooth, eye, mouth, noodle_arm, label, paper, face  # noqa: E402
 
 LW = 3.2
+ZIP_TAIL = True  # hz16: set to False by a shot after Zip drops his tail
 
 
 def owl(c, x, yb, s, expr, seed):
@@ -71,7 +72,10 @@ def gecko(c, x, yb, s, expr, seed):
     col = (0.45, 0.78, 0.35)
     lean = {"shout": -0.06, "nervous": 0.06}.get(expr, 0.0)
     c.save(); c.translate(x, yb); c.rotate(lean); c.translate(-x, -yb)
-    line(c, smooth([(x + 40 * s, yb - 40 * s), (x + 120 * s, yb - 20 * s), (x + 170 * s, yb - 70 * s), (x + 150 * s, yb - 110 * s)], 4, False), 16 * s + 3, seed, col)
+    if ZIP_TAIL:
+        line(c, smooth([(x + 40 * s, yb - 40 * s), (x + 120 * s, yb - 20 * s), (x + 170 * s, yb - 70 * s), (x + 150 * s, yb - 110 * s)], 4, False), 16 * s + 3, seed, col)
+    else:  # hz16: the tail is gone (geckos can drop it), a round stub is left
+        shape(c, ell(x + 66 * s, yb - 38 * s, 17 * s, 14 * s, 16), (0.75, 0.88, 0.6), LW, seed)
     body = smooth([(x - 55 * s, yb), (x - 70 * s, yb - 120 * s), (x - 45 * s, yb - 200 * s), (x + 45 * s, yb - 200 * s), (x + 70 * s, yb - 120 * s), (x + 55 * s, yb)], 5)
     shape(c, body, col, LW + 0.6, seed + 1)
     C.soft(c, body, (0.1, 0.3, 0.1), 0.18)
@@ -1276,6 +1280,169 @@ def zip_orca_suit(c, x, yb, s, seed):
     shape(c, vest, (0.1, 0.1, 0.13), LW, seed)
     shape(c, ell(x, yb - 80 * s, 34 * s, 60 * s, 20), (0.98, 0.98, 0.96), 2, seed + 1)
     shape(c, ell(x + 40 * s, yb - 160 * s, 16 * s, 8 * s, 12), (0.98, 0.98, 0.96), 1.6, seed + 2)
+
+
+def zip_tail(c, x, y, s, seed, t=0.0):
+    """Zip's dropped tail, wriggling on its own (hz16)."""
+    pts = [(x + (k - 3) * 34 * s, y + 26 * s * math.sin(t * 16 + k * 1.1) * (0.4 + 0.12 * k)) for k in range(7)]
+    line(c, smooth(pts, 5, False), 30 * s + 5, seed, INK)
+    line(c, smooth(pts, 5, False), 30 * s, seed + 1, (0.45, 0.78, 0.35))
+    for k in (1, 3, 5):
+        c.new_path(); c.set_source_rgba(0.95, 0.75, 0.3, 0.9); c.arc(pts[k][0], pts[k][1], 7 * s, 0, 7); c.fill()
+
+
+def crab_claw(c, px, py, s, ang, gape, seed, col=(0.93, 0.36, 0.22)):
+    """A crab claw with its wrist at (px, py), pointing along ang (radians, 0 = right); gape 0..1 opens the pincer."""
+    c.save(); c.translate(px, py); c.rotate(ang)
+    shape(c, smooth([(-8 * s, -26 * s), (55 * s, -58 * s), (120 * s, -42 * s), (128 * s, 6 * s), (100 * s, 42 * s), (40 * s, 46 * s), (-8 * s, 24 * s)], 5), col, LW + 0.4, seed)
+    a = 0.1 + 0.45 * gape
+    for sg, ln in ((-1, 105), (1, 92)):  # fixed finger and moving thumb, dark tips
+        c.save(); c.translate(105 * s, sg * 16 * s); c.rotate(sg * a)
+        shape(c, smooth([(-14 * s, -22 * s), (45 * s, -24 * s), (ln * s, sg * -10 * s), (45 * s, 18 * s), (-14 * s, 22 * s)], 5), col, LW, seed + 3 + sg)
+        shape(c, smooth([((ln - 38) * s, -15 * s), (ln * s, sg * -10 * s), ((ln - 38) * s, 10 * s)], 4), (0.25, 0.13, 0.12), 2, seed + 6 + sg)
+        c.restore()
+    for k in range(3):
+        c.new_path(); c.set_source_rgba(1, 0.75, 0.55, 0.9); c.arc((35 + 26 * k) * s, (-20 + 12 * (k % 2)) * s, 6 * s, 0, 7); c.fill()
+    c.restore(); c.new_path()
+
+
+def crab(c, x, yb, s, expr, seed, t=0.0, left=1.0, right=1.0, up=0.0, gape=None, walk=False, guard=0.0):
+    """Reef crab seen from the front: wide spiny shell, stalked eyes, eight legs, two claws. left / right 0..1 = size of
+    each claw (0 = dropped, a round stub is left); up raises the claws, guard folds them in front like a boxer."""
+    col, dark, bel = (0.93, 0.36, 0.22), (0.72, 0.22, 0.15), (1.0, 0.78, 0.58)
+    if gape is None:
+        gape = 0.5 + 0.5 * math.sin(t * 9)
+    for side in (-1, 1):
+        for k in range(4):
+            ph = math.sin(t * 22 + k * 1.7 + side) if walk else 0.25 * math.sin(t * 3 + k)
+            x0, y0 = x + side * (95 + 14 * k) * s, yb - (112 - 12 * k) * s
+            kx, ky = x + side * (190 + 24 * k) * s, yb - (165 - 38 * k + 14 * ph) * s
+            fx, fy = x + side * (235 + 12 * k + 14 * ph) * s, yb - max(0, 26 * ph) * s - (24 - 8 * k) * s
+            line(c, smooth([(x0, y0), (kx, ky), (fx, fy)], 5, False), 21 * s + 5, seed + k, INK)
+            line(c, smooth([(x0, y0), (kx, ky), (fx, fy)], 5, False), 21 * s, seed + k, col if k % 2 else dark)
+    shell = smooth([(x - 175 * s, yb - 135 * s), (x - 150 * s, yb - 205 * s), (x - 70 * s, yb - 245 * s), (x + 70 * s, yb - 245 * s), (x + 150 * s, yb - 205 * s),
+                    (x + 175 * s, yb - 135 * s), (x + 105 * s, yb - 55 * s), (x - 105 * s, yb - 55 * s)], 6)
+    for side in (-1, 1):  # shell spines
+        for k in range(3):
+            sx, sy = x + side * (112 + 26 * k) * s, yb - (232 - 32 * k) * s
+            shape(c, [(sx - 13 * s, sy + 18 * s), (sx + side * 20 * s, sy - 20 * s), (sx + 13 * s, sy + 20 * s)], dark, LW, seed + 10 + k)
+    shape(c, shell, col, LW + 0.6, seed + 14)
+    C.soft(c, shell, (0.4, 0.05, 0.05), 0.16)
+    shape(c, smooth([(x - 100 * s, yb - 100 * s), (x, yb - 118 * s), (x + 100 * s, yb - 100 * s), (x + 70 * s, yb - 62 * s), (x - 70 * s, yb - 62 * s)], 5), bel, 2.4, seed + 15)
+    for k in range(7):
+        c.new_path(); c.set_source_rgba(1, 0.72, 0.5, 0.85); c.arc(x + (-120 + 40 * k) * s, yb - (212 + 12 * math.sin(k * 2.0)) * s, (6 + k % 3 * 2) * s, 0, 7); c.fill()
+    lid = {"smug": 0.42, "proud": 0.3, "scared": 0.0, "nervous": 0.05, "laugh": 0.45}.get(expr, 0.12)
+    look = {"scared": (0.5, -0.1), "nervous": (0.6, 0.2)}.get(expr, (0.15, 0.1))
+    for side in (-1, 1):
+        ex, ey = x + side * 58 * s, yb - 305 * s
+        line(c, [(x + side * 46 * s, yb - 235 * s), (ex, ey)], 20 * s + 5, seed + 17 + side, INK)
+        line(c, [(x + side * 46 * s, yb - 235 * s), (ex, ey)], 20 * s, seed + 17 + side, dark)
+        eye(c, ex, ey, 42 * s, look, lid, side * (0.22 if expr == "smug" else 0), bag=False, skin=col, seed=seed + 20 + side, lw=LW, pupil=0.24 if expr in ("scared", "nervous") else 0.34)
+    k = _tk()
+    my = yb - 160 * s
+    if k:
+        mouth(c, x, my - 14 * s, 84 * s, "scream", seed + 24, lw=LW, open_=0.12 + 0.3 * k)
+    elif expr in ("scared", "nervous"):
+        line(c, [(x - 46 * s, my + 4 * s), (x - 23 * s, my - 7 * s), (x, my + 4 * s), (x + 23 * s, my - 7 * s), (x + 46 * s, my + 4 * s)], LW, seed + 24)
+    else:
+        mouth(c, x, my, 110 * s, "grin" if expr in ("proud", "laugh") else "smirk", seed + 24, lw=LW)
+    for side, sz in ((-1, left), (1, right)):
+        ax, ay = x + side * 150 * s, yb - 130 * s
+        wx = x + side * (225 - 75 * guard) * s
+        wy = yb - (120 + 130 * up) * s
+        if sz < 0.05:
+            shape(c, ell(ax + side * 14 * s, ay, 20 * s, 18 * s, 16), bel, LW, seed + 28 + side)
+            continue
+        w = (26 * s) * (0.5 + 0.5 * sz)
+        line(c, smooth([(ax, ay), (x + side * 215 * s, yb - 80 * s) if up < 0.5 else (x + side * 225 * s, yb - 150 * s), (wx, wy)], 5, False), w + 5, seed + 30 + side, INK)
+        line(c, smooth([(ax, ay), (x + side * 215 * s, yb - 80 * s) if up < 0.5 else (x + side * 225 * s, yb - 150 * s), (wx, wy)], 5, False), w, seed + 30 + side, col)
+        ang = -math.pi / 2 + side * (0.35 - 0.75 * guard)
+        crab_claw(c, wx, wy, s * 0.95 * sz, ang, gape, seed + 34 + 12 * side)
+    if expr in ("scared", "nervous"):
+        C.sweat(c, x + 120 * s, yb - 330 * s, s, 3, seed + 60)
+
+
+def mantis(c, x, yb, s, expr, seed, t=0.0, punch=0.0, punch2=None, walk=False):
+    """Peacock mantis shrimp, side view facing right: armoured green tail on the sand with a blue-and-red fan, raised chest
+    and head, leopard-spotted shoulder shield, orange legs, two red clubs (punch / punch2 0..1 = strike), big stalked eyes
+    with the dark band across them and a visible pupil. The mouth follows the voice."""
+    grn, dkg, org, red, blu, yel = (0.2, 0.62, 0.45), (0.1, 0.42, 0.36), (0.98, 0.55, 0.22), (0.92, 0.22, 0.28), (0.2, 0.42, 0.85), (0.98, 0.85, 0.4)
+    if punch2 is None:
+        punch2 = punch
+    br = 5 * math.sin(t * 3) * s
+    for k in range(3):  # tail fan
+        a = 2.75 + 0.35 * k
+        tx, ty = x - 265 * s, yb - 62 * s
+        shape(c, smooth([(tx, ty - 24 * s), (tx + 120 * s * math.cos(a) - 18 * s, ty - 95 * s * math.sin(a) - 20 * s), (tx + 135 * s * math.cos(a), ty - 110 * s * math.sin(a) + 12 * s), (tx, ty + 26 * s)], 5), blu if k != 1 else red, LW, seed + k)
+    for k in range(7):  # swimmerets and walking legs
+        ph = (18 * math.sin(t * 20 + k * 1.4) if walk else 3 * math.sin(t * 4 + k)) * s
+        lx = x + (-215 + 48 * k) * s
+        line(c, smooth([(lx, yb - 50 * s), (lx + 6 * s + ph * 0.4, yb - 22 * s), (lx - 8 * s + ph, yb)], 4, False), 13 * s + 4, seed + 5 + k, INK)
+        line(c, smooth([(lx, yb - 50 * s), (lx + 6 * s + ph * 0.4, yb - 22 * s), (lx - 8 * s + ph, yb)], 4, False), 13 * s, seed + 5 + k, org)
+    for k in range(6):  # tail plates, back to front
+        px, py = x + (-235 + 52 * k) * s, yb - (78 + 5 * k) * s + br * 0.12 * k
+        r = (44 + 3.5 * k) * s
+        shape(c, ell(px, py, 42 * s, r, 26), grn if k % 2 else (0.26, 0.7, 0.5), LW, seed + 14 + k)
+        line(c, ell(px + 5 * s, py, 32 * s, r * 0.82, 14, -1.1, 1.1), 3, seed + 22 + k, yel)
+    chest = smooth([(x - 10 * s, yb - 50 * s), (x - 5 * s, yb - 130 * s), (x + 55 * s, yb - 215 * s + br), (x + 150 * s, yb - 235 * s + br), (x + 175 * s, yb - 160 * s + br), (x + 130 * s, yb - 80 * s), (x + 70 * s, yb - 38 * s)], 6)
+    shape(c, chest, grn, LW + 0.6, seed + 30)
+    C.soft(c, chest, (0.02, 0.2, 0.2), 0.18)
+    hx, hy = x + 125 * s, yb - 245 * s + br
+    shape(c, smooth([(x + 5 * s, yb - 150 * s), (x + 45 * s, yb - 225 * s + br), (x + 95 * s, yb - 250 * s + br), (x + 105 * s, yb - 180 * s), (x + 50 * s, yb - 105 * s)], 5), (0.92, 0.82, 0.62), LW, seed + 31)
+    for k, (dx, dy, r) in enumerate(((40, -165, 12), (68, -205, 13), (62, -145, 9), (85, -175, 9), (30, -135, 7))):  # shoulder spots
+        c.new_path(); c.set_source_rgb(0.35, 0.16, 0.14); c.arc(x + dx * s, yb + dy * s + br * 0.6, r * s, 0, 7); c.fill()
+    for side in (-1, 1):  # antennal scales and antennae
+        shape(c, smooth([(hx + 20 * s, hy + 8 * s), (hx + (60 + 20 * side) * s, hy - (70 - 12 * side) * s), (hx + (85 + 18 * side) * s, hy - (48 - 14 * side) * s), (hx + 50 * s, hy + 20 * s)], 4), org if side < 0 else red, LW, seed + 38 + side)
+    head = smooth([(hx - 62 * s, hy + 30 * s), (hx - 58 * s, hy - 32 * s), (hx, hy - 58 * s), (hx + 66 * s, hy - 34 * s), (hx + 84 * s, hy + 18 * s), (hx + 40 * s, hy + 62 * s), (hx - 30 * s, hy + 60 * s)], 6)
+    shape(c, head, (0.26, 0.7, 0.5), LW + 0.6, seed + 40)
+    lid = {"smug": 0.42, "scared": 0.0, "proud": 0.28, "laugh": 0.42, "sweet": 0.0}.get(expr, 0.1)
+    look = {"scared": (-0.4, -0.3), "sweet": (0.3, 0.1)}.get(expr, (0.5, 0.15))
+    for side in (-1, 1):
+        ex, ey = hx + (8 + side * 46) * s, hy - (112 + 6 * math.sin(t * 2.4 + side)) * s
+        line(c, [(hx + side * 22 * s, hy - 44 * s), (ex, ey)], 17 * s + 5, seed + 43 + side, INK)
+        line(c, [(hx + side * 22 * s, hy - 44 * s), (ex, ey)], 17 * s, seed + 43 + side, blu)
+        eye(c, ex, ey, 42 * s, look, lid, -0.15 if expr == "smug" else 0, bag=False, skin=(0.55, 0.42, 0.8), seed=seed + 46 + side, lw=LW, pupil=0.42 if expr == "sweet" else 0.34)
+    k = _tk()
+    mx, my = hx + 20 * s, hy + 12 * s
+    if k:
+        mouth(c, mx, my - 16 * s, 58 * s, "scream", seed + 50, lw=LW, open_=0.12 + 0.33 * k)
+    elif expr == "scared":
+        line(c, [(mx - 34 * s, my + 8 * s), (mx - 17 * s, my - 2 * s), (mx, my + 8 * s), (mx + 17 * s, my - 2 * s), (mx + 34 * s, my + 8 * s)], LW, seed + 50)
+    else:
+        mouth(c, mx, my, 78 * s, "grin" if expr in ("proud", "laugh", "sweet") else "smirk", seed + 50, lw=LW)
+    for j, pu in ((0, punch2), (1, punch)):  # the two clubs, folded under the chin or shot forward
+        e = 1 - (1 - max(0.0, min(1.0, pu))) ** 3
+        sx, sy = x + (88 + 26 * j) * s, yb - (128 - 24 * j) * s
+        ex2, ey2 = sx + (62 + 170 * e) * s, sy + (18 - 40 * e + 20 * j) * s
+        kx, ky = sx + (72 + 40 * e) * s, sy + (52 - 40 * e) * s
+        arm = smooth([(sx, sy), (kx, ky), (ex2, ey2)], 6, False)
+        line(c, arm, 28 * s + 6, seed + 52 + j, INK); line(c, arm, 28 * s, seed + 52 + j, org)
+        shape(c, ell(ex2 + 12 * s, ey2 - 4 * s, 40 * s, 34 * s, 22), red, LW + 0.4, seed + 55 + j)
+        c.new_path(); c.set_source_rgba(1, 1, 1, 0.55); c.arc(ex2 + 2 * s, ey2 - 18 * s, 8 * s, 0, 7); c.fill()
+    if expr == "scared":
+        C.sweat(c, hx + 100 * s, hy - 120 * s, s, 3, seed + 60)
+
+
+def sheet9(out):
+    """hz16 (21/12/2026): crab, mantis shrimp, dropped claw, Zip without his tail."""
+    global ZIP_TAIL
+    W, H = 2100, 1500
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    for k, (talk, e, kw) in enumerate(((None, "smug", {}), (0.9, "proud", {"up": 1.0}), (None, "scared", {"right": 0.0}), (0.6, "nervous", {"guard": 1.0, "walk": True}))):
+        B.TALK = talk
+        crab(c, 280 + k * 520, 470, 0.72, e, 10 + k, t=0.3, **kw)
+    for k, (talk, e, kw) in enumerate(((None, "smug", {}), (0.9, "proud", {}), (0.5, "smug", {"punch": 1.0}), (None, "scared", {}))):
+        B.TALK = talk
+        mantis(c, 300 + k * 500, 940, 0.9, e, 30 + k, **kw)
+    B.TALK = None
+    crab_claw(c, 120, 1300, 1.0, -0.3, 0.5, 5)
+    zip_tail(c, 560, 1330, 1.0, 7, 0.4)
+    ZIP_TAIL = False
+    gecko(c, 900, 1440, 0.9, "shout", 8); gecko(c, 1300, 1440, 0.9, "nervous", 8)
+    ZIP_TAIL = True
+    gecko(c, 1700, 1440, 0.9, "nervous", 8)
+    surf.write_to_png(out)
 
 
 def sheet8(out):

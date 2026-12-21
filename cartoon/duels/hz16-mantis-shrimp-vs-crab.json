@@ -1,0 +1,51 @@
+{
+ "slug": "hz16-mantis-shrimp-vs-crab",
+ "title": "Mantis Shrimp vs Crab: Who Would Win? #shorts",
+ "title_pt": "Tamarutaca vs Caranguejo: quem venceria? #shorts",
+ "description_pt": "Tamarutaca contra caranguejo: quem venceria? O Zip apostou no caranguejo... e perdeu mais do que o lanche.\n\nOs fatos:\n• A tamarutaca-pavão chega a cerca de 18 cm e prefere comer animais de casca dura, como caranguejos (Georgia Aquarium; National Geographic).\n• O golpe é cerca de 50 vezes mais rápido que um piscar de olhos (National Geographic).\n• Um ataque com os dois porretes pode dar quatro picos de impacto: dois golpes e duas bolhas que implodem, em menos de um milésimo de segundo (Patek Lab, Duke University).\n• Força máxima medida: cerca de 1.500 newtons, mais de 2.500 vezes o peso do animal (Patek & Caldwell, 2005).\n• Caranguejos podem soltar uma garra para escapar; ela volta ao normal em umas três mudas (Washington Sea Grant).\n\nPersonagens e animação originais; vozes geradas por IA.",
+ "language": "en",
+ "arc": "duels",
+ "ending": "zip-tail",
+ "names_en": {
+  "mantis": "MANTIS SHRIMP",
+  "crab": "CRAB"
+ },
+ "note": "Duel 16 (promised by hz15: Zip bet on the crab). Gags: the mantis is adorable and asks 'are you CRUNCHY?'; Zip blinks and misses the whole fight, Hoot shows the replay (four hits); a high-striker carnival bell; the crab leaves his claw behind and runs off sideways with Zip's lunch; the mantis says BOO and Zip drops his own TAIL (geckos do that too). Verdict: the mantis shrimp, if the crab stays. Voices: mantis = Liam (same as hzp11), crab = Dave (new in the duels, cocky boxer).",
+ "sources": [
+  "Patek Lab, Duke University, Mechanics of Movement: Mantis Shrimp (12-23 m/s; peak forces about 1500 N, over 2500 times body weight; four force peaks per strike, two impacts + two cavitation collapses, in under 800 microseconds)",
+  "Patek S.N. & Caldwell R.L. (2005) Extreme impact and cavitation forces of a biological hammer: strike forces of the peacock mantis shrimp, Journal of Experimental Biology 208: 3655-3664",
+  "National Geographic, Mantis shrimp facts: smashers go after hard-shelled prey such as crabs and clams; the strike is roughly 50 times faster than a blink",
+  "Georgia Aquarium, Peacock mantis shrimp: adults grow up to 7 inches (18 cm)",
+  "Washington Sea Grant Crab Team, Green Crab Limb Loss: crabs drop a claw on purpose to avoid being eaten; about three molt cycles to get the regrown limb back",
+  "University of Calgary / EurekAlert 497434 and Scientific American (2009): geckos shed their tails, which keep flipping, to escape predators"
+ ],
+ "facts": [
+  "Peacock mantis shrimp grow to about 18 cm and smashers eat hard-shelled prey such as crabs.",
+  "The strike is about 50 times faster than a blink.",
+  "One attack with both clubs can give four force peaks: two impacts and two collapsing bubbles, in under a thousandth of a second.",
+  "Peak force about 1,500 N, over 2,500 times the animal's body weight.",
+  "Crabs can drop a claw to escape; it takes about three molts to grow back."
+ ],
+ "characters": {
+  "zip": {"voice_id": "IKne3meq5aSn9XLyUdCD", "speed": 1.1},
+  "hoot": {"voice_id": "JBFqnCBsd6RMkjVDRZzb", "speed": 1.08},
+  "mantis": {"voice_id": "TX3LPaxmHKxFdv7VOQHJ", "speed": 1.05},
+  "crab": {"voice_id": "CYw3kZ02Hs0563khs1Fj", "speed": 1.06}
+ },
+ "lines": [
+  {"who": "zip", "tone": "excited, shouts", "text": "MANTIS SHRIMP versus CRAB! Lunch money on the crab. He has PLIERS for hands!", "text_pt": "TAMARUTACA contra CARANGUEJO! O lanche no caranguejo. Ele tem ALICATE nas mãos!"},
+  {"who": "crab", "tone": "smug, laughs", "text": "Armor. Claws. Sideways. NOBODY sees me coming!", "text_pt": "Armadura. Garras. De lado. NINGUÉM me vê chegando!"},
+  {"who": "hoot", "tone": "curious", "text": "Peacock mantis shrimp. Eighteen centimeters at most. And crabs are on the menu.", "text_pt": "Tamarutaca-pavão. Dezoito centímetros, no máximo. E caranguejo está no cardápio."},
+  {"who": "mantis", "tone": "cheerfully, curious", "text": "Hi! Quick question... are you CRUNCHY?", "text_pt": "Oi! Pergunta rápida... você é CROCANTE?"},
+  {"who": "zip", "tone": "panicked, shouts", "text": "What happened?! I BLINKED!", "text_pt": "O que aconteceu?! Eu PISQUEI!"},
+  {"who": "hoot", "tone": "excited", "text": "It's about fifty times faster than a blink. One attack can hit FOUR times: two clubs, two collapsing bubbles.", "text_pt": "É umas cinquenta vezes mais rápido que um piscar. Um ataque pode acertar QUATRO vezes: dois porretes, duas bolhas que implodem."},
+  {"who": "mantis", "tone": "proud, laughs", "text": "Fifteen hundred newtons! Over twenty-five hundred times my weight!", "text_pt": "Mil e quinhentos newtons! Mais de duas mil e quinhentas vezes o meu peso!"},
+  {"who": "crab", "tone": "nervous, shouts", "text": "Okay, OKAY! Keep the claw! I'm growing another one!", "text_pt": "Tá bom, TÁ BOM! Fica com a garra! Eu faço crescer outra!"},
+  {"who": "hoot", "tone": "curious", "text": "Crabs can drop a claw to escape. It grows back in about three molts.", "text_pt": "Caranguejo pode soltar a garra pra escapar. Ela volta em umas três mudas."},
+  {"who": "hoot", "tone": "dramatically", "text": "Verdict: the mantis shrimp. IF the crab stays.", "text_pt": "Veredito: a tamarutaca. SE o caranguejo ficar."},
+  {"who": "mantis", "tone": "whispers, mischievously", "text": "Psst... Zip... [shouts] BOO!", "text_pt": "Psiu... Zip... [shouts] BU!"},
+  {"who": "zip", "tone": "screams, crying", "text": "AAAH! My TAIL!", "text_pt": "AAAH! Meu RABO!"},
+  {"who": "hoot", "tone": "sarcastic, sighs", "text": "Geckos do that too. Crab: minus one claw. Zip: minus lunch AND tail.", "text_pt": "Lagartixa também faz isso. Caranguejo: menos uma garra. Zip: menos o lanche E o rabo."}
+ ],
+ "module": "cartoon/duels/hz16-mantis-shrimp-vs-crab.py"
+}
