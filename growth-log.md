@@ -70,3 +70,5 @@
   página inicial (logo após "Para si"). Capa e foto de perfil novas já estavam no canal. Hoot & Zip — seção "Who Would Win?
   Animal Duels" em 2º na página inicial; descrição do canal: "a new animal duel every day" e áudio em português.
 
+
+- 21/12/2026 (Quem Venceria?): capa nova em português publicada; as 8 playlists antigas em inglês ficaram PRIVADAS (Studio > playlist > https://studio.youtube.com/playlist/<id>/edit > Visibilidade > Privada > Guardar). Playlists novas em português ficam para a produção.
