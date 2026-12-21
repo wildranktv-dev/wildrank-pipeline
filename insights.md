@@ -926,3 +926,12 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   `exp: disputa-as-21` em 26 e 28/12; premissa novela/TV em pausa; Arco 2 "Férias na casa da vó" proposto ao dono (só com o "sim").
 - Correção: "99,7% novos" é efeito de canal recente (definição do YouTube por meses), não prova de que ninguém volta.
 - **Dono, 21/12 (fim da tarde): aprovado.** Arco 2 = "Férias na casa da vó" (25/12–06/01); "A Geladeira Nova" vai para fevereiro/2027.
+
+## Quem Venceria? — 21/12/2026 17:20 (agente de Insights, 2ª leitura do Studio)
+- Base zero: nenhum episódio em português publicado ainda. 27 inscritos; 28 dias: 26,6 mil views, 41,3% "continuaram a ver"; Brasil fora do top 5 de países.
+- Duelos em inglês (só alerta): continuaram a ver / % assistido / visualizações ativas: Gorila-Grizzly 25,7 / 40 / 19 · Hipopótamo-Crocodilo 21,8 / 63 / 27 ·
+  Texugo-Naja 16,9 / 32 / 10 · Urso-polar-Hipopótamo 8,6 / 34 / 53.
+- Correção: o "estouro" Urso-polar vs Hipopótamo (558 views) teve 53 visualizações ativas; a leitura "dois gigantes famosos" de 18 a 21/12 se apoiava nele e não vale como prova.
+- **Decisão 21/12:** a partir do qv03, um bicho abre em ação e a aposta do Zeca sai da 1ª fala (`exp: abertura-bicho`); duelos de 45–55 s só a partir de 25/12 (`exp: duelo-curto`),
+  para não misturar os dois testes; fila pelos pares que o brasileiro digita (onça vs sucuri, leão vs tigre). Ler com 48 h, em 23 e 24/12.
+- Horários 12:00/18:00 ficam: o mapa de público ainda é estrangeiro.

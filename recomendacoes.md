@@ -53,26 +53,50 @@ Nos 33 episódios com 48 h ou mais, quem segura o dedo no 1º segundo ganha o fe
 2. Série semanal "Vó Raiz x Vó Moderna", quarta 21:00 (parte 1 em 23/12). Reforço de hoje: "Vó de antigamente x vó de hoje
    em dia" fez 945 mil views, 6x o normal do canal que publicou.
 
-## Quem Venceria? — leitura do Studio 21/12/2026 (1ª verificação, feita na conversa principal)
-O canal virou brasileiro hoje: os números do Studio ainda são do canal antigo em inglês (não servem de base). O que vale
-agora é a Investigação do nicho em português, que mostra demanda enorme:
-- ONÇA domina: "O Único Animal Que Faz a ONÇA Fugir" (1,9 mi, 68x), "Apenas esse animal coloca a onça pra correr"
-  (1,5 mi), "TIGRE, LEÃO ou ONÇA: qual é o mais PERIGOSO?" (2,9 mi), "Por que a onça é laranja se a mata é verde?".
-- Formatos que explodem: "Escolha 10 animais pra te defender" (8,1 mi), "Qual mordida amassa o caldeirão da feijoada?"
-  (1,6 mi, comparação divertida com coisa do dia a dia brasileiro), "Animais x humano, quem vence?", "Quantos humanos
-  para vencer esses animais no cabo de guerra?", "Urso de Kodiak x tigre siberiano", "A orca tem medo desse golfinho",
-  "Os únicos 3 animais que fazem as orcas fugirem".
-- Vídeos longos (8–20 min) de animais com 15x–100x o normal.
-### Aplicar já (aprovado também pelo dono em 21/12/2026 14:47)
-1. Próximos duelos priorizando o que o brasileiro procura: onça (onça vs sucuri, onça vs tamanduá-bandeira — "o animal
-   que faz a onça fugir" —, onça vs leão), tigre vs leão, orca vs tubarão-branco, sucuri vs jacaré, Kodiak vs tigre.
-2. Ganchos com pergunta e mistério ("o único animal que...", "por que ninguém..."), sempre verdadeiros (fonte).
-3. Comparações com coisas do dia a dia brasileiro dentro do duelo (ex.: força da mordida comparada a quebrar um coco),
-   com números reais.
-4. Títulos variados (regra TÍTULOS E FORMATO): "O único animal que faz a onça fugir", "Onça ou leão: quem leva a melhor
-   no Pantanal?", "Por que a orca foge desse golfinho?" — só se o vídeo entregar isso.
-### Para o dono decidir — APROVADO pelo dono em 21/12/2026 14:47 ("Pode aplicar todas as recomendações")
-1. **Formato extra "Quem você escolheria?"** (ex.: "Escolha 3 animais pra te defender", "Humano vs animal") além dos
-   duelos: é o formato com mais views no nicho (8,1 mi). Muda o formato do canal.
-2. **Vídeo longo semanal (8–12 min)**, ex.: "Os 10 animais que fazem a onça fugir" ou "Torneio: 8 animais brasileiros,
-   quem vence?", para somar horas de vídeo longo (monetização a partir de 01/02/2027).
+## Quem Venceria? — leitura do Studio 21/12/2026, 17:20 (2ª leitura, agente de Insights)
+Ainda não há NENHUM episódio em português no ar (o qv01 estreia hoje às 18:00, o qv02 às 21:00). Base zero antes da estreia: 27
+inscritos, 7 dias = 1,9 mil views e +2 inscritos, 28 dias = 26,6 mil; "continuaram a ver" 41,3% (Shorts, 28 dias); Brasil fora
+dos 5 primeiros países (o 5º tem 4,2%). Nenhum Short nem vídeo longo público no canal às 17:20.
+Os duelos em inglês servem só de alerta, não de base de comparação: "continuaram a ver" 25,7% (Gorila vs Grizzly), 21,8%
+(Hipopótamo vs Crocodilo), 16,9% (Texugo vs Naja) e **8,6% (Urso-polar vs Hipopótamo)**.
+**Correção:** o "recorde" Urso-polar vs Hipopótamo (558 views) teve só **53 visualizações ativas** e 34% assistido. Não prova que
+"dois gigantes famosos" funciona. A escolha dos duelos passa a seguir o que o brasileiro procura.
+### Aplicar já (para a produção de 22/12 em diante)
+1. **Trocar a abertura.** Os 18 roteiros de duelo que temos, inclusive o qv01 e o qv02, começam igual: Zeca grita
+   "X contra Y!" e aposta o lanche (16 com essa fórmula exata, 2 só com a aposta). Além de parecer modelo (regra TÍTULOS E FORMATO), nenhum
+   dos 4 que o Studio mediu passou de 26% de "continuaram a ver" (meta 55%). Não prova que a causa é a fala, mas é o que mais se
+   repete. No qv03 em diante, marcar `exp: abertura-bicho`: **o 1º quadro já mostra um bicho fazendo algo com o outro, e a 1ª fala
+   é de um BICHO, com até 8 palavras.** A aposta do Zeca vai para a 2ª ou 3ª fala e não precisa existir em todo episódio. Alternar:
+   (a) ameaça ou susto entre os bichos; (b) o fato mais estranho, com número e fonte; (c) o final primeiro ("ele fugiu. Quer ver por quê?").
+2. **Mais curto, mas só a partir de 25/12** (um teste de cada vez: antes, ler a abertura em 24/12): 45 a 55 s, até ~90 palavras. Até lá,
+   60 a 70 s, como o qv01 (65,8 s; o qv02 tem 76,5 s). No canal antigo, o duelo de 55 s teve 63% assistido;
+   os de 69 a 82 s, de 32% a 40%. São poucas views: é teste (`exp: duelo-curto`), não regra provada.
+3. **Fila dos próximos duelos** (ordem em topics-hootzip.md, "Insights 21/12"). Onça no máximo 1 por dia, nunca em dois episódios
+   seguidos. Primeiros: **Onça vs sucuri** (22/12 12:00) e **Leão vs tigre** (22/12 18:00).
+4. **O par de bichos vem nas primeiras palavras do título ou na 1ª linha da descrição** ("onça vs sucuri"). É assim que se procura;
+   "quem venceria" sozinho, na busca do YouTube, traz Goku, Saitama e memes. Continua valendo: título único, sem fórmula.
+5. **Não fazer onça vs pitbull ou vs cachorro**, mesmo com muita procura (4,4 mi): briga com cão doméstico é sofrimento animal para a
+   regra da casa e risco com o YouTube. A mesma curiosidade cabe em onça vs javalis ou vs ariranhas.
+6. **Fala do Zeca ao público**: o qv01 já usa. Próxima só a partir do qv04.
+7. **Horários: não mexer.** O mapa de "quando o público está on-line" ainda é do público estrangeiro (pico das 9 às 16 h de Brasília).
+   Ficam 12:00 e 18:00; reler quando o Brasil for o 1º país.
+8. **Medir por visualizações ativas e "continuaram a ver"**, não pelo total de views (o caso do urso-polar mostra por quê).
+9. Playlist em português, já pedida pelo Caça-falhas: "Quem venceria? Duelos de animais"; e "Onça-pintada: quem vence a onça?" quando houver 3.
+#### Pendentes de antes (continuam valendo)
+- Ganchos de mistério ("o único animal que..."), sempre com fonte.
+- Comparação com coisa do dia a dia brasileiro, com número real ("Qual mordida amassa o caldeirão da feijoada?" foi a 1,6 mi e a
+  continuação, a 596 mil).
+- Títulos variados — aplicado em 21/12 no qv01 e no qv02.
+### Previsões registradas (ler com 48 h, em 23 e 24/12)
+- qv01 e qv02 (abertura antiga): "continuaram a ver" abaixo de 40%. qv03 e qv04 (bicho abre): acima dos dois primeiros.
+  Se não ficarem acima, a abertura não é o problema e o próximo teste é o 1º quadro (desenho).
+### Para o dono decidir
+1. **Série semanal "Brasil contra o mundo"** (5 rodadas curtas de bichos brasileiros contra os de outro lugar: África, EUA, Ásia), no lugar
+   de 1 dos 14 Shorts da semana, sem aumentar a quantidade. Evidência: "Animais do Brasil vs Estados Unidos" fez 1,6 mi (21x o normal do
+   canal), "Brasil x Mundo" 532 mil (6x, canal de 29,6 mil inscritos), "Brasil vs África" 480 mil e 101 mil. Todos dos últimos 2 meses.
+   Teste sugerido: 1 episódio, segunda 28/12 às 18:00.
+### Já decididos pelo dono em 21/12/2026 14:47 (aprovados)
+1. Formato extra "Quem você escolheria?" em 1 de cada 4 episódios. Reforço de hoje: "Escolha 10 animais" 8,1 mi; "Homem vs animal" 952 mil;
+   "Animais x humano" 529 mil; "Quantos humanos no cabo de guerra" 151 mil em 1 dia.
+2. Vídeo longo semanal (8–12 min), sábado 16:00; em 26/12 "Os animais que fazem a onça fugir". Reforço: "O Único Animal Que Faz a ONÇA
+   Fugir" (9 min) tem 1,9 mi, 68x o normal, num canal de 9,9 mil inscritos. Não copiar o título.

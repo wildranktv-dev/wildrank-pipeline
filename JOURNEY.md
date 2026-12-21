@@ -432,3 +432,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Aprendizado: só os Shorts com 70% ou mais no 1º segundo estouraram (9,3 a 16,7 mil em 48 h). Abertura com disputa segura mais que personagem se apresentando.
 - Mudou: nova regra de abertura em teste, teste do episódio mais forte às 21:00 e 4 temas "casa da vó" na fila. Arco 2 "Férias na casa da vó" aguarda o dono.
 - Dono aprovou no mesmo dia: Arco 2 "Férias na casa da vó", 13 capítulos de 25/12 a 06/01.
+
+### 2026-12-21 (fim da tarde) — Quem Venceria?, agente de Insights (2ª leitura do Studio)
+- Base antes da estreia em português: 27 inscritos, 1,9 mil views em 7 dias, Brasil fora dos 5 primeiros países.
+- Aprendizado: o duelo antigo "recordista" (558 views) teve só 53 visualizações ativas; view total engana. Os 18 roteiros de duelo abriam quase iguais.
+- Mudou: abertura com o bicho em ação em teste a partir do qv03; duelos de 45–55 s em teste a partir de 25/12; fila refeita pelos pares que o brasileiro procura.

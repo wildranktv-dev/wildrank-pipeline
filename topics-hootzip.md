@@ -87,5 +87,21 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 ## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
 - [ ] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz)
 - [ ] 02/01: "Torneio: 8 animais brasileiros, quem vence?"
-## Insights 21/12 — duelos com demanda comprovada (priorizar)
-- [ ] Onça vs sucuri · [ ] Tamanduá-bandeira vs onça · [ ] Leão vs tigre · [ ] Orca vs tubarão-branco · [ ] Sucuri vs jacaré · [ ] Urso-de-kodiak vs tigre
+## Insights 21/12 — duelos com demanda comprovada (priorizar; ordem revista às 17:20)
+Fontes: Studio > Investigação e o que o YouTube completa em português ("onça vs": jacaré, javali, pitbull, sucuri, tigre, leão...;
+"leão vs": tigre, gorila, crocodilo, hiena, urso, rinoceronte...; "orca vs": cachalote, tubarão...). As views são de outros canais: usar só o
+tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em hzNN" = pesquisa já feita; roteiro e piadas novos.
+- [ ] Onça vs sucuri — insights — 22/12 12:00 (2,5 mi, 14x, há 2 meses; encontros reais filmados no Pantanal)
+- [ ] Leão vs tigre — insights — 22/12 18:00 (1º em "leão vs"; 1,1 mi, 43x)
+- [ ] Orca vs tubarão-branco — insights (2,1 mi em 1 dia; fatos em hz15: os tubarões vão embora)
+- [ ] Onça vs bando de javalis/queixadas — insights (2º em "onça vs"; 659 mil, 45x). Javali é invasor, queixada é nativa: dizer qual é
+- [ ] Hipopótamo vs rinoceronte — insights (3,6 mi; fatos em hz07; não colar no qv02, que já tem hipopótamo)
+- [ ] Tamanduá-bandeira vs onça — insights — 25 ou 26/12, antes do vídeo longo de 26/12 (BBC News Brasil, "tamanduá bota onça para correr no Maranhão": 448 mil; o tema "animal que faz a onça correr" tem 1,6 e 1,9 mi, mas não conferimos qual bicho esses vídeos mostram)
+- [ ] Leão vs gorila — insights (2º em "leão vs" e 1º em "gorila vs"; fatos em hz14)
+- [ ] Ariranhas vs onça — insights (o grupo contra uma; registro do UOL; está no que o YouTube completa)
+- [ ] Onça vs leão — insights (4,2 mi; nunca se encontram: dizer isso)
+- [ ] Sucuri vs jacaré — insights (1º em "sucuri vs")
+- [ ] Urso-de-kodiak vs tigre-siberiano — insights (333 mil em 12 dias)
+- [ ] Orca vs cachalote — insights (1º em "orca vs")
+- Fora: onça vs pitbull/cachorro (sofrimento de animal doméstico; ver recomendacoes.md)
+- Só com o "sim" do dono: "Brasil contra o mundo" (5 rodadas)

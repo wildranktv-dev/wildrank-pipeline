@@ -452,3 +452,11 @@ novela animada de objetos falantes (BR); microdramas/séries em Shorts dez/2026;
   (champanhe fora), superstição tratada como fato, marca ou time real na tela.
 Fontes: vidiq.com/blog/post/youtube-shorts-algorithm; socialbee.com/blog/youtube-updates; tubefilter.com/2026/07/24/youtube-shorts-custom-thumbnails-neal-mohan-feature-update;
 tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.com (Shorts series subscriptions); sbtnews.sbt.com.br (7 tradições da passagem de ano).
+
+## 21/12/2026 — Quem Venceria? (Studio > Investigação, 17:20; buscas "onça vs", "quem venceria animais", "onça vs sucuri quem vence", "leão vs tigre quem vence")
+- Pares: Onça vs Leão 4,2 mi; Hipopótamo vs Rinoceronte 3,6 mi (4x); Onça vs Sucuri 2,5 mi (14x, há 2 meses); Tigre vs Leão 1,1 mi (43x); Onça vs Dragão-de-komodo 1,4 mi (8x).
+- "O único animal que faz a onça fugir" 1,9 mi (68x, 9 min); "Apenas esse animal coloca a onça pra correr" 1,6 mi (38x); orca caça tubarão-branco 2,1 mi em 1 dia.
+- Times: Brasil vs Estados Unidos 1,6 mi (21x); Brasil x Mundo 532 mil (6x); pré-históricos vs atuais 801 mil (canal de 4,5 mil inscritos); Brasil vs África 480 mil e 101 mil.
+- Humano vs animal: 952 mil, 931 mil, 529 mil; nos vídeos longos, listas "animais que eu venceria" de 146 a 902 mil.
+- Longos do nicho: "Da Lagartixa da Sua Parede ao Dragão Que Caça Gente" 515 mil em 3 semanas (canal de 7,4 mil inscritos): a escala do bicho de casa até o gigante. O Zeca é lagartixa: ideia para um vídeo longo futuro, com roteiro nosso.
+- Evitar: pitbull/cachorro contra onça; títulos copiados; encenação com sangue.

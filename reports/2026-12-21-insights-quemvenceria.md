@@ -1,25 +1,42 @@
-# Insights — Quem Venceria? — 21/12/2026 (1ª verificação, conversa principal)
+# Insights — Quem Venceria? — 21/12/2026, 17:20 (2ª leitura, agente de Insights)
 
-## Quem Venceria? — leitura do Studio 21/12/2026 (1ª verificação, feita na conversa principal)
-O canal virou brasileiro hoje: os números do Studio ainda são do canal antigo em inglês (não servem de base). O que vale
-agora é a Investigação do nicho em português, que mostra demanda enorme:
-- ONÇA domina: "O Único Animal Que Faz a ONÇA Fugir" (1,9 mi, 68x), "Apenas esse animal coloca a onça pra correr"
-  (1,5 mi), "TIGRE, LEÃO ou ONÇA: qual é o mais PERIGOSO?" (2,9 mi), "Por que a onça é laranja se a mata é verde?".
-- Formatos que explodem: "Escolha 10 animais pra te defender" (8,1 mi), "Qual mordida amassa o caldeirão da feijoada?"
-  (1,6 mi, comparação divertida com coisa do dia a dia brasileiro), "Animais x humano, quem vence?", "Quantos humanos
-  para vencer esses animais no cabo de guerra?", "Urso de Kodiak x tigre siberiano", "A orca tem medo desse golfinho",
-  "Os únicos 3 animais que fazem as orcas fugirem".
-- Vídeos longos (8–20 min) de animais com 15x–100x o normal.
-### Aplicar já
-1. Próximos duelos priorizando o que o brasileiro procura: onça (onça vs sucuri, onça vs tamanduá-bandeira — "o animal
-   que faz a onça fugir" —, onça vs leão), tigre vs leão, orca vs tubarão-branco, sucuri vs jacaré, Kodiak vs tigre.
-2. Ganchos com pergunta e mistério ("o único animal que...", "por que ninguém..."), sempre verdadeiros (fonte).
-3. Comparações com coisas do dia a dia brasileiro dentro do duelo (ex.: força da mordida comparada a quebrar um coco),
-   com números reais.
-4. Títulos variados (regra TÍTULOS E FORMATO): "O único animal que faz a onça fugir", "Onça ou leão: quem leva a melhor
-   no Pantanal?", "Por que a orca foge desse golfinho?" — só se o vídeo entregar isso.
-### Para o dono decidir
-1. **Formato extra "Quem você escolheria?"** (ex.: "Escolha 3 animais pra te defender", "Humano vs animal") além dos
-   duelos: é o formato com mais views no nicho (8,1 mi). Muda o formato do canal.
-2. **Vídeo longo semanal (8–12 min)**, ex.: "Os 10 animais que fazem a onça fugir" ou "Torneio: 8 animais brasileiros,
-   quem vence?", para somar horas de vídeo longo (monetização a partir de 01/02/2027).
+**Resumo:** ainda não há episódio em português para avaliar (o primeiro sai hoje às 18:00). Registrei a base antes da estreia, achei
+uma repetição que precisa mudar já no 3º duelo e refiz a fila pelos pares que o brasileiro procura. Há 1 decisão para você.
+
+## Números do Studio (canal antigo; servem só como base zero)
+| | 7 dias (14–20/12) | 28 dias |
+|---|---|---|
+| Views | 1,9 mil | 26,6 mil |
+| Horas | 12,6 | 149,5 |
+| Inscritos | +2 | +27 (total 27) |
+
+- Shorts em 28 dias: 25,3 mil views, das quais 10,1 mil ativas; "continuaram a ver" 41,3%; feed 92,7%, busca 5,0%.
+- Público: 99,8% novos. EUA 11,4%, Reino Unido 9,7%, Índia 6,8%, Indonésia 6,4%, Filipinas 4,2%. **O Brasil não aparece entre os 5
+  primeiros**: é o número que vamos acompanhar.
+- Às 17:20 não havia nada público no canal, nem Shorts nem vídeos longos. Resolve a dúvida do Caça-falhas: "Polar Bear vs Hippo" já está privado.
+
+## Os 3 achados
+1. **Todo duelo começa igual.** Nos 18 roteiros, inclusive os dois de hoje, o Zeca abre apostando o lanche; em 16, com "X contra Y!".
+   Nos 4 duelos antigos medidos, só 8,6% a 25,7% continuaram a ver (a meta é 55%). Não prova a causa, mas parece modelo e precisa mudar.
+2. **O nosso "recorde" enganava.** Urso-polar vs Hipopótamo tem 558 views, mas só 53 ativas, e 91,4% das pessoas passaram direto. O qv02 de hoje
+   às 21:00 é o remake dele, com a mesma abertura: a minha expectativa é baixa.
+3. **O brasileiro procura pares, e onça lidera.** Onça vs sucuri 2,5 mi (14x o normal do canal), tigre vs leão 1,1 mi (43x), orca e
+   tubarão-branco 2,1 mi em 1 dia. "Quem venceria" sozinho, na busca, traz anime e memes.
+
+## Vai para "Aplicar já" (produção de 22/12)
+- Do 3º duelo em diante, um bicho abre em ação e a aposta do Zeca sai da 1ª fala.
+- Duelos de 45 a 55 s só a partir de 25/12, para testar uma coisa de cada vez (os de hoje têm 66 e 77 s).
+- Fila nova: onça vs sucuri (22/12 12:00), leão vs tigre (22/12 18:00), depois orca vs tubarão-branco e onça vs javalis/queixadas.
+- O par de bichos no começo do título ou da descrição. Onça vs pitbull fica fora (sofrimento de animal doméstico).
+- Horários 12:00 e 18:00 ficam: o mapa de público ainda é de estrangeiros.
+
+## Para o dono decidir
+1. **Série semanal "Brasil contra o mundo"?** Cinco rodadas curtas de bichos brasileiros contra os de outro lugar, no lugar de 1 dos 14 Shorts da
+   semana. Shorts assim fizeram 1,6 mi (21x o normal do canal), 532 mil (6x) e 480 mil nos últimos 2 meses. Recomendo testar 1 episódio na segunda, 28/12, às 18:00.
+
+## Pendente
+- Ler o qv01 e o qv02 com 48 h (23/12): "continuaram a ver", % assistido, inscritos e a parte de views do Brasil.
+- Sem dados suficientes no Studio: retenção média do canal, canais que o público vê, inscritos por vídeo. A aba Ideias está vazia; não pedi sugestões à IA do Studio.
+- 22/12 em diante ainda estava sem duelo agendado, segundo o Caça-falhas das 15:23; não reconferi no Metricool.
+- O painel (dashboard) não foi atualizado nesta execução; as linhas novas já estão nos arquivos de métricas.
+- Nada foi alterado no Studio.
