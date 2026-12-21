@@ -134,7 +134,7 @@ def s_pounce(c, t, u, dt, b, K):
     else:
         P.act(c, K, "caiman", 330, 1060, 1.0, "puzzled", 160 + b, t=t, jaw=0.5 + 0.4 * math.sin(t * 6))
         q = P.back_out((u - 0.62) / 0.06)
-        P.boom(c, K, "DENTES", 590, 770, 62 * max(0.1, q), 0.05, GREEN)
+        P.boom(c, K, "DENTES", 572, 770, 62 * max(0.1, q), 0.05, GREEN)
         line(c, [(590, 790), (594, 855)], 9, 360, GREEN); shape(c, [(576, 850), (612, 850), (594, 882)], GREEN, 2, 361)
         P.boom(c, K, "ELA MORDE AQUI", 290, 680, 62 * max(0.1, q), -0.04, P.RED)
         line(c, [(330, 705), (392, 842)], 9, 362, P.RED); shape(c, [(372, 846), (410, 830), (404, 874)], P.RED, 2, 363)
@@ -164,7 +164,7 @@ def ov_bill(c, t, dt, b, K):
     K.text(c, "A CONTA", 0, -80, 64, P.RED)
     K.text(c, "1 mesa pra um", 0, -18, 36, INK); K.text(c, "1 vela", 0, 32, 36, INK)
     line(c, [(-150, 58), (150, 58)], 3, 372)
-    K.text(c, "TOTAL:", 0, 110, 40, INK); K.text(c, "TODO o lanche do Zeca", 0, 164, 34, P.RED)
+    K.text(c, "TOTAL:", 0, 110, 40, INK); K.text(c, "TODO o lanche do Zeca", 0, 164, 28, P.RED)
     c.restore()
 
 
@@ -175,7 +175,7 @@ CFG = {
     "overlays": {"clip": ov_clip, "bill": ov_bill},
     "cards": [
         {"title": "JACARÉ-DO-PANTANAL ADULTO", "big": "2,5 a 3 m", "small": "de comprimento (Live Science)"},
-        {"title": "EM 138 COCÔS DE ONÇA", "rows": [("Répteis aquáticos (jacarés, tartarugas)", "55%", 0.62, GREEN), ("Peixes", "46%", 0.52, (0.35, 0.6, 0.8))]},
+        {"title": "EM 138 COCÔS DE ONÇA", "rows": [("Répteis aquáticos (ex.: jacaré)", "55%", 0.62, GREEN), ("Peixes", "46%", 0.52, (0.35, 0.6, 0.8))]},
         {"title": "MORDIDA PRO TAMANHO", "big": "Nº 1 DOS FELINOS", "small": "onça: a mais forte pro tamanho (Panthera)"},
     ],
     "shots": [
