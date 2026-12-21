@@ -157,10 +157,11 @@ def s_drop(c, t, u, dt, b, K):
         q = min(1, (u - 0.52) / 0.42)
         x = CX - 830 * q ** 1.5
         P.act(c, K, "crab", x, 1180, 0.86, "scared", 160 + b, who="crab", t=t, right=0.0, up=0.6, walk=True, rot=-0.14)
-        if x > 170:
+        if x > 325:
             lunch(c, K, 150, 1190, 1.0, 390 + b)
-        else:
-            lunch(c, K, x - 205, 930, 1.0, 390 + b, 0.3)
+        else:  # the good claw snatches the bag as he passes and swings it up
+            g = P.ease(min(1, (325 - x) / 60))
+            lunch(c, K, x - 175, 1190 - 175 * g, 1.0, 390 + b, 0.25 * g)
         speed_lines(c, x + 260, 1080, 5, 240, 395 + b, right=False)
         if dt < T + 1.6:
             P.boom(c, K, "BYE!", 420, 800, 90, -0.08)
