@@ -935,3 +935,4 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - **Decisão 21/12:** a partir do qv03, um bicho abre em ação e a aposta do Zeca sai da 1ª fala (`exp: abertura-bicho`); duelos de 45–55 s só a partir de 25/12 (`exp: duelo-curto`),
   para não misturar os dois testes; fila pelos pares que o brasileiro digita (onça vs sucuri, leão vs tigre). Ler com 48 h, em 23 e 24/12.
 - Horários 12:00/18:00 ficam: o mapa de público ainda é estrangeiro.
+- **Dono, 21/12 17:31: aprovado tudo.** Teste "Brasil contra o mundo" em 28/12 18:00 (`exp: brasil-x-mundo`, ler em 30/12).

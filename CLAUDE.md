@@ -84,6 +84,13 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > — nunca aplicado sem o "sim" do dono; o resumo das 20:40 leva essas decisões a ele. Sem Chrome: usa a API/Metricool e
 > diz no relatório que o Studio ficou pendente. Relatório em `reports/<data>-insights-<canal>.md`.
 
+> **DECISÃO DO DONO 21/12/2026 17:31 ("pode seguir com todas as recomendações", 2ª leitura de Insights do Quem Venceria?):**
+> (1) **Episódio de teste "Brasil contra o mundo"** (5 rodadas curtas de bichos brasileiros contra os de outro lugar, com fatos e
+> fontes): segunda 28/12 às 18:00, no lugar do duelo daquele horário; continuam 2 por dia. Vira série semanal só com novo "sim" do
+> dono, depois da leitura de 48 h (30/12). (2) Os itens "Aplicar já" de recomendacoes.md (Quem Venceria?) valem: do qv03 em diante
+> um BICHO abre em ação e a aposta do Zeca sai da 1ª fala; duelos de 45–55 s a partir de 25/12; fila de "Insights 21/12" em
+> topics-hootzip.md; onça no máximo 1 por dia; nunca onça vs pitbull/cachorro; horários 12:00 e 18:00 iguais.
+
 > **DECISÃO DO DONO 21/12/2026, fim da tarde ("pode seguir as recomendações", 2ª leitura de Insights da Geladeira):**
 > (1) **Arco 2 da Geladeira = "Férias na casa da vó"** (capítulos diários às 18:00, de 25/12 a 06/01; roteiro em
 > cartoon/STORY_BIBLE.md e topics-geladeira.md), no lugar de "A Geladeira Nova", que fica para fevereiro/2027.

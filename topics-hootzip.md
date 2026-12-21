@@ -104,4 +104,6 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [ ] Urso-de-kodiak vs tigre-siberiano — insights (333 mil em 12 dias)
 - [ ] Orca vs cachalote — insights (1º em "orca vs")
 - Fora: onça vs pitbull/cachorro (sofrimento de animal doméstico; ver recomendacoes.md)
-- Só com o "sim" do dono: "Brasil contra o mundo" (5 rodadas)
+- [ ] **28/12 segunda 18:00: "Brasil contra o mundo"** — insights — aprovado pelo dono 21/12 17:31 (`exp: brasil-x-mundo`). 5 rodadas curtas, bichos brasileiros
+  contra os de UM lugar (África, EUA ou Ásia); placar na tela; cada rodada com um fato e fonte; o Brasil só ganha onde a evidência diz. Ocupa o
+  lugar do duelo das 18:00. Não repetir como rodada um duelo que saiu na mesma semana. Ler em 30/12.

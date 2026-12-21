@@ -30,7 +30,8 @@ uma repetição que precisa mudar já no 3º duelo e refiz a fila pelos pares qu
 - O par de bichos no começo do título ou da descrição. Onça vs pitbull fica fora (sofrimento de animal doméstico).
 - Horários 12:00 e 18:00 ficam: o mapa de público ainda é de estrangeiros.
 
-## Para o dono decidir
+## Para o dono decidir — APROVADO em 21/12/2026 17:31
+O teste de 28/12 está na fila. O prompt da tarefa de produção foi corrigido: ele ainda mandava abrir com a fala do Zeca.
 1. **Série semanal "Brasil contra o mundo"?** Cinco rodadas curtas de bichos brasileiros contra os de outro lugar, no lugar de 1 dos 14 Shorts da
    semana. Shorts assim fizeram 1,6 mi (21x o normal do canal), 532 mil (6x) e 480 mil nos últimos 2 meses. Recomendo testar 1 episódio na segunda, 28/12, às 18:00.
 

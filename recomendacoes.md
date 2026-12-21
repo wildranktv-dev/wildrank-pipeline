@@ -61,7 +61,7 @@ Os duelos em inglês servem só de alerta, não de base de comparação: "contin
 (Hipopótamo vs Crocodilo), 16,9% (Texugo vs Naja) e **8,6% (Urso-polar vs Hipopótamo)**.
 **Correção:** o "recorde" Urso-polar vs Hipopótamo (558 views) teve só **53 visualizações ativas** e 34% assistido. Não prova que
 "dois gigantes famosos" funciona. A escolha dos duelos passa a seguir o que o brasileiro procura.
-### Aplicar já (para a produção de 22/12 em diante)
+### Aplicar já (para a produção de 22/12 em diante; aprovado também pelo dono em 21/12/2026 17:31)
 1. **Trocar a abertura.** Os 18 roteiros de duelo que temos, inclusive o qv01 e o qv02, começam igual: Zeca grita
    "X contra Y!" e aposta o lanche (16 com essa fórmula exata, 2 só com a aposta). Além de parecer modelo (regra TÍTULOS E FORMATO), nenhum
    dos 4 que o Studio mediu passou de 26% de "continuaram a ver" (meta 55%). Não prova que a causa é a fala, mas é o que mais se
@@ -90,7 +90,8 @@ Os duelos em inglês servem só de alerta, não de base de comparação: "contin
 ### Previsões registradas (ler com 48 h, em 23 e 24/12)
 - qv01 e qv02 (abertura antiga): "continuaram a ver" abaixo de 40%. qv03 e qv04 (bicho abre): acima dos dois primeiros.
   Se não ficarem acima, a abertura não é o problema e o próximo teste é o 1º quadro (desenho).
-### Para o dono decidir
+### Para o dono decidir — APROVADO pelo dono em 21/12/2026 17:31 ("pode seguir com todas as recomendações")
+Vale o episódio de teste de 28/12 às 18:00. Ler com 48 h (30/12) e só então perguntar ao dono se vira série semanal.
 1. **Série semanal "Brasil contra o mundo"** (5 rodadas curtas de bichos brasileiros contra os de outro lugar: África, EUA, Ásia), no lugar
    de 1 dos 14 Shorts da semana, sem aumentar a quantidade. Evidência: "Animais do Brasil vs Estados Unidos" fez 1,6 mi (21x o normal do
    canal), "Brasil x Mundo" 532 mil (6x, canal de 29,6 mil inscritos), "Brasil vs África" 480 mil e 101 mil. Todos dos últimos 2 meses.
