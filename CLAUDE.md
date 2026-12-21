@@ -99,6 +99,12 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > canal ganha o "Vídeo relacionado" = esse vídeo longo (Studio > Short > Detalhes > Vídeo relacionado; sem API, precisa
 > do Chrome do dono: feito pelos agentes de Insights e pela revisão semanal). O vídeo longo também entra no topo da página
 > do canal e numa playlist com nome de busca. Frequência: NÃO reduzir os Shorts sem prova nos nossos números.
+> MINIATURA EM TESTE (dono, 21/12/2026 15:27): todo vídeo longo dos dois canais sobe com 3 miniaturas diferentes no
+> "Testar e comparar" do Studio (Detalhes > Miniatura > Testar e comparar; precisa do Chrome do dono). As 3 mudam UMA
+> coisa de cada vez (personagem/animal em destaque, texto de até 4 palavras, expressão/cor) e todas mostram só o que o
+> vídeo entrega. A tarefa do vídeo longo gera as 3 (<slug>_thumb_a/b/c.jpg, 1280x720); se ela não tiver o Chrome, o
+> agente de Insights do canal sobe o teste no mesmo dia. Quando o YouTube der o resultado, anotar a vencedora e o motivo
+> em insights.md e usar o aprendizado nas próximas miniaturas.
 
 ## Regras gerais (os dois canais)
 
