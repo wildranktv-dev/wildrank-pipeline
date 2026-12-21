@@ -210,6 +210,8 @@ Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Por
 
 
 # Quem Venceria? — canal 1 (ID UCE6icOTx09L4cguDtRUgyTg, @QuemVenceriaTV, Metricool brand/blogId 8409914)
+- Antes de escrever: ler `recomendacoes.md` (seção Quem Venceria?), aplicar os itens "Aplicar já" e marcar "aplicado em
+  <data>"; itens "Para o dono decidir" só com o "sim" do dono (regra AGENTES DE INSIGHTS).
 - Formato e regras: bloco "CANAL BRASILEIRO" no topo + o prompt da tarefa "Quem Venceria? — duelos em português".
   2 duelos por dia, PÚBLICOS às 12:00 e 18:00 (Metricool no horário real), timezone America/Sao_Paulo, network "youtube".
 - Pipeline: cartoon/duels/<slug>.json (qvNN-a-vs-b, "language": "pt", "handle", "sign_text", "names_pt") + módulo .py
@@ -229,6 +231,8 @@ market research: `cartoon/STRATEGY.md`. Old peripheral videos are to be made pri
 rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 ## How an episode is made
+0. Read `recomendacoes.md` (section Geladeira da Vó): apply every "Aplicar já" item in this run and mark it
+   "aplicado em <data>"; never apply a "Para o dono decidir" item without the owner's yes (rule AGENTES DE INSIGHTS).
 1. Topic: next unchecked line in `topics-geladeira.md` (vary situations; seasonal ones on their date).
 2. Script `cartoon/episodes/<slug>.json` (owner, 11/12/2026: ALL new episodes in the 2D style A v2; read
    `cartoon/SHOTS.md` and `cartoon/STORY_BIBLE.md` first; references: ep23-controle-remoto, ep24-ceia-parte1,
