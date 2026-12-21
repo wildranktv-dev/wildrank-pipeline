@@ -3,7 +3,8 @@
 > **CANAL BRASILEIRO (dono, 21/12/2026 12:32; "pode seguir" 12:37):** o Hoot & Zip deixa de ser em inglês e vira um canal
 > BRASILEIRO como a Geladeira da Vó. Nome novo **"Quem Venceria?"** (recomendado e aceito; o dono pode trocar). Duelos de
 > animais com ÁUDIO PRINCIPAL EM PORTUGUÊS (sem faixa dublada, sem trabalho dobrado). Os apresentadores viram o **Professor
-> Corujão** (a coruja séria) e a **Lagartixa Zica** (a zoeira que sempre aposta errado). Episódio: `"language": "pt"` no JSON
+> Corujão** (a coruja séria) e o **Zeca**, a lagartixa zoeira que sempre aposta errado (dono, 21/12 12:46: o nome "Zica" foi
+> recusado; os dois mantêm as MESMAS vozes da dublagem em português: Corujão JBFqnCBsd6RMkjVDRZzb, Zeca IKne3meq5aSn9XLyUdCD). Episódio: `"language": "pt"` no JSON
 > -> duel.yml grava `text_pt` direto e solta `<slug>_pt.mp4` (sem _en.mp4, sem _pt_audio.m4a); `"handle"` = @ do canal na tela.
 > Título em português com as palavras de busca ("Onça vs Jacaré: quem venceria? #shorts"), descrição e fontes em português,
 > "Personagens e animação originais; vozes geradas por IA.", categoria FILM_ANIMATION, madeForKids false, publicado PÚBLICO
