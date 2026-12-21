@@ -66,3 +66,6 @@ nunca apagar entradas antigas.
   drama sensual; na Ceia, "cortar" o pudim/peru fica só na fala, nunca na imagem. Fontes: Olhar Digital e CNN Brasil.
 - 15/12/2026 — arquivo criado. Fontes: TechCrunch 20/07/2026 e Tubefilter 13/07/2026 (conteúdo não autêntico, 3
   grupos); eMarketer e Metricool (mudanças do YPP em fev/2027); AIR Media-Tech (linha do tempo de 2026).
+
+## Checagem diária de conformidade (desde 21/12/2026)
+- 2026-12-21 quemvenceria: títulos "A vs B: quem venceria?" estavam iguais -> trocados os 2 de hoje e criada a regra TÍTULOS E FORMATO (política de conteúdo não autêntico, atualizada jul/2026). Geladeira: ok.

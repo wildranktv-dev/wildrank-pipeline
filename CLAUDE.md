@@ -26,6 +26,16 @@
 > o que o vídeo entrega; (5) o FORMATO também varia: abertura, tipo de gag, final (veredito, reviravolta, quiz, "eles nunca
 > se encontram", rodada por rodada) e cartão final nunca iguais em 2 episódios seguidos; a fala ao público no máximo 1 em 3.
 
+> **CHECAGEM DIÁRIA DE CONFORMIDADE (dono, 21/12/2026 13:47: "sempre revise isso, pelo menos 1x no dia antes de criar os
+> episódios novos"):** toda rodada de produção (os DOIS canais), ANTES de escrever os episódios do dia: (1) busca rápida de
+> novidades das regras do YouTube (YPP, conteúdo não autêntico/repetitivo, spam e metadados enganosos, IA/conteúdo sintético,
+> crianças/"made for kids", direitos autorais) dos últimos 7 dias, e o sino do Studio quando houver Chrome; (2) revisão do
+> que NÓS estamos fazendo: os últimos 10 títulos (repetição de fórmula, promessa que o vídeo não entrega), a estrutura dos
+> últimos episódios (mesma abertura/final/cartão?), descrições (fontes, "vozes geradas por IA"), pedidos ao público (nada de
+> isca de engajamento), marcas e pessoas reais; (3) corrigir antes de produzir (ajustar o plano do dia, títulos agendados
+> ainda não publicados, regras aqui) e registrar UMA linha datada em `policy-watch.md` ("AAAA-MM-DD canal: ok" ou o que
+> mudou e o que foi feito). Mudança que afete o canal: avisar o dono em português no relatório.
+
 > **PÚBLICO NA HISTÓRIA (dono, 21/12/2026, os dois canais):** de vez em quando um personagem para, olha para a câmera e fala
 > com quem assiste, DENTRO da história (ex.: o Ovo pergunta o que a pessoa acha, pede um tema para a próxima vez).
 > No máximo 1 em cada 3 episódios, no fim ou numa pausa natural, na voz e no jeito do personagem; nunca "comenta 1 se...",
