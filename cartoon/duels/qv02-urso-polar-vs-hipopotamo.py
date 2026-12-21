@@ -34,7 +34,7 @@ def thermo(c, x, y, deg, seed):
 def ov_open(c, t, dt, b, K):
     if dt < 2.4:
         c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(0, 330, K.W, 230); c.fill()
-        K.text(c, "URSO-POLAR vs HIPOPÓTAMO", K.W / 2, 420, 46, P.RED)
+        K.text(c, "URSO-POLAR vs HIPOPÓTAMO", K.W / 2, 420, 36, P.RED)
         K.text(c, "quem venceria?", K.W / 2, 510, 38, (0.13, 0.1, 0.1))
         return
     deg = max(-20, 22 - 24 * (dt - 2.4))
