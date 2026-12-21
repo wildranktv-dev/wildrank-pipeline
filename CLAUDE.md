@@ -1,4 +1,9 @@
-# Wild Rank pipeline — rules for every production run
+# Regras dos canais — Quem Venceria? (ex Hoot & Zip / Wild Rank) + Geladeira da Vó
+
+Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regras e diretrizes"). ORDEM DE PRIORIDADE:
+(1) os blocos do topo (datados, do dono) > (2) "Regras gerais (os dois canais)" > (3) a seção de cada canal >
+(4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
+registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
 > **CANAL BRASILEIRO (dono, 21/12/2026 12:32; "pode seguir" 12:37):** o Hoot & Zip deixa de ser em inglês e vira um canal
 > BRASILEIRO como a Geladeira da Vó. Nome novo **"Quem Venceria?"** (recomendado e aceito; o dono pode trocar). Duelos de
@@ -49,40 +54,34 @@
 > episódios em ordem, playlists novas para séries/temas que surgiram, seções da página inicial atualizadas. Registrar em
 > growth-log.md.
 
-> **MASTER RULE (owner, 14/12/2026) — Hoot & Zip:** every video goes up with ENGLISH as the original language
-> ("Idioma do vídeo: Inglês" in Studio) AND ALWAYS gets our PORTUGUESE (Brasil) audio track `<slug>_pt_audio.m4a`
-> (character voices), replacing YouTube's generic automatic Portuguese dub. Review it every time.
-> GATE (owner, 14/12/2026: "não pode sair nenhum sem o áudio em português junto"): NO Hoot & Zip video goes public
-> without our PT track. Metricool schedules every Hoot & Zip post with privacy PRIVATE at its slot time; the scheduled
-> task "Hoot & Zip — áudio em português" (owner's Chrome, :04 after 10/12/14/16/18/21 h) sets Inglês, deletes the
-> automatic PT dub, uploads ours, waits for "Publicado" and only then sets the video Público. Any session with Claude in
-> Chrome does the same. If Chrome is off the video simply stays private (safe). A release without `_pt_audio.m4a` is
-> never scheduled. How: Studio > vídeo > Idiomas > Português (Brasil) > Áudio > Adicionar (intercept the file picker
-> with JS, upload to the dialog's hidden file input) > Publicar > Atualizar; then Detalhes > Visibilidade > Público.
-> TIMING (owner, 14/12/2026 night): Hoot & Zip views died while Shorts waited private for the PT track (published off
-> the peak hours). So every Hoot & Zip Metricool post is scheduled PRIVATE 2 HOURS BEFORE its real slot (slot 12:00 ->
-> Metricool 10:00; slots 12:00/16:00/18:00/21:00 -> 10:00/14:00/16:00/19:00). After the PT track shows "Publicado", set
-> Studio > Detalhes > Visibilidade > "Agendar" to the real slot (Metricool time + 2 h) so it goes public exactly at the
-> slot; if that time has already passed, set Público at once.
-> TIMING v2 (owner, 17/12/2026 22:18, approved on the Dell 22:48): 4 HOURS BEFORE, not 2 (YouTube processing + late task
-> starts made Captain America miss 12:00 by 3 h). Slots 10:00/12:00/16:00/18:00/21:00 -> Metricool 06:00/08:00/12:00/
-> 14:00/17:00; real slot = Metricool time + 4 h for every post on 18/12/2026 or later (all moved on 17/12 night). The
-> audio task runs at :06 after 06, 08, 10, 12, 14, 16, 17 and 19 h. This replaces the 2 h numbers above.
-> BROWSER (owner, 15/12/2026: "sempre verificar em todos os navegadores até achar o certo"): the "Browser N" names
-> change with the connection order, so never choose by name or stop at the first wrong one. Call list_connected_browsers,
-> try first the deviceId that worked last (8f93e680-9ce5-4dc3-a917-fdcba2467d38, Windows, confirmed 15/12/2026), then
-> every other connected browser one by one: open youtube.com/channel_switcher and look for "Hoot & Zip" / "Geladeira da
-> Vó" (account wildrank.tv@gmail.com). In a wrong browser only look, change nothing, close the tab and go to the next.
-> Report it as blocked only after checking all of them. If the right deviceId changed, update it here.
-> Owner, 15/12/2026 (16:35): "sempre procure a CONTA certa e não pelo id do chrome" — the deviceId is only a hint; the
-> test is the ACCOUNT (wildrank.tv@gmail.com, channels Hoot & Zip + Geladeira da Vó). The same Dell has several Chrome
-> profiles (bldiogenes, Daathos AI, wildrank tv) and they reconnect in any order after the screen locks.
-> Geladeira (owner, 14/12/2026): when a cast voice or drawing changes, re-render every episode that is already rendered
-> but not yet published (reuse_audio=false only for the lines whose voice changed) and swap the Metricool media.
 
-> FIRST COMMENT (15/12/2026): Metricool cannot post the first comment on a Short uploaded PRIVATE, so every Hoot & Zip
-> post also gets its exact title -> first comment in `first_comments.json` (same run that schedules it). The localize
-> workflow (every 30 min) posts it through the YouTube API once the video is public, once per video.
+> **AGENTES DE CONTROLE (dono, 21/12/2026 13:57: "deixe sempre um agente revisando isso. Deixe outro sendo o caça falhas,
+> e deixe mais um sendo o supervisor desses agentes"):** três tarefas agendadas diárias, além das de produção:
+> (1) **Revisor de regras** (03:13): lê este arquivo, os prompts das tarefas agendadas e policy-watch.md, procura regra
+> velha, contradição, buraco e mudança de regra do YouTube; corrige este arquivo e os prompts (nunca o da tarefa ligada ao
+> computador do dono sem aprovação no Dell) e registra em `reports/<data>-revisor-regras.md`.
+> (2) **Caça-falhas** (15:23): procura erro de verdade — workflows que falharam, posts do Metricool duplicados, com mídia
+> quebrada, privados ou fora do horário, vídeo publicado com defeito (olha o grid), métricas que pararam, tarefa que não
+> rodou, relatório faltando, regra deste arquivo que não está sendo cumprida; corrige o que é seguro e reversível, lista o
+> resto em `reports/<data>-caca-falhas.md`.
+> (3) **Supervisor** (19:41): confere se o Revisor, o Caça-falhas e as tarefas de produção rodaram e fizeram o que deviam
+> (lê os relatórios do dia e confere por amostra), cobra o que ficou pendente e escreve `reports/<data>-supervisor.md` com o
+> que precisa do dono. O resumo diário das 20:40 na conversa principal lê esse relatório primeiro.
+> Nenhum agente apaga nada (vídeos, posts, releases, tarefas), mexe em senha/token ou muda a decisão do dono; na dúvida,
+> pergunta no relatório.
+
+## Regras gerais (os dois canais)
+
+> BROWSER (owner, 15/12/2026: "sempre verificar em todos os navegadores até achar o certo"; 15/12 16:35: "sempre procure a
+> CONTA certa e não pelo id do chrome"): the "Browser N" names change with the connection order, so never choose by name
+> or stop at the first wrong one. Call list_connected_browsers, try first the deviceId that worked last
+> (8f93e680-9ce5-4dc3-a917-fdcba2467d38, Windows, confirmed 21/12/2026), then every other connected browser one by one:
+> open youtube.com/channel_switcher and look for the account wildrank.tv@gmail.com with the channels "Quem Venceria?" and
+> "Geladeira da Vó". In a wrong browser only look, change nothing, close the tab and go to the next. Report it as blocked
+> only after checking all of them. The same Dell has several Chrome profiles (bldiogenes, Daathos AI, wildrank tv) that
+> reconnect in any order after the screen locks. Studio pages that work: studio.youtube.com/channel/<id>/videos/short
+> (bulk edit), /editing/profile, /editing/hometab, studio.youtube.com/playlist/<id>/edit.
+
 > REPORTS HERE (owner, 15/12/2026: "sempre avalie as tarefas agendadas para ter um retorno aqui, e me pontuar do que
 > precisa"): every scheduled task ends by writing its report (Portuguese) to `reports/<YYYY-MM-DD>-<task-slug>.md`
 > and pushing it (pull --rebase first). The owner's main conversation reads them every evening and asks him there for
@@ -91,13 +90,12 @@
 > PLAYLISTS & SEARCH (owner, 16/12/2026: "todos os dias avalie os canais para fazer os agrupamentos de playlists e
 > demais aberturas que forem necessárias para gerar mais engajamento na busca do youtube"): every daily production run
 > (both channels) reviews the channel's playlists and search surfaces and fixes what is missing: (1) every public video
-> is in at least one series playlist with a SEARCHABLE title (the words people type: "who would win", "a ceia da vó",
-> "novela da geladeira") and a 1–2 line description with those words; arc chapters in order; (2) Hoot & Zip:
-> playlists.json (_hz duels, _hzp Real-Life Powers, or a slug of its own) — localize adds the videos automatically;
-> Geladeira da Vó has no write token, so its playlists are made in Studio via Chrome (Conteúdo > select > Adicionar à
-> playlist) whenever a session has the owner's Chrome, otherwise listed in the report; (3) channel page (Studio >
-> Personalização > Separador Início): playlists as featured sections, the newest arc first, channel trailer for
-> non-subscribers; (4) channel keywords/description, handle and names consistent with the current channel name;
+> is in at least one series playlist with a SEARCHABLE Portuguese title (the words people type: "quem venceria", "animal
+> mais forte", "a ceia da vó", "novela da geladeira") and a 1–2 line description with those words; arc chapters in order;
+> (2) Quem Venceria?: playlists.json maps slugs to playlists (localize adds the videos automatically); Geladeira da Vó has
+> no write token, so its playlists are made in Studio via Chrome whenever a session has the owner's Chrome, otherwise
+> listed in the report; (3) channel page (Studio > Personalização > Separador Início): playlists as featured sections, the
+> newest arc first; (4) channel keywords/description, handle, banner and names consistent with the current channel name;
 > (5) 2–3 relevant hashtags and searched words in each title/description (honesty rules win). Log changes in growth-log.md.
 
 > LIP-SYNC (owner, 16/12/2026: "a boca tem que mexer igual em toda fala, o Ovo é o exemplo"): every drawing that draws
@@ -127,96 +125,24 @@
 > the owner in Portuguese. From 01/02/2027 new YPP entry = 8,000 h or 20M Shorts views/90 d, and Shorts ad revenue
 > needs 10M qualified Shorts views/90 d: long-form watch hours are our main route to monetization.
 
-> NUMBERS (15/12/2026): metrics/hootzip_velocity.csv (hourly, same job as geladeira-views) has public views, views per hour,
-> 24 h / 48 h views and the privacy status of each upload (private = still waiting for the PT track). Use it before Metricool,
-> whose per-video data lags days. Duel scripts: max ~115 spoken words (v3 creative voices are slow).
-
-> Owner, 13/12/2026: the Wild Rank channel is now **Hoot & Zip** (animated 2D duel show: Prof. Hoot the owl + Zip the gecko,
-> real animal facts with sources, humor, English narration). The old ranking/footage production is PAUSED (its scheduled
-> task is disabled); the rules below for footage jobs stay only for reference. Duel episodes: `cartoon/duels/<slug>.json`,
-> rendered by `duel.yml` (cartoon/duel2d.py) -> release <slug> with `<slug>_en.mp4`; publish as a Short (FILM_ANIMATION,
-> not made for kids, sources + "Characters and animation are original; voices are AI-generated." in the description).
-> Every duel is a new matchup with its own script and jokes (no template reuse). Next promised: Honey Badger vs Cobra.
-> Owner, 13/12/2026: every duel also has a PORTUGUESE AUDIO TRACK (`<slug>_pt_audio.m4a`, made by duel.yml with
-> cartoon/dub_pt.py, same character voices). YouTube's API cannot add audio tracks: once the Short is live, add it in
-> Studio (video > Idiomas > Adicionar idioma: Português (Brasil) > Dobragem/áudio > carregar ficheiro) whenever a session
-> has Claude in Chrome; otherwise list the pending ones in the report.
-> 14/12/2026: the first Short had no video language, so YouTube made no automatic dub. Fixed in Studio: video language
-> = English and "use as channel default" ON; YouTube then auto-dubbed it into 20 languages incl. Português (Brasil).
-> Every new Short must show "Idioma do vídeo: Inglês" in Studio > Idiomas (check it in Chrome sessions).
 
 Git: before committing, run `git config user.name "daathos-diogenes"` and `git config user.email "diogenes.lopes@daathos.com.br"` (commits are authored by the owner's account).
 
-Owner communication: ALWAYS write every message, report and answer to the owner in Brazilian Portuguese (scripts/titles of Wild Rank stay in English).
+Owner communication: ALWAYS write every message, report and answer to the owner in Brazilian Portuguese. Both channels are
+Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Portuguese.
 
-Channel: Hoot & Zip (@HootAndZip since 16/12/2026; ex Wild Rank @WildRank_TV), YouTube ID UCE6icOTx09L4cguDtRUgyTg. English narration (original language); Portuguese subtitles + pt-BR title. Owner, 02/12/2026: EVERY long video must
-also have a Portuguese AUDIO track (videos 1 and 2 had one, from YouTube's automatic dubbing). After publishing, check in
-YouTube Studio > Languages that the pt dub exists/is published (needs the owner's Chrome); if it is missing after 48 h, report it.
-Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paulo, network "youtube".
-
-## How a video is made
-0. Read `insights.md` (what performed best so far) and apply it to topic choice, titles, hooks and Shorts.
-   After checking analytics, add new learnings there.
-0b. Read `engagement-playbook.md` and follow it (both channels): honest engagement, never a false promise or unsourced
-   claim. Before the script, run the market scan it describes and log it in `market-notes.md`. QA also checks that title,
-   thumbnail text and hook match what the video delivers.
-1. Pick the next unchecked topic in `topics.md` (vary formats: ranking, "A vs B", myths vs facts, records).
-2. Research every claim with web search. Only use facts you can source; hedge estimates ("estimates vary", "often cited").
-   Put the studies or sources in the description. Never invent numbers.
-3. Write `jobs/<slug>.json` following `jobs/strongest-animals.json`:
-   - 10 ranked segments + intro + outro, about 130–170 words each (target 8–10 min total, ~9–11k characters).
-   - Each segment: `queries` + `must` (exact tag names of the animal, e.g. ["tiger","tigers"]), optional
-     `fallback` + `fallback_must` for generic footage (shown with an "Illustrative footage" label).
-   - `text_pt` = natural Brazilian Portuguese translation of `text` in every segment (used for the PT subtitle file).
-   - Top level `title_pt` (max 100 chars) and `description_pt` = Brazilian Portuguese title/description.
-   - `stat` = one short on-screen fact. `shorts` = ALL 10 ranks, ordered from most to least viral appeal (see insights.md).
-     `thumb_rank` = most iconic animal.
-   - `short_titles` = the 10 exact YouTube titles you will use for the Shorts in Metricool (same order as `shorts`),
-     `short_titles_pt` / `short_descriptions_pt` = their Brazilian Portuguese versions (titles max 100 chars).
-4. Commit and push to `main`. GitHub Actions renders and publishes the release `<slug>` with the MP4, 3 Shorts, thumbnail,
-   `<slug>_en.srt`, `<slug>_pt.srt`, `<slug>_short_<n>_en.srt` / `_pt.srt` and manifest.
-   Public asset URL: https://github.com/wildranktv-dev/wildrank-pipeline/releases/download/<slug>/<file>
-5. QA before publishing (mandatory): download the MP4, extract one frame per segment into a grid and look at it.
-   Every frame must show the labelled animal (or carry the "Illustrative footage" label). Check the manifest tags too.
-   Check the thumbnail and each Short frame. If anything is wrong, fix the job (tighten `must`, change queries) and re-render.
-   A Short is about one animal, so its frames must show that exact animal (no "Illustrative footage" Shorts, e.g. a bald
-   eagle for a harpy eagle or lions in a tiger Short). The owner wants Shorts every day, so don't drop a failing Short: fix
-   it. For an animal without good video on Pixabay set `"footage": "photos"` on that segment (exact-animal photos with a
-   slow zoom; `must` = exact animal tags, `photo_queries` = the animal's names) and re-render. If Pixabay has no good
-   photos either (tiny or rare species), set `"footage": "commons"` with `commons_queries` = common and scientific names:
-   Wikimedia Commons videos/photos with CC0, public-domain or CC BY licences only. The render writes `<slug>_credits.txt`;
-   put the authors and licences of the files used in that Short's description ("Images: <author> (CC BY 2.0)… via
-   Wikimedia Commons") and in the long video's description. Never use clips from other YouTube channels, even credited
-   (copyright strikes and "reused content" block monetization).
-   Setup Rank Shorts with another brand's logo in a frame (e.g. a Corsair cooler in a Logitech Short): add the item to
-   `deny_ids` and re-render.
-   Never publish a video showing the wrong animal.
-6. Schedule with Metricool `createScheduledPost`: long video `type: video`, `privacy: public`, `madeForKids: false`,
-   `category: PETS_ANIMALS`, `videoThumbnailUrl` = the thumbnail, first comment with a question. Shorts `type: short`.
-   Times (updated 01/12/2026 after the timing analysis in insights.md): long videos go public at 16:00 local (Wild Rank
-   Mon/Wed/Fri, Setup Rank Tue/Thu; production runs start ~10:45 so render + QA fit), i.e. before the evening peak.
-   Shorts: BOTH channels = 3 Shorts per day at 12:00, 18:00 and 21:00, every day (no clash with the 16:00 long video).
-   The weekly growth review may move these times only with evidence from our own analytics. Fill every free slot of the next 7 days (check getScheduledPosts), queue
-   first (in the order of shorts-queue.md, top first; the weekly review may reorder it by evidence — 13/12/2026: Shorts
-   with `short_text` go ahead of older long-segment cuts), best Shorts first, mix products/categories within a day when possible, never two Shorts in the
-   same slot and never a Short at the same time as a long video. The 21:00 slot test (01–15/12) was closed by the weekly
-   review on 13/12/2026: no clear drop at 21:00 once the series is held constant (insights.md), so 3/day stays on both channels. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
-   slots in later runs, oldest first. Remove a Short from the queue once scheduled.
-7. Subtitles and pt-BR title: automatic. The `localize` workflow (every 30 min) finds the published video by its exact
-   title, uploads `<slug>_pt.srt` / `<slug>_en.srt` and sets the pt-BR title/description via the YouTube API. Keep the
-   Metricool title identical to the job `title`. Shorts get the same treatment, matched by `short_titles`, so the
-   Metricool Short titles must be exactly those strings. After publishing, check the localize run log; report failures.
-8. Tick the topic in `topics.md`, add the publish dates, commit, push.
+> Geladeira (owner, 14/12/2026): when a cast voice or drawing changes, re-render every episode that is already rendered
+> but not yet published (reuse_audio=false only for the lines whose voice changed) and swap the Metricool media.
 
 ## Continuous improvement (owner, 01/12/2026: never let the channels go stale, always improve)
-- Every production run: list every video/Short of the last 14 days with its views; flag any Short under 100 views after
-  48 h and any long video under 100 views after 72 h; write one line per flagged item in insights.md with the likely cause
+- Every production run: list every video/Short of the last 14 days with its views; flag the weak ones (Quem Venceria?:
+  under 100 views after 48 h; Geladeira: bottom quartile of the velocity index, see its section); write one line per flagged item in insights.md with the likely cause
   (title without a concrete number, famous-animal/rank-label title, weak first second, topic demand, time slot) and apply
   the fix to the job being produced.
 - Weekly growth review (separate scheduled task, Sundays): fresh numbers for both channels, market scan of what is
   working right now on comparable channels (Shorts and long videos, titles, thumbnails, hooks, lengths, formats, times),
   then update insights.md, engagement-playbook.md, market-notes.md, the topic queues (reorder and add topics with proven
-  demand) and, with evidence, the posting times above. Log every change it makes in `growth-log.md`.
+  demand) and, with evidence, the posting times in each channel's section. Log every change it makes in `growth-log.md`.
 - Honesty rules in engagement-playbook.md always win over "what works elsewhere".
 - Permanent history (owner, 01/12/2026: this is the proof that the model works and the step-by-step to repeat it).
   APPEND only, never edit or delete past rows/entries:
@@ -234,39 +160,21 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
     `events.json` with upload_asset, and point datasets `studio` and `events` to the new urls (db_write update of
     source.url and updated {at, by: "Claude"}). If the tools are not available, say so in the report.
 
-## Both channels: analysis and decisions (owner, 10/12/2026: always analyse BOTH channels and decide from the numbers)
-- Every production run (Wild Rank and Geladeira da Vó) and every weekly review analyses BOTH channels with the same
-  framework, then writes a dated decision per channel in insights.md. Raw view totals alone decide nothing.
-- Shorts (both channels): (1) viewed vs swiped away (Studio) — the first-second metric; targets: Wild Rank ≥ 55% now,
-  Geladeira ≥ 70%; (2) average % viewed; (3) velocity = views per hour since publication vs the channel median at the
-  same age; (4) subscribers per 1,000 views. Long videos (Wild Rank): thumbnail impressions, CTR (target ≥ 4%), average
-  view duration and % (target ≥ 35%), subscribers, watch hours (the monetization metric).
-- Studio-only metrics (viewed vs swiped, CTR, impressions, retention) need the owner's Chrome. When a session has Claude
-  in Chrome, read them for every video of both channels and store them as rows with source = studio; otherwise use the
-  latest studio rows in metrics/video_snapshots.csv and say in the report that a Studio refresh is due.
-- Wild Rank Shorts (decision 10/12/2026, Studio data in insights.md): every segment of a new job gets `short_text`
-  (and `short_text_pt` for the PT subtitles): a Short-only narration of ~55–75 words (~22–30 s) whose FIRST sentence is
-  the most surprising TRUE fact with its number (no "Number N:", no rank, no "the X" preamble), then 2–3 sentences of
-  payoff/context, ending on a line that loops back to the start. render.py voices it separately and the Short uses it;
-  without `short_text` a Short falls back to the long segment (which opens with "Number N: ..." and loses the feed).
-- Wild Rank long videos: CTR is the bottleneck (1.4–3.9%); "A vs B" (lion vs tiger) had the best CTR and watch time per
-  day → at least 1 of every 3 long videos is a head-to-head or myth/fact-check, and every thumbnail shows one clear
-  subject + ≤ 4 words. Weekly review 13/12/2026: lion vs tiger = 444 views / 16 h in ~4 days, 58% of all long-form
-  watch time, vs 23–162 views for every list video → at least 1 of every 2 long videos is now a head-to-head (A vs B)
-  with real data (myth lists don't count: the myth video was the weakest long, 23 views).
-- Wild Rank series playlists + related video (10/12/2026): every job belongs to a public series playlist listed in
-  `playlists.json` (slug -> playlist title; add the new slug in the production run, reuse an existing series title
-  when the topic fits, e.g. a new "A vs B" goes to "Animal Face-Offs (A vs B)"). The localize workflow adds the long
-  video and each published Short to it automatically. The Shorts' "related video" (link to the parent long video) has
-  no API: when a session has Claude in Chrome, set it in Studio for every Short published since the last time
-  (Short > Details > Vídeo relacionado > the job's long video). Shorts published before the parent long video go
-  public get it in the next Chrome session.
 
-## Content rules (monetization)
-- No sexual content or nudity, no children, no reuploaded third-party clips, no graphic violence or animal suffering.
-- Original script with analysis in every video. Avoid copy-paste structure between videos.
-- Footage only from Pixabay, or Wikimedia Commons with CC0/public-domain/CC BY licences (credited). Narration is an AI voice
-  (disclosed in the description).
+## Both channels: analysis and decisions (owner, 10/12/2026: always analyse BOTH channels and decide from the numbers)
+- Every production run (Quem Venceria? and Geladeira da Vó) and every weekly review analyses BOTH channels with the same
+  framework, then writes a dated decision per channel in insights.md. Raw view totals alone decide nothing.
+- Shorts (both channels): (1) viewed vs swiped away (Studio) — the first-second metric; targets: Quem Venceria? ≥ 55% now,
+  Geladeira ≥ 70%; (2) average % viewed; (3) velocity = views per hour since publication vs the channel median at the
+  same age; (4) subscribers per 1,000 views. Long videos (both channels, e.g. the Geladeira arc compilations): thumbnail impressions, CTR (target ≥ 4%), average
+  view duration and % (target ≥ 35%), subscribers, watch hours (the monetization metric).
+
+## Content rules (monetization, both channels)
+- No sexual content or nudity, no reuploaded third-party clips, no graphic violence or animal suffering, no brands, no real
+  people (Quem Venceria?: hero names only in text, never drawn, with "Not affiliated..." when used).
+- Original script with analysis or story in every video. Avoid copy-paste structure between videos (TÍTULOS E FORMATO).
+- Characters and animation are original (cairo drawings in cartoon/); voices are ElevenLabs AI voices, disclosed in every
+  description ("Personagens e animação originais; vozes geradas por IA."). Never clips from other channels.
 
 ## Owner, 13/12/2026: search terms and traffic sources (both channels)
 - The daily `search-terms` workflow writes metrics/traffic_sources.csv and metrics/search_terms.csv (YouTube Analytics,
@@ -275,13 +183,26 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 - Use a term only when it matches what the video really is (honesty rules win): put the real searched words people use
   for that topic in the title's first words and the description's first line, plus 2–3 relevant hashtags. Ignore noise
   terms (Shorts shown in search for unrelated queries, old Setup Rank terms). Long videos and compilations are where
-  search matters most: give them a searchable title ("A Ceia da Vó completa", "<A> vs <B> who would win").
-- Hoot & Zip: the YT_* token (used by localize) has no yt-analytics.readonly scope; analytics use a separate secret
+  search matters most: give them a searchable title ("A Ceia da Vó completa", "<A> vs <B>: quem venceria").
+- Quem Venceria? (ex Hoot & Zip): the YT_* token (used by localize) has no yt-analytics.readonly scope; analytics use a separate secret
   HZ_REFRESH_TOKEN (owner creates it; never touch YT_REFRESH_TOKEN for this); until then use Studio (Chrome) > Analytics > Alcance > "Pesquisa do YouTube".
 - Whenever a session has Claude in Chrome (at least in every weekly review): Studio > Estatísticas > Investigação for
   BOTH channels (switch channel via youtube.com/channel_switcher): "Valores atípicos no meu nicho" and a topic search
-  ("who would win animal" / the Geladeira premise of the week). Log the patterns in market-notes.md and reorder
+  ("quem venceria animal" / the Geladeira premise of the week). Log the patterns in market-notes.md and reorder
   topics-hootzip.md / topics-geladeira.md by proven demand (premise only; never copy another channel's bit).
+
+
+# Quem Venceria? — canal 1 (ID UCE6icOTx09L4cguDtRUgyTg, @QuemVenceriaTV, Metricool brand/blogId 8409914)
+- Formato e regras: bloco "CANAL BRASILEIRO" no topo + o prompt da tarefa "Quem Venceria? — duelos em português".
+  2 duelos por dia, PÚBLICOS às 12:00 e 18:00 (Metricool no horário real), timezone America/Sao_Paulo, network "youtube".
+- Pipeline: cartoon/duels/<slug>.json (qvNN-a-vs-b, "language": "pt", "handle", "sign_text", "names_pt") + módulo .py
+  (cartoon/duels/powers_common.py, cartoon/design_duel.py) -> .github/workflows/duel.yml (disparar pela API REST) ->
+  release com <slug>_pt.mp4 e <slug>_grid.jpg. Referências: qv01-onca-vs-jacare, qv02-urso-polar-vs-hipopotamo.
+- NUMBERS: metrics/hootzip_velocity.csv (hourly) has public views, views per hour, 24 h / 48 h views and privacy of each
+  upload; use it before Metricool, whose per-video data lags days. Compare only the Portuguese episodes (qv*) with each
+  other. Duel scripts: max ~115 spoken words (v3 creative voices are slow).
+- Capa: cartoon/quemvenceria_art.py (cartoon/branding/banner_quemvenceria.jpg). Vídeos antigos em inglês: privados desde
+  21/12/2026, apagar só com o "sim" do dono (lembrete 28/12).
 
 # Geladeira da Vó — second channel (replaces Setup Rank since 07/12/2026), Portuguese (Brazil)
 Same YouTube channel as the old Setup Rank (ID UC0yBf_m6h0EnOBoijVSM2Lg), Metricool brand/blogId 8422245, timezone
@@ -317,7 +238,7 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
    present, length ≤ 60 s. Fix a bad shot with a `"shot"` override and re-render with reuse_audio=true.
 6. Publish via Metricool createScheduledPost: type short, privacy public, category COMEDY, madeForKids false (the
    channel targets the whole family, with adult everyday-life humor; it is NOT a kids-directed channel — keep scripts
-   that way), title = the POV title (with " | <Arc>, parte N" for arc chapters) + " #shorts", text with 2–3 hashtags (#geladeiradavo #humor #shorts) and the line
+   that way), title = unique per the top block TÍTULOS E FORMATO (the POV style is one option, never a fixed template; arc chapters keep " | <Arc>, parte N") + " #shorts", text with 2–3 hashtags (#geladeiradavo #humor #shorts) and the line
    "Personagens e animação originais; vozes geradas por IA." First comment = a question to the audience.
    Slots (owner, 09/12/2026: same cadence the channel had as Setup Rank): 3 episodes per day at 12:00, 18:00 and 21:00,
    every day; fill the next free slots in order, never two Shorts in one slot. A daily production run renders 3 episodes
@@ -409,4 +330,130 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
   episodes already scheduled in a slot are replaced when a 2D episode is ready for that slot: set the 3D post to
   draft (never delete it) and schedule the 2D one in the same slot. Arc 1 "A Ceia da Vó" started 12/12 (13 chapters,
   finale 24/12).
+
+
+
+# HISTÓRICO — regras antigas que NÃO valem mais (só registro; não seguir)
+
+## Hoot & Zip em inglês + faixa de áudio em português (14–21/12/2026; substituído pelo CANAL BRASILEIRO em 21/12/2026)
+> **MASTER RULE (owner, 14/12/2026) — Hoot & Zip:** every video goes up with ENGLISH as the original language
+> ("Idioma do vídeo: Inglês" in Studio) AND ALWAYS gets our PORTUGUESE (Brasil) audio track `<slug>_pt_audio.m4a`
+> (character voices), replacing YouTube's generic automatic Portuguese dub. Review it every time.
+> GATE (owner, 14/12/2026: "não pode sair nenhum sem o áudio em português junto"): NO Hoot & Zip video goes public
+> without our PT track. Metricool schedules every Hoot & Zip post with privacy PRIVATE at its slot time; the scheduled
+> task "Hoot & Zip — áudio em português" (owner's Chrome, :04 after 10/12/14/16/18/21 h) sets Inglês, deletes the
+> automatic PT dub, uploads ours, waits for "Publicado" and only then sets the video Público. Any session with Claude in
+> Chrome does the same. If Chrome is off the video simply stays private (safe). A release without `_pt_audio.m4a` is
+> never scheduled. How: Studio > vídeo > Idiomas > Português (Brasil) > Áudio > Adicionar (intercept the file picker
+> with JS, upload to the dialog's hidden file input) > Publicar > Atualizar; then Detalhes > Visibilidade > Público.
+> TIMING (owner, 14/12/2026 night): Hoot & Zip views died while Shorts waited private for the PT track (published off
+> the peak hours). So every Hoot & Zip Metricool post is scheduled PRIVATE 2 HOURS BEFORE its real slot (slot 12:00 ->
+> Metricool 10:00; slots 12:00/16:00/18:00/21:00 -> 10:00/14:00/16:00/19:00). After the PT track shows "Publicado", set
+> Studio > Detalhes > Visibilidade > "Agendar" to the real slot (Metricool time + 2 h) so it goes public exactly at the
+> slot; if that time has already passed, set Público at once.
+> TIMING v2 (owner, 17/12/2026 22:18, approved on the Dell 22:48): 4 HOURS BEFORE, not 2 (YouTube processing + late task
+> starts made Captain America miss 12:00 by 3 h). Slots 10:00/12:00/16:00/18:00/21:00 -> Metricool 06:00/08:00/12:00/
+> 14:00/17:00; real slot = Metricool time + 4 h for every post on 18/12/2026 or later (all moved on 17/12 night). The
+> audio task runs at :06 after 06, 08, 10, 12, 14, 16, 17 and 19 h. This replaces the 2 h numbers above.
+> FIRST COMMENT (15/12/2026): Metricool cannot post the first comment on a Short uploaded PRIVATE, so every Hoot & Zip
+> post also gets its exact title -> first comment in `first_comments.json` (same run that schedules it). The localize
+> workflow (every 30 min) posts it through the YouTube API once the video is public, once per video.
+> NUMBERS (15/12/2026): metrics/hootzip_velocity.csv (hourly, same job as geladeira-views) has public views, views per hour,
+> 24 h / 48 h views and the privacy status of each upload (private = still waiting for the PT track). Use it before Metricool,
+> whose per-video data lags days. Duel scripts: max ~115 spoken words (v3 creative voices are slow).
+> Owner, 13/12/2026: the Wild Rank channel is now **Hoot & Zip** (animated 2D duel show: Prof. Hoot the owl + Zip the gecko,
+> real animal facts with sources, humor, English narration). The old ranking/footage production is PAUSED (its scheduled
+> task is disabled); the rules below for footage jobs stay only for reference. Duel episodes: `cartoon/duels/<slug>.json`,
+> rendered by `duel.yml` (cartoon/duel2d.py) -> release <slug> with `<slug>_en.mp4`; publish as a Short (FILM_ANIMATION,
+> not made for kids, sources + "Characters and animation are original; voices are AI-generated." in the description).
+> Every duel is a new matchup with its own script and jokes (no template reuse). Next promised: Honey Badger vs Cobra.
+> Owner, 13/12/2026: every duel also has a PORTUGUESE AUDIO TRACK (`<slug>_pt_audio.m4a`, made by duel.yml with
+> cartoon/dub_pt.py, same character voices). YouTube's API cannot add audio tracks: once the Short is live, add it in
+> Studio (video > Idiomas > Adicionar idioma: Português (Brasil) > Dobragem/áudio > carregar ficheiro) whenever a session
+> has Claude in Chrome; otherwise list the pending ones in the report.
+> 14/12/2026: the first Short had no video language, so YouTube made no automatic dub. Fixed in Studio: video language
+> = English and "use as channel default" ON; YouTube then auto-dubbed it into 20 languages incl. Português (Brasil).
+> Every new Short must show "Idioma do vídeo: Inglês" in Studio > Idiomas (check it in Chrome sessions).
+
+## Wild Rank (vídeos com filmagens de banco, até 13/12/2026)
+Channel: Hoot & Zip (@HootAndZip since 16/12/2026; ex Wild Rank @WildRank_TV), YouTube ID UCE6icOTx09L4cguDtRUgyTg. English narration (original language); Portuguese subtitles + pt-BR title. Owner, 02/12/2026: EVERY long video must
+also have a Portuguese AUDIO track (videos 1 and 2 had one, from YouTube's automatic dubbing). After publishing, check in
+YouTube Studio > Languages that the pt dub exists/is published (needs the owner's Chrome); if it is missing after 48 h, report it.
+Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paulo, network "youtube".
+
+## How a video is made
+0. Read `insights.md` (what performed best so far) and apply it to topic choice, titles, hooks and Shorts.
+   After checking analytics, add new learnings there.
+0b. Read `engagement-playbook.md` and follow it (both channels): honest engagement, never a false promise or unsourced
+   claim. Before the script, run the market scan it describes and log it in `market-notes.md`. QA also checks that title,
+   thumbnail text and hook match what the video delivers.
+1. Pick the next unchecked topic in `topics.md` (vary formats: ranking, "A vs B", myths vs facts, records).
+2. Research every claim with web search. Only use facts you can source; hedge estimates ("estimates vary", "often cited").
+   Put the studies or sources in the description. Never invent numbers.
+3. Write `jobs/<slug>.json` following `jobs/strongest-animals.json`:
+   - 10 ranked segments + intro + outro, about 130–170 words each (target 8–10 min total, ~9–11k characters).
+   - Each segment: `queries` + `must` (exact tag names of the animal, e.g. ["tiger","tigers"]), optional
+     `fallback` + `fallback_must` for generic footage (shown with an "Illustrative footage" label).
+   - `text_pt` = natural Brazilian Portuguese translation of `text` in every segment (used for the PT subtitle file).
+   - Top level `title_pt` (max 100 chars) and `description_pt` = Brazilian Portuguese title/description.
+   - `stat` = one short on-screen fact. `shorts` = ALL 10 ranks, ordered from most to least viral appeal (see insights.md).
+     `thumb_rank` = most iconic animal.
+   - `short_titles` = the 10 exact YouTube titles you will use for the Shorts in Metricool (same order as `shorts`),
+     `short_titles_pt` / `short_descriptions_pt` = their Brazilian Portuguese versions (titles max 100 chars).
+4. Commit and push to `main`. GitHub Actions renders and publishes the release `<slug>` with the MP4, 3 Shorts, thumbnail,
+   `<slug>_en.srt`, `<slug>_pt.srt`, `<slug>_short_<n>_en.srt` / `_pt.srt` and manifest.
+   Public asset URL: https://github.com/wildranktv-dev/wildrank-pipeline/releases/download/<slug>/<file>
+5. QA before publishing (mandatory): download the MP4, extract one frame per segment into a grid and look at it.
+   Every frame must show the labelled animal (or carry the "Illustrative footage" label). Check the manifest tags too.
+   Check the thumbnail and each Short frame. If anything is wrong, fix the job (tighten `must`, change queries) and re-render.
+   A Short is about one animal, so its frames must show that exact animal (no "Illustrative footage" Shorts, e.g. a bald
+   eagle for a harpy eagle or lions in a tiger Short). The owner wants Shorts every day, so don't drop a failing Short: fix
+   it. For an animal without good video on Pixabay set `"footage": "photos"` on that segment (exact-animal photos with a
+   slow zoom; `must` = exact animal tags, `photo_queries` = the animal's names) and re-render. If Pixabay has no good
+   photos either (tiny or rare species), set `"footage": "commons"` with `commons_queries` = common and scientific names:
+   Wikimedia Commons videos/photos with CC0, public-domain or CC BY licences only. The render writes `<slug>_credits.txt`;
+   put the authors and licences of the files used in that Short's description ("Images: <author> (CC BY 2.0)… via
+   Wikimedia Commons") and in the long video's description. Never use clips from other YouTube channels, even credited
+   (copyright strikes and "reused content" block monetization).
+   Setup Rank Shorts with another brand's logo in a frame (e.g. a Corsair cooler in a Logitech Short): add the item to
+   `deny_ids` and re-render.
+   Never publish a video showing the wrong animal.
+6. Schedule with Metricool `createScheduledPost`: long video `type: video`, `privacy: public`, `madeForKids: false`,
+   `category: PETS_ANIMALS`, `videoThumbnailUrl` = the thumbnail, first comment with a question. Shorts `type: short`.
+   Times (updated 01/12/2026 after the timing analysis in insights.md): long videos go public at 16:00 local (Wild Rank
+   Mon/Wed/Fri, Setup Rank Tue/Thu; production runs start ~10:45 so render + QA fit), i.e. before the evening peak.
+   Shorts: BOTH channels = 3 Shorts per day at 12:00, 18:00 and 21:00, every day (no clash with the 16:00 long video).
+   The weekly growth review may move these times only with evidence from our own analytics. Fill every free slot of the next 7 days (check getScheduledPosts), queue
+   first (in the order of shorts-queue.md, top first; the weekly review may reorder it by evidence — 13/12/2026: Shorts
+   with `short_text` go ahead of older long-segment cuts), best Shorts first, mix products/categories within a day when possible, never two Shorts in the
+   same slot and never a Short at the same time as a long video. The 21:00 slot test (01–15/12) was closed by the weekly
+   review on 13/12/2026: no clear drop at 21:00 once the series is held constant (insights.md), so 3/day stays on both channels. Shorts that don't fit go to `shorts-queue.md` (release file URL + title + pt title) and fill the next free
+   slots in later runs, oldest first. Remove a Short from the queue once scheduled.
+7. Subtitles and pt-BR title: automatic. The `localize` workflow (every 30 min) finds the published video by its exact
+   title, uploads `<slug>_pt.srt` / `<slug>_en.srt` and sets the pt-BR title/description via the YouTube API. Keep the
+   Metricool title identical to the job `title`. Shorts get the same treatment, matched by `short_titles`, so the
+   Metricool Short titles must be exactly those strings. After publishing, check the localize run log; report failures.
+8. Tick the topic in `topics.md`, add the publish dates, commit, push.
+
+
+- Studio-only metrics (viewed vs swiped, CTR, impressions, retention) need the owner's Chrome. When a session has Claude
+  in Chrome, read them for every video of both channels and store them as rows with source = studio; otherwise use the
+  latest studio rows in metrics/video_snapshots.csv and say in the report that a Studio refresh is due.
+- Wild Rank Shorts (decision 10/12/2026, Studio data in insights.md): every segment of a new job gets `short_text`
+  (and `short_text_pt` for the PT subtitles): a Short-only narration of ~55–75 words (~22–30 s) whose FIRST sentence is
+  the most surprising TRUE fact with its number (no "Number N:", no rank, no "the X" preamble), then 2–3 sentences of
+  payoff/context, ending on a line that loops back to the start. render.py voices it separately and the Short uses it;
+  without `short_text` a Short falls back to the long segment (which opens with "Number N: ..." and loses the feed).
+- Wild Rank long videos: CTR is the bottleneck (1.4–3.9%); "A vs B" (lion vs tiger) had the best CTR and watch time per
+  day → at least 1 of every 3 long videos is a head-to-head or myth/fact-check, and every thumbnail shows one clear
+  subject + ≤ 4 words. Weekly review 13/12/2026: lion vs tiger = 444 views / 16 h in ~4 days, 58% of all long-form
+  watch time, vs 23–162 views for every list video → at least 1 of every 2 long videos is now a head-to-head (A vs B)
+  with real data (myth lists don't count: the myth video was the weakest long, 23 views).
+- Wild Rank series playlists + related video (10/12/2026): every job belongs to a public series playlist listed in
+  `playlists.json` (slug -> playlist title; add the new slug in the production run, reuse an existing series title
+  when the topic fits, e.g. a new "A vs B" goes to "Animal Face-Offs (A vs B)"). The localize workflow adds the long
+  video and each published Short to it automatically. The Shorts' "related video" (link to the parent long video) has
+  no API: when a session has Claude in Chrome, set it in Studio for every Short published since the last time
+  (Short > Details > Vídeo relacionado > the job's long video). Shorts published before the parent long video go
+  public get it in the next Chrome session.
 
