@@ -70,6 +70,20 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > Nenhum agente apaga nada (vídeos, posts, releases, tarefas), mexe em senha/token ou muda a decisão do dono; na dúvida,
 > pergunta no relatório.
 
+> **AGENTES DE INSIGHTS DO CANAL (dono, 21/12/2026 14:38: "comece a usar o Insights do Canal para melhorar ainda mais
+> nossos conteúdos e ganho do canal em views e inscritos. Coloque um agente em cada canal para avaliar isso e passar as
+> melhorias aos demais e a decisão a mim depois"):** um agente por canal ("Insights — Geladeira da Vó" 16:47,
+> "Insights — Quem Venceria?" 17:17), no Chrome do dono (regra BROWSER), lê o YouTube Studio do canal: Estatísticas
+> (Visão geral, Alcance: impressões/CTR/origens de tráfego/termos de pesquisa; Envolvimento: duração média e retenção;
+> Público: quando o público está on-line, outros canais e conteúdos que ele vê, novos x recorrentes, inscritos por vídeo),
+> Investigação/Pesquisa (o que o público procura, lacunas de conteúdo), a aba Ideias/Inspiração, e por vídeo
+> "Visualizado x deslizado" e "Como os visitantes interagiram". Grava os números em metrics/ (source = studio) e escreve
+> `recomendacoes.md` (seção do canal): **"Aplicar já"** = melhorias que cabem nas regras atuais (temas com demanda,
+> ganchos, títulos, duração, horários de teste, playlists) e que a produção do canal LÊ e APLICA no dia seguinte; **"Para
+> o dono decidir"** = o que muda estratégia (formato, cadência, nova série, novo personagem, horários fixos, vídeo longo)
+> — nunca aplicado sem o "sim" do dono; o resumo das 20:40 leva essas decisões a ele. Sem Chrome: usa a API/Metricool e
+> diz no relatório que o Studio ficou pendente. Relatório em `reports/<data>-insights-<canal>.md`.
+
 ## Regras gerais (os dois canais)
 
 > BROWSER (owner, 15/12/2026: "sempre verificar em todos os navegadores até achar o certo"; 15/12 16:35: "sempre procure a
