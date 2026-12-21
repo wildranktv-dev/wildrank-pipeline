@@ -169,6 +169,14 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] Quando a sobra da ceia dura até o Ano Novo (verdade; geladeira; o Peru volta em pedaços cada vez menores, um por dia; personagens do Arco 1; final: confissao)
 - [ ] Quando a vó manda todo mundo vestir branco e o neto só tem a camiseta do time (verdade; sala; neto x vó; sem marca nem time real na tela; final: virada_interna)
 
+### Insights 21/12/2026 (Studio > Investigação; demanda provada no nicho, só a premissa; piadas e personagens nossos)
+> Prioridade para os avulsos de 26/12 em diante. Abrir com DOIS personagens já em disputa (recomendacoes.md, itens 1 e 2).
+- [ ] (insights) Os netos vão dormir na casa da vó e a casa começa a fazer barulho (sala à noite; geladeira, relógio e torneira discutem quem está roncando; os netos no escuro; "quando você dorme na casa da vó" 6,8 mi e 14 mi no nicho; final: inversao_papeis)
+- [ ] (insights) A vó pergunta "tá bom de comida?" e o prato enche sozinho (cozinha; neto x neta tentando passar comida um pro prato do outro; "comer na casa da vó" 15 mi e 17 mi; sem piada sobre corpo ou peso; final: plano_falha)
+- [ ] (insights) A mãe vem dar bronca e o neto se esconde atrás da vó (sala; a vó defende... até descobrir o que ele fez; bronca só falada, ninguém bate em ninguém; premissa com 10 mi; final: virada_interna; personagem novo Mãe, desenho e voz antes)
+- [ ] (insights) A água da geladeira da vó mora numa garrafa de refri e alguém não sabia (cozinha; neto x neta; objeto com segredo; sem marca; "água da geladeira da casa da vó" 1,2 mi, 15x)
+- [ ] (insights) Subir na fila: "Quando dois netos disputam quem dorme no colchão da sala da vó" e "a tomada boa da sala" (já listados; mesma receita do ventilador: 2 netos + 1 objeto) — candidatos ao teste `exp: disputa-as-21` em 26/12 e 28/12
+
 ## Série semanal "Vó Raiz x Vó Moderna" (dono, 21/12/2026: aprovado) — toda quarta, 21:00, "Parte N"
 - [ ] Parte 1 — 23/12 (quarta): a ceia (vó raiz faz tudo do zero; vó moderna encomenda e tira foto)
 - [ ] Parte 2 — 30/12: a virada (lentilha e romã x lista de metas no celular)

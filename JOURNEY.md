@@ -426,3 +426,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Números: 27 inscritos (+1). Urso-polar vs Hipopótamo parou em 555 views (89 h). Águia vs Coruja fechou 48 h com 18, o duelo mais fraco.
 - Problema: nada novo público desde 18/12 à noite; 7 Shorts privados esperando a faixa em português (9 até o fim do dia). A tarefa do áudio segue suspensa (computador ausente).
 - Aprendizado: o único estouro cresceu entre 24 e 65 h e depois parou; sem Shorts novos públicos o canal não tem o que aprender nem o que mostrar.
+
+### 2026-12-21 (tarde) — Geladeira da Vó, agente de Insights (2ª leitura do Studio)
+- Números: 66,5 mil views e +88 inscritos em 7 dias; 152 inscritos. "Continuaram a ver" lido em 14 Shorts (de 32% a 80%).
+- Aprendizado: só os Shorts com 70% ou mais no 1º segundo estouraram (9,3 a 16,7 mil em 48 h). Abertura com disputa segura mais que personagem se apresentando.
+- Mudou: nova regra de abertura em teste, teste do episódio mais forte às 21:00 e 4 temas "casa da vó" na fila. Arco 2 "Férias na casa da vó" aguarda o dono.

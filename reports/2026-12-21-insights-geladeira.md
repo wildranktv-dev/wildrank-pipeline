@@ -28,3 +28,42 @@ de 10–30 min ("POV", "E se...") estão com 6x a >100x o normal do canal.
 2. **Série com "Parte N" curta e semanal** (no estilo "Mãe Nutella x Mãe Raiz parte 3"), ex.: "Vó Raiz x Vó Moderna",
    além do arco diário. Muda formato, por isso é decisão sua.
 
+
+---
+
+# 2ª leitura — 21/12/2026, 16:50 (agente de Insights)
+
+Studio lido no Chrome do dono (só leitura). Abas lidas: Visão geral, Conteúdo, Público, Investigação, Ideias (vazia), Comentários e 14 Shorts.
+
+## Números que importam
+| | 7 dias (14–20/12) | 28 dias |
+|---|---|---|
+| Views | 66,5 mil | 106,9 mil |
+| Horas | 400,5 | 596,8 |
+| Inscritos | +88 | +149 (total 152) |
+
+- Continuaram a ver (28 dias): 59,9%; meta 70%.
+- Hoje, pisca-pisca às 12:00: 2,0 mil views em 4 h 41, 707 acima do típico, 57,4% continuaram a ver. Cedo para veredito.
+- Liquidificador: 1,2 mil em 28 h e 32,2%, o pior dos 39 episódios lidos.
+- Público on-line: pico das 18 às 20 h em dia de semana; no fim de semana, também às 12 h.
+
+## 3 achados
+1. **O 1º segundo decide o estouro.** Os 3 episódios com 70% ou mais fizeram de 9,3 a 16,7 mil views em 48 h. Abaixo de 55%, nenhum dos 17 passou de 2,1 mil.
+2. **Personagem que se apresenta perde o público; disputa segura.** Aberturas em que o personagem fala de si: mediana 48%, nenhuma acima de 65%. As demais: 56%, incluindo as 7 melhores. A classificação é nossa e veio depois dos números; por isso registramos previsões para os 3 episódios de amanhã.
+3. **"Casa da vó" tem demanda enorme, principalmente dormir e comer lá.** Há Shorts de 3 a 17 milhões, muitos de canais grandes. Nossos episódios de sala seguram mais que os de dentro da geladeira (58,7% x 48,6%).
+
+**Correção:** a leitura anterior dizia que quase ninguém volta (99,7% novos). O YouTube classifica por meses de audiência e o canal novo tem duas semanas, então esse número não prova isso.
+
+## Aplicar já (detalhes em recomendacoes.md)
+1ª fala em ação ou disputa; 1º quadro com dois personagens; variar a abertura; mais sala e cozinha; reviravolta clara na 1ª vez; teste do episódio mais forte às 21:00 em 26 e 28/12; 4 temas novos e 2 que sobem na fila; pausa na premissa novela/TV.
+
+## Para o dono decidir
+1. **Trocar o Arco 2, que começa em 25/12: "Férias na casa da vó" no lugar de "A Geladeira Nova"** (que iria para fevereiro). Motivo: achado 3 e época de férias. Sem resposta, segue "A Geladeira Nova".
+
+## Limites
+- "Canais que o seu público vê" e notificações: o Studio diz que não há dados suficientes.
+- A aba Ideias está vazia; não gerei sugestões para não alterar nada no Studio.
+- Não abri a curva de retenção de cada Short, só a do ventilador (103% assistido em média).
+- Nenhuma ideia de episódio nos comentários ainda.
+
+Fonte da definição de público: https://support.google.com/youtube/answer/10246996

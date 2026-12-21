@@ -914,3 +914,14 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 ## 21/12/2026 — Insights do Canal (1ª leitura do Studio)
 - Geladeira: 99,7% do público é novo e 47,9% do tempo é na TV -> decisões: premissas de família que todo mundo reconhece, legível na TV, ganchos para voltar, 1ª fala no meio da ação (retenção 59,9% < 70%). Ver recomendacoes.md.
 - Quem Venceria?: nicho brasileiro com demanda enorme por onça, "o único animal que...", "escolha N animais", humano vs animal -> priorizar esses duelos. Ver recomendacoes.md.
+
+## Geladeira da Vó — 21/12/2026 16:50 (agente de Insights, 2ª leitura do Studio)
+- "Continuaram a ver" de 14 episódios de 16 a 21/12 (desde a publicação): sacola 80,4% · ventilador 76,3% · carregador 67,3% · "já tô indo" 66,8% · Ceia p6 63,3% ·
+  pisca-pisca 57,4% (4,7 h) · Ceia p9 56,0% · leite 51,7% · Ceia p8 48,4% · pão de ontem 47,3% · panetone 41,7% · bolo 40,3% · Ceia p7 37,7% · liquidificador 32,2%.
+- Faixas (33 episódios com 48 h ou mais, views em 48 h, mediana): 70%+ = 12,5 mil (3 de 3 entre 9,3 e 16,7 mil); 65–69% = 2,3 mil; 55–64% = 1,9 mil; < 55% = 1,3 mil.
+  Correlação de postos 0,53: abaixo de 70% a métrica separa pouco; acima, abre o feed.
+- Abertura: personagem falando de si (14) = mediana 48%, máximo 63%; as demais (25) = 56%, com todas as 7 acima de 65%. Classificação nossa, feita depois de ver os números.
+- Capítulos do arco x avulsos 2D em 48 h: 1.647 (n = 8) x 1.796 (n = 16); inscritos por mil views iguais (1,8 x 1,8). O arco não perde na mediana, mas nenhum capítulo passou de 3,4 mil.
+- **Decisão 21/12 (insights):** abrir com dois personagens em disputa ou uma ordem, não com autoapresentação; `exp: abertura-acao` (previsões do ep54–56 em recomendacoes.md, ler em 24/12);
+  `exp: disputa-as-21` em 26 e 28/12; premissa novela/TV em pausa; Arco 2 "Férias na casa da vó" proposto ao dono (só com o "sim").
+- Correção: "99,7% novos" é efeito de canal recente (definição do YouTube por meses), não prova de que ninguém volta.
