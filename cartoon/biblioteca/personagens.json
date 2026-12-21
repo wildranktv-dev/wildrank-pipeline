@@ -784,5 +784,19 @@
   "ep": "ep53-tampa-da-gaveta",
   "onair": true,
   "from": "2026-12-21T21:00:00-03:00"
+ },
+ {
+  "n": 60,
+  "name": "Guarda-roupa",
+  "desc": "a vó jura que esconde os presentes nele; ele é só a isca",
+  "group": "Quarto",
+  "img": "img/60.webp",
+  "approved": "",
+  "voice": "Georg - Funny and Emotional",
+  "audio": "voz/guarda.mp3",
+  "line": "Não! Para! Faz CÓCEGAAA!",
+  "ep": "ep55-presente-guarda-roupa",
+  "onair": true,
+  "from": "2026-12-22T12:00:00-03:00"
  }
 ]

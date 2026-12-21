@@ -10,6 +10,16 @@ One entry per production run (newest first). Format:
 - Adopt:
 - Avoid:
 
+## 2026-12-21 — Geladeira da Vó — ep54–56 (22/12)
+- Fontes que abriram: YouTube Culture & Trends, "A evolução das webséries no YouTube: Microdramas" (27/10/2026): microdramas passaram de 6,5 bilhões de views no 1º semestre de
+  2026; tempo assistido +50% em um ano; 40% das views chegam mais de 30 dias depois do upload; cenas de ~60 s, conflito nos primeiros 15 s, dinâmica de família, humor do
+  dia a dia e viradas repentinas; comentários do público influenciam a trama. O texto fala sobretudo de criadores da Ásia-Pacífico.
+- Busca de Shorts de Natal no Brasil: aparecem títulos de "família organizando a ceia", "já preparou o peru?" e "pode ou não pode na ceia", sem números de views nem datas confiáveis:
+  serve como tema, não como prova de demanda. O guia "18 situações da festinha de Natal" não abriu nesta execução.
+- Adotar: dinâmica de família com virada (Tia x vó; neto x neta), capítulos em sequência que ainda rendem depois de 30 dias (playlist em ordem), pagar promessas antigas (asteriscos).
+- Evitar: 15 s de preparação (no feed de Shorts o nosso corte é o 1º segundo), romance adulto, vídeo que só funciona para quem viu o capítulo anterior.
+Fonte: blog.youtube/intl/pt-br/culture-and-trends/a-evolucao-das-webseries-no-youtube-microdramas
+
 ## 2026-12-02 — Wild Rank — animal-superpowers
 - Top competitor content studied (YouTube watch pages rate-limited from this run, so no view counts; titles via web search):
   WatchMojo "Top 10 Most Incredible Animals with Legit Superpowers" (#1 gecko; mimic octopus, pit viper, mantis shrimp,

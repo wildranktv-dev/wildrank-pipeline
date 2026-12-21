@@ -53,8 +53,8 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] parte 8 (19/12) — "É pavê ou pacomê?": o Pavê não aguenta a piada, a Dona Leite confessa que está VAZIA e a vó vai fazer o pavê amanhã; a vó leva a caixa "levinha" (ep45-ceia-parte8; 19/12 18:00; estreia do Pavê; final: gancho + CONTINUA; exp: verdade-no-título) — pagar na parte 9 ou 12: a vó descobre o leite vazio
 - [x] parte 9 (20/12) — "A luz da geladeira apaga quando a porta fecha": o medo do escuro do Ovo; o Pudim (diva) deixa o Ovo e o Pavê (ainda sem leite) no abraço; a porta abre com a vó ao telefone: "Vem MAIS QUANTAS pessoas, Tia?!" (ep48-ceia-parte9; 20/12 18:00; final: final_feliz; exp: verdade-no-título) — abre a parte 10. O pisca-pisca do ep40 fica para a parte 12 ou um avulso.
 - [x] parte 10 (21/12) — "Na ceia sempre vem mais gente do que o combinado": 25 pessoas; a vó leva o Pote da vizinha lavadinho pro armário pra abrir espaço (o Pote chora pelo feijão); o Peru comemora a prateleira e a vó pede à Tia: "traz o SEU peru também!" (ep51-ceia-parte10; 21/12 18:00; final: gancho + CONTINUA; exp: verdade-no-título) — abre: OUTRO PERU (pagar na parte 11 junto com a Operação Suco de Uva, ou na 12). O Pote volta na parte 12.
-- [ ] parte 11 (22/12) — (a Uva-passa do ep42 já foi uva: pode ser a parente do Suco que sabe o que é o asterisco) Operação Suco de Uva: guardado pro Natal desde o ano passado (final: gancho)
-- [ ] parte 12 (23/12) — A véspera: tudo dá errado, o pote da vizinha volta (final: confissao)
+- [x] parte 11 (22/12) — "A vó guarda o suco de uva pro Natal e ninguém abre": a Uva-passa ("esperei tanto que virei passa") lê os dois asteriscos: "abrir na CEIA" e "ESCONDER da Tia, ela toma TUDO"; a Tia chega com o OUTRO PERU e, sem o Pote (no armário), o Suco se esconde atrás do Limão (ep54-ceia-parte11; 22/12 18:00; final: gancho + CONTINUA; exp: verdade-no-título) — asteriscos PAGOS. Aberto para a parte 12: o Peru da Tia, o leite vazio do pavê, a volta do Pote
+- [ ] parte 12 (23/12) — A véspera: tudo dá errado: dois perus na mesma prateleira, o pavê sem leite (ep45), o pote da vizinha volta do armário e reencontra a Tampa (ep53) (final: confissao)
 - [ ] parte 13 (24/12) — A Ceia (final: final_feliz)
 - [ ] **25/12 16:00 — vídeo LONGO "A Ceia da Vó — o arco completo"** (dono, 13/12/2026: "sim"): as 13 partes em sequência
   num vídeo horizontal 16:9 de 8–12 min, com abertura nova, cenas-ponte inéditas entre capítulos e um final extra que só
@@ -148,11 +148,17 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] Quando a novela chega na melhor parte e a vó liga o liquidificador (ep49-novela-liquidificador; 20/12 12:00; sala + cozinha; estreia do Liquidificador; callback: TV da novela do ep26/37 e o pudim da ceia; final: plano_falha — o Controle bota no volume CEM e culpa o liquidificador; exp: quando, 4º teste)
 - [x] POV: a vó achou o pão de ontem na semana do Natal (ep50-pao-de-ontem; 20/12 21:00; cozinha com mesa; estreia do Pão de Ontem; callback: o Panetone repassado pra Tia do ep47; final: inversao_papeis — o pão duro vira a rabanada, a estrela da ceia)
 - [ ] Quando a vó fala "vou só lavar essa louça" e a pia vira montanha (verdade; cozinha; Esponja velha nova; pós-ceia 25–26/12)
-- [ ] Quando a visita pergunta "posso ajudar?" e a vó responde "senta aí" (verdade; cozinha/sala; Tia + Garrafa Térmica; até 24/12)
+- [x] Quando a visita pergunta "posso ajudar?" e a vó responde "senta aí" (ep56-senta-ai; 22/12 21:00; cozinha com mesa; Tia + Garrafa Térmica; a Tia chegou na parte 11, às 18:00; callback: o suco de uva escondido dela; final: loop)
 
 > 20/12/2026: ep51–53 (2D v2) ocupam 21/12 18:00 (ep51, Ceia parte 10), 12:00 (ep52) e 21:00 (ep53). Slots vazios; nenhum 3D agendado.
 > `exp: quando` decidido (o fechamento formal sai com as 48 h do ep46): ventilador 8.055 em 16 h e sacola 8.893 em 40 h. A partir de 21/12 todo avulso usa título "Quando...".
-- [ ] Quando a vó esconde os presentes no guarda-roupa e todo mundo sabe onde (verdade de Natal; quarto; até 24/12; personagem novo Guarda-roupa)
+- [x] Quando a vó esconde os presentes no guarda-roupa e todo mundo sabe onde (ep55-presente-guarda-roupa; 22/12 12:00; QUARTO da vó, cenário novo; estreia do Guarda-roupa, desenho novo com portas que abrem; neto e neta; callback: o presente está na sacola de sacolas do ep43; final: confissao)
+
+> 21/12/2026: ep54–56 (2D v2) ocupam 22/12 18:00 (ep54, Ceia parte 11), 12:00 (ep55) e 21:00 (ep56). Slots vazios; nenhum 3D agendado.
+> `exp: dois-na-disputa` ABERTO: avulso "Quando..." com DUAS pessoas em conflito em volta de um objeto (ventilador 16.013 em 39 h) contra "Quando..." só de objetos (liquidificador 1.055 em 14,6 h).
+> Ler com 48 h: ep49 (22/12), ep52 (23/12), ep55 e ep56 (24/12).
+- [ ] Quando a vó pede pra tirar só uma foto da família e demora meia hora (verdade; sala; Celular + neto + neta + Tia em volta; 24/12 ou semana do Réveillon)
+- [ ] Quando dois netos disputam quem dorme no colchão da sala da vó (verdade; sala ou quarto; personagem novo Colchão; neto x neta em volta de um objeto; 26–30/12)
 
 > 20/12/2026 (revisão semanal): `exp: quando` FECHADO e confirmado — 3 de 3 testes no quartil de cima (sofá índice 1,93 em 48 h; sacola 6,25; ventilador 6,08 em
 > 24 h). Mediana em 48 h: "Quando..." 6.167 (n = 2) x capítulos 1.787 x "POV:" avulsos 1.361. Título "Quando..." é o padrão de todo avulso.

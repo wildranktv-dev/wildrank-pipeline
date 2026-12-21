@@ -103,7 +103,7 @@ const CMP=[
   ['Teste da neta, opção 6C (sua escolha)','voz/teste_neta_6c.mp3','Keren, bem aguda']],note:'Mesma voz.'}];
 document.getElementById('cmp').innerHTML=CMP.map(c=>`<article><img src="${c.img}" alt="${esc(c.name)}"><div><h3>${esc(c.name)}</h3>${c.items.map(([l,src,v])=>`<div class="row"><div class="lab">${esc(l)}: ${esc(v)}</div><audio controls preload="none" src="${src}"></audio></div>`).join('')}<p class="${c.warn?'warn':''}" style="font-size:14px;margin:8px 0 0">${esc(c.note)}</p></div></article>`).join('');
 
-const ORDER=['Família','Geladeira','Sala','Cozinha','Fruteira','Bichos','Crianças de hoje','Natal'];
+const ORDER=['Família','Geladeira','Sala','Quarto','Cozinha','Fruteira','Bichos','Crianças de hoje','Natal'];
 let data=[],group='Todos',q='';
 const chips=document.getElementById('chips');
 function drawChips(){chips.innerHTML=['Todos','No ar',...ORDER].map(g=>`<button class="chip" aria-pressed="${g===group}" data-g="${esc(g)}">${esc(g)}</button>`).join('')}
@@ -123,7 +123,7 @@ chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retu
 document.getElementById('q').addEventListener('input',e=>{q=e.target.value;render()});
 document.addEventListener('play',e=>{for(const a of document.querySelectorAll('audio'))if(a!==e.target)a.pause()},true);
 drawChips();
-fetch('personagens.json').then(r=>r.json()).then(d=>{data=d;render();document.getElementById('foot').textContent='Vozes: fala real do último episódio de cada personagem (no ar ou já agendado). Atualizado em 20/12/2026.'}).catch(()=>{document.getElementById('foot').textContent='Não consegui carregar o elenco. Recarregue a página.'});
+fetch('personagens.json').then(r=>r.json()).then(d=>{data=d;render();document.getElementById('foot').textContent='Vozes: fala real do último episódio de cada personagem (no ar ou já agendado). Atualizado em 21/12/2026.'}).catch(()=>{document.getElementById('foot').textContent='Não consegui carregar o elenco. Recarregue a página.'});
 }
 </script>
 </body>

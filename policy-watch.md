@@ -32,6 +32,8 @@ nunca apagar entradas antigas.
   adicionais; anúncios só no nível completo.
 
 ## Registro
+- 21/12/2026 (Geladeira da Vó) — busca rápida: nada novo em dezembro. Miles Insights (atualizado em 20/12) repete as datas já registradas: 31/01/2027 (parceiros aceitam os
+  termos novos) e 01/02/2027 (YPP por Shorts = 20 mi de views/90 d; 10 mi qualificadas/90 d para receber). Nenhum ajuste. Sino do Studio não conferido (sem Chrome).
 - 20/12/2026 (revisão semanal, varredura completa; sem Chrome, sino do Studio não conferido) — NADA NOVO nos últimos 7 dias que afete os dois canais.
   Conferido: blog do YouTube / imprensa (YPP 2027), Central de Ajuda (divulgação de IA), Tubefilter, SocialBee (atualizada 14/12), Reaction9 (dez/2026), AIR (linha do tempo).
   Próximos 90 dias, já registrados: 31/01/2027 = último dia para pedir o YPP pela regra antiga e prazo para PARCEIROS aceitarem os termos novos (não somos parceiros

@@ -882,3 +882,20 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   Amur Tiger vs Brown Bear, Saltwater Crocodile vs Bull Shark, Jaguar vs Anaconda, Elephant vs Hippo); Mantis Shrimp vs Crab stays next (already promised);
   (2) keep the new opening until 3 duels with it have 48 h public; (3) the owner must bring the computer back (or choose a fallback) — no change to the MASTER RULE
   without him.
+
+## Geladeira da Vó — 2026-12-21 (daily run: ep54–56 for 22/12)
+- Sources: geladeira_velocity.csv / geladeira_views.csv (21/12 ~05:40 UTC), geladeira_analytics.csv (API, lags 2–3 days, 32 episodes), Metricool YTEV01 (subscribers 137 -> 149, +12).
+  No Chrome: "viewed vs swiped" still from 18/12 (Studio refresh due).
+- **New channel record:** "Quando dois netos brigam pelo ventilador da vó" **16,013 at 38.7 h** (8,888 at 24 h, idx 6.2), above the novela (12,948 all-time). Sacola 9,279 at 48 h (idx 6.3).
+- **First "Quando..." that starts weak:** "Quando a novela chega na melhor parte e a vó liga o liquidificador" 1,055 at 14.6 h vs ventilador 6,753, sacola 4,039 at the same age, and below the
+  2D median at that age. Not judged before 48 h (22/12 ~12:00). Hypothesis: the title form is not enough. The two breakouts have PEOPLE in a dispute or a hunt around one object; the
+  blender one is the third episode with the TV novela (sequels lose: ep37 idx 0.74) and the only human is the vó. New `exp: dois-na-disputa` reads this.
+- Arc: Ceia p9 "a luz da geladeira apaga quando a porta fecha" **1,478 at 8.7 h**, level with p7 (1,470) as the best start since part 2 (p8 1,173, p6 1,193, p3–p4 ~1,035 at ~9 h). Universal curiosity in the title.
+- Panetone (21:00) 1,757 at 24 h (idx 1.19); pão de ontem 1,084 at 5.7 h (normal).
+- 2D vs 3D at 48 h: median **1,600 (n = 22) vs 1,361 (n = 9)** = 1.18x. In the csv the five episodes above 3k at 48 h are all 2D (the 3D "3 da manhã", ~5.3k at 48 h in Studio, predates the csv).
+- Top third (48 h index): novela 9.14, sacola 6.3, controle 2.68, Ceia p1 2.49, sofá 1.93: a household object + a habit everyone has, 4 of 5 outside the fridge, 4 of 5 at 12:00.
+  Bottom third: doce escondido 0.59, suco escondido p3 0.61, amigo secreto p4 0.64, wi-fi 0.65, "leva um pouquinho" 0.71: the wish of one character, or a premise that needs the previous chapter.
+- Conversion/retention (API): 1.8 subs per 1,000 views, 85% average viewed, engaged views 47%. Best converters: Ceia p6 5.7/1,000 (106.8% viewed), acabou a luz 4.8, suco escondido p3 3.7.
+  Weakest retention: uva-passa p7 44% viewed (5 voices in 2 places: kitchen and fridge) -> arc chapters keep 3–4 voices on screen.
+- **Decision 21/12:** 12:00 neto + neta around one object with a secret (guarda-roupa; new place: the vó's bedroom; callback to the sacola hit); 18:00 Ceia p11 with 4 voices, truth-first title and the
+  asterisks of p2–p3 finally paid; 21:00 Tia x vó in a dispute (louça). Two of three are "two people in a dispute", to read the new exp by 24/12.
