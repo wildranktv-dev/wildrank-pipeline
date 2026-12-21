@@ -22,6 +22,9 @@ Ainda sobem hoje: Falcão vs Guepardo (hoje 16:00) e Urso-polar vs Urso-pardo (h
 **Decisão para você:** do jeito que está, a tarefa publica de uma vez todos os que já passaram do horário. Recomendo espalhar, no máximo 3 por dia (12:00, 18:00 e 21:00, com o duelo novo às 16:00),
 para um não competir com o outro. Não mudei a tarefa; é só responder "pode espalhar".
 
+**Atenção ao prazo:** a tarefa do áudio só lista os Shorts dos últimos 3 dias. Se o Dell voltar a partir de 22/12, os mais antigos (Thor vs Doom, Onça vs Jacaré, Rinoceronte vs Hipopótamo, enviados em 19/12)
+podem ficar de fora. Ao religar, vale ajustar a tarefa para olhar todos os Shorts privados. Não mudei a tarefa.
+
 ## Agendado
 | Duelo | Horário real | Metricool (privado) | Duração | Veredito |
 |---|---|---|---|---|
