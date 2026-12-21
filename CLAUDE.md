@@ -168,6 +168,9 @@ Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Por
   Geladeira ≥ 70%; (2) average % viewed; (3) velocity = views per hour since publication vs the channel median at the
   same age; (4) subscribers per 1,000 views. Long videos (both channels, e.g. the Geladeira arc compilations): thumbnail impressions, CTR (target ≥ 4%), average
   view duration and % (target ≥ 35%), subscribers, watch hours (the monetization metric).
+- Studio-only metrics (viewed vs swiped, CTR, impressions, retention) need the owner's Chrome. When a session has Claude
+  in Chrome, read them for every video of both channels and store them as rows with source = studio; otherwise use the
+  latest studio rows in metrics/video_snapshots.csv and say in the report that a Studio refresh is due.
 
 ## Content rules (monetization, both channels)
 - No sexual content or nudity, no reuploaded third-party clips, no graphic violence or animal suffering, no brands, no real
@@ -436,9 +439,6 @@ Publishing: Metricool connector, brand/blogId 8409914, timezone America/Sao_Paul
 8. Tick the topic in `topics.md`, add the publish dates, commit, push.
 
 
-- Studio-only metrics (viewed vs swiped, CTR, impressions, retention) need the owner's Chrome. When a session has Claude
-  in Chrome, read them for every video of both channels and store them as rows with source = studio; otherwise use the
-  latest studio rows in metrics/video_snapshots.csv and say in the report that a Studio refresh is due.
 - Wild Rank Shorts (decision 10/12/2026, Studio data in insights.md): every segment of a new job gets `short_text`
   (and `short_text_pt` for the PT subtitles): a Short-only narration of ~55–75 words (~22–30 s) whose FIRST sentence is
   the most surprising TRUE fact with its number (no "Number N:", no rank, no "the X" preamble), then 2–3 sentences of
