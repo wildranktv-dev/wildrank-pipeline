@@ -152,7 +152,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 
 > 20/12/2026: ep51–53 (2D v2) ocupam 21/12 18:00 (ep51, Ceia parte 10), 12:00 (ep52) e 21:00 (ep53). Slots vazios; nenhum 3D agendado.
 > `exp: quando` decidido (o fechamento formal sai com as 48 h do ep46): ventilador 8.055 em 16 h e sacola 8.893 em 40 h. A partir de 21/12 todo avulso usa título "Quando...".
-- [x] Quando a vó esconde os presentes no guarda-roupa e todo mundo sabe onde (ep55-presente-guarda-roupa; 22/12 12:00; QUARTO da vó, cenário novo; estreia do Guarda-roupa, desenho novo com portas que abrem; neto e neta; callback: o presente está na sacola de sacolas do ep43; final: confissao)
+- [x] Quando a vó esconde os presentes no guarda-roupa e todo mundo sabe onde (título publicado, trocado pelo Caça-falhas em 21/12: "Os netos acharam o esconderijo dos presentes da vó. Só tinha um bilhete"; ep55-presente-guarda-roupa; 22/12 12:00; QUARTO da vó, cenário novo; estreia do Guarda-roupa, desenho novo com portas que abrem; neto e neta; callback: o presente está na sacola de sacolas do ep43; final: confissao)
 
 > 21/12/2026: ep54–56 (2D v2) ocupam 22/12 18:00 (ep54, Ceia parte 11), 12:00 (ep55) e 21:00 (ep56). Slots vazios; nenhum 3D agendado.
 > `exp: dois-na-disputa` ABERTO: avulso "Quando..." com DUAS pessoas em conflito em volta de um objeto (ventilador 16.013 em 39 h) contra "Quando..." só de objetos (liquidificador 1.055 em 14,6 h).

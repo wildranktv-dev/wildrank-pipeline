@@ -20,7 +20,12 @@ SNAP, VEL = HERE / "hootzip_views.csv", HERE / "hootzip_velocity.csv"
 COLS = ["ts_utc", "video_id", "published_utc", "privacy", "publish_at", "audio_lang", "views", "likes", "comments", "title"]
 
 
-def fmt(title):
+PT_SINCE = "2026-12-21T20:00:00Z"  # first Portuguese episode (qv01): every upload from here on is "Quem Venceria?"
+
+
+def fmt(title, published=""):
+    if published >= PT_SINCE:
+        return "qv"
     if title.startswith(("Real-Life", "Ranking the Real-Life", "Guess the Real-Life")):
         return "powers"
     return "duel" if "Who Would Win" in title else "old"
@@ -47,7 +52,7 @@ def main():
     table = []
     for vid, rs in by.items():
         pub = [r for r in rs if r["privacy"] == "public"]
-        row = dict(video_id=vid, format=fmt(rs[-1]["title"]), title=rs[-1]["title"], status=rs[-1]["privacy"], publish_at=rs[-1]["publish_at"],
+        row = dict(video_id=vid, format=fmt(rs[-1]["title"], rs[-1]["published_utc"]), title=rs[-1]["title"], status=rs[-1]["privacy"], publish_at=rs[-1]["publish_at"],
                    public_since_utc="", views_24h="", views_48h="", views_now=rs[-1]["views"], age_h="", views_per_h="")
         if pub:
             t0 = ts(pub[0]["published_utc"]) if rs[0]["privacy"] == "public" else ts(pub[0]["ts_utc"])
@@ -59,7 +64,7 @@ def main():
     table.sort(key=lambda r: r["public_since_utc"] or "9")
     with VEL.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(table[0])); w.writeheader(); w.writerows(table)
-    for k in ("powers", "duel", "old"):
+    for k in ("qv", "powers", "duel", "old"):
         vals = [r["views_per_h"] for r in table if r["format"] == k and r["views_per_h"] != ""]
         print(k, len(vals), "median views/h", statistics.median(vals) if vals else "-")
 
