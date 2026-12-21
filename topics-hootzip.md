@@ -79,3 +79,13 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 ## Duelos (português) — Quem Venceria? (desde 21/12/2026)
 - [x] qv01 Onça vs Jacaré ("Onça vs jacaré: o jacaré achou que era convidado do jantar") — 21/12 18:00 (público; Zeca fala com o público no fim, pede o próximo duelo)
 - [x] qv02 Urso-polar vs Hipopótamo ("O hipopótamo não sabe nadar. E ainda venceria o urso-polar?") — 21/12 21:00 (público; card final "PRÓXIMO DUELO: AMANHÃ!")
+
+## Formato extra "Quem você escolheria?" (dono 21/12/2026: aprovado; 1 em cada 4 episódios)
+- [ ] Escolha 3 animais brasileiros pra te defender (onça, sucuri, tamanduá-bandeira...)
+- [ ] Humano vs animal: quem ganha no cabo de guerra? (números reais de força)
+- [ ] Quantas pessoas para vencer um gorila no cabo de guerra?
+## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
+- [ ] 27/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz)
+- [ ] 03/01: "Torneio: 8 animais brasileiros, quem vence?"
+## Insights 21/12 — duelos com demanda comprovada (priorizar)
+- [ ] Onça vs sucuri · [ ] Tamanduá-bandeira vs onça · [ ] Leão vs tigre · [ ] Orca vs tubarão-branco · [ ] Sucuri vs jacaré · [ ] Urso-de-kodiak vs tigre

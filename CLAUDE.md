@@ -84,6 +84,18 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > — nunca aplicado sem o "sim" do dono; o resumo das 20:40 leva essas decisões a ele. Sem Chrome: usa a API/Metricool e
 > diz no relatório que o Studio ficou pendente. Relatório em `reports/<data>-insights-<canal>.md`.
 
+> **DECISÕES DO DONO 21/12/2026 14:47 ("Pode aplicar todas as recomendações" dos agentes de Insights):**
+> (1) **Geladeira — série semanal "Vó Raiz x Vó Moderna"** (Shorts com "Parte N", uma parte por semana, toda quarta no
+> slot das 21:00; duas vós com jeitos opostos diante da mesma situação; personagens novos desenhados antes, voz nova no
+> cast; humor limpo, sem humilhar ninguém). (2) **Geladeira — vídeo longo semanal (8–15 min), domingo 16:00**:
+> coletânea com cenas NOVAS (abertura, pontes entre episódios e final inéditos, 1920x1080 com cenário desenhado, nunca
+> colagem simples), começando pela "A Ceia da Vó completa" (25/12). (3) **Quem Venceria? — formato extra "Quem você
+> escolheria?"** ("Escolha 3 animais pra te defender", "Humano vs animal: quem vence?", "Quantos humanos para vencer...")
+> em 1 de cada 4 episódios, com números reais e fontes. (4) **Quem Venceria? — vídeo longo semanal (8–12 min), sábado
+> 16:00**: ex. "Os animais que fazem a onça fugir", "Torneio: 8 animais brasileiros, quem vence?" (1920x1080, Corujão e
+> Zeca, cenas novas, fontes). Os vídeos longos são feitos pelas tarefas semanais "Geladeira — vídeo longo semanal" e
+> "Quem Venceria? — vídeo longo semanal". Horas de vídeo longo = caminho da monetização a partir de 01/02/2027.
+
 ## Regras gerais (os dois canais)
 
 > BROWSER (owner, 15/12/2026: "sempre verificar em todos os navegadores até achar o certo"; 15/12 16:35: "sempre procure a

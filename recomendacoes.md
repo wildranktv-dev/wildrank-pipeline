@@ -15,7 +15,7 @@ No nicho (Investigação), Shorts que explodem agora: situações de família qu
 filho assim" 1,6 mi; "Mãe Nutella x Mãe Raiz (Parte 3)"; "Quem botou passa no arroz?" 953 mil, Natal) e um quase igual
 ao nosso tema ("Ele venceu a uva passa... aí a vó chegou com o salpicão", 48 mil em 3 dias). Vídeos LONGOS animados
 de 10–30 min ("POV", "E se...") estão com 6x a >100x o normal do canal.
-### Aplicar já
+### Aplicar já (aprovado também pelo dono em 21/12/2026 14:47)
 1. Premissa "situação que toda família brasileira reconhece" na maioria dos episódios (é o que os 5 tops têm em comum e o
    que explode no nicho). Natal/Ano-Novo até 01/01: passa no arroz, salpicão, amigo secreto, sobra da ceia, pavê.
 2. Pensar na TV: quase metade assiste na TV, em família. Texto na tela grande e legível, piada que funciona para adulto e
@@ -25,7 +25,7 @@ de 10–30 min ("POV", "E se...") estão com 6x a >100x o normal do canal.
 4. Retenção: 59,9% continuam a ver (meta 70%): 1ª fala já no meio da confusão, sem apresentação; cortar o 1º segundo
    parado.
 5. Títulos no estilo dos tops ("Quando ...") variando a estrutura (regra TÍTULOS E FORMATO): nunca dois iguais seguidos.
-### Para o dono decidir
+### Para o dono decidir — APROVADO pelo dono em 21/12/2026 14:47 ("Pode aplicar todas as recomendações")
 1. **Vídeo longo semanal (8–15 min)**: compilados com cenas novas (ex.: "A Ceia da Vó completa", já marcada para 25/12)
    todo domingo. O nicho mostra vídeos longos animados com 6x a 100x o normal, e horas de vídeo longo são o caminho
    para a monetização a partir de 01/02/2027.
@@ -42,7 +42,7 @@ agora é a Investigação do nicho em português, que mostra demanda enorme:
   para vencer esses animais no cabo de guerra?", "Urso de Kodiak x tigre siberiano", "A orca tem medo desse golfinho",
   "Os únicos 3 animais que fazem as orcas fugirem".
 - Vídeos longos (8–20 min) de animais com 15x–100x o normal.
-### Aplicar já
+### Aplicar já (aprovado também pelo dono em 21/12/2026 14:47)
 1. Próximos duelos priorizando o que o brasileiro procura: onça (onça vs sucuri, onça vs tamanduá-bandeira — "o animal
    que faz a onça fugir" —, onça vs leão), tigre vs leão, orca vs tubarão-branco, sucuri vs jacaré, Kodiak vs tigre.
 2. Ganchos com pergunta e mistério ("o único animal que...", "por que ninguém..."), sempre verdadeiros (fonte).
@@ -50,7 +50,7 @@ agora é a Investigação do nicho em português, que mostra demanda enorme:
    com números reais.
 4. Títulos variados (regra TÍTULOS E FORMATO): "O único animal que faz a onça fugir", "Onça ou leão: quem leva a melhor
    no Pantanal?", "Por que a orca foge desse golfinho?" — só se o vídeo entregar isso.
-### Para o dono decidir
+### Para o dono decidir — APROVADO pelo dono em 21/12/2026 14:47 ("Pode aplicar todas as recomendações")
 1. **Formato extra "Quem você escolheria?"** (ex.: "Escolha 3 animais pra te defender", "Humano vs animal") além dos
    duelos: é o formato com mais views no nicho (8,1 mi). Muda o formato do canal.
 2. **Vídeo longo semanal (8–12 min)**, ex.: "Os 10 animais que fazem a onça fugir" ou "Torneio: 8 animais brasileiros,
