@@ -77,5 +77,5 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 "which animal is worst to meet in the wild" ranking (12–14M on a big channel), three-way battle royale.
 
 ## Duelos (português) — Quem Venceria? (desde 21/12/2026)
-- [x] qv01 Onça vs Jacaré — 21/12 18:00 (público; Zeca fala com o público no fim, pede o próximo duelo)
-- [x] qv02 Urso-polar vs Hipopótamo — 21/12 21:00 (público; card final "PRÓXIMO DUELO: AMANHÃ!")
+- [x] qv01 Onça vs Jacaré ("Onça vs jacaré: o jacaré achou que era convidado do jantar") — 21/12 18:00 (público; Zeca fala com o público no fim, pede o próximo duelo)
+- [x] qv02 Urso-polar vs Hipopótamo ("O hipopótamo não sabe nadar. E ainda venceria o urso-polar?") — 21/12 21:00 (público; card final "PRÓXIMO DUELO: AMANHÃ!")

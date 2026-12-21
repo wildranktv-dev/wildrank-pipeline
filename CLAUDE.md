@@ -6,7 +6,7 @@
 > Corujão** (a coruja séria) e o **Zeca**, a lagartixa zoeira que sempre aposta errado (dono, 21/12 12:46: o nome "Zica" foi
 > recusado; os dois mantêm as MESMAS vozes da dublagem em português: Corujão JBFqnCBsd6RMkjVDRZzb, Zeca IKne3meq5aSn9XLyUdCD). Episódio: `"language": "pt"` no JSON
 > -> duel.yml grava `text_pt` direto e solta `<slug>_pt.mp4` (sem _en.mp4, sem _pt_audio.m4a); `"handle"` = @ do canal na tela.
-> Título em português com as palavras de busca ("Onça vs Jacaré: quem venceria? #shorts"), descrição e fontes em português,
+> Título em português, único e sem fórmula repetida (regra TÍTULOS E FORMATO abaixo), descrição e fontes em português,
 > "Personagens e animação originais; vozes geradas por IA.", categoria FILM_ANIMATION, madeForKids false, publicado PÚBLICO
 > no horário real. Não há mais etapa de áudio: as regras MASTER RULE / TIMING / FIRST COMMENT de inglês + faixa PT abaixo
 > ficam só como histórico. Todos os vídeos antigos (inglês) ficaram PRIVADOS em 21/12; o dono autorizou apagar de vez depois
@@ -15,6 +15,16 @@
 > como roteiros novos em português, nunca re-upload).
 > Produtos do dono (Hub de IA, "o Patrão"): NÃO entram na Geladeira nem no Quem Venceria? (público família); ficam para um
 > canal próprio de tecnologia no futuro (dono, 21/12/2026).
+
+> **TÍTULOS E FORMATO SEM CARA DE MODELO (dono, 21/12/2026 13:41: "o título quem venceria tá muito repetitivo"):** a
+> política de "conteúdo não autêntico" do YouTube (atualizada em jul/2026) não monetiza canal que parece feito com modelo,
+> e os revisores olham também os TÍTULOS. Regras para os DOIS canais: (1) cada título é único e fala do que só aquele vídeo
+> tem (a piada, o fato surpreendente, a pergunta do episódio), ex.: "Onça vs jacaré: o jacaré achou que era convidado do
+> jantar", "O hipopótamo não sabe nadar. E ainda venceria o urso-polar?"; (2) a fórmula exata "A vs B: quem venceria?" no
+> máximo 1 em cada 4 títulos; as palavras buscadas ("onça vs jacaré", "quem venceria") ficam no título OU na 1ª linha da
+> descrição e nas tags; (3) nunca dois títulos seguidos com a mesma estrutura de frase; (4) honestidade: o título só promete
+> o que o vídeo entrega; (5) o FORMATO também varia: abertura, tipo de gag, final (veredito, reviravolta, quiz, "eles nunca
+> se encontram", rodada por rodada) e cartão final nunca iguais em 2 episódios seguidos; a fala ao público no máximo 1 em 3.
 
 > **PÚBLICO NA HISTÓRIA (dono, 21/12/2026, os dois canais):** de vez em quando um personagem para, olha para a câmera e fala
 > com quem assiste, DENTRO da história (ex.: o Ovo pergunta o que a pessoa acha, pede um tema para a próxima vez).
