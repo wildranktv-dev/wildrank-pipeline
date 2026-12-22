@@ -111,6 +111,10 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [ ] Sucuri vs jacaré — insights (1º em "sucuri vs")
 - [x] Urso-de-kodiak vs tigre-siberiano — insights — qv09, 25/12 12:00 (nunca se encontram; o primo urso-pardo da Rússia, sim: Panthera)
 - [ ] Orca vs cachalote — insights (1º em "orca vs")
+- [ ] Tigre, leão ou onça: quem você chamaria? — insights 22/12 ("Tigre, leão ou onça: qual é o mais perigoso?" 2,9 mi, 37x) — formato "Quem você escolheria?"; dia sem outro episódio de onça
+- [ ] Formigas vs cobra — insights 22/12 ("Até as cobras têm medo de formiga" 1,6 mi, 18x): formiga-de-correição ou lava-pés; o pequeno vence o grande, com fonte
+- [ ] Bando de jacarés vs crocodilo — insights 22/12 ("20 jacarés contra um crocodilo" 1,6 mi, >100x): só tamanho/força, sem violência gráfica
+- [ ] Humano vs onça: por que a onça quase nunca ataca gente? — insights 22/12 (497 mil, 20x) — formato extra, com fonte
 - Fora: onça vs pitbull/cachorro (sofrimento de animal doméstico; ver recomendacoes.md)
 - [ ] **28/12 segunda 18:00: "Brasil contra o mundo"** — insights — aprovado pelo dono 21/12 17:31 (`exp: brasil-x-mundo`). 5 rodadas curtas, bichos brasileiros
   contra os de UM lugar (África, EUA ou Ásia); placar na tela; cada rodada com um fato e fonte; o Brasil só ganha onde a evidência diz. Ocupa o
