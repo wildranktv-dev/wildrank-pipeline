@@ -1,0 +1,168 @@
+{
+ "slug": "ep54b-ceia-parte11",
+ "title": "O suco de uva \"pro Natal\" que ninguém pode abrir | A Ceia da Vó, parte 11",
+ "arc": "ceia-da-vo",
+ "part": 11,
+ "ending": "gancho",
+ "scene": "cozinha",
+ "star": "garrafa",
+ "thesis": [
+  "TODA VÓ GUARDA UM",
+  "SUCO \"PRO NATAL\":"
+ ],
+ "card": {
+  "text": "CONTINUA..."
+ },
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "garrafa": {
+   "at": "sobre_mesa"
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "Achei o suco de uva da vó! Vou ABRIR!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "garrafa"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "NÃO! Esse é o suco \"pro Natal\"! Ninguém abre!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "crying, dramatically",
+   "text": "Faz TRÊS Natais que eu sou \"pro Natal\"...",
+   "shot": {
+    "cam": "close",
+    "on": "garrafa",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Um golinho só. Ela nem conta as garrafas."
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, offended",
+   "text": "Contei SIM! Doze garrafas, cada uma com etiqueta!",
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, curious",
+   "text": "Vó... nessa aqui tá escrito \"ESCONDER DA TIA\"!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "garrafa"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Psiu! A Tia toma o suco do Natal INTEIRO num dia."
+  },
+  {
+   "who": "garrafa",
+   "tone": "laughs, excited",
+   "text": "Então esse ano eu vou pra MESA?!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "garrafa",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, surprised",
+   "text": "Vó! A Tia CHEGOU! E trouxe OUTRO peru!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "whispers, panicking",
+   "text": "Me ESCONDE, neta! Rápido!",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "neta"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "garrafa",
+    "on2": "neta",
+    "move": "push",
+    "mood": "scared"
+   }
+  }
+ ]
+}
