@@ -82,9 +82,12 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] qv03 Onça vs Sucuri ("Onça vs sucuri: cada uma pode virar o almoço da outra") — 22/12 12:00 (abre: a sucuri cai do galho; final: placar por rodadas 2 x 1; exp: abertura-bicho)
 - [x] qv04 Leão vs Tigre ("O tigre é maior. Mas o leão nunca vem sozinho") — 22/12 18:00 (abre: o leão ruge na cara do tigre; final: reviravolta da família + aposta encerrada; exp: abertura-bicho)
 - [x] qv05 Orca vs Tubarão-branco ("Quanto tempo o tubarão-branco some quando a orca aparece?") — 23/12 12:00 (abre: o final primeiro, o tubarão foge com a mala; final: quiz com o público; exp: abertura-bicho)
+- [x] qv06 Hipopótamo vs Rinoceronte ("“Quem tá falando? Eu enxergo mal”: o rinoceronte encara o hipopótamo") — 23/12 18:00 (abre: o fato estranho, a boca de 150° na cara do rinoceronte; final: veredito terra x água + o rinoceronte come o sanduíche do Zeca; 54 s; exp: abertura-bicho)
+- [x] qv07 Leão vs Gorila ("Leão vs gorila: quem venceria? Eles nunca se encontram") — 24/12 12:00 (abre: provocação, o gorila batuca na cara do leão; final: "eles nunca se encontram"; título com a fórmula, 1ª vez no canal novo; 56 s; exp: abertura-bicho)
+- [x] qv08 Guarda-costas do Pantanal ("Você chamaria a onça, a sucuri ou o jacaré pra te proteger no Pantanal?") — 24/12 18:00 (formato extra; abre: o final primeiro, a sucuri aceita o emprego; final: pergunta ao público pelo Corujão; 57 s; exp: abertura-bicho)
 
 ## Formato extra "Quem você escolheria?" (dono 21/12/2026: aprovado; 1 em cada 4 episódios)
-- [ ] Escolha 3 animais brasileiros pra te defender (onça, sucuri, tamanduá-bandeira...)
+- [x] Guarda-costas do Pantanal: onça, sucuri ou jacaré? — qv08, 24/12 18:00 (1º "Quem você escolheria?"; tamanduá-bandeira fica para quando tiver desenho)
 - [ ] Humano vs animal: quem ganha no cabo de guerra? (números reais de força)
 - [ ] Quantas pessoas para vencer um gorila no cabo de guerra?
 ## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
@@ -98,9 +101,9 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [x] Leão vs tigre — insights — 22/12 18:00 — qv04 (1º em "leão vs"; 1,1 mi, 43x)
 - [x] Orca vs tubarão-branco — insights — qv05, 23/12 12:00 (2,1 mi em 1 dia; fatos em hz15: os tubarões vão embora)
 - [ ] Onça vs bando de javalis/queixadas — insights (2º em "onça vs"; 659 mil, 45x). Javali é invasor, queixada é nativa: dizer qual é
-- [ ] Hipopótamo vs rinoceronte — insights (3,6 mi; fatos em hz07; não colar no qv02, que já tem hipopótamo)
-- [ ] Tamanduá-bandeira vs onça — insights — 25 ou 26/12, antes do vídeo longo de 26/12 (BBC News Brasil, "tamanduá bota onça para correr no Maranhão": 448 mil; o tema "animal que faz a onça correr" tem 1,6 e 1,9 mi, mas não conferimos qual bicho esses vídeos mostram)
-- [ ] Leão vs gorila — insights (2º em "leão vs" e 1º em "gorila vs"; fatos em hz14)
+- [x] Hipopótamo vs rinoceronte — insights — qv06, 23/12 18:00 (3,6 mi; fatos de hz07 conferidos de novo)
+- [ ] Tamanduá-bandeira vs onça — insights — 25/12 18:00 ou 26/12 (NÃO em 25/12 12:00: o qv08 de 24/12 18:00 tem onça; precisa desenho novo do tamanduá), antes do vídeo longo de 26/12 (BBC News Brasil, "tamanduá bota onça para correr no Maranhão": 448 mil; o tema "animal que faz a onça correr" tem 1,6 e 1,9 mi, mas não conferimos qual bicho esses vídeos mostram)
+- [x] Leão vs gorila — insights — qv07, 24/12 12:00 (2º em "leão vs" e 1º em "gorila vs")
 - [ ] Ariranhas vs onça — insights (o grupo contra uma; registro do UOL; está no que o YouTube completa)
 - [ ] Onça vs leão — insights (4,2 mi; nunca se encontram: dizer isso)
 - [ ] Sucuri vs jacaré — insights (1º em "sucuri vs")

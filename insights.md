@@ -957,3 +957,10 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   leitura das 48 h em 24/12 (ep52, ep55, ep56) como estava. Capítulo 12 com 4 vozes e abertura em disputa (Peru x Peru da Tia,
   1º quadro a dois). Série nova "Vó Raiz x Vó Moderna" estreia às 21:00 (quarta). Título do avulso sai do par "Quando..."/"POV:"
   (regra TÍTULOS E FORMATO: o título anterior, 22/12 21:00, foi "Quando..."); "casa da vó" vai na 1ª linha da descrição.
+
+### Quem Venceria? — produção 2026-12-22 09:34 (decisão)
+- Números (metrics/hootzip_velocity.csv, ~07:00 de 22/12): qv01 Onça vs jacaré 831 views em 15,3 h públicas (54/h); qv02 Urso-polar vs Hipopótamo 16 views em 12,3 h (1,3/h). qv03 e qv04 saem hoje. Nada com 48 h ainda: sem veredito.
+- Pista (não decisão): o par 100% brasileiro (onça x jacaré, 18:00) andou 40x mais rápido que o par estrangeiro das 21:00 (urso-polar x hipopótamo). Duas variáveis juntas (bichos e horário), então só reforça a fila "bicho brasileiro primeiro", que já é a regra.
+- Feito: qv06 Hipopótamo vs rinoceronte (23/12 18:00, 54 s), qv07 Leão vs gorila (24/12 12:00, 56 s), qv08 Guarda-costas do Pantanal (24/12 18:00, 57 s; 1º do formato "Quem você escolheria?").
+- Duração: os três ficaram em 54–57 s com ~115 palavras (alvo até 24/12: 60–70 s). As vozes v3 do Corujão/Zeca leem ~2,2 palavras/s, não 2,0. Não refeito (regra: nunca pagar voz duas vezes). Na prática o `duelo-curto` (45–55 s) já começa a se misturar; a leitura do teste da abertura em 24/12 deve comparar qv03 (62 s) com qv01/qv02, como já previsto.
+- **Decisão:** manter 12:00/18:00 e a fila "Insights 21/12". A partir de 25/12, roteiros de até ~90 palavras (dá ~45–50 s nessa velocidade). Próxima rodada: 25/12 12:00 SEM onça (o qv08 tem onça); tamanduá-bandeira vs onça em 25/12 18:00 ou 26/12, com desenho novo do tamanduá.

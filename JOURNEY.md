@@ -444,3 +444,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Agendados: qv03 "Onça vs sucuri: cada uma pode virar o almoço da outra" (22/12 12:00), qv04 "O tigre é maior. Mas o leão nunca vem sozinho" (22/12 18:00), qv05 "Quanto tempo o tubarão-branco some quando a orca aparece?" (23/12 12:00).
 - Primeiro teste da abertura com o bicho em ação; finais diferentes (placar por rodadas, reviravolta, quiz). qv01: 58 views em 2,2 h.
 - Aprendizado: as vozes em português saem mais rápidas que a estimativa; 94–103 palavras deram 48–49 s.
+
+### 2026-12-22 (manhã) — Quem Venceria?, produção
+- Agendados: qv06 "“Quem tá falando? Eu enxergo mal”: o rinoceronte encara o hipopótamo" (23/12 18:00), qv07 "Leão vs gorila: quem venceria? Eles nunca se encontram" (24/12 12:00) e qv08 "Você chamaria a onça, a sucuri ou o jacaré pra te proteger no Pantanal?" (24/12 18:00), o 1º do formato "Quem você escolheria?".
+- Números: qv01 (onça x jacaré) 831 views em 15 h; qv02 (urso-polar x hipopótamo, 21:00) 16 views em 12 h.
+- Aprendizado: o primeiro duelo só com bichos brasileiros andou 40 vezes mais rápido que o par estrangeiro. É cedo e o horário também mudou, mas aponta para o Brasil primeiro.
