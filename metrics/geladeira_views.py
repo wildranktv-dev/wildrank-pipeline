@@ -34,6 +34,12 @@ SNAP, VEL, ANA = HERE / "geladeira_views.csv", HERE / "geladeira_velocity.csv", 
 BRT = timezone(timedelta(hours=-3))
 EP_TITLES = {json.loads(p.read_text()).get("title", "").lower().strip()
              for p in (HERE.parent / "cartoon" / "episodes").glob("ep*.json")} - {""}
+# Titles changed in Metricool after the episode JSON was written (one published title per line; "#" = comment).
+# Caça-falhas 22/12/2026: ep55 was retitled on 21/12 and never reached the velocity table.
+ALIASES = HERE / "geladeira_title_aliases.txt"
+if ALIASES.exists():
+    EP_TITLES |= {l.lower().replace("#shorts", "").strip() for l in ALIASES.read_text().splitlines()
+                  if l.strip() and not l.lstrip().startswith("#")}
 
 
 def token(cid, secret, refresh):

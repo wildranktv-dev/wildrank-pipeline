@@ -1,0 +1,4 @@
+# Títulos publicados que diferem do "title" do JSON do episódio (um por linha, sem #shorts).
+# Usado por metrics/geladeira_views.py para o episódio entrar em geladeira_velocity.csv.
+# ep55-presente-guarda-roupa (título trocado no Metricool pelo Caça-falhas em 21/12/2026)
+Os netos acharam o esconderijo dos presentes da vó. Só tinha um bilhete
