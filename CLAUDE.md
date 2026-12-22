@@ -7,9 +7,10 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 
 > **REVISOR DE REGRAS 22/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Prompt x CLAUDE.md:** quando o prompt de uma tarefa agendada disser outra coisa que um bloco datado deste arquivo,
-> vale ESTE arquivo (ordem de prioridade acima) e a divergência vai no relatório. Divergência conhecida (o servidor não
-> deixa tarefa automática mudar outra tarefa; espera o "sim" do dono): o prompt da produção da Geladeira ainda diz "then Arc
-> 2 'A Geladeira Nova'" — ERRADO: o Arco 2 é **"Férias na casa da vó"** (capítulos das 18:00 de 25/12 a 06/01) e "A
+> vale ESTE arquivo (ordem de prioridade acima) e a divergência vai no relatório (tarefa automática não muda outra tarefa
+> sem o "sim" do dono na conversa). RESOLVIDO 22/12/2026 com o "sim" do dono ("pode seguir com tudo"): o prompt da produção
+> da Geladeira foi corrigido (não diz mais "A Geladeira Nova"); a revisão semanal ganhou a PONTE SHORTS -> LONGO e a
+> MINIATURA EM TESTE. Para lembrar: o Arco 2 é **"Férias na casa da vó"** (capítulos das 18:00 de 25/12 a 06/01) e "A
 > Geladeira Nova" fica para fevereiro/2027. Toda quarta às 21:00 da Geladeira é a série "Vó Raiz x Vó Moderna" (Parte 1 em
 > 23/12, feita pela rodada de 22/12), e em 26 e 28/12 o avulso de netos em disputa vai às 21:00. As produções também leem
 > recomendacoes.md e os relatórios dos últimos 3 dias (passo 0 de cada canal), mesmo que o prompt não diga.

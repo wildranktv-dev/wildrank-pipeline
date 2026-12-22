@@ -27,3 +27,9 @@ Nenhum atualizado: o servidor recusou a mudança no prompt da Geladeira (tarefa 
 ## Precisa do dono:
 1. **Aprovar a correção do prompt "Geladeira da Vó — produzir 3 episódios por dia"**, antes da rodada de 24/12 (04:37): trocar "then Arc 2 'A Geladeira Nova'" por "then Arc 2 'Férias na casa da vó' (25/12–06/01)", mandar ler recomendacoes.md e os relatórios dos últimos 3 dias, e incluir a série "Vó Raiz x Vó Moderna" (quartas 21:00) e o teste das 21:00 em 26 e 28/12. Basta responder na conversa: "pode corrigir o prompt da Geladeira" (o texto completo já está pronto).
 2. (Opcional) Incluir no prompt da revisão semanal as duas tarefas do Studio aprovadas em 21/12: "Vídeo relacionado" dos Shorts para o vídeo longo da semana e o teste de 3 miniaturas dos vídeos longos (hoje só o CLAUDE.md fala disso).
+
+## Atualização 22/12/2026 10:39 — dono respondeu "pode seguir com tudo"
+- Prompt "Geladeira da Vó — produzir 3 episódios por dia" CORRIGIDO: Arco 2 = Férias na casa da vó (25/12–06/01); lê recomendacoes.md e os relatórios dos últimos 3 dias; quartas 21:00 = "Vó Raiz x Vó Moderna" (Parte 1 em 23/12); 26 e 28/12 às 21:00 = avulso de netos em disputa. Vale a partir da rodada de 23/12 (a de hoje, 04:37, já tinha rodado e seguia o CLAUDE.md).
+- Prompt da revisão semanal ATUALIZADO: "Vídeo relacionado" dos Shorts para o longo da semana, teste de 3 miniaturas, métricas dos vídeos longos, conferência das tarefas novas e de Short repetido em dois longos.
+- CLAUDE.md: item (1) do bloco de 22/12 marcado como resolvido.
+- Precisa do dono: nada pendente.
