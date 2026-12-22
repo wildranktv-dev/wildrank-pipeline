@@ -437,3 +437,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Base antes da estreia em português: 27 inscritos, 1,9 mil views em 7 dias, Brasil fora dos 5 primeiros países.
 - Aprendizado: o duelo antigo "recordista" (558 views) teve só 53 visualizações ativas; view total engana. Os 18 roteiros de duelo abriam quase iguais.
 - Mudou: abertura com o bicho em ação em teste a partir do qv03; duelos de 45–55 s em teste a partir de 25/12; fila refeita pelos pares que o brasileiro procura.
+
+### 2026-12-21 (noite) — Quem Venceria?, produção
+- Agendados: qv03 "Onça vs sucuri: cada uma pode virar o almoço da outra" (22/12 12:00), qv04 "O tigre é maior. Mas o leão nunca vem sozinho" (22/12 18:00), qv05 "Quanto tempo o tubarão-branco some quando a orca aparece?" (23/12 12:00).
+- Primeiro teste da abertura com o bicho em ação; finais diferentes (placar por rodadas, reviravolta, quiz). qv01: 58 views em 2,2 h.
+- Aprendizado: as vozes em português saem mais rápidas que a estimativa; 94–103 palavras deram 48–49 s.

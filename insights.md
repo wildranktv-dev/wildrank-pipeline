@@ -936,3 +936,10 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   para não misturar os dois testes; fila pelos pares que o brasileiro digita (onça vs sucuri, leão vs tigre). Ler com 48 h, em 23 e 24/12.
 - Horários 12:00/18:00 ficam: o mapa de público ainda é estrangeiro.
 - **Dono, 21/12 17:31: aprovado tudo.** Teste "Brasil contra o mundo" em 28/12 18:00 (`exp: brasil-x-mundo`, ler em 30/12).
+
+### Quem Venceria? — produção 2026-12-21 20:41 (decisão)
+- Números: qv01 Onça vs jacaré 58 views em 2,2 h públicas (26,7/h); qv02 sai às 21:00. Cedo demais para julgar (regra: 48 h). Inscritos 27 (Metricool YTEV01).
+- Feito: qv03 (onça vs sucuri, 62 s), qv04 (leão vs tigre, 49 s), qv05 (orca vs tubarão-branco, 48 s), todos com `exp: abertura-bicho`.
+- Atenção: qv04 e qv05 ficaram mais curtos que o alvo de 60–70 s (as vozes saíram mais rápidas que a estimativa). A leitura de 24/12 da abertura
+  fica misturada com a duração nesses dois; comparar a abertura pelo qv03 (62 s) contra qv01/qv02, e usar qv04/qv05 como 1ª pista do `duelo-curto`.
+- **Decisão:** manter 12:00/18:00 e a fila "Insights 21/12"; próximos roteiros até 25/12 com ~110–115 palavras para ficar em 60–70 s.
