@@ -29,12 +29,12 @@
    "size": 0.54
   },
   "vo": {
-   "at": "l",
-   "dx": 0.1
+   "at": "front",
+   "dx": -0.8
   },
   "tia": {
-   "at": "r",
-   "dx": -0.3
+   "at": "front",
+   "dx": 0.95
   }
  },
  "characters": {
