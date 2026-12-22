@@ -102,3 +102,7 @@ Vale o episódio de teste de 28/12 às 18:00. Ler com 48 h (30/12) e só então 
    "Animais x humano" 529 mil; "Quantos humanos no cabo de guerra" 151 mil em 1 dia.
 2. Vídeo longo semanal (8–12 min), sábado 16:00; em 26/12 "Os animais que fazem a onça fugir". Reforço: "O Único Animal Que Faz a ONÇA
    Fugir" (9 min) tem 1,9 mi, 68x o normal, num canal de 9,9 mil inscritos. Não copiar o título.
+
+### Geladeira — Aplicar já (dono, 22/12/2026 13:43; diagnóstico em insights.md 22/12)
+- Toda produção: pessoa (vó/neto/neta/Tia) nas 2 primeiras falas e no 1º quadro, de preferência duas em disputa; no máximo 4 vozes; capítulo de arco que funciona sozinho; nunca o mesmo detalhe de piada em dois episódios do mesmo dia. variety_check.py dá FAIL.
+- Arco 2 "Férias na casa da vó": cada capítulo abre com uma situação que todo mundo viveu na casa da vó (dormir no colchão da sala, almoço de domingo, banho de mangueira, "come mais um pouquinho").

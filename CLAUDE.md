@@ -5,6 +5,20 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **ABERTURA COM GENTE E EPISÓDIO QUE FUNCIONA SOZINHO (dono, 22/12/2026 13:43: "tire esses dois episódios do ar que têm
+> menos views e corrija a ideia nos próximos para não termos vídeos assim com baixa visualização"), Geladeira:** os dois
+> abaixo de 1 mil (ep51 Ceia parte 10, 508 views, 42,6% continuaram; ep53 tampa, 144 views) ficaram PRIVADOS em 22/12 13:50.
+> Nossos números: pessoa nas 2 primeiras falas = mediana 2.296 views em 48 h (9 episódios) x 1.402 sem pessoa (32).
+> Regras para TODO episódio novo: (1) vó, neto, neta ou Tia nas 2 primeiras falas e no 1º quadro, de preferência DOIS
+> disputando algo que toda casa tem; o objeto falante entra como reação/reviravolta, não como quem abre falando de si;
+> exceção só com `"abertura_sem_gente": "<por que a premissa ainda é uma situação humana>"`, no máximo 1 em 4 (ex.: a
+> sacola de sacolas); (2) no máximo 4 personagens falando; (3) capítulo de arco funciona sozinho para quem nunca viu
+> (situação reconhecível nos 2 primeiros segundos; nada de "os dois asteriscos" ou "o pote da vizinha" sem explicar);
+> (4) o mesmo detalhe de piada nunca em dois episódios do mesmo dia; (5) variety_check.py dá FAIL nisso: nunca renderizar
+> FAIL; (6) no QA, quem fala aparece inteiro na própria fala (ação "ameacar"/"ir_ate" pode tirar o personagem do quadro).
+> Já aplicado: Ceia partes 11 e 12 reescritas (ep54b, ep57b: vó/netos/Tia na cozinha) e trocadas no Metricool.
+> Episódio com menos de 1 mil views em 24 h que repete esses erros: avisar o dono no relatório (não tirar do ar sem ele).
+
 > **REVISOR DE REGRAS 22/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Prompt x CLAUDE.md:** quando o prompt de uma tarefa agendada disser outra coisa que um bloco datado deste arquivo,
 > vale ESTE arquivo (ordem de prioridade acima) e a divergência vai no relatório (tarefa automática não muda outra tarefa
