@@ -943,3 +943,17 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Atenção: qv04 e qv05 ficaram mais curtos que o alvo de 60–70 s (as vozes saíram mais rápidas que a estimativa). A leitura de 24/12 da abertura
   fica misturada com a duração nesses dois; comparar a abertura pelo qv03 (62 s) contra qv01/qv02, e usar qv04/qv05 como 1ª pista do `duelo-curto`.
 - **Decisão:** manter 12:00/18:00 e a fila "Insights 21/12"; próximos roteiros até 25/12 com ~110–115 palavras para ficar em 60–70 s.
+
+## Geladeira da Vó — 2026-12-22 (daily run: ep57–59 for 23/12)
+- Números (geladeira_velocity.csv lido às ~03:30 de 22/12; API Analytics de 22/12; Metricool YTEV01): **149 inscritos** em 21/12
+  (137 em 20/12). Nos 35 episódios da API: 91,2 mil views, 175 inscritos = **1,92 inscrito por mil**; engajadas/views ~0,48.
+- Topo (índice de velocidade): ventilador 17.904 em 63 h (índice 48 h 10,4; 3,8 inscritos/mil, o melhor dos grandes), sacola
+  10.582 em 87 h (6,3). Ainda sem 48 h: **pisca-pisca (neto x neta + objeto, sala, 12:00) 2.293 em 15 h** contra liquidificador
+  (só objetos) 1.149 em 24 h; Ceia parte 9 1.895 em 24 h (índice 1,28, melhor capítulo desde a parte 2).
+- Fundo: liquidificador (índice 24 h 0,78) e pão de ontem (0,72): ambos só com objetos, sem duas pessoas em disputa.
+- O que o terço de cima tem em comum: duas pessoas da família em conflito em volta de um objeto da casa, sala, 12:00, título
+  com momento concreto. O terço de baixo: o problema de um objeto sozinho, dentro da geladeira ou na cozinha, 21:00.
+- **Decisão:** `exp: dois-na-disputa` continua e ganha o 4º caso (ep58, foto da família: neta x neto pelo meio da foto, 12:00);
+  leitura das 48 h em 24/12 (ep52, ep55, ep56) como estava. Capítulo 12 com 4 vozes e abertura em disputa (Peru x Peru da Tia,
+  1º quadro a dois). Série nova "Vó Raiz x Vó Moderna" estreia às 21:00 (quarta). Título do avulso sai do par "Quando..."/"POV:"
+  (regra TÍTULOS E FORMATO: o título anterior, 22/12 21:00, foi "Quando..."); "casa da vó" vai na 1ª linha da descrição.

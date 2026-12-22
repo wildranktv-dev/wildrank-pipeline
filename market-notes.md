@@ -460,3 +460,13 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 - Humano vs animal: 952 mil, 931 mil, 529 mil; nos vídeos longos, listas "animais que eu venceria" de 146 a 902 mil.
 - Longos do nicho: "Da Lagartixa da Sua Parede ao Dragão Que Caça Gente" 515 mil em 3 semanas (canal de 7,4 mil inscritos): a escala do bicho de casa até o gigante. O Zeca é lagartixa: ideia para um vídeo longo futuro, com roteiro nosso.
 - Evitar: pitbull/cachorro contra onça; títulos copiados; encenação com sangue.
+
+## 2026-12-22 — Geladeira da Vó (produção diária)
+- "Objetos/alimentos falantes revoltados" feitos com IA viraram trend no Brasil desde jan/2026 (Band, BNews) e já há checagem de
+  fatos sobre alimentos falantes espalhando dica de saúde falsa (Aos Fatos). O formato está lotado de vídeos avulsos e
+  genéricos: o que nos separa é elenco fixo, arcos com capítulo e personagens que lembram o passado.
+- Adotar: série semanal com "Parte N" e duas versões opostas do mesmo papel (vó de antigamente x vó de hoje), que já tinha
+  945 mil views num canal do nicho (lido pelo Insights em 21/12) — premissa só; piadas e personagens nossos.
+- Evitar: qualquer "dica" de comida/saúde dita por personagem (nenhum fato inventado), visual fotorrealista de IA (o nosso é
+  desenho próprio), título-molde repetido.
+- Fontes: band.com.br (objetos falantes revoltados, 31/01/2026); aosfatos.org (alimentos e objetos falantes espalham mentiras).

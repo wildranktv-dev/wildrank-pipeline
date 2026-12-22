@@ -54,7 +54,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] parte 9 (20/12) — "A luz da geladeira apaga quando a porta fecha": o medo do escuro do Ovo; o Pudim (diva) deixa o Ovo e o Pavê (ainda sem leite) no abraço; a porta abre com a vó ao telefone: "Vem MAIS QUANTAS pessoas, Tia?!" (ep48-ceia-parte9; 20/12 18:00; final: final_feliz; exp: verdade-no-título) — abre a parte 10. O pisca-pisca do ep40 fica para a parte 12 ou um avulso.
 - [x] parte 10 (21/12) — "Na ceia sempre vem mais gente do que o combinado": 25 pessoas; a vó leva o Pote da vizinha lavadinho pro armário pra abrir espaço (o Pote chora pelo feijão); o Peru comemora a prateleira e a vó pede à Tia: "traz o SEU peru também!" (ep51-ceia-parte10; 21/12 18:00; final: gancho + CONTINUA; exp: verdade-no-título) — abre: OUTRO PERU (pagar na parte 11 junto com a Operação Suco de Uva, ou na 12). O Pote volta na parte 12.
 - [x] parte 11 (22/12) — "A vó guarda o suco de uva pro Natal e ninguém abre": a Uva-passa ("esperei tanto que virei passa") lê os dois asteriscos: "abrir na CEIA" e "ESCONDER da Tia, ela toma TUDO"; a Tia chega com o OUTRO PERU e, sem o Pote (no armário), o Suco se esconde atrás do Limão (ep54-ceia-parte11; 22/12 18:00; final: gancho + CONTINUA; exp: verdade-no-título) — asteriscos PAGOS. Aberto para a parte 12: o Peru da Tia, o leite vazio do pavê, a volta do Pote
-- [ ] parte 12 (23/12) — A véspera: tudo dá errado: dois perus na mesma prateleira, o pavê sem leite (ep45), o pote da vizinha volta do armário e reencontra a Tampa (ep53) (final: confissao)
+- [x] parte 12 (23/12) — "Na véspera da ceia sempre aparece um peru a mais": Peru x Peru da Tia (desenho novo, maior, com etiqueta) pela prateleira; o Pavê sem leite; o Pote volta do armário, lê a etiqueta: é um FRANGÃO que a Tia "vestiu de peru"; o Pavê lembra que o peru é o primeiro que a vó corta e o Peru devolve a prateleira (ep57-ceia-parte12; 23/12 18:00; final: revelacao + confissão do Frangão; exp: verdade-no-título, abertura-acao) — aberto para a parte 13: o pavê ainda sem leite, a Tampa, o Frangão na ceia
 - [ ] parte 13 (24/12) — A Ceia (final: final_feliz)
 - [ ] **25/12 16:00 — vídeo LONGO "A Ceia da Vó — o arco completo"** (dono, 13/12/2026: "sim"): as 13 partes em sequência
   num vídeo horizontal 16:9 de 8–12 min, com abertura nova, cenas-ponte inéditas entre capítulos e um final extra que só
@@ -172,7 +172,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > 21/12/2026: ep54–56 (2D v2) ocupam 22/12 18:00 (ep54, Ceia parte 11), 12:00 (ep55) e 21:00 (ep56). Slots vazios; nenhum 3D agendado.
 > `exp: dois-na-disputa` ABERTO: avulso "Quando..." com DUAS pessoas em conflito em volta de um objeto (ventilador 16.013 em 39 h) contra "Quando..." só de objetos (liquidificador 1.055 em 14,6 h).
 > Ler com 48 h: ep49 (22/12), ep52 (23/12), ep55 e ep56 (24/12).
-- [ ] Quando a vó pede pra tirar só uma foto da família e demora meia hora (verdade; sala; Celular + neto + neta + Tia em volta; 24/12 ou semana do Réveillon)
+- [x] Quando a vó pede pra tirar só uma foto da família e demora meia hora (ep58-foto-da-familia; 23/12 12:00; sala; neta x neto pelo meio da foto, a vó na câmera da frente, 47 fotos com o dedão dela bem no meio; final: plano_falha; título fora do par "Quando/POV": "\"Só uma fotinho!\": ..."; exp: dois-na-disputa (4º caso), abertura-acao)
 - [ ] Quando dois netos disputam quem dorme no colchão da sala da vó (verdade; sala ou quarto; personagem novo Colchão; neto x neta em volta de um objeto; 26–30/12)
 
 > 20/12/2026 (revisão semanal): `exp: quando` FECHADO e confirmado — 3 de 3 testes no quartil de cima (sofá índice 1,93 em 48 h; sacola 6,25; ventilador 6,08 em
@@ -193,7 +193,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] (insights) Subir na fila: "Quando dois netos disputam quem dorme no colchão da sala da vó" e "a tomada boa da sala" (já listados; mesma receita do ventilador: 2 netos + 1 objeto) — candidatos ao teste `exp: disputa-as-21` em 26/12 e 28/12
 
 ## Série semanal "Vó Raiz x Vó Moderna" (dono, 21/12/2026: aprovado) — toda quarta, 21:00, "Parte N"
-- [ ] Parte 1 — 23/12 (quarta): a ceia (vó raiz faz tudo do zero; vó moderna encomenda e tira foto)
+- [x] Parte 1 — 23/12 (quarta): a ceia (ep59-vo-raiz-moderna-1; 23/12 21:00; cozinha; Vó Raiz = a nossa Vó, Vó Moderna = desenho e voz novos; peru de aplicativo x peru temperado desde sexta; o neto prova os dois e escolhe o da Vó Raiz, que no fim pede pra Moderna fotografar o peru dela e ensinar a mandar no grupo; final: inversao_papeis; o neto fala com quem assiste)
 - [ ] Parte 2 — 30/12: a virada (lentilha e romã x lista de metas no celular)
 - [ ] Parte 3 — 06/01: a geladeira (pote de sorvete com feijão x tudo etiquetado)
 - [ ] Parte 4 — 13/01: o neto doente (chá e canja x aplicativo e delivery)
@@ -202,3 +202,5 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] 27/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas"
   > Revisor 22/12: SEM os 13 capítulos da Ceia (já estão no longo de 25/12; CLAUDE.md, bloco de 22/12, item 2). Só os avulsos de
   > Natal + cenas novas; se não der 8 min, escolher outro tema e avisar no relatório.
+
+> 22/12/2026: ep57–59 (2D v2) ocupam 23/12 18:00 (ep57, Ceia parte 12), 12:00 (ep58) e 21:00 (ep59, Vó Raiz x Vó Moderna parte 1). Slots vazios; nenhum 3D agendado. 2 de 3 fora da geladeira (sala, cozinha).
