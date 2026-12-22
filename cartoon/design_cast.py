@@ -325,6 +325,20 @@ def old_b(fn, expr, scale=1.0):
 
 
 GREY = (0.86, 0.86, 0.84)
+# 22/12/2026: Vó Moderna — cabelo curto lilás, óculos, conjunto de moletom turquesa e tênis, sempre com o celular na mão
+VO_MODERNA = dict(age="old", hair="bob", hair_col=(0.72, 0.6, 0.86), glasses=True, top_col=(0.25, 0.72, 0.7), bottom="pants",
+                  bottom_col=(0.2, 0.55, 0.55), shoe=(0.98, 0.98, 0.98), wide=1.05, skin=(0.93, 0.76, 0.64))
+
+
+def _vo_moderna_phone(c, x, yb, s, hx, hy, hr, seed):
+    """The phone she never lets go of, in her right hand."""
+    px, py, pw, ph = x + 112 * s, yb - 238 * s, 30 * s, 52 * s
+    shape(c, [(px - pw, py - ph), (px + pw, py - ph), (px + pw, py + ph), (px - pw, py + ph)], (0.18, 0.2, 0.24), 2.6, seed + 70)
+    shape(c, [(px - pw * 0.78, py - ph * 0.82), (px + pw * 0.78, py - ph * 0.82), (px + pw * 0.78, py + ph * 0.72), (px - pw * 0.78, py + ph * 0.72)], (0.55, 0.85, 0.95), 1.6, seed + 71)
+    c.set_source_rgba(1, 1, 1, 0.9); c.arc(px, py - ph * 0.1, 10 * s, 0, 7); c.fill()
+
+
+VO_MODERNA["extra"] = _vo_moderna_phone
 NETA = dict(age="kid", hair="pigtails", hair_col=(0.18, 0.12, 0.1), top_col=(0.95, 0.55, 0.65), bottom="skirt", bottom_col=(0.45, 0.4, 0.75),
             skin=(0.8, 0.6, 0.45))
 
@@ -636,6 +650,8 @@ def cast_list():
         ("Pisca-pisca", "sai da caixa todo ano enrolado; metade dele queimou em 2019", lambda c, x, yb, s, seed: pisca(c, x, yb, s, seed)),
         ("Tampa", "a tampa azul da gaveta: jura que serve em todo pote", lambda c, x, yb, s, seed: tampa(c, x, yb, s, seed)),
         ("Guarda-roupa", "a vó jura que esconde os presentes nele; ele é só a isca", lambda c, x, yb, s, seed: guarda(c, x, yb, s, "nervous", seed)),
+        # 22/12/2026: série semanal "Vó Raiz x Vó Moderna" (a Vó Raiz é a nossa Vó; a Vó Moderna é a outra avó dos netos)
+        ("Vó Moderna", "a outra avó: tudo pelo aplicativo, foto de tudo pro grupo da família", Hm(**VO_MODERNA, mood="sly")),
     ]
     return L
 
@@ -646,8 +662,9 @@ ACTORS = {"pudim": "Pudim", "manteiga": "Manteiga", "margarina": "Pote de Margar
           "queijo": "Queijo", "refri": "Refri (sem marca)", "alface": "Alface", "cenoura": "Cenoura", "banana": "Banana", "maca": "Maçã",
           "abacaxi": "Abacaxi", "laranja": "Laranja", "passa": "Uva-passa", "panela": "Panela de Pressão", "chaleira": "Chaleira",
           "termica": "Garrafa Térmica", "liquidificador": "Liquidificador", "pao": "Pão de Ontem", "cebola": "Cebola", "arroz": "Arroz",
-          "feijao": "Feijão", "pave": "Pavê", "ventilador": "Ventilador", "panetone": "Panetone", "tia": "Tia Fofoqueira", "vizinha": "Vizinha", "vovo": "Vô", "mae": "Mãe", "pai": "Pai"}
-ACTOR_HUMANS = {"tia", "vizinha", "vovo", "mae", "pai"}
+          "feijao": "Feijão", "pave": "Pavê", "ventilador": "Ventilador", "panetone": "Panetone", "tia": "Tia Fofoqueira", "vizinha": "Vizinha", "vovo": "Vô", "mae": "Mãe", "pai": "Pai",
+          "vomoderna": "Vó Moderna"}
+ACTOR_HUMANS = {"tia", "vizinha", "vovo", "mae", "pai", "vomoderna"}
 OBJ_MOODS = dict(neutral="sarcastic", happy="happy", excited="excited", sad="sad", scared="scared", shout="shout", sneaky="sarcastic",
                  sarcastic="sarcastic", nervous="nervous", dramatic="dramatic", love="happy", dead="sad")
 HUMAN_MOODS = dict(neutral="sly", happy="happy", excited="happy", sad="sad", scared="shout", shout="shout", sneaky="gossip",
@@ -878,6 +895,13 @@ def production():
         shape(c, [(x - w * 0.47, yb - 26 * s), (x + w * 0.47, yb - 26 * s), (x + w * 0.45, yb + 26 * s), (x - w * 0.45, yb + 26 * s)], (0.25, 0.25, 0.27), 2.6, seed + 63)
     fns["termica"] = actor(O(**dict(by["Garrafa Térmica"].obj_spec, post=base)))
     fns["peru"] = lambda c, x, yb, s, expr, seed: peru(c, x, yb, s, seed, mood=expr)
+    def peru2(c, x, yb, s, expr, seed):  # 22/12: o "peru" da Tia: maior, com a etiqueta do mercado pendurada (é um frangão)
+        peru(c, x, yb, s * 1.18, seed + 7, mood=expr)
+        tx, ty = x + 150 * s, yb - 120 * s
+        line(c, [(x + 105 * s, yb - 170 * s), (tx, ty - 26 * s)], 2.2, seed + 80)
+        shape(c, [(tx - 46 * s, ty - 26 * s), (tx + 46 * s, ty - 26 * s), (tx + 46 * s, ty + 26 * s), (tx - 46 * s, ty + 26 * s)], (0.99, 0.98, 0.9), 2.2, seed + 81)
+        c.set_source_rgb(0.2, 0.2, 0.2); c.set_font_size(20 * s); c.move_to(tx - 34 * s, ty + 7 * s); c.show_text("FRAN...")
+    fns["peru2"] = peru2
     fns["tv"] = lambda c, x, yb, s, expr, seed: tv(c, x, yb, s, seed, mood=expr)
     fns["celular"] = lambda c, x, yb, s, expr, seed: C.celular(c, x, yb, s * 0.8, expr, seed)
     fns.update(sacola=sacola, chique=chique, porta=porta, bolo=bolo, guarda=guarda, louca=louca)

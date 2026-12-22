@@ -1,0 +1,176 @@
+{
+ "slug": "ep58-foto-da-familia",
+ "title": "\"Só uma fotinho!\": a foto de Natal da família na casa da vó",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "sala",
+ "star": "celular",
+ "thesis": [
+  "TODA VÓ PEDE",
+  "\"SÓ UMA FOTINHO\":"
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Sai daí! O MEIO da foto é MEU!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Você saiu no meio no Natal PASSADO!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neta"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, excited",
+   "text": "Só UMA fotinho da família, gente! Rapidinho!"
+  },
+  {
+   "who": "celular",
+   "tone": "sighs, sarcastic",
+   "text": "Rapidinho... ela ainda tá procurando o botão.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "curious, gasps",
+   "text": "Ué! Apareceu EU de óculos na tela!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "neta": "sarcastic"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, sighs",
+   "text": "Vó... faz MEIA HORA que eu tô sorrindo.",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, excited",
+   "text": "Agora! EU no meio! Todo mundo! XIIIIS!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto",
+    "fx": [
+     "light"
+    ],
+    "mood": "happy",
+    "react": {
+     "neto": "happy"
+    }
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "shouts, dramatically",
+   "text": "QUARENTA E SETE fotos! E TODAS iguais!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "low",
+    "on": "celular",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, cheerfully",
+   "text": "Iguais e LINDAS! Manda pro grupo da família!",
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whispers, mischievously",
+   "text": "Lindas. No meio de TODAS tem o dedão dela... bem na SUA cara.",
+   "shot": {
+    "cam": "two",
+    "on": "celular",
+    "on2": "neta",
+    "move": "push",
+    "react": {
+     "neta": "scared",
+     "neto": "happy",
+     "vo": "happy"
+    }
+   }
+  }
+ ]
+}

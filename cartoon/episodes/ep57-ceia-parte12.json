@@ -1,0 +1,213 @@
+{
+ "slug": "ep57-ceia-parte12",
+ "title": "Na véspera da ceia sempre aparece um peru a mais | A Ceia da Vó, parte 12",
+ "arc": "ceia-da-vo",
+ "part": 12,
+ "ending": "revelacao",
+ "scene": "fridge",
+ "star": "peru2",
+ "thesis": [
+  "NA VÉSPERA DA CEIA",
+  "SEMPRE SOBRA UM PERU:"
+ ],
+ "cast": {
+  "peru": {
+   "at": "mid_l"
+  },
+  "peru2": {
+   "at": "mid_c"
+  },
+  "pave": {
+   "at": "mid_r"
+  },
+  "pote": {
+   "at": "bot_c"
+  }
+ },
+ "characters": {
+  "peru": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "peru2": {
+   "pitch": 1.0,
+   "speed": 1.06,
+   "br": {
+    "gender": "male",
+    "age": "middle_aged",
+    "search": "Funny"
+   }
+  },
+  "pave": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "pote": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "peru",
+   "tone": "shouts, offended",
+   "text": "Sai da MINHA prateleira! Cheguei PRIMEIRO!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "peru2"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "peru",
+    "on2": "peru2",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "peru2",
+   "tone": "laughs, sarcastic",
+   "text": "A Tia disse que eu sou MAIOR. Encolhe, baixinho."
+  },
+  {
+   "who": "pave",
+   "tone": "crying, dramatically",
+   "text": "E EU?! A vó me faz HOJE e o leite tá VAZIO!",
+   "shot": {
+    "cam": "low",
+    "on": "pave",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "shouts, excited",
+   "text": "VOLTEI do armário! Que bagunça!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "pote",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "curious, whispers",
+   "text": "Esse peru da Tia tem ETIQUETA...",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "peru2"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "pote",
+    "on2": "peru2",
+    "move": "push",
+    "react": {
+     "peru2": "scared"
+    }
+   }
+  },
+  {
+   "who": "peru2",
+   "tone": "gasps, panicking",
+   "text": "NÃO LÊ ISSO!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "xclose",
+    "on": "peru2",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "laughs, shouts",
+   "text": "FRANGO! Você é um FRANGÃO!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "peru2"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "peru": "happy",
+     "pave": "happy"
+    }
+   }
+  },
+  {
+   "who": "peru2",
+   "tone": "crying, whispers",
+   "text": "Tá bom, confesso... A Tia me vestiu de peru.",
+   "shot": {
+    "cam": "close",
+    "on": "peru2",
+    "move": "push",
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "laughs, excited",
+   "text": "Então a prateleira é MINHA!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "pave",
+   "tone": "sighs, sarcastic",
+   "text": "Parabéns. Na ceia, o peru é o PRIMEIRO que a vó corta.",
+   "shot": {
+    "cam": "two",
+    "on": "pave",
+    "on2": "peru",
+    "react": {
+     "peru": "scared"
+    }
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "gasps, nervous",
+   "text": "...Frangão, quer a prateleira de volta?",
+   "acao": {
+    "tipo": "abracar",
+    "com": "peru2"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "peru",
+    "on2": "peru2",
+    "react": {
+     "peru2": "happy"
+    }
+   }
+  }
+ ]
+}

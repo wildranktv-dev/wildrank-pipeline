@@ -1,0 +1,195 @@
+{
+ "slug": "ep59-vo-raiz-moderna-1",
+ "title": "Vó Raiz x Vó Moderna, parte 1: a ceia de Natal",
+ "arc": "vo-raiz-x-moderna",
+ "part": 1,
+ "ending": "inversao_papeis",
+ "scene": "cozinha",
+ "star": "vomoderna",
+ "thesis": [
+  "VÓ RAIZ x VÓ MODERNA",
+  "PARTE 1: A CEIA"
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "vomoderna": {
+   "at": "r"
+  },
+  "neto": {
+   "at": "front",
+   "dx": 0.1
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "vomoderna": {
+   "pitch": 1.0,
+   "speed": 1.08,
+   "br": {
+    "gender": "female",
+    "age": "old",
+    "search": "Energetic"
+   }
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, offended",
+   "text": "Peru de APLICATIVO?! Na MINHA ceia?!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vomoderna"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "vomoderna",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vomoderna",
+   "tone": "laughs, sarcastic",
+   "text": "Chegou quentinho em vinte minutos!"
+  },
+  {
+   "who": "vo",
+   "tone": "dramatically",
+   "text": "O MEU tá no tempero desde SEXTA-FEIRA!",
+   "shot": {
+    "cam": "low",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "vomoderna",
+   "tone": "cheerfully, mischievously",
+   "text": "E o meu já tá no grupo da família!",
+   "shot": {
+    "cam": "close",
+    "on": "vomoderna",
+    "move": "push",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "excited, shouts",
+   "text": "Eu provo os DOIS e digo qual é o melhor!",
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Prova o meu. Receita da MINHA mãe.",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vomoderna",
+   "tone": "whispers, mischievously",
+   "text": "Prova o meu. Veio com MOLHO extra.",
+   "shot": {
+    "cam": "two",
+    "on": "vomoderna",
+    "on2": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, shouts",
+   "text": "O da Vó Raiz é o MELHOR DO MUNDO!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, excited",
+   "text": "Ouviu?! Do MUNDO!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy",
+    "react": {
+     "vomoderna": "sad"
+    }
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, nervous",
+   "text": "...Moderna, tira foto do MEU peru? E me ensina a mandar.",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vomoderna"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "vomoderna",
+    "react": {
+     "vomoderna": "happy"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "curious, mischievously",
+   "text": "E na sua casa, quem ganha: a raiz ou a moderna?",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  }
+ ]
+}
