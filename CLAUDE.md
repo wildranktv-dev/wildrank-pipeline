@@ -5,6 +5,22 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **REVISOR DE REGRAS 22/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Prompt x CLAUDE.md:** quando o prompt de uma tarefa agendada disser outra coisa que um bloco datado deste arquivo,
+> vale ESTE arquivo (ordem de prioridade acima) e a divergência vai no relatório. Divergência conhecida (o servidor não
+> deixa tarefa automática mudar outra tarefa; espera o "sim" do dono): o prompt da produção da Geladeira ainda diz "then Arc
+> 2 'A Geladeira Nova'" — ERRADO: o Arco 2 é **"Férias na casa da vó"** (capítulos das 18:00 de 25/12 a 06/01) e "A
+> Geladeira Nova" fica para fevereiro/2027. Toda quarta às 21:00 da Geladeira é a série "Vó Raiz x Vó Moderna" (Parte 1 em
+> 23/12, feita pela rodada de 22/12), e em 26 e 28/12 o avulso de netos em disputa vai às 21:00. As produções também leem
+> recomendacoes.md e os relatórios dos últimos 3 dias (passo 0 de cada canal), mesmo que o prompt não diga.
+> (2) **Vídeo longo nunca repete vídeo longo:** um Short que já entrou numa coletânea/vídeo longo não entra em outra do
+> mesmo canal (conteúdo reutilizado/"não autêntico"). Ex.: os 13 capítulos da Ceia estão no longo de 25/12; o longo de
+> domingo 27/12 ("Natal na casa da vó") usa só episódios de Natal que NÃO são capítulos da Ceia + cenas novas; se não
+> houver material para 8 min, a tarefa escolhe outro tema da lista e diz no relatório.
+> (3) **Duelos, tamanho:** até 24/12, 60–70 s e até ~115 palavras faladas; a partir de 25/12, 45–55 s e até ~90 palavras
+> (`exp: duelo-curto`, decisão do dono 21/12 17:31). Se as vozes saírem mais rápidas e o duelo ficar curto, não refazer a
+> voz (nunca pagar TTS duas vezes): registrar no relatório.
+
 > **CANAL BRASILEIRO (dono, 21/12/2026 12:32; "pode seguir" 12:37):** o Hoot & Zip deixa de ser em inglês e vira um canal
 > BRASILEIRO como a Geladeira da Vó. Nome novo **"Quem Venceria?"** (recomendado e aceito; o dono pode trocar). Duelos de
 > animais com ÁUDIO PRINCIPAL EM PORTUGUÊS (sem faixa dublada, sem trabalho dobrado). Os apresentadores viram o **Professor
@@ -224,7 +240,8 @@ Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Por
 
 ## Content rules (monetization, both channels)
 - No sexual content or nudity, no reuploaded third-party clips, no graphic violence or animal suffering, no brands, no real
-  people (Quem Venceria?: hero names only in text, never drawn, with "Not affiliated..." when used).
+  people (Quem Venceria?: nome de herói só em texto, nunca desenhado, com "Sem vínculo com os donos da marca/personagem."
+  na descrição quando usado; regra antiga em inglês no HISTÓRICO).
 - Original script with analysis or story in every video. Avoid copy-paste structure between videos (TÍTULOS E FORMATO).
 - Characters and animation are original (cairo drawings in cartoon/); voices are ElevenLabs AI voices, disclosed in every
   description ("Personagens e animação originais; vozes geradas por IA."). Never clips from other channels.
@@ -256,7 +273,7 @@ Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Por
   release com <slug>_pt.mp4 e <slug>_grid.jpg. Referências: qv01-onca-vs-jacare, qv02-urso-polar-vs-hipopotamo.
 - NUMBERS: metrics/hootzip_velocity.csv (hourly) has public views, views per hour, 24 h / 48 h views and privacy of each
   upload; use it before Metricool, whose per-video data lags days. Compare only the Portuguese episodes (qv*) with each
-  other. Duel scripts: max ~115 spoken words (v3 creative voices are slow).
+  other. Duel scripts: tamanho no bloco "REVISOR DE REGRAS 22/12/2026" item 3 (v3 creative voices are slow).
 - Capa: cartoon/quemvenceria_art.py (cartoon/branding/banner_quemvenceria.jpg). Vídeos antigos em inglês: privados desde
   21/12/2026 e EXCLUÍDOS de vez em 21/12/2026 20:50 com o "sim" do dono (lembrete de 28/12 desligado).
 
@@ -393,6 +410,11 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 
 # HISTÓRICO — regras antigas que NÃO valem mais (só registro; não seguir)
+
+## Trocados pelo Revisor de regras em 22/12/2026
+> Content rules (antes): "Quem Venceria?: hero names only in text, never drawn, with "Not affiliated..." when used" (em
+> inglês; agora a linha em português). Seção Quem Venceria? (antes): "Duel scripts: max ~115 spoken words" sem a data da
+> troca para ~90 palavras (agora no bloco do topo de 22/12, item 3).
 
 ## Hoot & Zip em inglês + faixa de áudio em português (14–21/12/2026; substituído pelo CANAL BRASILEIRO em 21/12/2026)
 > **MASTER RULE (owner, 14/12/2026) — Hoot & Zip:** every video goes up with ENGLISH as the original language

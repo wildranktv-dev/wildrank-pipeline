@@ -1,4 +1,5 @@
-# Engagement playbook — honest growth (Wild Rank + Setup Rank)
+# Engagement playbook — honest growth (Quem Venceria? + Geladeira da Vó; ex Wild Rank/Hoot & Zip + Setup Rank)
+> Revisor 22/12/2026: as linhas "Wild Rank" / "Hoot & Zip" abaixo são dados do canal antigo em inglês; servem de pista, não de prova para os duelos em português (qv*).
 
 Owner's standing instruction (30 Nov 2026): use the internet to make every video better, apply patterns that really
 drive engagement, analyse the market every time, and NEVER lie or use false positives. Interesting content that

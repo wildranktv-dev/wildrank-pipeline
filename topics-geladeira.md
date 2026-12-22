@@ -200,3 +200,5 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 ## Vídeo longo semanal (domingo 16:00, 8–15 min) — aprovado 21/12/2026
 - [ ] 25/12 (especial, sexta) A Ceia da Vó completa (tarefa já agendada)
 - [ ] 27/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas"
+  > Revisor 22/12: SEM os 13 capítulos da Ceia (já estão no longo de 25/12; CLAUDE.md, bloco de 22/12, item 2). Só os avulsos de
+  > Natal + cenas novas; se não der 8 min, escolher outro tema e avisar no relatório.
