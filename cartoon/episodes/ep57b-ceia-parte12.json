@@ -19,19 +19,22 @@
   },
   "peru": {
    "at": "sobre_mesa",
-   "dx": -0.3
+   "dx": -0.25,
+   "size": 0.46
   },
   "peru2": {
    "at": "sobre_mesa",
-   "dx": 0.45,
-   "dz": 0.04
+   "dx": 0.4,
+   "dz": 0.04,
+   "size": 0.54
   },
   "vo": {
    "at": "l",
-   "dx": -0.35
+   "dx": 0.1
   },
   "tia": {
-   "at": "r"
+   "at": "r",
+   "dx": -0.3
   }
  },
  "characters": {
@@ -62,9 +65,7 @@
     "alvo": "peru2"
    },
    "shot": {
-    "cam": "two",
-    "on": "tia",
-    "on2": "vo",
+    "cam": "wide",
     "move": "push"
    }
   },
@@ -75,6 +76,10 @@
    "acao": {
     "tipo": "ameacar",
     "alvo": "tia"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "vo"
    }
   },
   {
@@ -132,7 +137,11 @@
   {
    "who": "tia",
    "tone": "laughs, nervous",
-   "text": "Tava em PROMOÇÃO, mãe..."
+   "text": "Tava em PROMOÇÃO, mãe...",
+   "shot": {
+    "cam": "medium",
+    "on": "tia"
+   }
   },
   {
    "who": "peru",
@@ -161,7 +170,10 @@
    "text": "Vai, sim, meu filho. Na pontinha da mesa.",
    "shot": {
     "cam": "medium",
-    "on": "vo"
+    "on": "vo",
+    "react": {
+     "peru2": "happy"
+    }
    }
   },
   {
