@@ -34,7 +34,7 @@
   },
   "tia": {
    "at": "r",
-   "dx": -0.3
+   "dx": 0.55
   }
  },
  "characters": {
@@ -73,13 +73,10 @@
    "who": "vo",
    "tone": "sarcastic, offended",
    "text": "Na MINHA ceia, o peru é o MEU. Desde sempre!",
-   "acao": {
-    "tipo": "ameacar",
-    "alvo": "tia"
-   },
    "shot": {
     "cam": "close",
-    "on": "vo"
+    "on": "vo",
+    "move": "still"
    }
   },
   {
