@@ -59,6 +59,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] **25/12 16:00 — vídeo LONGO "A Ceia da Vó — o arco completo"** (dono, 13/12/2026: "sim"): as 13 partes em sequência
   num vídeo horizontal 16:9 de 8–12 min, com abertura nova, cenas-ponte inéditas entre capítulos e um final extra que só
   existe no longo (não é colagem: o YouTube exige valor novo). Conta para as 8.000 h de vídeo longo. Feito pela tarefa de 24/12.
+  **Versões certas (Supervisor 22/12/2026, fatos de continuidade):** parte 11 = `ep54b-ceia-parte11` (NÃO ep54), parte 12 =
+  `ep57b-ceia-parte12` (NÃO ep57), parte 13 = o capítulo de 24/12. A parte 10 (`ep51`) está PRIVADA desde 22/12 (decisão do dono)
+  e NÃO entra: uma cena-ponte nova cobre o buraco (vem mais gente, a Tia traz o "peru dela"). São 12 capítulos (1–9, 11–13), o
+  que cumpre o "pelo menos 12" do prompt da tarefa. Dizer no relatório que a parte 10 ficou de fora e por quê.
 ### Arco 2 — Férias na casa da vó (capítulo das 18:00, 25/12 a 06/01; dono, 21/12/2026: aprovado)
 > Título: verdade do capítulo + " | Férias na Casa da Vó, parte N". Regras em cartoon/STORY_BIBLE.md.
 - [ ] parte 1 (25/12) — As malas: os netos iam embora depois da ceia, mas a vó já guardou as malas; o Pote conta quantos dias a sobra aguenta (cozinha + geladeira; final: gancho — "eles ficam até QUANDO?!")

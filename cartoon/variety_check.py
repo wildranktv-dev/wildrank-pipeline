@@ -131,6 +131,20 @@ def check(new_path):
         if not any(w in HUMANS for w in whos) and objs:
             errs.append("objects-only episode right after another objects-only one: put people on screen")
 
+    # owner, 22/12/2026, rule ABERTURA COM GENTE item (4): the same joke detail never in two episodes of the same day.
+    # A daily run writes 3 episodes in sequence, so the 2 previous episode numbers are the same day's batch.
+    # Each episode lists its joke details in "detalhes" (e.g. ["peru", "etiqueta"]); overlap with the last 2 = FAIL.
+    # (Supervisor 22/12/2026: 23/12 had "peru x peru" at 18:00 and 21:00 because this was not checked.)
+    det = {str(d).strip().lower() for d in (new.get("detalhes") or [])}
+    if not det:
+        warns.append('no "detalhes" list (joke details/objects of the premise): add it so the same-day repeat check works')
+    else:
+        for e in hist[-2:]:
+            same = det & {str(d).strip().lower() for d in (e.get("detalhes") or [])}
+            if same:
+                errs.append(f'joke detail {sorted(same)} also in "{e.get("title", "?")}" (same day): '
+                            "change the premise (rule ABERTURA COM GENTE item 4)")
+
     # owner, 16/12/2026: when a line says an action (hide, hold a hand, leave, point...), the drawing must do it
     acts = re.compile(r"\b(escond\w*|atr[aá]s d[eo]|segur\w*|m[aã]o\b|abra[cç]\w*|sai\b|sair|vai embora|entr[ao]\b|"
                       r"chega\w*|pul\w*|corr[eo]\w*|cai\b|caiu|aponta\w*|olh[ae] ali|pega\w*|levou|leva\b|empurr\w*|"
