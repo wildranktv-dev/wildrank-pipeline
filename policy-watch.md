@@ -69,3 +69,4 @@ nunca apagar entradas antigas.
 
 ## Checagem diária de conformidade (desde 21/12/2026)
 - 2026-12-21 quemvenceria: títulos "A vs B: quem venceria?" estavam iguais -> trocados os 2 de hoje e criada a regra TÍTULOS E FORMATO (política de conteúdo não autêntico, atualizada jul/2026). Geladeira: ok.
+- 2026-12-21 quemvenceria (produção das 20:41): nada novo nas regras do YouTube nos últimos 7 dias (a mudança de 07/12 é só para música 100% IA; já registrada, risco baixo). Revisão nossa: títulos dos qv01–qv05 com 4 estruturas diferentes, só 0 de 5 na fórmula "A vs B: quem venceria?" (ela fica na 1ª linha da descrição); aberturas novas (qv03 a sucuri cai do galho; qv04 o leão ameaça; qv05 o final primeiro), finais diferentes (placar por rodadas, reviravolta, quiz); fala ao público só no qv01 e no qv05; fontes e linha das vozes de IA nas 3 descrições; nenhum pedido de "comenta 1". Sem correção necessária.

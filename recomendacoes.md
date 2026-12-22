@@ -68,16 +68,17 @@ Os duelos em inglês servem só de alerta, não de base de comparação: "contin
    repete. No qv03 em diante, marcar `exp: abertura-bicho`: **o 1º quadro já mostra um bicho fazendo algo com o outro, e a 1ª fala
    é de um BICHO, com até 8 palavras.** A aposta do Zeca vai para a 2ª ou 3ª fala e não precisa existir em todo episódio. Alternar:
    (a) ameaça ou susto entre os bichos; (b) o fato mais estranho, com número e fonte; (c) o final primeiro ("ele fugiu. Quer ver por quê?").
+   **Aplicado em 21/12/2026** (produção 20:41): qv03 susto (a sucuri cai do galho), qv04 ameaça (o leão), qv05 o final primeiro (o tubarão foge).
 2. **Mais curto, mas só a partir de 25/12** (um teste de cada vez: antes, ler a abertura em 24/12): 45 a 55 s, até ~90 palavras. Até lá,
    60 a 70 s, como o qv01 (65,8 s; o qv02 tem 76,5 s). No canal antigo, o duelo de 55 s teve 63% assistido;
    os de 69 a 82 s, de 32% a 40%. São poucas views: é teste (`exp: duelo-curto`), não regra provada.
 3. **Fila dos próximos duelos** (ordem em topics-hootzip.md, "Insights 21/12"). Onça no máximo 1 por dia, nunca em dois episódios
-   seguidos. Primeiros: **Onça vs sucuri** (22/12 12:00) e **Leão vs tigre** (22/12 18:00).
+   seguidos. Primeiros: **Onça vs sucuri** (22/12 12:00) e **Leão vs tigre** (22/12 18:00). **Aplicado em 21/12/2026** (qv03, qv04; qv05 Orca vs tubarão-branco em 23/12 12:00).
 4. **O par de bichos vem nas primeiras palavras do título ou na 1ª linha da descrição** ("onça vs sucuri"). É assim que se procura;
-   "quem venceria" sozinho, na busca do YouTube, traz Goku, Saitama e memes. Continua valendo: título único, sem fórmula.
+   "quem venceria" sozinho, na busca do YouTube, traz Goku, Saitama e memes. Continua valendo: título único, sem fórmula. **Aplicado em 21/12/2026** (qv03–qv05: o par na 1ª linha da descrição e nas tags).
 5. **Não fazer onça vs pitbull ou vs cachorro**, mesmo com muita procura (4,4 mi): briga com cão doméstico é sofrimento animal para a
    regra da casa e risco com o YouTube. A mesma curiosidade cabe em onça vs javalis ou vs ariranhas.
-6. **Fala do Zeca ao público**: o qv01 já usa. Próxima só a partir do qv04.
+6. **Fala do Zeca ao público**: o qv01 já usa. Próxima só a partir do qv04. **Aplicado em 21/12/2026**: qv03 e qv04 sem; qv05 tem (o Corujão faz o quiz).
 7. **Horários: não mexer.** O mapa de "quando o público está on-line" ainda é do público estrangeiro (pico das 9 às 16 h de Brasília).
    Ficam 12:00 e 18:00; reler quando o Brasil for o 1º país.
 8. **Medir por visualizações ativas e "continuaram a ver"**, não pelo total de views (o caso do urso-polar mostra por quê).

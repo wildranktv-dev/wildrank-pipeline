@@ -183,7 +183,7 @@ CFG = {
     "next": ["E VOCÊ, CHUTOU QUAL?", "A) 1 dia  B) 1 mês  C) até 1 ano"],
     "overlays": {"quiz": ov_quiz, "pick": ov_pick, "answer": ov_answer},
     "cards": [
-        {"title": "COMPRIMENTO (ATÉ)", "rows": [("Orca", "~9,8 m", 0.85, BLACK), ("Tubarão-branco", "~6,4 m", 0.56, SLATE)]},
+        {"title": "COMPRIMENTO (ATÉ)", "rows": [("Orca", "~9,8 m", 0.58, BLACK), ("Tubarão-branco", "~6,4 m", 0.38, SLATE)]},
         {"title": "FARALLON, CALIFÓRNIA", "big": "165 TUBARÕES", "small": "com etiqueta, de 2006 a 2013 (Scientific Reports)"},
     ],
     "shots": [
