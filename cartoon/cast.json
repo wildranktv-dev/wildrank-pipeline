@@ -249,5 +249,17 @@
   "voice_name": "BR Georg - Funny and Emotional",
   "tone": "nervous",
   "speed_min": 1.07
+ },
+ "peru2": {
+  "tone": "sarcastic",
+  "speed_min": 1.06,
+  "voice_name": "BR Deep Lax - Funny, Playful and ",
+  "note": "22/12/2026: o Peru da Tia (um frangão vestido de peru), 1º render ep57-ceia-parte12"
+ },
+ "vomoderna": {
+  "tone": "mischievously",
+  "speed_min": 1.08,
+  "voice_name": "BR Jane - Professional Audiobook",
+  "note": "22/12/2026: Vó Moderna (série Vó Raiz x Vó Moderna), 1º render ep59-vo-raiz-moderna-1"
  }
 }

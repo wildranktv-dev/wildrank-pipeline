@@ -798,5 +798,19 @@
   "ep": "ep55-presente-guarda-roupa",
   "onair": true,
   "from": "2026-12-22T12:00:00-03:00"
+ },
+ {
+  "n": 61,
+  "name": "Vó Moderna",
+  "desc": "a outra avó: tudo pelo aplicativo, foto de tudo pro grupo da família",
+  "group": "Família",
+  "img": "img/61.webp",
+  "voice": "Jane - Professional Audiobook",
+  "audio": "voz/vomoderna.mp3",
+  "line": "Prova o meu. Veio com MOLHO extra.",
+  "ep": "ep59-vo-raiz-moderna-1",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-23T21:00:00-03:00"
  }
 ]
