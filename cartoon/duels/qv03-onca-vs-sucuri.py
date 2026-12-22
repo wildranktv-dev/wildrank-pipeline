@@ -185,7 +185,7 @@ CFG = {
     "next": ["PLACAR FINAL: ONÇA 2 x 1", "em terra, onça; no rio fundo, sucuri"],
     "overlays": {"smith": ov_smith, "lunch": ov_lunch},
     "cards": [
-        {"title": "PESO", "rows": [("Sucuri-verde (até)", "250 kg", 0.8, GREEN), ("Onça do Pantanal (macho, média)", "100 kg", 0.32, GOLD)]},
+        {"title": "PESO", "rows": [("Sucuri-verde (até)", "250 kg", 0.56, GREEN), ("Onça do Pantanal (macho, média)", "100 kg", 0.22, GOLD)]},
     ],
     "shots": [
         {"k": "play", "hab": "pantanal", "fn": s_open},
