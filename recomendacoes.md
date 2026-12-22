@@ -4,54 +4,67 @@ Regra em CLAUDE.md "AGENTES DE INSIGHTS DO CANAL". Cada agente reescreve a seç�
 "Aplicar já": a produção do canal lê e aplica na próxima rodada e marca "aplicado em <data>".
 "Para o dono decidir": só entra em produção depois do "sim" do dono (registrar a resposta aqui).
 
-## Geladeira da Vó — leitura do Studio 21/12/2026, 16:50 (2ª leitura, agente de Insights)
-Números: 7 dias (14–20/12) = 66,5 mil views, 400,5 h, +88 inscritos; 28 dias = 106,9 mil views, 596,8 h, +149; total 152.
-"Continuaram a ver" em 28 dias: 59,9% (meta 70%). Feed de Shorts 96%, busca 2,8%. TV 47,9% do tempo, celular 42,2%.
-Nos 33 episódios com 48 h ou mais, quem segura o dedo no 1º segundo ganha o feed: **70% ou mais = 9,3 a 16,7 mil views em
-48 h (3 de 3)**; 65–69% = mediana 2,3 mil; 55–64% = 1,9 mil; abaixo de 55% = 1,3 mil (nenhum passou de 2,1 mil).
-### Aplicar já (para a produção de 22/12 em diante; aprovado também pelo dono em 21/12/2026)
-1. **1ª fala = alguém já em ação, dando ordem ou disputando com OUTRO personagem.** Nunca o personagem se apresentando
-   ou dizendo o que sente ("Eu sou especial!", "Fiquei duro!", "Tô vazia", "Eu sou o último pedaço!"): 14 aberturas
-   assim = mediana 48% e nenhuma chegou a 65%; as outras 25 = 56%, com todas as 7 acima de 65% ("Chegou mais UMA!
-   Aperta aí!" 80%, "Vira pra MIM!" 76%, "O neto quer trocar a novela da vó!" 73%). Classificação feita por nós: é padrão
-   forte, não prova. Marcar `exp: abertura-acao` nos episódios.
-2. **1º quadro com DOIS personagens e o objeto da briga** (`"shot": {"cam": "two"}`), em vez do close de um objeto
-   tremendo, que virou molde (10 dos últimos 15 episódios abrem em close). Os 2 maiores (sacola, ventilador) abrem
-   assim; a uva-passa também abriu e fez 37,7%, então sozinho não basta: precisa do item 1.
-3. **O mesmo gesto de abertura no máximo 2 episódios seguidos** (close + tremer + grito): também evita cara de modelo.
-4. **Fora da geladeira nos avulsos**: sala 58,7% e cozinha 55,9% de mediana, geladeira por dentro 48,6%. Os 4 avulsos 2D
-   que passaram de 3,6 mil em 48 h são todos de sala ou cozinha.
-5. **Reviravolta que se entende sem som e na 1ª vez**: no ventilador (nosso recorde) o comentário "N entendi?" tem 2
-   curtidas e outro espectador precisou explicar o final. A fala final diz o que aconteceu E o quadro mostra.
-6. **Teste de horário** `exp: disputa-as-21`: todos os 3 estouros saíram às 12:00, mas nunca pusemos o nosso episódio
-   mais forte às 21:00. Em 26/12 e 28/12, o avulso de netos em disputa vai às 21:00 e o outro às 12:00. Continuam 3 por
-   dia. (Público on-line: pico das 18 às 20 h em dia de semana; 21 h ainda acima de 12 h; no fim de semana, 12 h também é pico.)
-7. **Próximos temas**: bloco "insights 21/12" em topics-geladeira.md (colchão e tomada nos avulsos; dormir, comer,
-   água e bronca viraram capítulos do Arco 2). "Casa da vó" é das buscas mais fortes do nicho: usar essas palavras no título ou na 1ª linha quando couber.
-8. **Não usar** a premissa novela/TV de novo por enquanto (liquidificador: 32,2%, o pior dos 39 lidos; continuação perde).
-9. Playlist nova na próxima sessão com Chrome: "Coisas que só acontecem na casa da vó" (ventilador, sacola de sacolas,
-   sofá de plástico, controle, lata de biscoito, carregador).
+## Geladeira da Vó — leitura do Studio 22/12/2026, 17:05 (3ª leitura, agente de Insights)
+Números (Studio, Shorts): 28 dias (24/11–21/12) = 112,3 mil views, 53,0 mil views ativas (47%), +192 inscritos, 627,2 h;
+**"continuaram a ver" 60,0%** (meta 70%; ontem 59,9%). 7 dias (15–21/12) = 63,1 mil views, 31,0 mil ativas, +107 inscritos.
+Total 153 inscritos. Feed de Shorts 95,8%, busca 2,8%. TV 47,9% do tempo (1,45 pessoa por tela), celular 42,3%. Brasil 89,6%.
+**A regra dos 70% continua de pé**: só 3 episódios passaram de 70% no 1º segundo (sacola 80,4%, ventilador 76,3%, TV/novela
+73,2%) e os 3 são os maiores do canal (10,6 a 17,9 mil). Os outros 36 lidos ficaram entre 37% e 68% e nenhum passou de 5,9 mil.
+Hoje: pisca-pisca 58,1% (2,3 mil em 53 h, parou), Ceia 9 56,1% (2,0 mil), pão de ontem 47,7% (1,2 mil), Ceia 10 41,4% (487).
+**ep55 (esconderijo, 22/12 12:00, neto x neta): 53,8% e 1,1 mil em 4 h 40, quase parado na última hora.** A previsão de
+ontem (65% ou mais) está falhando. Veredito só com 48 h (24/12 12:00).
+
+### Aplicar já (para a produção de 23/12 em diante; dentro das regras atuais)
+1. **O 1º segundo precisa mostrar a situação absurda JÁ acontecendo, entendida sem som.** É o que os 3 episódios acima de 70%
+   têm e os outros não: a TV ligada para ninguém, o ventilador travado com os dois netos girando, a sacola dentro da sacola.
+   Ter "duas pessoas em cena" não basta (uva-passa 37,7%, ep55 53,8%, pisca-pisca 58,1%, todos com gente). No roteiro, escrever
+   o 1º quadro como uma imagem ("o que se vê no 1º segundo") antes da 1ª fala, e conferir no QA olhando o 1º quadro SEM som:
+   dá para entender a situação? Lembrar a TV: quase metade assiste na tela grande, em família. Marcar `exp: quadro-que-se-explica`.
+   Padrão forte em 39 episódios, não prova.
+2. **O título não conta o final.** O título do ep55 trocado em 21/12 ("... Só tinha um bilhete") entrega a reviravolta antes do
+   vídeo. Os 3 maiores prometem a situação e deixam a piada para o vídeo ("Quando a vó procura uma sacola na sacola de sacolas").
+   Título = a situação reconhecível + a pergunta; a reviravolta fica no vídeo. Vale também para quem trocar título depois
+   (Caça-falhas: registrar o novo título em metrics/geladeira_title_aliases.txt). Hipótese, não prova.
+3. **Arco 2 com as palavras que o brasileiro procura.** Investigação de hoje, "férias na casa da vó": dormir na casa da vó
+   (14 mi e 2,9 mi), comer na casa da vó (9,8 mi), "Avós são assim mesmo?" (14 mi), "Casa de vó" (46 mi), "Quando você vai passar
+   as férias com sua vó" (2,2 mi). Os capítulos usam "casa da vó", "férias na casa da vó", "dormir na casa da vó" ou "comer na
+   casa da vó" no começo do título OU na 1ª linha da descrição, variando a estrutura (regra TÍTULOS E FORMATO). Existe uma série
+   pequena parecida ("Férias na casa do Silva", ep 3, 30 mil): não olhar nem copiar; o nosso diferencial é o elenco fixo e os
+   objetos da casa que reagem.
+4. **Playlist "Férias na casa da vó"** (nome de busca) assim que o capítulo 1 sair (25/12), com a descrição "Todo dia às 18h um
+   capítulo das férias dos netos na casa da vó: dormir na sala, almoço que não acaba..." e os capítulos em ordem. Precisa do
+   Chrome do dono (a Geladeira não tem token de escrita): quem tiver o Chrome (produção, revisão semanal ou este agente, se o
+   dono liberar escrita) cria; até lá, listar no relatório.
+5. **O que o nosso público vê fora daqui** (o Studio mostrou pela 1ª vez): canais de historinha curta com emoção e suspense leve
+   para jovens (Mundo da Kami, Rhyku, PinguimBR, Brasil Huss, Zeca Verso; ex.: "Você teria coragem de abrir esse livro?", "O aluno
+   e o elevador"). 22,4% do público tem 13–17 anos. Uso: no Arco 2, o capítulo da noite ("barulhos na casa da vó") pode abrir com
+   um susto engraçado que se resolve em riso; nada de terror. Só a premissa; nunca o episódio, os personagens ou o bordão deles.
 #### Pendentes de antes (continuam valendo)
-- Situação que toda família reconhece (Natal/Ano-Novo até 01/01) — em uso; aplicado em 21/12 nos ep54–56.
-- Títulos únicos, estrutura nunca repetida (regra TÍTULOS E FORMATO) — aplicado em 21/12 no ep55 (Caça-falhas).
-- Pensar na TV: texto grande, piada para adulto e criança juntos.
+- **Dono, 22/12 13:43 (regra do topo do CLAUDE.md):** pessoa (vó/neto/neta/Tia) nas 2 primeiras falas e no 1º quadro, de
+  preferência duas em disputa; no máximo 4 vozes; capítulo de arco que funciona sozinho; nunca o mesmo detalhe de piada em dois
+  episódios do mesmo dia (variety_check.py dá FAIL). Aplicado em 22/12 nos ep57–59 (produção de 22/12).
+- Arco 2: cada capítulo abre com uma situação que todo mundo viveu na casa da vó (colchão na sala, almoço de domingo, "come mais
+  um pouquinho").
+- 1ª fala em ação ou disputa, nunca o personagem se apresentando (`exp: abertura-acao`) — aplicado em 22/12 (ep57–59).
+- 1º quadro com dois personagens e o objeto da briga; o mesmo gesto de abertura no máximo 2 seguidos — aplicado em 22/12 (ep58, ep59).
+- Mais sala e cozinha nos avulsos — aplicado em 22/12 (ep58 sala, ep59 cozinha).
+- Reviravolta que se entende sem som e na 1ª vez (a fala final diz o que aconteceu e o quadro mostra).
+- Teste `exp: disputa-as-21`: em 26/12 e 28/12 o avulso de netos em disputa vai às 21:00; continuam 3 por dia.
+- Não usar a premissa novela/TV de novo por enquanto.
+- Playlist "Coisas que só acontecem na casa da vó" (ventilador, sacola, sofá de plástico, controle, lata de biscoito, carregador)
+  — ainda não feita (precisa do Chrome do dono).
+- Títulos únicos, estrutura nunca repetida — aplicado em 22/12 (3 estruturas diferentes em 23/12).
 - Gancho para o próximo capítulo nos capítulos do arco; fala ao público no máximo 1 em 3.
-#### Correção de uma leitura anterior
-- "99,7% novos" NÃO quer dizer que ninguém volta. Para o YouTube, visitante "ocasional" é quem viu o canal em 1 a 5 meses
-  do último ano, e o nosso só tem conteúdo novo desde 08/12: quase todo mundo aparece como novo. Por vídeo, já há 23% de
-  ocasionais no ventilador, 40% no panetone e 45% no pavê. Voltar a olhar isso em fevereiro.
-### Previsões registradas (para provar ou derrubar os itens 1 e 2; ler com 48 h, em 24/12)
-- ep55 guarda-roupa (22/12 12:00; dois em cena, "ACHEI!"): 65% ou mais. ep56 "senta aí" (22/12 21:00; ação, plano médio com um só personagem): 55–65%.
-  ep54 Ceia 11 (22/12 18:00; suco se queixando de si mesmo): abaixo de 55%.
-### Para o dono decidir — APROVADO pelo dono em 21/12/2026, fim da tarde ("pode seguir as recomendações")
-1. **Arco 2 (começa em 25/12): "Férias na casa da vó" no lugar de "A Geladeira Nova".** Os netos passam as férias lá:
-   colchão na sala, barulhos à noite, um ventilador só, almoço que não acaba. Evidência: dormir/comer na casa da vó tem
-   Shorts de 3 a 17 milhões no nicho; é época de férias; e nossos episódios de sala rendem mais que os de dentro da geladeira
-   (58,7% x 48,6%). "A Geladeira Nova" ficaria para fevereiro. Roteiro dos 13 capítulos em topics-geladeira.md.
-### Já decididos pelo dono em 21/12/2026 14:47 (aprovados)
-1. Vídeo longo semanal (8–15 min), domingo 16:00; "A Ceia da Vó completa" em 25/12.
-2. Série semanal "Vó Raiz x Vó Moderna", quarta 21:00 (parte 1 em 23/12). Reforço de hoje: "Vó de antigamente x vó de hoje
-   em dia" fez 945 mil views, 6x o normal do canal que publicou.
+### Previsões registradas
+- De ontem, ler com 48 h em 24/12: ep55 guarda-roupa 65% ou mais (hoje 53,8% com 4 h 40: a caminho de falhar); ep56 "senta aí"
+  55–65%; ep54 Ceia 11 abaixo de 55%.
+- Nova (item 1): dos episódios de 23/12, o que tiver a situação mais legível no 1º quadro sem som fica acima dos outros dois em
+  "continuaram a ver". Minha aposta pelo roteiro: ep58 (a foto da família com o dedão da vó) acima do ep57 e do ep59. Ler em 25/12.
+### Para o dono decidir
+Nada novo hoje. Os pedidos de 21/12 (Arco 2 "Férias na casa da vó", vídeo longo de domingo, série "Vó Raiz x Vó Moderna")
+já foram aprovados e estão em produção. Reforços de hoje na Investigação, sem mudar nada: "Se a sua VÓ disser NÃO… não é ela"
+(animação de 11 min, 520 mil, 50x o normal do canal) e "5 regras para sobreviver à viagem de Natal" (25 min, 356 mil, 20x)
+mostram que vídeo longo animado de família está crescendo; "Mãe Nutella x Mãe Raiz (Parte 3)" segue com 547 mil (45x).
 
 ## Quem Venceria? — leitura do Studio 21/12/2026, 17:20 (2ª leitura, agente de Insights)
 Ainda não há NENHUM episódio em português no ar (o qv01 estreia hoje às 18:00, o qv02 às 21:00). Base zero antes da estreia: 27
@@ -102,7 +115,3 @@ Vale o episódio de teste de 28/12 às 18:00. Ler com 48 h (30/12) e só então 
    "Animais x humano" 529 mil; "Quantos humanos no cabo de guerra" 151 mil em 1 dia.
 2. Vídeo longo semanal (8–12 min), sábado 16:00; em 26/12 "Os animais que fazem a onça fugir". Reforço: "O Único Animal Que Faz a ONÇA
    Fugir" (9 min) tem 1,9 mi, 68x o normal, num canal de 9,9 mil inscritos. Não copiar o título.
-
-### Geladeira — Aplicar já (dono, 22/12/2026 13:43; diagnóstico em insights.md 22/12)
-- Toda produção: pessoa (vó/neto/neta/Tia) nas 2 primeiras falas e no 1º quadro, de preferência duas em disputa; no máximo 4 vozes; capítulo de arco que funciona sozinho; nunca o mesmo detalhe de piada em dois episódios do mesmo dia. variety_check.py dá FAIL.
-- Arco 2 "Férias na casa da vó": cada capítulo abre com uma situação que todo mundo viveu na casa da vó (dormir no colchão da sala, almoço de domingo, banho de mangueira, "come mais um pouquinho").

@@ -454,3 +454,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Agendados para o Natal: qv09 "Urso-de-kodiak vs tigre-siberiano: quem resolve é o primo do urso" (25/12 12:00) e qv10 "Por que a onça pensa duas vezes antes de encarar um tamanduá-bandeira?" (25/12 18:00).
 - Personagem novo: o tamanduá-bandeira (fica de pé apoiado no rabo, com as garras abertas). Começa o teste dos duelos curtos.
 - Aprendizado: com 90 palavras, os duelos saem com 42–43 s. Para ficar em 45–55 s, são precisos ~100 palavras.
+
+### 2026-12-22 (17:05) — Geladeira da Vó, 3ª leitura do Studio (agente de Insights)
+- 28 dias: 112,3 mil views, +192 inscritos (153 no total), "continuaram a ver" 60,0%. 7 dias: 63,1 mil views, +107 inscritos.
+- Os 3 únicos episódios acima de 70% no 1º segundo (sacola, ventilador, TV) são os 3 maiores; o ep55 (dois netos, 12:00 de hoje) está em 53,8%: ter gente em cena não basta, o 1º quadro precisa mostrar a situação absurda já acontecendo, entendida sem som.
+- Aprendizado: o título não deve contar o final (o do ep55 entregava o bilhete). Pela 1ª vez o Studio mostrou os canais que o nosso público vê (historinhas curtas com emoção, público jovem).
