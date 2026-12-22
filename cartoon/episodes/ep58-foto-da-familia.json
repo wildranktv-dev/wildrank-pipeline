@@ -161,9 +161,8 @@
    "tone": "whispers, mischievously",
    "text": "Lindas. No meio de TODAS tem o dedão dela... bem na SUA cara.",
    "shot": {
-    "cam": "two",
+    "cam": "close",
     "on": "celular",
-    "on2": "neta",
     "move": "push",
     "react": {
      "neta": "scared",

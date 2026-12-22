@@ -161,6 +161,10 @@
     "on": "peru2",
     "move": "push",
     "mood": "sad"
+   },
+   "acao": {
+    "tipo": "voltar",
+    "quem": "pote"
    }
   },
   {
