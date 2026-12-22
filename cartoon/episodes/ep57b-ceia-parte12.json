@@ -29,12 +29,12 @@
    "size": 0.54
   },
   "vo": {
-   "at": "front",
-   "dx": -1.45
+   "at": "l",
+   "dx": 0.0
   },
   "tia": {
-   "at": "front",
-   "dx": 1.65
+   "at": "r",
+   "dx": -0.3
   }
  },
  "characters": {
@@ -78,7 +78,7 @@
     "alvo": "tia"
    },
    "shot": {
-    "cam": "medium",
+    "cam": "close",
     "on": "vo"
    }
   },
@@ -169,7 +169,7 @@
    "tone": "sighs, sweetly",
    "text": "Vai, sim, meu filho. Na pontinha da mesa.",
    "shot": {
-    "cam": "medium",
+    "cam": "close",
     "on": "vo",
     "react": {
      "peru2": "happy"
