@@ -30,11 +30,11 @@
   },
   "vo": {
    "at": "front",
-   "dx": -0.8
+   "dx": -1.45
   },
   "tia": {
    "at": "front",
-   "dx": 0.95
+   "dx": 1.65
   }
  },
  "characters": {
