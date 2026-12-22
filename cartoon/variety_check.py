@@ -109,6 +109,28 @@ def check(new_path):
                 all(e.get("arc") for e in hist[-2:]):
             errs.append("3 standalone episodes in a row: continue an arc")
 
+    # owner, 22/12/2026 ("corrija a ideia nos próximos para não termos vídeos assim com baixa visualização"): the two
+    # episodes under 1k (ep51, ep53) opened with an object talking about itself, without people, and depended on other
+    # episodes; every hit (ventilador, sacola, pisca-pisca) had people disputing something in the first 2 lines.
+    HUMANS = {"vo", "neto", "neta", "tia", "vomoderna", "tio", "mae", "pai", "vizinha"}
+    if sp:
+        whos = [l["who"] for l in sp]
+        # numbers 22/12: person in the first 2 lines = median 2,296 views at 48 h (9 eps) vs 1,402 without (32 eps).
+        # Exceptions exist (sacola 9.3k, novela 12.5k: premise is a pure human situation), so an episode may open
+        # without people only with "abertura_sem_gente": "<why the premise is still a human situation>", 1 in 4 max.
+        if not any(w in HUMANS for w in whos[:2]) and not new.get("abertura_sem_gente"):
+            errs.append("no person (vó, neto, neta, Tia...) in the first 2 lines: open with people in a situation everyone "
+                        "has lived, two of them disputing something (rule ABERTURA COM GENTE, owner 22/12/2026)")
+        if whos[0] == (new.get("star") or "") and whos[0] not in HUMANS and len(sp) > 1 and sp[0]["who"] != sp[1]["who"]:
+            warns.append("the star object opens talking about itself: weakest opening in our numbers")
+        if new.get("abertura_sem_gente") and any(e.get("abertura_sem_gente") for e in hist[-3:]):
+            errs.append('"abertura_sem_gente" already used in the last 3 episodes (max 1 in 4)')
+        if len(set(whos)) > 4:
+            errs.append(f"{len(set(whos))} speaking characters: max 4 in a Short (5 voices in ep51 = 42,6% continued)")
+        objs = [e for e in hist[-3:] if not any(l.get("who") in HUMANS for l in spoken(e))]
+        if not any(w in HUMANS for w in whos) and objs:
+            errs.append("objects-only episode right after another objects-only one: put people on screen")
+
     # owner, 16/12/2026: when a line says an action (hide, hold a hand, leave, point...), the drawing must do it
     acts = re.compile(r"\b(escond\w*|atr[aá]s d[eo]|segur\w*|m[aã]o\b|abra[cç]\w*|sai\b|sair|vai embora|entr[ao]\b|"
                       r"chega\w*|pul\w*|corr[eo]\w*|cai\b|caiu|aponta\w*|olh[ae] ali|pega\w*|levou|leva\b|empurr\w*|"
