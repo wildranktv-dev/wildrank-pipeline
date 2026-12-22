@@ -44,3 +44,11 @@ Ficam o 12:00/18:00 e a fila "Insights 21/12". O par 100% brasileiro andou 40x m
 - recomendacoes.md: no item 1 (abertura por bicho) marquei "aplicado em 22/12". O item 2 (duelo curto) fica para 25/12.
 - Playlist: os qv06–qv08 entram sozinhos em "Quem venceria? Duelos de animais" (`_qv`), e o título do JSON é igual ao publicado. Esta rodada não teve Chrome, então a página do canal, o sino do Studio e o "Vídeo relacionado" ficaram sem conferir.
 - O painel (dashboard) não foi atualizado nesta rodada.
+
+## Atualização 22/12, ~10:50: recomendações aplicadas (dono: "Seguir as recomendações")
+- Agendados (públicos): **qv09** "Urso-de-kodiak vs tigre-siberiano: quem resolve é o primo do urso" (sex 25/12 12:00, 42 s, sem onça) e **qv10** "Por que a onça pensa duas vezes antes de encarar um tamanduá-bandeira?" (sex 25/12 18:00, 43 s).
+- Desenho novo: tamanduá-bandeira (`design_duel.anteater`). Ele anda apoiado nos nós dos dedos, fica de pé apoiado no rabo com as garras abertas, põe a língua para fora, e a boca e a língua mexem com a voz. Conferi na folha de desenhos (sheet10) e em 6 quadros seguidos de uma fala.
+- `duelo-curto` começa no Natal: ~90 palavras deram 42–43 s, um pouco abaixo dos 45–55 s. A voz não foi refeita. Daqui em diante, ~100 palavras.
+- Fatos: Kodiak macho de 272 a 635 kg, ~3 m de pé, vive só no Alasca, ~64% salmão (U.S. Fish & Wildlife Service). Na Rússia, tigres caçam ursos-pardos, ursos às vezes matam tigres, e os ursos grandes roubam a caça do tigre (Panthera). O tamanduá come até 30 mil formigas por dia, tem a língua de ~50 cm e pode afastar onça e puma (BBC Wildlife). Fica de pé apoiado no rabo e pesa de 27 a 45 kg (Smithsonian). No Pantanal, em 2017, uma onça deitou e não atacou: os especialistas discordam do motivo (National Geographic Brasil).
+- QA: grade e quadros inteiros conferidos nos dois, sem texto cortado, com áudio entre -16,3 e -16,5 dB.
+- Horários cobertos até 25/12 18:00. A próxima rodada (23/12) começa por 26/12 12:00, que pode ter onça (o qv10 é de 25/12 18:00, mas não pode haver 2 seguidos: 26/12 12:00 sem onça é o mais seguro).

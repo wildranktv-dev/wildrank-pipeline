@@ -85,6 +85,8 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] qv06 Hipopótamo vs Rinoceronte ("“Quem tá falando? Eu enxergo mal”: o rinoceronte encara o hipopótamo") — 23/12 18:00 (abre: o fato estranho, a boca de 150° na cara do rinoceronte; final: veredito terra x água + o rinoceronte come o sanduíche do Zeca; 54 s; exp: abertura-bicho)
 - [x] qv07 Leão vs Gorila ("Leão vs gorila: quem venceria? Eles nunca se encontram") — 24/12 12:00 (abre: provocação, o gorila batuca na cara do leão; final: "eles nunca se encontram"; título com a fórmula, 1ª vez no canal novo; 56 s; exp: abertura-bicho)
 - [x] qv08 Guarda-costas do Pantanal ("Você chamaria a onça, a sucuri ou o jacaré pra te proteger no Pantanal?") — 24/12 18:00 (formato extra; abre: o final primeiro, a sucuri aceita o emprego; final: pergunta ao público pelo Corujão; 57 s; exp: abertura-bicho)
+- [x] qv09 Urso-de-kodiak vs Tigre ("Urso-de-kodiak vs tigre-siberiano: quem resolve é o primo do urso") — 25/12 12:00 (abre: fato estranho, o kodiak de pé ao lado da régua de 3 m; final: reviravolta, o primo urso-pardo leva o lanche do Zeca; 42 s; exp: abertura-bicho, duelo-curto)
+- [x] qv10 Tamanduá vs Onça ("Por que a onça pensa duas vezes antes de encarar um tamanduá-bandeira?") — 25/12 18:00 (abre: ameaça, o tamanduá de pé com as garras abertas; final: pergunta em aberto + o tamanduá limpa as formigas do lanche; 43 s; exp: abertura-bicho, duelo-curto)
 
 ## Formato extra "Quem você escolheria?" (dono 21/12/2026: aprovado; 1 em cada 4 episódios)
 - [x] Guarda-costas do Pantanal: onça, sucuri ou jacaré? — qv08, 24/12 18:00 (1º "Quem você escolheria?"; tamanduá-bandeira fica para quando tiver desenho)
@@ -102,12 +104,12 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [x] Orca vs tubarão-branco — insights — qv05, 23/12 12:00 (2,1 mi em 1 dia; fatos em hz15: os tubarões vão embora)
 - [ ] Onça vs bando de javalis/queixadas — insights (2º em "onça vs"; 659 mil, 45x). Javali é invasor, queixada é nativa: dizer qual é
 - [x] Hipopótamo vs rinoceronte — insights — qv06, 23/12 18:00 (3,6 mi; fatos de hz07 conferidos de novo)
-- [ ] Tamanduá-bandeira vs onça — insights — 25/12 18:00 ou 26/12 (NÃO em 25/12 12:00: o qv08 de 24/12 18:00 tem onça; precisa desenho novo do tamanduá), antes do vídeo longo de 26/12 (BBC News Brasil, "tamanduá bota onça para correr no Maranhão": 448 mil; o tema "animal que faz a onça correr" tem 1,6 e 1,9 mi, mas não conferimos qual bicho esses vídeos mostram)
+- [x] Tamanduá-bandeira vs onça — insights — qv10, 25/12 18:00 (desenho novo do tamanduá; caso real do Pantanal 2017, Nat Geo Brasil)
 - [x] Leão vs gorila — insights — qv07, 24/12 12:00 (2º em "leão vs" e 1º em "gorila vs")
 - [ ] Ariranhas vs onça — insights (o grupo contra uma; registro do UOL; está no que o YouTube completa)
 - [ ] Onça vs leão — insights (4,2 mi; nunca se encontram: dizer isso)
 - [ ] Sucuri vs jacaré — insights (1º em "sucuri vs")
-- [ ] Urso-de-kodiak vs tigre-siberiano — insights (333 mil em 12 dias)
+- [x] Urso-de-kodiak vs tigre-siberiano — insights — qv09, 25/12 12:00 (nunca se encontram; o primo urso-pardo da Rússia, sim: Panthera)
 - [ ] Orca vs cachalote — insights (1º em "orca vs")
 - Fora: onça vs pitbull/cachorro (sofrimento de animal doméstico; ver recomendacoes.md)
 - [ ] **28/12 segunda 18:00: "Brasil contra o mundo"** — insights — aprovado pelo dono 21/12 17:31 (`exp: brasil-x-mundo`). 5 rodadas curtas, bichos brasileiros

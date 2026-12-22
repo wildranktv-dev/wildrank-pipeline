@@ -449,3 +449,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Agendados: qv06 "“Quem tá falando? Eu enxergo mal”: o rinoceronte encara o hipopótamo" (23/12 18:00), qv07 "Leão vs gorila: quem venceria? Eles nunca se encontram" (24/12 12:00) e qv08 "Você chamaria a onça, a sucuri ou o jacaré pra te proteger no Pantanal?" (24/12 18:00), o 1º do formato "Quem você escolheria?".
 - Números: qv01 (onça x jacaré) 831 views em 15 h; qv02 (urso-polar x hipopótamo, 21:00) 16 views em 12 h.
 - Aprendizado: o primeiro duelo só com bichos brasileiros andou 40 vezes mais rápido que o par estrangeiro. É cedo e o horário também mudou, mas aponta para o Brasil primeiro.
+
+### 2026-12-22 (tarde) — Quem Venceria?, recomendações aplicadas (pedido do dono)
+- Agendados para o Natal: qv09 "Urso-de-kodiak vs tigre-siberiano: quem resolve é o primo do urso" (25/12 12:00) e qv10 "Por que a onça pensa duas vezes antes de encarar um tamanduá-bandeira?" (25/12 18:00).
+- Personagem novo: o tamanduá-bandeira (fica de pé apoiado no rabo, com as garras abertas). Começa o teste dos duelos curtos.
+- Aprendizado: com 90 palavras, os duelos saem com 42–43 s. Para ficar em 45–55 s, são precisos ~100 palavras.
