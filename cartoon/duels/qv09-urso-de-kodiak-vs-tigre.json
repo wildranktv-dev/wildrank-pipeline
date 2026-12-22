@@ -1,0 +1,126 @@
+{
+ "slug": "qv09-urso-de-kodiak-vs-tigre",
+ "title": "Urso-de-kodiak vs tigre-siberiano: quem resolve é o primo do urso #shorts",
+ "description_pt": "Urso-de-kodiak vs tigre-siberiano: quem venceria? O maior urso-pardo do mundo nunca vai cruzar com o tigre. Mas o primo dele cruza, e a história muda.\n\nOs fatos:\n• Urso-de-kodiak macho: 272 a 635 kg; em pé, chega a cerca de 3 m. Vive só no arquipélago de Kodiak, no Alasca, e cerca de 64% do que come é salmão (U.S. Fish & Wildlife Service).\n• Tigre-siberiano (amur) macho: até cerca de 300 kg (Smithsonian's National Zoo).\n• No Extremo Oriente russo, há muitos registros de tigres caçando ursos-pardos e ursos-negros-asiáticos, e também registros de ursos matando tigres; os maiores ursos-pardos chegam a tomar a caça dos tigres e até segui-los de caça em caça (Panthera).\n\nFontes: U.S. Fish & Wildlife Service, Kodiak bear; Smithsonian's National Zoo, \"Just how big are tigers?\"; Panthera, \"A Dance of Death: Tigers and Bears Battle in Northeast Asia\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "reversal",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto"
+ ],
+ "note": "Quem Venceria? #9 (25/12/2026 12:00, Natal). exp: abertura-bicho, tipo (b) fato estranho (o kodiak se ergue a 3 m na frente do tigre); exp: duelo-curto (90 palavras). Final: reviravolta (eles nunca se encontram, mas o primo urso-pardo da Rússia encontra, e leva o lanche do Zeca). Sem fala ao público. Sem onça (o qv08 de 24/12 18:00 tem).",
+ "sources": [
+  "U.S. Fish & Wildlife Service, Kodiak bear (Ursus arctos middendorffi): adult males 600-1,400 lb (272-635 kg); up to 10 ft (3 m) standing; only on the Kodiak Archipelago, Alaska; salmon about 64% of the diet",
+  "Smithsonian's National Zoo, 'Just how big are tigers?': Amur males up to 660 lb (~300 kg)",
+  "Panthera, 'A Dance of Death: Tigers and Bears Battle in Northeast Asia': numerous reports of tigers preying on brown bears and Asiatic black bears; also reports of bears killing tigers; the largest brown bears usurp kills from tigers and even track them from kill to kill"
+ ],
+ "facts": [
+  "Kodiak males 272-635 kg, ~3 m standing, only on Kodiak Archipelago, ~64% salmon (USFWS).",
+  "Amur tiger males up to ~300 kg (Smithsonian).",
+  "Russian Far East: tigers prey on brown bears; bears sometimes kill tigers; big brown bears steal tiger kills (Panthera)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "bear": {
+   "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+   "speed": 1.04
+  },
+  "tiger": {
+   "voice_id": "2EiwWnXFnvU5JabPnv8n",
+   "speed": 1.08
+  },
+  "cousin": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "speed": 1.04
+  }
+ },
+ "lines": [
+  {
+   "who": "bear",
+   "tone": "proud, threatening",
+   "text": "Em pé, eu chego a TRÊS metros.",
+   "text_pt": "Em pé, eu chego a TRÊS metros."
+  },
+  {
+   "who": "tiger",
+   "tone": "unimpressed, sighs",
+   "text": "E eu, trezentos quilos de listra.",
+   "text_pt": "E eu, trezentos quilos de listra."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Feliz Natal! Meu lanche tá no URSO!",
+   "text_pt": "Feliz Natal! Meu lanche tá no URSO!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "O urso-de-kodiak macho chega a uns seiscentos e trinta quilos.",
+   "text_pt": "O urso-de-kodiak macho chega a uns seiscentos e trinta quilos."
+  },
+  {
+   "who": "bear",
+   "tone": "laughs, proud",
+   "text": "E dois terços do meu cardápio é salmão.",
+   "text_pt": "E dois terços do meu cardápio é salmão."
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs",
+   "text": "Só que ele vive só nas ilhas Kodiak, no Alasca.",
+   "text_pt": "Só que ele vive só nas ilhas Kodiak, no Alasca."
+  },
+  {
+   "who": "tiger",
+   "tone": "smug",
+   "text": "E eu na Rússia. Tchau.",
+   "text_pt": "E eu na Rússia. Tchau."
+  },
+  {
+   "who": "zip",
+   "tone": "whining",
+   "text": "Então ninguém ganha meu lanche?",
+   "text_pt": "Então ninguém ganha meu lanche?"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Calma. Na Rússia, o tigre encontra outro urso: o primo, urso-pardo.",
+   "text_pt": "Calma. Na Rússia, o tigre encontra outro urso: o primo, urso-pardo."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Tem tigre que caça urso. E urso grande que rouba a caça do tigre.",
+   "text_pt": "Tem tigre que caça urso. E urso grande que rouba a caça do tigre."
+  },
+  {
+   "who": "cousin",
+   "tone": "whispers, mischievously",
+   "text": "E o lanche do Zeca também.",
+   "text_pt": "E o lanche do Zeca também."
+  }
+ ],
+ "module": "cartoon/duels/qv09-urso-de-kodiak-vs-tigre.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "bear": "URSO-DE-KODIAK",
+  "tiger": "TIGRE",
+  "cousin": "URSO-PARDO (O PRIMO)"
+ }
+}

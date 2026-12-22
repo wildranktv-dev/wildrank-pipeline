@@ -1,0 +1,117 @@
+{
+ "slug": "qv10-tamandua-vs-onca",
+ "title": "Por que a onça pensa duas vezes antes de encarar um tamanduá-bandeira? #shorts",
+ "description_pt": "Tamanduá-bandeira vs onça: quem venceria? A onça pesa mais que o dobro. Mas o tamanduá fica de pé, se apoia no rabo e abre as garras.\n\nOs fatos:\n• O tamanduá-bandeira come até 30 mil formigas e cupins por dia, com uma língua de até cerca de 50 cm (BBC Wildlife).\n• Ameaçado, ele fica de pé, se apoia na cauda grande e usa as garras; mede de 1,8 a 2,4 m com a cauda e pesa de 27 a 45 kg (Smithsonian's National Zoo).\n• Com as garras, o tamanduá-bandeira pode afastar até pumas e onças (BBC Wildlife). A onça-pintada macho do Pantanal pesa, em média, 100 kg (Animal Diversity Web).\n• Pantanal, perto de Aquidauana (MS), set/2017: uma onça se aproximou de um tamanduá que bebia água, deitou atrás dele e não atacou. Um pesquisador sugere que ela estava de barriga cheia; outro atribui às garras (National Geographic Brasil).\n\nFontes: Smithsonian's National Zoo (tamanduá-bandeira); BBC Wildlife, \"facts about giant anteaters\"; Animal Diversity Web, Panthera onca; National Geographic Brasil, \"Tamanduá-bandeira encara onça no Pantanal – e nem se abala\" (2018).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "open-question",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto"
+ ],
+ "note": "Quem Venceria? #10 (25/12/2026 18:00, Natal). Personagem novo: tamanduá-bandeira (design_duel.anteater). exp: abertura-bicho, tipo (a) ameaça ('Chega mais. Eu dou um ABRAÇO.', de pé com as garras abertas). exp: duelo-curto (~90 palavras). Final: pergunta em aberto (os especialistas discordam) + o tamanduá limpa as formigas do lanche do Zeca. Sem fala ao público (a última foi no qv08).",
+ "sources": [
+  "Smithsonian's National Zoo & Conservation Biology Institute, giant anteater: 6-8 ft (1.8-2.4 m) including the tail, 60-100 lb (27-45 kg); 2-foot tongue; when threatened it rears up, steadies itself with its tail and uses its claws",
+  "BBC Wildlife (Discover Wildlife), facts about giant anteaters: up to 30,000 ants and termites a day; tongue up to 50 cm; rears up on the hind legs and swipes with the claws; can fight off pumas and jaguars",
+  "Animal Diversity Web, Panthera onca: Pantanal males average 100 kg",
+  "National Geographic Brasil (2018), 'Tamanduá-bandeira encara onça no Pantanal – e nem se abala': Aquidauana (MS), Sept 2017, a jaguar approached and lay behind a drinking anteater without attacking (photographer Luke Massey); Fernando Tortato: maybe it had a full belly; Charles Munn: because of the claws"
+ ],
+ "facts": [
+  "Giant anteaters eat up to 30,000 ants/termites a day, tongue up to ~50 cm (BBC Wildlife).",
+  "They rear up on the tail and use their claws; 27-45 kg (Smithsonian).",
+  "They can fight off pumas and jaguars (BBC Wildlife); Pantanal male jaguars average 100 kg (ADW).",
+  "2017 Pantanal: a jaguar lay down behind an anteater and did not attack; experts disagree why (Nat Geo Brasil)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "jaguar": {
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "speed": 1.06
+  },
+  "anteater": {
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "anteater",
+   "tone": "whispers, threatening",
+   "text": "Chega mais. Eu dou um ABRAÇO.",
+   "text_pt": "Chega mais. Eu dou um ABRAÇO."
+  },
+  {
+   "who": "jaguar",
+   "tone": "laughs, smug",
+   "text": "Abraço? Você come FORMIGA.",
+   "text_pt": "Abraço? Você come FORMIGA."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Trinta mil formigas e cupins por dia. Com uma língua de meio metro.",
+   "text_pt": "Trinta mil formigas e cupins por dia. Com uma língua de meio metro."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Lanche apostado na ONÇA! Ela pesa mais que o DOBRO!",
+   "text_pt": "Lanche apostado na ONÇA! Ela pesa mais que o DOBRO!"
+  },
+  {
+   "who": "anteater",
+   "tone": "calm, proud",
+   "text": "Mas eu fico de pé, me apoio no rabo... e tenho garras.",
+   "text_pt": "Mas eu fico de pé, me apoio no rabo... e tenho garras."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Garras que abrem cupinzeiro. E que podem afastar até onça e puma.",
+   "text_pt": "Garras que abrem cupinzeiro. E que podem afastar até onça e puma."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "No Pantanal, uma onça chegou pertinho de um tamanduá... e deitou pra olhar.",
+   "text_pt": "No Pantanal, uma onça chegou pertinho de um tamanduá... e deitou pra olhar."
+  },
+  {
+   "who": "jaguar",
+   "tone": "nervous, defensive",
+   "text": "Eu tava de barriga cheia, tá?",
+   "text_pt": "Eu tava de barriga cheia, tá?"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, amused",
+   "text": "Barriga cheia ou medo das garras? Os especialistas discordam.",
+   "text_pt": "Barriga cheia ou medo das garras? Os especialistas discordam."
+  },
+  {
+   "who": "anteater",
+   "tone": "cheerfully",
+   "text": "Zeca, seu lanche tá cheio de FORMIGA. Deixa comigo.",
+   "text_pt": "Zeca, seu lanche tá cheio de FORMIGA. Deixa comigo."
+  }
+ ],
+ "module": "cartoon/duels/qv10-tamandua-vs-onca.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "jaguar": "ONÇA",
+  "anteater": "TAMANDUÁ"
+ }
+}

@@ -1559,6 +1559,114 @@ def sheet3(out):
     surf.write_to_png(out)
 
 
+def anteater(c, x, yb, s, expr, seed, t=0.0, walk=False, stand=0.0, tongue=0.0, arms=None):
+    """Giant anteater / tamanduá-bandeira (qv10, 22/12/2026; side view, facing right): grey-brown coat, the black diagonal
+    band with white edges from the throat over the shoulder, pale front legs with a black wrist band, long curved front
+    claws (walks on its knuckles), a long tube snout with a tiny mouth at the tip, a huge bushy fan tail.
+    stand 0..1: rears up on the hind legs leaning on the tail (Smithsonian: its defensive pose), front arms open with the
+    claws out (arms 0..1 overrides how open). tongue 0..1: the long sticky tongue out of the snout tip. The mouth at the
+    snout tip opens with the voice (design_b.TALK) and the tongue flicks. expr: calm, smug, proud, angry, scared, happy."""
+    col, dk, pale, blk, wht = (0.5, 0.45, 0.4), (0.36, 0.32, 0.28), (0.88, 0.84, 0.76), (0.12, 0.11, 0.1), (0.97, 0.96, 0.92)
+    k_t = _tk()
+    ph = t * 9
+    bob = 6 * abs(math.sin(ph)) * s if walk and stand < 0.1 else 0
+    st = max(0.0, min(1.0, stand))
+    ao = st if arms is None else arms
+    # tail: a big fan of long hair behind, resting on the ground (it props the body when standing)
+    tx, ty = x - 170 * s, yb - 90 * s
+    fan = smooth([(tx + 20 * s, ty - 30 * s), (tx - 120 * s, ty - 130 * s - 40 * st * s), (tx - 250 * s, ty - 90 * s - 30 * st * s),
+                  (tx - 300 * s, ty + 20 * s), (tx - 260 * s, yb - 4 * s), (tx - 120 * s, yb - 2 * s), (tx + 20 * s, ty + 50 * s)], 6)
+    shape(c, fan, dk, LW, seed)
+    for j in range(7):
+        a0 = tx - (60 + 30 * j) * s
+        line(c, smooth([(a0, ty - (60 + 6 * j) * s), (a0 - 30 * s, ty - 20 * s), (a0 - 40 * s, ty + 40 * s)], 3, False), 2.4, seed + 1 + j, (0.28, 0.25, 0.22))
+    # hind legs (stay on the ground)
+    for k_, lx in enumerate((-120, -60)):
+        f = 26 * math.sin(ph + k_ * math.pi) * s if walk and st < 0.1 else 0
+        X = x + lx * s
+        shape(c, [(X - 30 * s, yb - 110 * s), (X + 30 * s, yb - 110 * s), (X + 26 * s + f, yb), (X - 30 * s + f, yb)], dk if k_ == 0 else col, LW, seed + 10 + k_)
+        for j in (-1, 0, 1):
+            shape(c, ell(X + f + j * 14 * s, yb - 5 * s, 8 * s, 6 * s, 8), (0.25, 0.22, 0.2), 1.6, seed + 12 + j)
+    # everything above the hips turns up around the hip when standing
+    hpx, hpy = x - 90 * s, yb - 100 * s - bob
+    c.save(); c.translate(hpx, hpy); c.rotate(-1.2 * st); c.translate(-hpx, -hpy)
+    Y = yb - bob
+    # front legs (back one first): knuckle-walking on the ground, or arms open with the claws out when standing
+    def front_leg(lx, side, sd):
+        if st < 0.5:
+            f = 30 * math.sin(ph + side * math.pi) * s if walk else 0
+            X = x + lx * s
+            shape(c, [(X - 30 * s, Y - 120 * s), (X + 30 * s, Y - 120 * s), (X + 30 * s + f, Y - 6 * s), (X - 26 * s + f, Y - 6 * s)], pale, LW, sd)
+            shape(c, [(X - 30 * s + f * 0.4, Y - 62 * s), (X + 30 * s + f * 0.4, Y - 62 * s), (X + 30 * s + f * 0.5, Y - 44 * s), (X - 28 * s + f * 0.5, Y - 44 * s)], blk, 1.6, sd + 1)
+            for j in range(3):  # claws folded under (knuckle walk)
+                line(c, smooth([(X + (-14 + 14 * j) * s + f, Y - 8 * s), (X + (-4 + 14 * j) * s + f, Y + 2 * s), (X + (-20 + 14 * j) * s + f, Y + 4 * s)], 3, False), 4 * s + 1, sd + 2 + j, (0.2, 0.18, 0.16))
+        else:  # arm reaching forward-up from the shoulder, claws spread like a hug
+            sx_, sy_ = x + 90 * s, Y - 150 * s
+            ang = -0.2 - 0.75 * ao + (0.4 if side else 0.0)  # local angle; the body frame is turned up by 1.2 rad
+            a = ang - 1.2
+            L = 170 * s
+            ex_, ey_ = sx_ + L * math.cos(a + 1.2), sy_ - L * math.sin(a + 1.2)
+            line(c, [(sx_, sy_), (ex_, ey_)], 52 * s, sd, INK); line(c, [(sx_, sy_), (ex_, ey_)], 44 * s, sd + 1, pale)
+            mx, my = sx_ + 0.62 * (ex_ - sx_), sy_ + 0.62 * (ey_ - sy_)
+            c.new_path(); c.set_source_rgb(*blk); c.arc(mx, my, 23 * s, 0, 7); c.fill()
+            for j in range(3):  # the long curved claws
+                b0 = a + 1.2 + (j - 1) * 0.35
+                pts = [(ex_, ey_), (ex_ + 50 * s * math.cos(b0), ey_ - 50 * s * math.sin(b0)), (ex_ + 70 * s * math.cos(b0 - 0.5), ey_ - 70 * s * math.sin(b0 - 0.5))]
+                line(c, smooth(pts, 3, False), 8 * s + 1.5, sd + 3 + j, (0.22, 0.2, 0.18))
+    front_leg(150, 1, seed + 20)
+    # body
+    body = smooth([(x - 190 * s, Y - 110 * s), (x - 170 * s, Y - 200 * s), (x - 40 * s, Y - 245 * s), (x + 110 * s, Y - 230 * s),
+                   (x + 200 * s, Y - 170 * s), (x + 190 * s, Y - 100 * s), (x + 40 * s, Y - 80 * s), (x - 120 * s, Y - 80 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 30)
+    C.soft(c, body, (0.2, 0.18, 0.16), 0.14)
+    # the black band with white edges, from the throat over the shoulder to the back
+    band = [(x + 190 * s, Y - 120 * s), (x + 150 * s, Y - 205 * s), (x - 10 * s, Y - 246 * s), (x - 60 * s, Y - 238 * s), (x + 110 * s, Y - 178 * s), (x + 160 * s, Y - 108 * s)]
+    shape(c, [(px + 6 * s, py - 8 * s) for px, py in band], wht, 1.5, seed + 31)
+    shape(c, band, blk, 1.8, seed + 32)
+    front_leg(100, 0, seed + 40)
+    # head: a small skull and a long tube snout to the right
+    hx, hy = x + 205 * s, Y - 175 * s
+    c.save(); c.translate(hx - 20 * s, hy); c.rotate(1.05 * st); c.translate(-(hx - 20 * s), -hy)  # the head stays level
+    droop = {"scared": 18, "calm": 6}.get(expr, 0) * s
+    snout = smooth([(hx - 30 * s, hy - 38 * s), (hx + 40 * s, hy - 34 * s), (hx + 200 * s, hy - 10 * s + droop), (hx + 214 * s, hy + 6 * s + droop),
+                    (hx + 200 * s, hy + 18 * s + droop), (hx + 40 * s, hy + 34 * s), (hx - 30 * s, hy + 30 * s)], 6)
+    shape(c, snout, col, LW + 0.4, seed + 50)
+    C.soft(c, snout, (0.2, 0.18, 0.16), 0.1)
+    shape(c, smooth([(hx - 8 * s, hy - 34 * s), (hx - 2 * s, hy - 62 * s), (hx + 18 * s, hy - 66 * s), (hx + 22 * s, hy - 34 * s)], 3), dk, LW, seed + 51)  # ear
+    tip = (hx + 212 * s, hy + 8 * s + droop)
+    mo = k_t
+    if mo or tongue > 0:
+        c.new_path(); c.set_source_rgb(0.45, 0.12, 0.14); c.save(); c.translate(*tip); c.scale(1, 0.5 + 0.9 * mo); c.arc(0, 0, 11 * s, 0, 7); c.restore(); c.fill()
+    tl_ = max(tongue, 0.35 * mo * (0.5 + 0.5 * math.sin(t * 30)))
+    if tl_ > 0.02:
+        L = 230 * s * tl_
+        pts = [tip, (tip[0] + L * 0.5, tip[1] + 14 * s * math.sin(t * 8)), (tip[0] + L, tip[1] + 30 * s * tl_)]
+        line(c, smooth(pts, 4, False), 9 * s + 2, seed + 52, INK); line(c, smooth(pts, 4, False), 7 * s, seed + 53, (0.86, 0.36, 0.48))
+    c.new_path(); c.set_source_rgb(*INK); c.arc(tip[0] - 4 * s, tip[1] - 6 * s, 4 * s, 0, 7); c.fill()  # nostril
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "angry": 0.3}.get(expr, 0.0)
+    eye(c, hx + 48 * s, hy - 10 * s, 15 * s, (0.6, 0.0) if expr != "scared" else (0.1, -0.2), lid, -0.25 if expr == "angry" else 0, bag=False, skin=col, seed=seed + 54, lw=LW, pupil=0.36)
+    if expr == "angry" or (st > 0.5 and expr != "scared"):
+        line(c, [(hx + 30 * s, hy - 34 * s), (hx + 66 * s, hy - 24 * s)], 4, seed + 55)
+    c.restore()
+    c.restore(); c.new_path()
+
+
+def sheet10(out):
+    """qv10 (22/12/2026): tamanduá-bandeira (anteater): walk, stand up (defence), tongue, talking."""
+    W, H = 2000, 1300
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — tamanduá-bandeira (qv10)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    for k, (e, kw, tk) in enumerate((("calm", {}, None), ("smug", {"walk": True, "t": 0.3}, None), ("proud", {"tongue": 1.0}, None),
+                                     ("angry", {"stand": 1.0}, None), ("proud", {"stand": 0.6}, 0.8), ("scared", {}, 0.7))):
+        px, py = 420 + (k % 3) * 600, 600 + (k // 3) * 600
+        B.TALK = tk
+        anteater(c, px, py, 0.62, e, 1 + 100 * k, **kw)
+        B.TALK = None
+        label(c, f"{e} {kw} talk={tk}", px, py + 36, 22)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -1577,4 +1685,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
