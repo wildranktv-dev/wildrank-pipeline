@@ -1,0 +1,134 @@
+{
+ "slug": "qv07-leao-vs-gorila",
+ "title": "Leão vs gorila: quem venceria? Eles nunca se encontram #shorts",
+ "description_pt": "Leão vs gorila: quem venceria? O \"rei da selva\" entrou na floresta errada, e o gorila respondeu no tambor.\n\nOs fatos:\n• Leão macho: 150 a 250 kg. Leões não vivem nas áreas de floresta tropical úmida da linha do Equador, onde vivem os gorilas (Smithsonian's National Zoo).\n• Gorila macho selvagem: cerca de 143 a 169 kg (BBC Wildlife).\n• O batuque no peito do gorila se ouve a mais de 1 km; quanto maior o gorila, mais grave o som, um sinal honesto do tamanho (Wright e colegas, Scientific Reports, 2021; Instituto Max Planck).\n• Na natureza, o leão pode descansar até 20–21 horas por dia (San Diego Zoo Wildlife Alliance).\n• Por isso não há briga para contar: savana de um lado, floresta do outro.\n\nFontes: Smithsonian's National Zoo (leão-africano); BBC Wildlife (gorilas); Scientific Reports 2021, \"Chest beats as an honest signal of body size in male mountain gorillas\"; San Diego Zoo Wildlife Alliance Library (comportamento do leão).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "never-meet",
+ "note": "Quem Venceria? #7 (24/12/2026 12:00). exp: abertura-bicho, tipo (a) susto/provocação (o gorila bate no peito na cara do leão: 'Tá perdido, GATINHO?'). Gags novos: o tambor do gorila como aviso honesto, o leão foge para dormir 20 h, o gorila fica com o lanche de banana do Zeca. Final: 'eles nunca se encontram'. Sem fala ao público. Título usa a fórmula 'A vs B: quem venceria?' (1ª vez desde o qv01; limite 1 em 4).",
+ "exp": [
+  "abertura-bicho"
+ ],
+ "sources": [
+  "Smithsonian's National Zoo & Conservation Biology Institute, African lion: males 330-550 lb (150-250 kg); lions are absent from equatorial areas dominated by moist tropical forest",
+  "BBC Wildlife (Discover Wildlife), gorilla facts: wild adult male gorillas weigh around 143-169 kg",
+  "Wright et al., Scientific Reports (2021), 'Chest beats as an honest signal of body size in male mountain gorillas'; Max Planck Society press release: chest beats can be heard over 1 km away; larger males produce lower peak frequencies",
+  "San Diego Zoo Wildlife Alliance Library, lion behavior: lions may rest up to 20-21 hours per day on average in the wild (Schaller 1972)"
+ ],
+ "facts": [
+  "Male lions 150-250 kg; lions are absent from moist tropical forest (Smithsonian).",
+  "Wild male gorillas ~143-169 kg (BBC Wildlife).",
+  "Gorilla chest beats heard over 1 km; bigger males = lower pitch (Sci Rep 2021).",
+  "Lions rest up to 20-21 h a day (SDZWA)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "lion": {
+   "voice_id": "29vD33N1CtxCmqQRPOHJ",
+   "speed": 1.04
+  },
+  "gorilla": {
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "speed": 1.04
+  }
+ },
+ "lines": [
+  {
+   "who": "gorilla",
+   "tone": "shouts, mischievously",
+   "text": "Tá perdido, GATINHO? Aqui é floresta.",
+   "text_pt": "Tá perdido, GATINHO? Aqui é floresta."
+  },
+  {
+   "who": "lion",
+   "tone": "offended, proud",
+   "text": "Gatinho? Eu sou o REI da selva!",
+   "text_pt": "Gatinho? Eu sou o REI da selva!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Isso! Meu lanche tá no REI DA SELVA!",
+   "text_pt": "Isso! Meu lanche tá no REI DA SELVA!"
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic, sighs",
+   "text": "Zeca, leão não vive em floresta tropical. Vive na savana.",
+   "text_pt": "Zeca, leão não vive em floresta tropical. Vive na savana."
+  },
+  {
+   "who": "lion",
+   "tone": "nervous, whispers",
+   "text": "Detalhe. Eu peso até duzentos e cinquenta quilos.",
+   "text_pt": "Detalhe. Eu peso até duzentos e cinquenta quilos."
+  },
+  {
+   "who": "gorilla",
+   "tone": "calm, smug",
+   "text": "Gorila selvagem: uns cento e cinquenta. Mas escuta o meu tambor.",
+   "text_pt": "Gorila selvagem: uns cento e cinquenta. Mas escuta o meu tambor."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "O batuque no peito de um gorila se ouve a mais de um quilômetro.",
+   "text_pt": "O batuque no peito de um gorila se ouve a mais de um quilômetro."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Quanto maior o gorila, mais grave o som. É um aviso honesto.",
+   "text_pt": "Quanto maior o gorila, mais grave o som. É um aviso honesto."
+  },
+  {
+   "who": "lion",
+   "tone": "laughs nervously, yawns",
+   "text": "Grave assim? Hehe... vou dormir. Durmo até vinte horas por dia.",
+   "text_pt": "Grave assim? Hehe... vou dormir. Durmo até vinte horas por dia."
+  },
+  {
+   "who": "zip",
+   "tone": "whining",
+   "text": "Corujão... e a BRIGA?",
+   "text_pt": "Corujão... e a BRIGA?"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, dramatically",
+   "text": "Não tem briga. Leão na savana, gorila na floresta. Eles nunca se encontram.",
+   "text_pt": "Não tem briga. Leão na savana, gorila na floresta. Eles nunca se encontram."
+  },
+  {
+   "who": "gorilla",
+   "tone": "cheerfully, mischievously",
+   "text": "Então esse lanche de banana fica comigo.",
+   "text_pt": "Então esse lanche de banana fica comigo."
+  },
+  {
+   "who": "zip",
+   "tone": "crying, shouts",
+   "text": "Nem teve BRIGA e eu perdi!",
+   "text_pt": "Nem teve BRIGA e eu perdi!"
+  }
+ ],
+ "module": "cartoon/duels/qv07-leao-vs-gorila.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "lion": "LEÃO",
+  "gorilla": "GORILA"
+ }
+}

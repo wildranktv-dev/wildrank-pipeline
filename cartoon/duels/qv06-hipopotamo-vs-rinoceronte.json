@@ -1,0 +1,134 @@
+{
+ "slug": "qv06-hipopotamo-vs-rinoceronte",
+ "title": "“Quem tá falando? Eu enxergo mal”: o rinoceronte encara o hipopótamo #shorts",
+ "description_pt": "Hipopótamo vs rinoceronte: quem venceria? Um abre a boca a 150 graus. O outro pesa 2.300 kg e quase não enxerga quem está na frente.\n\nOs fatos:\n• A mandíbula do hipopótamo abre cerca de 150 graus; o macho pesa em média 1.546 kg (San Diego Zoo Wildlife Alliance).\n• Rinoceronte-branco macho: cerca de 2.300 kg; enxerga mal e percebe melhor o que se mexe do que o que fica parado; o macho adulto pode correr a até 40 km/h (San Diego Zoo Wildlife Alliance).\n• Na reserva MalaMala, na região do Kruger (África do Sul), um guarda filmou à noite um hipopótamo seguindo um grupo de rinocerontes; eles se viraram e o expulsaram com os chifres. Ninguém se machucou (Latest Sightings).\n• Veredito do Corujão: em terra firme, o peso e a carga favorecem o rinoceronte; na água funda, o hipopótamo está em casa.\n\nFontes: San Diego Zoo Wildlife Alliance Library (fichas do hipopótamo e do rinoceronte-branco); Latest Sightings, \"Hippo learns valuable lesson from confronting rhinos\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "verdict",
+ "note": "Quem Venceria? #6 (23/12/2026 18:00). exp: abertura-bicho, tipo (b) o fato mais estranho (o hipopótamo abre a boca 150 graus na cara do rinoceronte). Gag novo: o rinoceronte não enxerga quem fala; o Zeca fica paradinho para ficar invisível e o rinoceronte, pastando, come o sanduíche de alface dele. Final: veredito terra x água. Sem fala ao público.",
+ "exp": [
+  "abertura-bicho"
+ ],
+ "sources": [
+  "San Diego Zoo Wildlife Alliance Library, hippopotamus fact sheet: jaws capable of a 150 degree gape; males 1,546 kg on average",
+  "San Diego Zoo Wildlife Alliance Library, white rhino: males c. 2,300 kg; poor eyesight, discerns a moving object more easily than a stationary one; adult males can charge up to 40 km/h",
+  "Latest Sightings, 'Hippo learns valuable lesson from confronting rhinos': MalaMala Game Reserve (Kruger area), at night a hippo followed grazing rhinos; they turned and chased it off with their horns; no injuries reported (head ranger Mike Kirkman)"
+ ],
+ "facts": [
+  "Hippo jaws gape about 150 degrees (SDZWA).",
+  "Male white rhinos ~2,300 kg, male hippos ~1,546 kg on average (SDZWA).",
+  "White rhinos see poorly and notice moving things more easily (SDZWA).",
+  "Rhinos charge up to 40 km/h (SDZWA).",
+  "MalaMala/Kruger: rhinos chased off a hippo at night, nobody hurt (Latest Sightings)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "rhino": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "speed": 1.12
+  },
+  "hippo": {
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "hippo",
+   "tone": "proud, mischievously",
+   "text": "Minha boca abre CENTO E CINQUENTA graus.",
+   "text_pt": "Minha boca abre CENTO E CINQUENTA graus."
+  },
+  {
+   "who": "rhino",
+   "tone": "confused, squinting",
+   "text": "Bonito. Mas... quem tá falando? Eu enxergo mal.",
+   "text_pt": "Bonito. Mas... quem tá falando? Eu enxergo mal."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Corujão, meu lanche tá no HIPOPÓTAMO! Boca grande ganha!",
+   "text_pt": "Corujão, meu lanche tá no HIPOPÓTAMO! Boca grande ganha!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "O rinoceronte-branco enxerga mal mesmo. Vê melhor o que se mexe.",
+   "text_pt": "O rinoceronte-branco enxerga mal mesmo. Vê melhor o que se mexe."
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, mischievously",
+   "text": "Então fica paradinho, hipopótamo. Psiu...",
+   "text_pt": "Então fica paradinho, hipopótamo. Psiu..."
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Só que ele pesa uns dois mil e trezentos quilos. O hipopótamo, uns mil e quinhentos.",
+   "text_pt": "Só que ele pesa uns dois mil e trezentos quilos. O hipopótamo, uns mil e quinhentos."
+  },
+  {
+   "who": "rhino",
+   "tone": "shouts, angry",
+   "text": "E eu corro a QUARENTA por hora!",
+   "text_pt": "E eu corro a QUARENTA por hora!"
+  },
+  {
+   "who": "hippo",
+   "tone": "nervous, laughs",
+   "text": "Quarenta? Hã... lá na água eu te espero.",
+   "text_pt": "Quarenta? Hã... lá na água eu te espero."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Perto do Kruger, filmaram um hipopótamo perseguindo rinocerontes de noite.",
+   "text_pt": "Perto do Kruger, filmaram um hipopótamo perseguindo rinocerontes de noite."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "E aí? E AÍ?!",
+   "text_pt": "E aí? E AÍ?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, amused",
+   "text": "Os rinocerontes viraram e expulsaram ele. Ninguém se machucou.",
+   "text_pt": "Os rinocerontes viraram e expulsaram ele. Ninguém se machucou."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Na terra: rinoceronte. Na água funda, o hipopótamo manda.",
+   "text_pt": "Na terra: rinoceronte. Na água funda, o hipopótamo manda."
+  },
+  {
+   "who": "zip",
+   "tone": "whining, shouts",
+   "text": "Fiquei PARADINHO... e ele comeu meu sanduíche de alface!",
+   "text_pt": "Fiquei PARADINHO... e ele comeu meu sanduíche de alface!"
+  }
+ ],
+ "module": "cartoon/duels/qv06-hipopotamo-vs-rinoceronte.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "rhino": "RINOCERONTE",
+  "hippo": "HIPOPÓTAMO"
+ }
+}
