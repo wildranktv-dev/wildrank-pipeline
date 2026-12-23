@@ -72,3 +72,9 @@
 
 
 - 21/12/2026 (Quem Venceria?): capa nova em português publicada; as 8 playlists antigas em inglês ficaram PRIVADAS (Studio > playlist > https://studio.youtube.com/playlist/<id>/edit > Visibilidade > Privada > Guardar). Playlists novas em português ficam para a produção.
+
+## 2026-12-23 17:25 — Geladeira: playlist "Coisas que só acontecem na casa da vó" (agente de Insights, com o "sim" do dono na conversa)
+- Criada no Studio (pública, ordem por data): ventilador, sacola de sacolas, carregador, sofá de plástico, lata de biscoito, controle remoto.
+  Descrição com "casa da vó", #casadavó #humor. Nova seção "Playlist única" na página inicial (publicada; ficou no fim do esquema,
+  o arrastar não funcionou pela automação — subir para depois da Ceia manualmente se quiser).
+- Pendente: "Férias na casa da vó" em 25/12, quando sair o capítulo 1.

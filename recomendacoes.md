@@ -55,7 +55,8 @@ só 5,5% do tempo vem de inscritos.** A curva de 7 dias cai desde o pico do vent
 - Teste `exp: disputa-as-21`: em 26/12 e 28/12 o avulso de netos em disputa vai às 21:00; continuam 3 por dia.
 - Não usar a premissa novela/TV de novo por enquanto.
 - Playlist "Coisas que só acontecem na casa da vó" (ventilador, sacola, sofá de plástico, controle, lata de biscoito, carregador)
-  — ainda não feita (precisa do Chrome do dono com escrita).
+  — **feita em 23/12 17:2x** com o "sim" do dono (pública, 6 vídeos, + seção na página inicial; a seção ficou no fim da página:
+  arrastar para cima no Studio não funcionou pela automação). Próximos avulsos desse tipo entram nela.
 - Títulos únicos, estrutura nunca repetida; 1º comentário sem a mesma frase-modelo em 2 seguidos (aplicado em 24/12).
 - Gancho para o próximo capítulo nos capítulos do arco (depois da piada, item 2); fala ao público no máximo 1 em 3.
 ### Previsões registradas

@@ -44,3 +44,9 @@ Nada novo. Só informação: a regra que você pediu em 22/12 (gente abrindo) j�
 
 ## Pendências
 - Playlists "Férias na casa da vó" e "Coisas que só acontecem na casa da vó": precisam de uma sessão com Chrome e escrita no Studio.
+
+## Atualização 17:25 (com o "sim" do dono na conversa)
+- Criada a playlist pública **"Coisas que só acontecem na casa da vó"** com 6 episódios (ventilador, sacola, carregador, sofá de
+  plástico, lata de biscoito, controle remoto) e adicionada como seção na página inicial do canal (publicada). A seção ficou no
+  fim da página: o arrastar para cima não funcionou pela automação.
+- Continua pendente: playlist "Férias na casa da vó" em 25/12, com o capítulo 1.
