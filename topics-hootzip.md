@@ -87,6 +87,8 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] qv08 Guarda-costas do Pantanal ("Você chamaria a onça, a sucuri ou o jacaré pra te proteger no Pantanal?") — 24/12 18:00 (formato extra; abre: o final primeiro, a sucuri aceita o emprego; final: pergunta ao público pelo Corujão; 57 s; exp: abertura-bicho)
 - [x] qv09 Urso-de-kodiak vs Tigre ("Urso-de-kodiak vs tigre-siberiano: quem resolve é o primo do urso") — 25/12 12:00 (abre: fato estranho, o kodiak de pé ao lado da régua de 3 m; final: reviravolta, o primo urso-pardo leva o lanche do Zeca; 42 s; exp: abertura-bicho, duelo-curto)
 - [x] qv10 Tamanduá vs Onça ("Por que a onça pensa duas vezes antes de encarar um tamanduá-bandeira?") — 25/12 18:00 (abre: ameaça, o tamanduá de pé com as garras abertas; final: pergunta em aberto + o tamanduá limpa as formigas do lanche; 43 s; exp: abertura-bicho, duelo-curto)
+- [x] qv11 Sucuri vs Jacaré ("Dois pares de olhos no rio. Um deles não era do jacaré") — 26/12 12:00 (abre: susto, só os olhos dos dois no rio e a sucuri sussurra; gags: olhos no topo, "o grandão é o macho?" -> a fêmea, o cardápio; final: reviravolta, a sucuri só come a cada poucas semanas e o jacaré de folga pega o lanche; 50 s; sem onça porque o longo das 16:00 é sobre a onça; exp: abertura-bicho, duelo-curto)
+- [x] qv12 Orca vs Cachalote ("35 orcas contra 9 cachalotes: a defesa em forma de flor") — 26/12 18:00 (desenho novo do cachalote; abre: fato estranho, a cabeça é 1/3 do corpo e a orca mede com fita; Califórnia 1997, formação margarida vista de cima; final: veredito "em bando, as orcas" + o Zeca quer o meio da margarida, "Eu SOU filhote!"; 53 s; exp: abertura-bicho, duelo-curto)
 
 ## Formato extra "Quem você escolheria?" (dono 21/12/2026: aprovado; 1 em cada 4 episódios)
 - [x] Guarda-costas do Pantanal: onça, sucuri ou jacaré? — qv08, 24/12 18:00 (1º "Quem você escolheria?"; tamanduá-bandeira fica para quando tiver desenho)
@@ -110,9 +112,9 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [x] Leão vs gorila — insights — qv07, 24/12 12:00 (2º em "leão vs" e 1º em "gorila vs")
 - [ ] Ariranhas vs onça — insights (o grupo contra uma; registro do UOL; está no que o YouTube completa)
 - [ ] Onça vs leão — insights (4,2 mi; nunca se encontram: dizer isso)
-- [ ] Sucuri vs jacaré — insights (1º em "sucuri vs")
+- [x] Sucuri vs jacaré — insights — qv11, 26/12 12:00 (1º em "sucuri vs")
 - [x] Urso-de-kodiak vs tigre-siberiano — insights — qv09, 25/12 12:00 (nunca se encontram; o primo urso-pardo da Rússia, sim: Panthera)
-- [ ] Orca vs cachalote — insights (1º em "orca vs")
+- [x] Orca vs cachalote — insights — qv12, 26/12 18:00 (1º em "orca vs"; Pitman et al. 2001)
 - [ ] Tigre, leão ou onça: quem você chamaria? — insights 22/12 ("Tigre, leão ou onça: qual é o mais perigoso?" 2,9 mi, 37x) — formato "Quem você escolheria?"; dia sem outro episódio de onça
 - [ ] Formigas vs cobra — insights 22/12 ("Até as cobras têm medo de formiga" 1,6 mi, 18x): formiga-de-correição ou lava-pés; o pequeno vence o grande, com fonte
 - [ ] Bando de jacarés vs crocodilo — insights 22/12 ("20 jacarés contra um crocodilo" 1,6 mi, >100x): só tamanho/força, sem violência gráfica

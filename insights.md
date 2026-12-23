@@ -993,3 +993,8 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Decisão: mantém gente disputando na 1ª fala e o `exp: quadro-que-se-explica` (campo "primeiro_quadro" no JSON, conferido
   sem som no QA). 24/12: 12:00 papel de presente (neta x neto, Presente novo), 18:00 final da Ceia (neto x neta pela coxa),
   21:00 pudim antes da meia-noite (no horário real do episódio). Título sem contar o final nos 3.
+
+### Quem Venceria? — produção 2026-12-23 09:34 (decisão)
+- Números (hootzip_velocity.csv, 07:00 UTC 23/12): qv01 Onça vs jacaré 1.105 views em 39 h (28/h); qv02 Urso-polar vs hipopótamo 139 em 36 h (3,8/h); qv03 Onça vs sucuri 408 em 21 h (19/h); qv04 Leão vs tigre 186 em 15 h (12/h; não travou, o 0 das 19:20 era atraso de contagem). Nenhum com 48 h ainda.
+- Studio (22/12): qv03, em que o bicho abre, 51,8% "continuaram a ver" x 36,9% (qv01) x 11,4% (qv02).
+- Decisão: continuar com a abertura por bicho (tipos alternados) e os pares com demanda comprovada; sem onça em 26/12 porque o longo das 16:00 é sobre a onça (onça no máximo 1 por dia). Duelo curto com ~105 palavras deu 50–53 s, dentro dos 45–55 s (com ~90 palavras ficou em 42–43 s): ~105 palavras é o tamanho certo. Leitura de 48 h do qv03/qv04 em 24/12 decide se o par estrangeiro (qv04) segura tanto quanto o brasileiro.

@@ -82,9 +82,9 @@ O qv03 é o melhor "continuaram a ver" da história do canal (o recorde antigo e
    até agora: usar 1 em cada 3. Confirmar com 48 h em 24/12 (qv03/qv04) antes de virar regra. **Aplicado em 21–22/12** (qv03–qv10).
 2. **Bicho brasileiro no 1º quadro e no título.** O par estrangeiro (urso-polar x hipopótamo) teve 88,6% de "ignoraram"; o par do
    Pantanal, 63,1%, e o 2º do Pantanal, 48,3%. Para pares sem bicho brasileiro (kodiak x tigre, orca x tubarão), o 1º quadro tem
-   que ser a ação mais estranha/forte do vídeo, nunca os dois parados lado a lado.
+   que ser a ação mais estranha/forte do vídeo, nunca os dois parados lado a lado. **Aplicado em 23/12** (qv12: a orca mede a cabeça do cachalote com fita no 1º quadro).
 3. **Duelo curto a partir de 25/12** (`exp: duelo-curto`, ~100 palavras, 45–55 s): mantém. A duração média do qv03 (36 s, 57%)
-   sugere que ~45–50 s é o tamanho que o público assiste inteiro. **Aplicado em 22/12** (qv09, qv10).
+   sugere que ~45–50 s é o tamanho que o público assiste inteiro. **Aplicado em 22/12** (qv09, qv10) **e 23/12** (qv11, qv12: ~105 palavras = 50–53 s).
 4. **Fila nova com demanda (Investigação, 22/12; acrescentada em topics-hootzip.md marcada "insights")**, cada fato com fonte:
    - "Tigre, leão ou onça: qual é o mais perigoso?" (2,9 mi, 37x) → formato "Quem você escolheria?" com os três; dia sem outro episódio de onça.
    - Formigas x cobra ("Até as cobras têm medo de formiga", 1,6 mi, 18x) → formiga-de-correição/lava-pés vs cobra: o pequeno que vence o grande.
