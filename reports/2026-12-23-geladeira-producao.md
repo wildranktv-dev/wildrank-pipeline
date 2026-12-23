@@ -53,3 +53,8 @@ fecha o conflito e já abre a próxima (gancho das férias) e episódio publicad
 ## Para o dono
 - Nada bloqueado.
 - Confirmação opcional: o Presente (nº 62 na Biblioteca) é uma caixa vermelha de papel amassado com fitas velhas e laço torto; voz de senhor ranzinza.
+
+## Atualização 23/12, noite — "pode fazer" do dono ("tudo")
+- Coletânea da Ceia (roda 24/12 10:20): o prompt já estava corrigido (versões ep54b/ep57b, parte 10 de fora com cena-ponte, título "A Ceia da Vó — o arco completo", 3 miniaturas). Nada a mudar.
+- Miniaturas em teste: os prompts dos dois vídeos longos semanais (Quem Venceria? quinta, Geladeira sexta) agora pedem as 3 miniaturas (_thumb_a/b/c) e o teste no Studio; o da Geladeira também diz que nenhum Short entra em dois vídeos longos (27/12 sem capítulos da Ceia).
+- Playlist "Férias na casa da vó": esta sessão não tem o Chrome do dono. A aprovação ficou registrada em recomendacoes.md para a primeira sessão com Chrome criar a playlist quando o capítulo 1 sair (25/12).
