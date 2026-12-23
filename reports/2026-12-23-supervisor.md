@@ -58,3 +58,8 @@ descrição, 1º comentário e tags; só a hora mudou). O resto está em ordem: 
    está e o Supervisor confere o status todo dia.
 2. (Opcional) Autorizar a atualização do prompt da produção do Quem Venceria? para dizer "45–55 s, ~100–105 palavras" em vez de
    "~90 palavras" e citar o bloco de 23/12 (pré-históricos). Hoje vale o CLAUDE.md, então não é urgente.
+
+## Atualização 20:19
+- **qv06 PUBLICADO às 20:15** (Metricool status PUBLISHED, https://www.youtube.com/shorts/mm8z1GNUyfM). Saiu 2h15 depois do horário
+  das 18:00 por causa do erro de cota; nenhum outro post foi afetado. A produção de amanhã só confere que ele aparece público no
+  hootzip_velocity.csv (o 1º número dele vale como "publicado 20:15", não 18:00, na comparação de velocidade).
