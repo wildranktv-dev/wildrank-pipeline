@@ -45,7 +45,8 @@ só 5,5% do tempo vem de inscritos.** A curva de 7 dias cai desde o pico do vent
    variada. Aplicado no gancho da Ceia 13; vale para os capítulos a partir de 25/12.
 7. **Continua: playlist "Férias na casa da vó"** quando o capítulo 1 sair (25/12), descrição "Todo dia às 18h um capítulo das
    férias dos netos na casa da vó: dormir na sala, almoço que não acaba...". Precisa do Chrome com escrita: pendente
-   (este agente é só leitura).
+   (este agente é só leitura). **Dono aprovou em 23/12/2026 ("pode fazer", "tudo"): a primeira sessão com o Chrome do dono
+   cria a playlist (só criar e pôr os capítulos; nada mais no Studio).**
 8. **Continua: o capítulo da noite do Arco 2 (27/12) pode abrir com susto engraçado** que vira riso; nada de terror.
 #### Pendentes de antes (continuam valendo)
 - Dono, 22/12 13:43: pessoa nas 2 primeiras falas e no 1º quadro, de preferência duas em disputa; no máximo 4 vozes; capítulo que
