@@ -55,9 +55,10 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > mesmo canal (conteúdo reutilizado/"não autêntico"). Ex.: os 13 capítulos da Ceia estão no longo de 25/12; o longo de
 > domingo 27/12 ("Natal na casa da vó") usa só episódios de Natal que NÃO são capítulos da Ceia + cenas novas; se não
 > houver material para 8 min, a tarefa escolhe outro tema da lista e diz no relatório.
-> (3) **Duelos, tamanho:** até 24/12, 60–70 s e até ~115 palavras faladas; a partir de 25/12, 45–55 s e até ~90 palavras
-> (`exp: duelo-curto`, decisão do dono 21/12 17:31). Se as vozes saírem mais rápidas e o duelo ficar curto, não refazer a
-> voz (nunca pagar TTS duas vezes): registrar no relatório.
+> (3) **Duelos, tamanho:** até 24/12, 60–70 s; a partir de 25/12, 45–55 s (`exp: duelo-curto`, decisão do dono 21/12
+> 17:31). **Quem manda é a DURAÇÃO** (esclarecido em 23/12 com o "pode seguir" do dono): as palavras são só estimativa; com
+> as vozes de hoje ~100–105 palavras dão 50–53 s (~90 palavras dariam 42–43 s, curto demais). Se o duelo sair fora da faixa,
+> não refazer a voz (nunca pagar TTS duas vezes): registrar no relatório e ajustar o próximo roteiro.
 
 > **CANAL BRASILEIRO (dono, 21/12/2026 12:32; "pode seguir" 12:37):** o Hoot & Zip deixa de ser em inglês e vira um canal
 > BRASILEIRO como a Geladeira da Vó. Nome novo **"Quem Venceria?"** (recomendado e aceito; o dono pode trocar). Duelos de
@@ -454,6 +455,10 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 
 # HISTÓRICO — regras antigas que NÃO valem mais (só registro; não seguir)
+
+## Trocado pelo Caça-falhas em 23/12/2026 (com o "pode seguir" do dono)
+> Bloco "REVISOR DE REGRAS 22/12/2026", item 3 (antes): "até 24/12, 60–70 s e até ~115 palavras faladas; a partir de 25/12,
+> 45–55 s e até ~90 palavras". Agora a duração manda e as palavras são só estimativa.
 
 ## Trocados pelo Revisor de regras em 22/12/2026
 > Content rules (antes): "Quem Venceria?: hero names only in text, never drawn, with "Not affiliated..." when used" (em

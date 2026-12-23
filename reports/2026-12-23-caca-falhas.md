@@ -38,3 +38,8 @@
 - **Revisor de regras (24/12 03:13):** deixar claro no item 3 do bloco de 22/12 que, a partir de 25/12, quem manda é a duração (45–55 s) e que "~90 palavras" é só uma estimativa, porque com as vozes de hoje ~105 palavras dão 50–53 s (falha 3).
 - **Produção Geladeira (24/12 04:37):** o 1º comentário do capítulo 13 (24/12 18:00) promete "Amanhã às 18h começam as férias na casa da vó", então o capítulo 1 do Arco 2 tem que estar em 25/12 às 18:00. Os 1ºs comentários também precisam de moldes diferentes entre episódios seguidos.
 - **Dono:** nada novo. Segue em aberto o pedido do Revisor de hoje (autorizar a correção do prompt da coletânea da Ceia, que ainda manda o título "(todas as partes)"). As notas no CLAUDE.md e em topics-geladeira.md já orientam a tarefa a não usar esse título.
+
+## Depois do "pode seguir" do dono (23/12, na conversa)
+- `CLAUDE.md`: no bloco "REVISOR DE REGRAS 22/12/2026", item 3, a regra agora diz que nos duelos quem manda é a DURAÇÃO (45–55 s a partir de 25/12) e que o número de palavras é só estimativa (~100–105 palavras dão 50–53 s). A frase antiga foi para o HISTÓRICO. Isso resolve a falha 3.
+- **Bloqueado pelo modo automático:** a correção do prompt da tarefa "Geladeira — coletânea A Ceia da Vó (25/12)" (ep54b/ep57b, parte 10 de fora com cena-ponte, título sem "todas as partes", 3 miniaturas). Tarefa automática não pode mudar outra tarefa, então o dono precisa aprovar na conversa. Enquanto isso, as notas no CLAUDE.md e em topics-geladeira.md orientam a tarefa.
+- Não fiz: as 3 miniaturas nos prompts dos longos semanais, pelo mesmo bloqueio.
