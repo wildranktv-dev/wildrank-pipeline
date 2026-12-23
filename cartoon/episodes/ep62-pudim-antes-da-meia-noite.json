@@ -63,9 +63,7 @@
     "alvo": "pudim"
    },
    "shot": {
-    "cam": "two",
-    "on": "neta",
-    "on2": "neto",
+    "cam": "wide",
     "move": "push"
    }
   },
@@ -74,9 +72,8 @@
    "tone": "whispers, mischievously",
    "text": "Uma colherada SÓ. Você vigia a vó, eu vou.",
    "shot": {
-    "cam": "two",
+    "cam": "close",
     "on": "neto",
-    "on2": "pudim",
     "move": "push"
    },
    "acao": {
@@ -101,10 +98,11 @@
    "tone": "whispers, mischievously",
    "text": "Só a beiradinha... ninguém vai perceber.",
    "shot": {
-    "cam": "two",
-    "on": "neto",
-    "on2": "pudim",
-    "move": "push"
+    "cam": "wide",
+    "move": "push",
+    "react": {
+     "pudim": "scared"
+    }
    }
   },
   {
@@ -162,8 +160,9 @@
    "tone": "laughs, mischievously",
    "text": "Tava mesmo. Desde as SEIS da tarde... e a colher tá no bolso do SEU avental, vó.",
    "shot": {
-    "cam": "close",
+    "cam": "two",
     "on": "pudim",
+    "on2": "vo",
     "move": "push",
     "react": {
      "vo": "nervous",
