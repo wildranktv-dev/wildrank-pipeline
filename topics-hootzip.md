@@ -94,6 +94,8 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [ ] Quantas pessoas para vencer um gorila no cabo de guerra?
 ## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
 - [ ] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz)
+  > Revisor 23/12/2026: gerar 3 miniaturas `<slug>_thumb_a/b/c.jpg` 1280x720 (CLAUDE.md MINIATURA EM TESTE; a `_thumb_a` vai no
+  > Metricool) e, sem Chrome, dizer no relatório que o "Testar e comparar" fica para o agente de Insights do QV no mesmo dia.
 - [ ] 02/01: "Torneio: 8 animais brasileiros, quem vence?"
 ## Insights 21/12 — duelos com demanda comprovada (priorizar; ordem revista às 17:20)
 Fontes: Studio > Investigação e o que o YouTube completa em português ("onça vs": jacaré, javali, pitbull, sucuri, tigre, leão...;

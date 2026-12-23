@@ -32,6 +32,7 @@ nunca apagar entradas antigas.
   adicionais; anúncios só no nível completo.
 
 ## Registro
+- 23/12/2026 (Revisor de regras, 03:13) — buscas: políticas/YPP de dezembro, rótulos de IA e conteúdo não autêntico, mudanças anunciadas para jan–fev/2027. NADA NOVO: só reaparecem a atualização de conteúdo não autêntico (16/07/2026, TechRepublic 21/07) e o YPP de 01/02/2027 (The Tech Outlook 16/12: Premium Lite, 10 mi de views de Shorts/90 d para o pool, 8.000 h/365 d ou 20 mi/90 d, regras de canal ativo, prazo de 31/01/2027 do módulo de comércio), tudo já registrado. Risco novo: nenhum. Sino do Studio não conferido (sem Chrome).
 - 22/12/2026 (Revisor de regras, 03:13) — buscas: atualizações de política de dezembro/2026, YPP 2027/Shorts, rótulos de IA e conteúdo não autêntico, made for kids. NADA NOVO nos últimos 7 dias nem anúncio novo para os próximos 90 dias além do já registrado (01/02/2027 YPP novo; 31/01/2027 termos para parceiros; música 100% IA fora da receita de assinaturas desde dez/2026; rótulos automáticos só para fotorrealista). Fontes: Central de Ajuda "YouTube policy updates", blog do YouTube (YPP 2027), iTechPost 07/12 (música IA), Variety/KTVU (rótulos de IA). Risco novo: nenhum. Sino do Studio não conferido (sem Chrome).
 - 21/12/2026 (Hoot & Zip) — busca rápida: nenhuma mudança do YouTube nos últimos 7 dias que afete Shorts, animação com IA ou faixas de áudio (Reaction9, dez/2026, só repete a contagem de
   views desde o primeiro quadro nos vídeos longos, valendo desde ago/2026). Nenhum ajuste. Sino do Studio não conferido (sem Chrome).

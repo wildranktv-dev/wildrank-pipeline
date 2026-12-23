@@ -19,6 +19,20 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > Já aplicado: Ceia partes 11 e 12 reescritas (ep54b, ep57b: vó/netos/Tia na cozinha) e trocadas no Metricool.
 > Episódio com menos de 1 mil views em 24 h que repete esses erros: avisar o dono no relatório (não tirar do ar sem ele).
 
+> **REVISOR DE REGRAS 23/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Campo `"detalhes"` (bloco ABERTURA COM GENTE, itens 4 e 5):** todo episódio novo da Geladeira lista no JSON os
+> detalhes de piada/objetos da premissa, ex. `"detalhes": ["peru", "etiqueta"]`. `cartoon/variety_check.py` dá FAIL quando
+> um detalhe se repete num dos 2 episódios anteriores (o lote do dia) e só AVISA quando a lista falta: para a produção, a
+> lista é OBRIGATÓRIA (sem ela a regra 4 não é checada). Nunca renderizar FAIL.
+> (2) **Vídeo longo e miniaturas valem também para as tarefas antigas:** a coletânea da Ceia (24/12 -> 25/12 16:00) e o 1º
+> longo do Quem Venceria? (24/12 -> 26/12 16:00) seguem a MINIATURA EM TESTE (3 miniaturas `_thumb_a/b/c.jpg`), mesmo que o
+> prompt delas fale de "a thumbnail"; a coletânea usa ep54b/ep57b e deixa a parte 10 (ep51, privada) de fora (nota "Versões
+> certas" em topics-geladeira.md), e por isso o título NÃO pode dizer "todas as partes" (honestidade: o título só promete o
+> que o vídeo entrega); "A Ceia da Vó — o arco completo" serve, porque a cena-ponte nova cobre a parte 10. O longo semanal da
+> Geladeira (sex -> dom 27/12) não usa nenhum capítulo da Ceia (item 2 do bloco de 22/12).
+> (3) **1º comentário também varia (TÍTULOS E FORMATO, item 5):** a pergunta fixada não repete a mesma frase-modelo em 2
+> episódios seguidos do canal (ex.: "Se X e Y se encontrassem, em quem você apostava, e por quê?" já saiu em qv07 e qv09).
+
 > **REVISOR DE REGRAS 22/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Prompt x CLAUDE.md:** quando o prompt de uma tarefa agendada disser outra coisa que um bloco datado deste arquivo,
 > vale ESTE arquivo (ordem de prioridade acima) e a divergência vai no relatório (tarefa automática não muda outra tarefa
