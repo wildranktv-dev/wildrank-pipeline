@@ -36,3 +36,10 @@ partes 11 e 12 e a parte 10, que está privada.
 ## Precisa do dono:
 1. (Opcional) Autorizar a correção do prompt da tarefa "Geladeira — coletânea A Ceia da Vó (25/12)", que roda amanhã às 10:20, para usar as partes 11 e 12 refeitas (ep54b e ep57b) e deixar de fora a parte 10, que está privada. O modo automático bloqueou a alteração feita por mim. A nota em topics-geladeira.md já orienta a tarefa, então isso é só reforço.
 2. (Opcional, já apontado pelo Caça-falhas) Amanhã, 23/12, saem dois episódios seguidos com "peru contra peru" (18:00 Ceia parte 12 e 21:00 Vó Raiz x Vó Moderna parte 1). Deixar assim ou trocar? Trocar custa voz nova.
+
+## Atualização 23/12/2026 — o dono respondeu "pode seguir"
+- Prompt da tarefa "Geladeira — coletânea A Ceia da Vó (25/12)" CORRIGIDO (update_trigger, 23/12 17:41 BRT): usa ep54b
+  (parte 11) e ep57b (parte 12); a parte 10 (ep51, privada) fica de fora e é coberta por uma cena-ponte nova; 12 capítulos
+  bastam; lê a nota "Versões certas" em topics-geladeira.md e os relatórios dos últimos 3 dias; gera também as 3 miniaturas
+  do teste (MINIATURA EM TESTE) e escreve reports/<data>-geladeira-longo.md. Roda em 24/12 10:20, sem outra mudança.
+- Item 1 de "Precisa do dono" resolvido. Continua opcional só o item 2 ("peru x peru" em 23/12).
