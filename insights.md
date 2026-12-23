@@ -981,3 +981,15 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Continuaram a ver: qv03 Onça vs sucuri (bicho abre: a sucuri cai do galho) **51,8%** em 5 h, 57% assistido, 59 ativas; qv01 Onça vs jacaré (Zeca abre) 36,9%, ~33% assistido, 1,0 mil views, 416 ativas, +1 inscrito; qv02 Urso-polar vs hipopótamo (Zeca abre, par estrangeiro) 11,4%, 124 views. Recorde antigo do canal: 25,7%.
 - Canal: 29 inscritos; 28 d (até 21/12) 27,4 mil views, +28; público ainda estrangeiro nos 28 d (EUA 11,1%), 99,8% novos.
 - **Decisão (Insights):** `exp: abertura-bicho` segue em todos os duelos (pista forte, falta 48 h); o susto no 1º quadro 1 em cada 3; bicho brasileiro no 1º quadro sempre que o par tiver um; par estrangeiro abre com a ação mais forte. Horários iguais. Fila ganha 4 temas da Investigação (tigre/leão/onça, formigas x cobra, jacarés x crocodilo, humano x onça). Bichos pré-históricos vão ao dono.
+
+## Geladeira da Vó — 2026-12-23 (produção: ep60–62 para 24/12)
+- Números (geladeira_velocity 03:30 e Metricool): inscritos 152 -> 158. Topo continua: ventilador (índice 48 h 10,4), novela
+  (9,1), sacola (6,3). Fundo recente: pão de ontem (0,68), liquidificador (0,76) — só objetos. Pisca-pisca (neto x neta) fechou
+  24 h em 2.294 (índice 1,42, acima da mediana). Sem 48 h ainda: ep55 (1.130 em 15 h, lento; título contava o final), Ceia 11
+  refeita com netos+vó na abertura (1.500 em 9,4 h, o ritmo mais rápido de um capítulo desde a parte 1), ep56 "senta aí"
+  (Tia x vó, 1.132 em 6,4 h).
+- Leitura: os 3 episódios refeitos/escritos sob a regra ABERTURA COM GENTE estão no ritmo de cima nas primeiras horas
+  (pista, não veredito; ler com 48 h em 24–25/12). `exp: dois-na-disputa` = 2 de 4 acima da mediana (ventilador, pisca), 1 lento (ep55), 1 sem dado (ep58).
+- Decisão: mantém gente disputando na 1ª fala e o `exp: quadro-que-se-explica` (campo "primeiro_quadro" no JSON, conferido
+  sem som no QA). 24/12: 12:00 papel de presente (neta x neto, Presente novo), 18:00 final da Ceia (neto x neta pela coxa),
+  21:00 pudim antes da meia-noite (no horário real do episódio). Título sem contar o final nos 3.

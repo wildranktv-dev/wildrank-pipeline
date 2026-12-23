@@ -18,7 +18,7 @@
   "QUER A COXA:"
  ],
  "card": {
-  "text": "AMANHÃ: FÉRIAS NA CASA DA VÓ"
+  "text": "AMANHÃ: AS FÉRIAS"
  },
  "cast": {
   "mesa": {
@@ -27,13 +27,13 @@
   "peru": {
    "at": "sobre_mesa",
    "dx": -0.2,
-   "size": 0.44
+   "size": 0.5
   },
   "peru2": {
    "at": "sobre_mesa",
    "dx": 0.45,
    "dz": 0.04,
-   "size": 0.4
+   "size": 0.34
   },
   "neta": {
    "at": "l",
@@ -75,9 +75,7 @@
     "alvo": "peru"
    },
    "shot": {
-    "cam": "two",
-    "on": "neto",
-    "on2": "neta",
+    "cam": "wide",
     "move": "push"
    }
   },

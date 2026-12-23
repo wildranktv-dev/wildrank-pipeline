@@ -20,25 +20,25 @@ ontem (65% ou mais) está falhando. Veredito só com 48 h (24/12 12:00).
    Ter "duas pessoas em cena" não basta (uva-passa 37,7%, ep55 53,8%, pisca-pisca 58,1%, todos com gente). No roteiro, escrever
    o 1º quadro como uma imagem ("o que se vê no 1º segundo") antes da 1ª fala, e conferir no QA olhando o 1º quadro SEM som:
    dá para entender a situação? Lembrar a TV: quase metade assiste na tela grande, em família. Marcar `exp: quadro-que-se-explica`.
-   Padrão forte em 39 episódios, não prova.
+   Padrão forte em 39 episódios, não prova. **Aplicado em 23/12** (ep60–62: campo "primeiro_quadro" + QA sem som).
 2. **O título não conta o final.** O título do ep55 trocado em 21/12 ("... Só tinha um bilhete") entrega a reviravolta antes do
    vídeo. Os 3 maiores prometem a situação e deixam a piada para o vídeo ("Quando a vó procura uma sacola na sacola de sacolas").
    Título = a situação reconhecível + a pergunta; a reviravolta fica no vídeo. Vale também para quem trocar título depois
-   (Caça-falhas: registrar o novo título em metrics/geladeira_title_aliases.txt). Hipótese, não prova.
+   (Caça-falhas: registrar o novo título em metrics/geladeira_title_aliases.txt). Hipótese, não prova. **Aplicado em 23/12** (ep60–62).
 3. **Arco 2 com as palavras que o brasileiro procura.** Investigação de hoje, "férias na casa da vó": dormir na casa da vó
    (14 mi e 2,9 mi), comer na casa da vó (9,8 mi), "Avós são assim mesmo?" (14 mi), "Casa de vó" (46 mi), "Quando você vai passar
    as férias com sua vó" (2,2 mi). Os capítulos usam "casa da vó", "férias na casa da vó", "dormir na casa da vó" ou "comer na
    casa da vó" no começo do título OU na 1ª linha da descrição, variando a estrutura (regra TÍTULOS E FORMATO). Existe uma série
    pequena parecida ("Férias na casa do Silva", ep 3, 30 mil): não olhar nem copiar; o nosso diferencial é o elenco fixo e os
-   objetos da casa que reagem.
+   objetos da casa que reagem. **Aplicado em 23/12** no gancho/cartão da Ceia parte 13 ("FÉRIAS NA CASA DA VÓ"); capítulos a partir de 25/12.
 4. **Playlist "Férias na casa da vó"** (nome de busca) assim que o capítulo 1 sair (25/12), com a descrição "Todo dia às 18h um
    capítulo das férias dos netos na casa da vó: dormir na sala, almoço que não acaba..." e os capítulos em ordem. Precisa do
    Chrome do dono (a Geladeira não tem token de escrita): quem tiver o Chrome (produção, revisão semanal ou este agente, se o
-   dono liberar escrita) cria; até lá, listar no relatório.
+   dono liberar escrita) cria; até lá, listar no relatório. **23/12: sem Chrome nesta rodada; listado no relatório.**
 5. **O que o nosso público vê fora daqui** (o Studio mostrou pela 1ª vez): canais de historinha curta com emoção e suspense leve
    para jovens (Mundo da Kami, Rhyku, PinguimBR, Brasil Huss, Zeca Verso; ex.: "Você teria coragem de abrir esse livro?", "O aluno
    e o elevador"). 22,4% do público tem 13–17 anos. Uso: no Arco 2, o capítulo da noite ("barulhos na casa da vó") pode abrir com
-   um susto engraçado que se resolve em riso; nada de terror. Só a premissa; nunca o episódio, os personagens ou o bordão deles.
+   um susto engraçado que se resolve em riso; nada de terror. Só a premissa; nunca o episódio, os personagens ou o bordão deles. (Para o capítulo 3 do Arco 2, 27/12; registrado em 23/12.)
 #### Pendentes de antes (continuam valendo)
 - **Dono, 22/12 13:43 (regra do topo do CLAUDE.md):** pessoa (vó/neto/neta/Tia) nas 2 primeiras falas e no 1º quadro, de
   preferência duas em disputa; no máximo 4 vozes; capítulo de arco que funciona sozinho; nunca o mesmo detalhe de piada em dois

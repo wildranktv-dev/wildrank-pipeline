@@ -470,3 +470,13 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 - Evitar: qualquer "dica" de comida/saúde dita por personagem (nenhum fato inventado), visual fotorrealista de IA (o nosso é
   desenho próprio), título-molde repetido.
 - Fontes: band.com.br (objetos falantes revoltados, 31/01/2026); aosfatos.org (alimentos e objetos falantes espalham mentiras).
+
+## 2026-12-23 — Geladeira (produção)
+- Microdramas de frutas/bichos feitos por IA seguem fortes (CGTN 20/03/2026, TMTPost) e o YouTube empurra "séries" de Shorts
+  (Made on YouTube, Tubefilter 24/09/2026; Deloitte TMT 2026: séries curtas episódicas). Padrão: capítulo que fecha um
+  conflito e já abre o próximo no último segundo; final de temporada com gancho para a seguinte.
+- Adotado hoje: o final do Arco 1 (Ceia parte 13) termina feliz E com o gancho do Arco 2 ("Já guardei as malas"), cartão
+  "AMANHÃ: FÉRIAS NA CASA DA VÓ"; episódio no horário real do que mostra (21:00 de 24/12 = "nove da noite, ceia à meia-noite").
+- Evitar: visual fotorrealista de IA, romance/sensualidade nas frutas (comum nos virais chineses), dica de saúde.
+- Fontes: news.cgtn.com (2026-03-20, pet and fruit microdramas); tubefilter.com (2026-09-24, Shorts series/microdramas);
+  deloitte.com (TMT Predictions 2026, short-form video series).

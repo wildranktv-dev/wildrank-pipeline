@@ -63,9 +63,7 @@
     "alvo": "neto"
    },
    "shot": {
-    "cam": "two",
-    "on": "neta",
-    "on2": "neto",
+    "cam": "wide",
     "move": "push"
    }
   },
@@ -186,12 +184,14 @@
     "tipo": "pular"
    },
    "shot": {
-    "cam": "medium",
+    "cam": "close",
     "on": "presente",
+    "move": "push",
     "fx": [
      "confetti"
     ],
     "mood": "happy",
+    "zoom": 0.85,
     "react": {
      "neto": "scared",
      "neta": "scared",
