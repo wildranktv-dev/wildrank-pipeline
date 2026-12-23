@@ -37,7 +37,8 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > longo do Quem Venceria? (24/12 -> 26/12 16:00) seguem a MINIATURA EM TESTE (3 miniaturas `_thumb_a/b/c.jpg`), mesmo que o
 > prompt delas fale de "a thumbnail"; a coletânea usa ep54b/ep57b e deixa a parte 10 (ep51, privada) de fora (nota "Versões
 > certas" em topics-geladeira.md), e por isso o título NÃO pode dizer "todas as partes" (honestidade: o título só promete o
-> que o vídeo entrega); "A Ceia da Vó — o arco completo" serve, porque a cena-ponte nova cobre a parte 10. O longo semanal da
+> que o vídeo entrega); "A Ceia da Vó — o arco completo" serve, porque a cena-ponte nova cobre a parte 10. RESOLVIDO 23/12/2026 17:47 com o "sim" do
+> dono: os prompts da coletânea e dos dois longos semanais agora pedem isso (3 miniaturas; coletânea sem a parte 10). O longo semanal da
 > Geladeira (sex -> dom 27/12) não usa nenhum capítulo da Ceia (item 2 do bloco de 22/12).
 > (3) **1º comentário também varia (TÍTULOS E FORMATO, item 5):** a pergunta fixada não repete a mesma frase-modelo em 2
 > episódios seguidos do canal (ex.: "Se X e Y se encontrassem, em quem você apostava, e por quê?" já saiu em qv07 e qv09).
