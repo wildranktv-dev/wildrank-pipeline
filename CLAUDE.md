@@ -138,6 +138,12 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > o dono decidir"** = o que muda estratégia (formato, cadência, nova série, novo personagem, horários fixos, vídeo longo)
 > — nunca aplicado sem o "sim" do dono; o resumo das 20:40 leva essas decisões a ele. Sem Chrome: usa a API/Metricool e
 > diz no relatório que o Studio ficou pendente. Relatório em `reports/<data>-insights-<canal>.md`.
+> **"SIGA AS RECOMENDAÇÕES" (dono, 23/12/2026, "sim"):** quando o dono responde na sessão de um agente de Insights "siga as
+> recomendações" (ou um sim claro equivalente), isso aprova TODOS os itens que estavam em "Para o dono decidir" da seção
+> daquele canal naquele momento (nunca itens escritos depois). O agente registra na mesma sessão: bloco "DECISÃO DO DONO
+> <data>" no topo deste arquivo com as regras aprovadas (limites de honestidade junto), itens movidos em recomendacoes.md para
+> "Aprovados pelo dono (<data>)" com "Para o dono decidir" vazio, filas/temas no topics do canal, 1 linha em
+> metrics/events.csv, seção "Atualização" no fim do relatório do dia, commit e push.
 
 > **DECISÃO DO DONO 21/12/2026 17:31 ("pode seguir com todas as recomendações", 2ª leitura de Insights do Quem Venceria?):**
 > (1) **Episódio de teste "Brasil contra o mundo"** (5 rodadas curtas de bichos brasileiros contra os de outro lugar, com fatos e
