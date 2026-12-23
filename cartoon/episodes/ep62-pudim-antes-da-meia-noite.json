@@ -63,7 +63,9 @@
     "alvo": "pudim"
    },
    "shot": {
-    "cam": "wide",
+    "cam": "two",
+    "on": "neta",
+    "on2": "pudim",
     "move": "push"
    }
   },
@@ -77,7 +79,7 @@
     "move": "push"
    },
    "acao": {
-    "tipo": "ir_ate",
+    "tipo": "apontar",
     "alvo": "pudim"
    }
   },
@@ -98,7 +100,9 @@
    "tone": "whispers, mischievously",
    "text": "Só a beiradinha... ninguém vai perceber.",
    "shot": {
-    "cam": "wide",
+    "cam": "two",
+    "on": "neto",
+    "on2": "pudim",
     "move": "push",
     "react": {
      "pudim": "scared"
