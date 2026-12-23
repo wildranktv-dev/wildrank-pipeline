@@ -27,3 +27,7 @@ Nenhum atualizado. Tentei corrigir o prompt da "Geladeira — coletânea A Ceia 
 ## Precisa do dono:
 1. **Coletânea da Ceia (roda amanhã, 24/12, às 10:20):** posso corrigir o prompt dessa tarefa? A mudança: usar ep54b/ep57b, deixar a parte 10 (privada) de fora com uma cena-ponte, título "A Ceia da Vó — o arco completo" (sem "todas as partes") e gerar 3 miniaturas para o teste. Basta responder "pode corrigir a coletânea". Sem isso, a tarefa segue as notas no CLAUDE.md e no topics.
 2. (Opcional) Pôr as 3 miniaturas também nos prompts dos dois longos semanais (QV quinta, Geladeira sexta). Hoje só o CLAUDE.md fala disso.
+
+## Atualização 23/12/2026 17:47 — dono respondeu "sim"
+- Prompt "Geladeira — coletânea A Ceia da Vó (25/12)" CORRIGIDO: usa ep54b/ep57b, parte 10 (privada) fica de fora com cena-ponte nova, título "A Ceia da Vó — o arco completo" sem "todas as partes", 3 miniaturas `_thumb_a/b/c.jpg` (a `_thumb_a` no Metricool) e relatório em reports/<data>-geladeira-coletanea.md. Vale para a execução de amanhã, 24/12 às 10:20.
+- Pendente (opcional, sem resposta): 3 miniaturas também nos prompts dos dois longos semanais (o CLAUDE.md já cobre).
