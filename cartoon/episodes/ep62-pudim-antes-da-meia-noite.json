@@ -164,14 +164,12 @@
    "tone": "laughs, mischievously",
    "text": "Tava mesmo. Desde as SEIS da tarde... e a colher tá no bolso do SEU avental, vó.",
    "shot": {
-    "cam": "two",
+    "cam": "close",
     "on": "pudim",
-    "on2": "vo",
     "move": "push",
+    "mood": "sneaky",
     "react": {
-     "vo": "nervous",
-     "neto": "shout",
-     "neta": "shout"
+     "vo": "nervous"
     }
    }
   }
