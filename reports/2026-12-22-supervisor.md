@@ -43,3 +43,5 @@ partes 11 e 12 e a parte 10, que está privada.
   bastam; lê a nota "Versões certas" em topics-geladeira.md e os relatórios dos últimos 3 dias; gera também as 3 miniaturas
   do teste (MINIATURA EM TESTE) e escreve reports/<data>-geladeira-longo.md. Roda em 24/12 10:20, sem outra mudança.
 - Item 1 de "Precisa do dono" resolvido. Continua opcional só o item 2 ("peru x peru" em 23/12).
+- 23/12/2026: o dono decidiu MANTER os dois episódios de "peru contra peru" de 23/12 (18:00 Ceia parte 12 e 21:00 Vó Raiz x
+  Vó Moderna parte 1): "pode seguir e manter". Nada a trocar. Precisa do dono: nada pendente.
