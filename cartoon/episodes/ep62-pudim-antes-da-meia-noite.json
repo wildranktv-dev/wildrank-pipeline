@@ -1,0 +1,176 @@
+{
+ "slug": "ep62-pudim-antes-da-meia-noite",
+ "title": "Faltam três horas pra ceia. Quem mexeu no pudim da vó?",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "pudim",
+ "detalhes": [
+  "pudim",
+  "colherada",
+  "meia-noite"
+ ],
+ "primeiro_quadro": "neto debruçado na mesa com a colher na mão, a poucos centímetros do pudim; a neta vigiando a porta",
+ "thesis": [
+  "A CEIA É À MEIA-NOITE.",
+  "SÃO NOVE HORAS:"
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "pudim": {
+   "at": "sobre_mesa",
+   "size": 0.46
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "whining, shouts",
+   "text": "São NOVE horas! Eu não aguento até MEIA-NOITE!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pudim"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Uma colherada SÓ. Você vigia a vó, eu vou.",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "pudim",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "pudim"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "gasps, offended",
+   "text": "Colherada?! Eu sou o PUDIM da CEIA! Ninguém me toca antes da meia-noite!",
+   "shot": {
+    "cam": "close",
+    "on": "pudim",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Só a beiradinha... ninguém vai perceber.",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "pudim",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "screaming, dramatically",
+   "text": "VÓÓÓ! Tem gente na minha CALDA!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "xclose",
+    "on": "pudim",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, panicking",
+   "text": "Ela tá vindo! Esconde a colher!",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "neto"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neta",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, bossy",
+   "text": "QUEM mexeu no meu pudim?!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "nervous, whispers",
+   "text": "Ninguém, vó! Ele já tava ASSIM!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "laughs, mischievously",
+   "text": "Tava mesmo. Desde as SEIS da tarde... e a colher tá no bolso do SEU avental, vó.",
+   "shot": {
+    "cam": "close",
+    "on": "pudim",
+    "move": "push",
+    "react": {
+     "vo": "nervous",
+     "neto": "shout",
+     "neta": "shout"
+    }
+   }
+  }
+ ]
+}

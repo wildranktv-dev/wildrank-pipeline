@@ -46,7 +46,7 @@ for _k, _n in dict(peru="PERU", pudim="PUDIM", tv="TV", termica="GARRAFA TÉRMIC
                    sacola="SACOLA", chique="SACOLA CHIQUE", bolo="BOLO",
                    ventilador="VENTILADOR", panetone="PANETONE", liquidificador="LIQUIDIFICADOR",
                    pisca="PISCA-PISCA", tampa="TAMPA", guarda="GUARDA-ROUPA",
-                   vomoderna="VÓ MODERNA", peru2="PERU DA TIA").items():
+                   vomoderna="VÓ MODERNA", peru2="PERU DA TIA", presente="PRESENTE").items():
     E.NAMES.setdefault(_k, _n)
 
 # ---------------------------------------------------------------- moods

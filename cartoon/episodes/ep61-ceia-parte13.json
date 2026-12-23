@@ -1,0 +1,209 @@
+{
+ "slug": "ep61-ceia-parte13",
+ "title": "Na ceia todo mundo quer a coxa do peru. Ele só tem duas | A Ceia da Vó, parte 13",
+ "arc": "ceia-da-vo",
+ "part": 13,
+ "ending": "final_feliz",
+ "scene": "cozinha",
+ "star": "peru2",
+ "detalhes": [
+  "coxa",
+  "peru",
+  "frango",
+  "ceia"
+ ],
+ "primeiro_quadro": "mesa da ceia: neto e neta de garfo apontado pro mesmo peru assado no centro, a vó do outro lado; o frango com a etiqueta na pontinha da mesa",
+ "thesis": [
+  "NA CEIA TODO MUNDO",
+  "QUER A COXA:"
+ ],
+ "card": {
+  "text": "AMANHÃ: FÉRIAS NA CASA DA VÓ"
+ },
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "peru": {
+   "at": "sobre_mesa",
+   "dx": -0.2,
+   "size": 0.44
+  },
+  "peru2": {
+   "at": "sobre_mesa",
+   "dx": 0.45,
+   "dz": 0.04,
+   "size": 0.4
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "peru2": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "A COXA do peru é MINHA! Eu sentei primeiro!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "peru"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Nada disso! Quem pôs a mesa ganha a COXA!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sweetly",
+   "text": "Calma, gente! O peru tem DUAS coxas!",
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "react": {
+     "peru": "scared"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining",
+   "text": "E uma já tá no prato da Tia...",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "crying, dramatically",
+   "text": "Então sobrou UMA coxa pra DOIS netos?!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "peru2",
+   "tone": "whispers, nervous",
+   "text": "Psiu... e eu? O frango da pontinha... também tenho DUAS!",
+   "shot": {
+    "cam": "close",
+    "on": "peru2",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, excited",
+   "text": "O FRANGO! Uma coxa pra cada um!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "peru2"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "peru2"
+   }
+  },
+  {
+   "who": "peru2",
+   "tone": "crying, laughs",
+   "text": "Vocês me QUEREM?! Ninguém nunca me escolheu!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "peru2",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, sweetly",
+   "text": "Na mesa da vó sempre cabe mais um.",
+   "acao": {
+    "tipo": "abracar",
+    "com": "neta"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "react": {
+     "neto": "happy"
+    }
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, curious",
+   "text": "Vó... e a gente pode ficar até o ANO NOVO?",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Já guardei as MALAS.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "neto": "excited",
+     "neta": "excited"
+    }
+   }
+  }
+ ]
+}

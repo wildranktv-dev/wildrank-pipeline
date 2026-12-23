@@ -487,6 +487,41 @@ def tampa(c, x, yb, s, seed, mood="excited"):
                           arms="up" if mood in ("shout", "scared", "excited", "happy") else "down", arm_y=0.45, post=rim, top=tab), seed)
 
 
+def presente(c, x, yb, s, seed, mood="excited"):
+    """Presente (23/12/2026): a gift box wrapped in the vó's reused paper — red with gold dots, creased from nine
+    Christmases, three yellowed tape patches, a crooked ribbon cross and a bow on top. It survives every Christmas."""
+    def creases(c, x, yb, w, h, s, seed):
+        top = yb - h
+        c.set_source_rgba(1.0, 0.85, 0.35, 0.9)
+        rnd = random.Random(seed + 5)
+        for _ in range(16):
+            px, py = x + (rnd.random() - 0.5) * w * 0.85, top + 14 * s + rnd.random() * (h - 30 * s)
+            c.arc(px, py, 6 * s, 0, 7); c.fill()
+        for k, (a, b) in enumerate((((-0.45, 0.25), (-0.1, 0.4)), ((0.15, 0.7), (0.45, 0.6)), ((-0.4, 0.82), (-0.05, 0.95)), ((-0.2, 0.12), (0.05, 0.22)))):
+            line(c, [(x + a[0] * w, top + a[1] * h), (x + b[0] * w, top + b[1] * h)], 1.6, seed + 10 + k, (0.45, 0.08, 0.08), 0.9)
+        for k, (tx, ty, rot) in enumerate(((-0.36, 0.12, -0.3), (0.34, 0.86, 0.25), (-0.05, 0.9, 0.5))):  # old tape patches
+            cx, cy = x + tx * w, top + ty * h
+            c.save(); c.translate(cx, cy); c.rotate(rot)
+            shape(c, [(-30 * s, -9 * s), (30 * s, -9 * s), (30 * s, 9 * s), (-30 * s, 9 * s)], (0.96, 0.9, 0.6), 1.4, seed + 20 + k)
+            c.restore()
+        rib = (0.98, 0.82, 0.25)
+        rx = x + w * 0.3  # the ribbon was tied crooked (nine Christmases)
+        shape(c, [(rx - 13 * s, top + 4 * s), (rx + 13 * s, top + 4 * s), (rx + 15 * s, yb), (rx - 11 * s, yb)], rib, 2.2, seed + 30)
+        shape(c, [(x - w / 2, yb - h * 0.2 - 12 * s), (x + w / 2, yb - h * 0.23 - 12 * s), (x + w / 2, yb - h * 0.23 + 12 * s), (x - w / 2, yb - h * 0.2 + 12 * s)], rib, 2.2, seed + 31)
+
+    def bow(c, x, yb, w, h, s, seed):
+        top = yb - h
+        x = x + w * 0.3
+        rib = (0.98, 0.82, 0.25)
+        for side in (-1, 1):
+            shape(c, smooth([(x, top + 2 * s), (x + side * 70 * s, top - 52 * s), (x + side * 82 * s, top - 6 * s), (x, top + 2 * s)], 4), rib, 2.6, seed + 40 + side)
+            line(c, smooth([(x, top + 4 * s), (x + side * 40 * s, top + 40 * s), (x + side * 52 * s, top + 70 * s)], 3, False), 6 * s + 1, seed + 44 + side, rib)
+        shape(c, ell(x, top - 4 * s, 18 * s, 15 * s, 16), rib, 2.6, seed + 47)
+    obj(c, x, yb, s, dict(kind="box", w=300, h=270, col=(0.86, 0.2, 0.2), mood=mood, face=0.62, er=32, legs=26, fx=-30,
+                          arms="up" if mood in ("shout", "scared", "excited", "happy") else "down", arm_y=0.5,
+                          post=creases, top=bow), seed)
+
+
 def chinelo(c, x, yb, s, seed):
     sole = smooth([(x - 150 * s, yb - 10 * s), (x - 140 * s, yb - 70 * s), (x + 100 * s, yb - 80 * s), (x + 160 * s, yb - 40 * s), (x + 150 * s, yb)], 5)
     shape(c, sole, (0.3, 0.45, 0.75), LW + 0.4, seed)
@@ -650,6 +685,8 @@ def cast_list():
         ("Pisca-pisca", "sai da caixa todo ano enrolado; metade dele queimou em 2019", lambda c, x, yb, s, seed: pisca(c, x, yb, s, seed)),
         ("Tampa", "a tampa azul da gaveta: jura que serve em todo pote", lambda c, x, yb, s, seed: tampa(c, x, yb, s, seed)),
         ("Guarda-roupa", "a vó jura que esconde os presentes nele; ele é só a isca", lambda c, x, yb, s, seed: guarda(c, x, yb, s, "nervous", seed)),
+        # 23/12/2026: o papel de presente que a vó reaproveita há nove Natais
+        ("Presente", "embrulhado no papel que a vó reaproveita desde 2015; já rodou a família inteira", lambda c, x, yb, s, seed: presente(c, x, yb, s, seed)),
         # 22/12/2026: série semanal "Vó Raiz x Vó Moderna" (a Vó Raiz é a nossa Vó; a Vó Moderna é a outra avó dos netos)
         ("Vó Moderna", "a outra avó: tudo pelo aplicativo, foto de tudo pro grupo da família", Hm(**VO_MODERNA, mood="sly")),
     ]
@@ -909,6 +946,7 @@ def production():
     fns["ventilador"] = lambda c, x, yb, s, expr, seed: fan(c, x, yb, s, seed, mood=expr)  # 18/12: the fan acts (mood-aware face)
     fns["pisca"] = lambda c, x, yb, s, expr, seed: pisca(c, x, yb, s, seed, mood=expr)  # 21/12: pisca-pisca do ano passado
     fns["tampa"] = lambda c, x, yb, s, expr, seed: tampa(c, x, yb, s, seed, mood=expr)  # 21/12: tampa azul da gaveta
+    fns["presente"] = lambda c, x, yb, s, expr, seed: presente(c, x, yb, s, seed, mood=expr)  # 23/12: papel de presente reaproveitado
     moods = {k: dict(HUMAN_MOODS if k in ACTOR_HUMANS else OBJ_MOODS) for k in fns}
     # the phone's battery is its mood: by default it lives at 1% (an episode with a full battery uses excited/sneaky)
     moods["celular"] = dict(neutral="dying", happy="hyper", excited="hyper", sad="dying", scared="panic", shout="panic", sneaky="smug",

@@ -1,0 +1,203 @@
+{
+ "slug": "ep60-papel-de-presente",
+ "title": "Quando a vó grita \"NÃO RASGA O PAPEL!\" bem na hora de abrir o presente",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "sala",
+ "star": "presente",
+ "detalhes": [
+  "papel de presente",
+  "presente",
+  "fita adesiva"
+ ],
+ "primeiro_quadro": "neta e neto puxando o mesmo presente vermelho amassado, cada um de um lado, no meio da sala; a vó atrás com a mão levantada",
+ "thesis": [
+  "TODA VÓ GUARDA",
+  "O PAPEL DE PRESENTE:"
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "presente": {
+   "at": "floor_c",
+   "size": 0.5
+  },
+  "neto": {
+   "at": "floor_r"
+  },
+  "vo": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "presente": {
+   "pitch": 1.0,
+   "speed": 1.07,
+   "br": {
+    "gender": "male",
+    "age": "old",
+    "search": "Funny"
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Me DÁ! Esse presente é MEU!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Tá escrito NETO! N-E-T-O!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "presente"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "screaming, panicking",
+   "text": "PAREM! Ninguém RASGA esse papel!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "presente",
+   "tone": "gasps, panicking",
+   "text": "Cuidado com a minha DOBRA! Eu sou de dois mil e QUINZE!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "presente",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "sighs, sarcastic",
+   "text": "Vó... é só PAPEL.",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "dramatically, offended",
+   "text": "Só papel?! Ele já embrulhou NOVE Natais!",
+   "shot": {
+    "cam": "low",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whispers, mischievously",
+   "text": "Deixa comigo. Descolo a fita bem devagarinho...",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "presente"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "presente",
+    "move": "push"
+   }
+  },
+  {
+   "who": "presente",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... ano passado eu embrulhei um presente da VÓ. Pra Tia.",
+   "shot": {
+    "cam": "close",
+    "on": "presente",
+    "move": "push",
+    "react": {
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, curious",
+   "text": "E esse ano a Tia mandou... VOCÊ?!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "presente",
+   "tone": "laughs, excited",
+   "text": "Com o MESMO presente dentro! Eu já dei a volta na família TRÊS vezes!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "presente",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy",
+    "react": {
+     "neto": "scared",
+     "neta": "scared",
+     "vo": "nervous"
+    }
+   }
+  }
+ ]
+}

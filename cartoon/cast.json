@@ -261,5 +261,10 @@
   "speed_min": 1.08,
   "voice_name": "BR Jane - Professional Audiobook",
   "note": "22/12/2026: Vó Moderna (série Vó Raiz x Vó Moderna), 1º render ep59-vo-raiz-moderna-1"
+ },
+ "presente": {
+  "tone": "dramatically",
+  "speed_min": 1.06,
+  "note": "23/12/2026: o Presente (papel reaproveitado desde 2015), 1º render ep60-papel-de-presente"
  }
 }
