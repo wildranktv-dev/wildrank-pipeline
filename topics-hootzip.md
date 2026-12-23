@@ -94,6 +94,12 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] Guarda-costas do Pantanal: onça, sucuri ou jacaré? — qv08, 24/12 18:00 (1º "Quem você escolheria?"; tamanduá-bandeira fica para quando tiver desenho)
 - [ ] Humano vs animal: quem ganha no cabo de guerra? (números reais de força)
 - [ ] Quantas pessoas para vencer um gorila no cabo de guerra?
+## Pré-históricos (dono 23/12/2026: aprovado; no máximo 1 em cada 7 episódios; dizer que está extinto e que os números são estimativas de fósseis, com fonte)
+- [ ] Titanoboa vs sucuri de hoje — insights 22/12 (Titanoboa na Amazônia 1,4 mi). Titanoboa: Colômbia, ~60 milhões de anos, ~13 m estimados (Head et al., Nature 2009); final "eles nunca se encontram" + comparação de tamanho
+- [ ] Livyatan vs cachalote de hoje — insights (Livyatan 1,5 mi, 24x). Fósseis do Peru, ~9–10 milhões de anos (Lambert et al., Nature 2010)
+- [ ] Megalodon vs orca — insights 23/12 (Megalodon 1,3 mi, 15x). Tamanho só como faixa de estimativa; nunca afirmar que ainda existe
+- [ ] Um dinossauro carnívoro brasileiro vs T. rex — insights (11x). Escolher espécie com fonte de museu brasileiro; nunca veredito como fato
+
 ## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
 - [ ] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz)
   > Revisor 23/12/2026: gerar 3 miniaturas `<slug>_thumb_a/b/c.jpg` 1280x720 (CLAUDE.md MINIATURA EM TESTE; a `_thumb_a` vai no

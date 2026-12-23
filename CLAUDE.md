@@ -5,6 +5,15 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **DECISÃO DO DONO 23/12/2026 ("siga as recomendações", 4ª leitura de Insights do Quem Venceria?):** (1) **Bichos
+> pré-históricos no Quem Venceria?**: no máximo 1 em cada 7 episódios (nunca 2 na mesma semana-calendário), contando como
+> duelo normal nos 2 por dia. Ciência honesta: dizer na fala e na descrição que o bicho está extinto e que tamanho/peso são
+> ESTIMATIVAS de fósseis (com fonte: artigo ou museu); final "eles nunca se encontram" ou comparação com o bicho de hoje,
+> nunca veredito apresentado como fato; desenho novo em design_duel.py conferido em folha + lipsync_check antes do render.
+> 1º da fila: "Titanoboa vs sucuri de hoje" (fila "Pré-históricos" em topics-hootzip.md). (2) Os itens "Aplicar já" de
+> recomendacoes.md (Quem Venceria?, 23/12) valem: abertura de susto por bicho em 1 de cada 2 (alternada), par terrestre
+> estrangeiro no máximo 1 em 4, prioridade a bicho brasileiro e duelos no mar com a orca, 45–55 s, horários iguais.
+
 > **ABERTURA COM GENTE E EPISÓDIO QUE FUNCIONA SOZINHO (dono, 22/12/2026 13:43: "tire esses dois episódios do ar que têm
 > menos views e corrija a ideia nos próximos para não termos vídeos assim com baixa visualização"), Geladeira:** os dois
 > abaixo de 1 mil (ep51 Ceia parte 10, 508 views, 42,6% continuaram; ep53 tampa, 144 views) ficaram PRIVADOS em 22/12 13:50.

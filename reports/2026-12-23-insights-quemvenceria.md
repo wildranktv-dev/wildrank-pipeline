@@ -45,3 +45,7 @@ Nenhum pedido novo hoje. Os números favorecem o teste "Brasil contra o mundo" (
 - metrics/video_snapshots.csv: 5 linhas. metrics/hootzip_studio_swipe.csv: 5 linhas. metrics/channel_snapshots.csv: 1 linha (todas com source = studio).
 - Também atualizei insights.md (decisão datada), recomendacoes.md (seção do Quem Venceria? reescrita) e topics-hootzip.md (1 tema "insights").
 - A aba Ideias/Inspiração não foi lida nesta rodada. A Investigação foi lida pela lista de valores atípicos.
+
+## Atualização: "siga as recomendações" (dono, 23/12/2026)
+- **Bichos pré-históricos aprovados**, no máximo 1 em cada 7 episódios. A regra está no topo do CLAUDE.md, com ciência honesta: o episódio diz que o bicho está extinto e que os números são estimativas tiradas de fósseis, sempre com fonte. Quando há veredito, ele não é apresentado como fato, e o bicho ganha desenho novo antes do render. A fila "Pré-históricos" está em topics-hootzip.md, e o 1º é "Titanoboa vs sucuri de hoje".
+- Os itens "Aplicar já" de 23/12 estão confirmados, e a produção de 24/12 vai aplicá-los. O item "Para o dono decidir" está zerado, e a decisão foi registrada em metrics/events.csv (nº 80).

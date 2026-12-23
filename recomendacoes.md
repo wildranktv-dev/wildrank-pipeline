@@ -112,9 +112,12 @@ episódios novos já é maioria (qv03 73%, qv01 51%).
 - Abertas: qv05 fecha 48 h acima de 40% e acima de 2 mil views (ler em 25/12). qv07 e qv09 (pares terrestres estrangeiros) abaixo de
   30% (ler em 26–27/12). qv09/qv10 (duelo curto) com % assistido acima de 55% (27/12). qv11 (susto, sucuri x jacaré) acima de 55% (28/12).
 ### Para o dono decidir
-1. **(de 22/12, ainda pendente) Bichos pré-históricos de vez em quando (no máximo 1 em cada 7 episódios)?** Ex.: "Titanoboa vs sucuri
-   de hoje". A Investigação de hoje repete a demanda: "Eu simulei um Megalodon nos oceanos atuais" (1,3 mi, 15x), Livyatan (1,5 mi, 24x),
-   "Esse dinossauro brasileiro venceria o T. rex?" (11x). Muda o formato (bicho extinto, mais incerteza científica), por isso fica com você.
+Nada pendente.
+### Aprovados pelo dono (23/12/2026, "siga as recomendações")
+- **Bichos pré-históricos: no máximo 1 em cada 7 episódios** (regra no topo do CLAUDE.md, 23/12). 1º: "Titanoboa vs sucuri de hoje",
+  fila "Pré-históricos" em topics-hootzip.md. Evidência: Megalodon 1,3 mi (15x), Livyatan 1,5 mi (24x), Titanoboa 1,4 mi, "dinossauro
+  brasileiro x T. rex" 11x. Ler o 1º com 48 h antes do 2º.
+- Itens "Aplicar já" de 23/12 confirmados.
 ### Aprovados pelo dono (21/12/2026)
 - 17:31: episódio de teste "Brasil contra o mundo" em 28/12 18:00 (ler em 30/12 e só então perguntar se vira série semanal). Os números
   de hoje (Brasil forte, par estrangeiro fraco) favorecem o teste: deixar o bicho brasileiro abrir cada rodada.
