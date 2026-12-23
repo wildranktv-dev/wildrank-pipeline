@@ -998,3 +998,12 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Números (hootzip_velocity.csv, 07:00 UTC 23/12): qv01 Onça vs jacaré 1.105 views em 39 h (28/h); qv02 Urso-polar vs hipopótamo 139 em 36 h (3,8/h); qv03 Onça vs sucuri 408 em 21 h (19/h); qv04 Leão vs tigre 186 em 15 h (12/h; não travou, o 0 das 19:20 era atraso de contagem). Nenhum com 48 h ainda.
 - Studio (22/12): qv03, em que o bicho abre, 51,8% "continuaram a ver" x 36,9% (qv01) x 11,4% (qv02).
 - Decisão: continuar com a abertura por bicho (tipos alternados) e os pares com demanda comprovada; sem onça em 26/12 porque o longo das 16:00 é sobre a onça (onça no máximo 1 por dia). Duelo curto com ~105 palavras deu 50–53 s, dentro dos 45–55 s (com ~90 palavras ficou em 42–43 s): ~105 palavras é o tamanho certo. Leitura de 48 h do qv03/qv04 em 24/12 decide se o par estrangeiro (qv04) segura tanto quanto o brasileiro.
+
+## 2026-12-23 16:55 — Geladeira: 4ª leitura do Studio (agente de Insights)
+- Ceia 11 refeita com vó/netos/Tia abrindo (regra do dono 22/12): **71,5%** "continuaram a ver" em 23 h, +4 inscritos — 1º capítulo
+  do arco acima de 70% (parte 10 antiga, só objetos: 41,4%). "senta aí" 62,0%; foto 58,5% (4 h 40); ep55 (título contava o final) 53,9%, 0 inscritos, parado.
+- Público: 99,4% novos, 0,0% habituais, 5,5% do tempo de inscritos. Capítulos x avulsos no índice 48 h: mediana 1,13 x 1,17 (9 x 20) — empate.
+- Mas 71,5% sozinho não fez a Ceia 11 estourar (1,6 mil, 9 views na última hora): os 3 maiores também eram situações universais
+  sem contexto de arco. Hipótese: acima de 70% é a porta; a premissa universal é o que faz o feed empurrar.
+- **Decisão:** manter gente abrindo em TODO episódio (arco incluso); cada Short fecha a própria piada antes do gancho; 4 premissas
+  novas com demanda (pavê/último pedaço, passa no arroz com gente, 1º dia de férias às 6 h, "o neto que toda família tem") em topics-geladeira.md.
