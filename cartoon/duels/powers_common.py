@@ -507,10 +507,14 @@ def build(tl, K, CFG):
             if spec.get("small"):
                 K.text(c, spec["small"], W / 2, 560, min(28, 950 / max(1, len(spec["small"]))), (0.35, 0.33, 0.3))
 
-    def banner(c, lines, col=RED):
-        c.set_source_rgba(0.98, 0.95, 0.85, 0.94); c.rectangle(0, 296, W, 186); c.fill()
-        K.text(c, lines[0], W / 2, 372, min(60, 760 / max(1, len(lines[0]))), col)
-        K.text(c, lines[1], W / 2, 446, min(38, 900 / max(1, len(lines[1]))), D.INK)
+    def banner(c, lines, col=RED, y0=None):
+        # studio banners (verdict, end card) go on the desk, below the "QUEM VENCERIA?" sign (Caça-falhas 22/12/2026:
+        # at y 296 the band covered half the sign and its letters showed through); the title banner keeps y 296
+        y0 = CFG.get("banner_y", 870) if y0 is None else y0
+        c.set_source_rgba(0.98, 0.95, 0.85, 0.97); c.rectangle(0, y0, W, 186); c.fill()
+        D.line(c, [(0, y0), (W, y0)], 4, 7); D.line(c, [(0, y0 + 186), (W, y0 + 186)], 4, 8)
+        K.text(c, lines[0], W / 2, y0 + 76, min(60, 760 / max(1, len(lines[0]))), col)
+        K.text(c, lines[1], W / 2, y0 + 150, min(38, 900 / max(1, len(lines[1]))), D.INK)
 
     out = []
     for i, sp in enumerate(CFG["shots"]):
@@ -577,7 +581,7 @@ def build(tl, K, CFG):
 
             def overlay(c, t, b, ov=ov, i=i):
                 if ov == "title" and t - S(i) < 3.4:
-                    banner(c, CFG["title"])
+                    banner(c, CFG["title"], y0=296)
                 elif ov == "verdict":
                     banner(c, CFG["verdict"])
                     FR.confetti_post(c, t)

@@ -1,0 +1,131 @@
+{
+ "slug": "qv11-sucuri-vs-jacare",
+ "title": "Os olhos no rio eram de quem? Sucuri vs jacaré no Pantanal #shorts",
+ "description_pt": "Sucuri vs jacaré: quem venceria? No rio, os dois mostram só os olhos e as narinas. E o jacaré demorou pra perceber quem estava do lado.\n\nOs fatos:\n• Sucuri-verde: até cerca de 9 m e 250 kg; as fêmeas são bem maiores que os machos. Adultas caçam veado, capivara e jacaré, e comem só a cada poucas semanas. Olhos e narinas ficam no alto da cabeça (Smithsonian's National Zoo).\n• Jacaré-do-pantanal macho: 2 a 3 m e até cerca de 58 kg; as fêmeas, cerca de 1,4 m (FAO, via Wikipedia \"Yacare caiman\").\n• Veredito: contra uma sucuri grande, o jacaré provavelmente perde. Contra uma sucuri pequena, a conversa é outra.\n\nFontes: Smithsonian's National Zoo & Conservation Biology Institute, \"Green anaconda\"; FAO, Crocodiles: Caiman yacare (tamanho e peso).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "reversal",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto"
+ ],
+ "note": "Quem Venceria? #11 (26/12/2026 12:00, sem onça: o longo das 16:00 é sobre a onça). Abertura tipo susto: dois pares de olhos no rio, a sucuri sussurra do lado do jacaré. Gags novos: os olhos no topo (os dois), 'o grandão é o macho?' -> a fêmea, a sucuri que só come a cada poucas semanas, o jacaré de folga pega o lanche do Zeca. Final: reviravolta. Sem fala ao público.",
+ "sources": [
+  "Smithsonian's National Zoo & Conservation Biology Institute, green anaconda: up to about 30 ft (9 m), 550 lb (250 kg); females considerably larger than males; adults eat deer, capybara, caimans; eat once every few weeks; nose and eyes on top of the head",
+  "FAO (Crocodiles, status survey) / Wikipedia 'Yacare caiman': males 2-3 m and up to 58 kg; females about 1.4 m, 14-23 kg"
+ ],
+ "facts": [
+  "Green anaconda up to ~9 m and 250 kg, females much larger, eats caimans, eats every few weeks (Smithsonian).",
+  "Yacare caiman males 2-3 m, up to ~58 kg (FAO)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "anaconda": {
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "speed": 1.0
+  },
+  "caiman": {
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "speed": 1.12
+  }
+ },
+ "lines": [
+  {
+   "who": "anaconda",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... esses olhinhos do lado são meus.",
+   "text_pt": "Psiu... esses olhinhos do lado são meus."
+  },
+  {
+   "who": "caiman",
+   "tone": "gasps, nervous",
+   "text": "SUCURI?! Eu jurava que era um tronco!",
+   "text_pt": "SUCURI?! Eu jurava que era um tronco!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Lanche no JACARÉ! Ele é só DENTE!",
+   "text_pt": "Lanche no JACARÉ! Ele é só DENTE!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Os dois têm olhos e narinas no alto da cabeça.",
+   "text_pt": "Os dois têm olhos e narinas no alto da cabeça."
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Jacaré-do-pantanal macho: até três metros e cinquenta e oito quilos.",
+   "text_pt": "Jacaré-do-pantanal macho: até três metros e cinquenta e oito quilos."
+  },
+  {
+   "who": "anaconda",
+   "tone": "laughs, proud",
+   "text": "Eu chego a NOVE metros. E duzentos e cinquenta quilos.",
+   "text_pt": "Eu chego a NOVE metros. E duzentos e cinquenta quilos."
+  },
+  {
+   "who": "zip",
+   "tone": "confused, shouts",
+   "text": "Esse grandão é o MACHO, né?",
+   "text_pt": "Esse grandão é o MACHO, né?"
+  },
+  {
+   "who": "hoot",
+   "tone": "amused",
+   "text": "É a FÊMEA. Na sucuri, a fêmea é bem maior.",
+   "text_pt": "É a FÊMEA. Na sucuri, a fêmea é bem maior."
+  },
+  {
+   "who": "hoot",
+   "tone": "serious",
+   "text": "E sucuri adulta caça capivara, veado... e jacaré.",
+   "text_pt": "E sucuri adulta caça capivara, veado... e jacaré."
+  },
+  {
+   "who": "caiman",
+   "tone": "crying, dramatically",
+   "text": "Eu SABIA que tinha alguém me olhando!",
+   "text_pt": "Eu SABIA que tinha alguém me olhando!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Veredito: contra uma sucuri grande, o jacaré provavelmente perde.",
+   "text_pt": "Veredito: contra uma sucuri grande, o jacaré provavelmente perde."
+  },
+  {
+   "who": "anaconda",
+   "tone": "sighs, bored",
+   "text": "Relaxa. Eu só como a cada poucas semanas.",
+   "text_pt": "Relaxa. Eu só como a cada poucas semanas."
+  },
+  {
+   "who": "caiman",
+   "tone": "laughs, relieved",
+   "text": "Ufa! Tô de FOLGA. Zeca, me passa o lanche?",
+   "text_pt": "Ufa! Tô de FOLGA. Zeca, me passa o lanche?"
+  }
+ ],
+ "module": "cartoon/duels/qv11-sucuri-vs-jacare.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "anaconda": "SUCURI",
+  "caiman": "JACARÉ"
+ }
+}

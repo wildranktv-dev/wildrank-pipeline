@@ -1,0 +1,133 @@
+{
+ "slug": "qv12-orca-vs-cachalote",
+ "title": "35 orcas contra 9 cachalotes: a defesa em forma de flor #shorts",
+ "description_pt": "Orca vs cachalote: quem venceria? O cachalote é bem maior. Mas a orca nunca vem sozinha, e o cachalote também não.\n\nOs fatos:\n• Cachalote: o macho chega a cerca de 16 m (52 pés) e 45 toneladas; a cabeça é cerca de um terço do corpo; mergulha com frequência a cerca de 600 m (2.000 pés), por até 45 minutos; as fêmeas vivem em grupos de cerca de 12 com os filhotes (NOAA Fisheries).\n• Orca: até cerca de 9,8 m (NOAA Fisheries).\n• Califórnia, outubro de 1997, a cerca de 130 km da costa: cerca de 35 orcas atacaram 9 cachalotes. Eles fizeram uma roda com as cabeças juntas e as caudas para fora; quando uma orca puxava um para fora, um ou dois voltavam para buscá-lo. As orcas venceram (Pitman et al., Marine Mammal Science, 2001).\n• Na roda, os filhotes e os mais frágeis ficam no meio (GREMM / Baleines en direct).\n\nFontes: NOAA Fisheries, Sperm whale e Killer whale; Pitman, Ballance, Mesnick & Chivers (2001), \"Killer whale predation on sperm whales: observations and implications\", Marine Mammal Science 17(3): 494–507; Baleines en direct (GREMM), \"Do sperm whales have any predators?\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "verdict",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto"
+ ],
+ "note": "Quem Venceria? #12 (26/12/2026 18:00, sem onça). Personagem novo: cachalote (design_duel.spermwhale). Abertura tipo fato estranho (a cabeça é um terço do corpo; a orca mede com fita). Gags novos: 'TRINTA E CINCO?!', a formação margarida vista de cima, o Zeca quer entrar no meio da margarida com o lanche ('Eu SOU filhote!'). Final: veredito em bando + gag. Sem fala ao público.",
+ "sources": [
+  "NOAA Fisheries, sperm whale species page: 40 ft (females) to 52 ft (males); 15 tons (females) to 45 tons (males); head about one-third of body length; routinely dive to about 2,000 ft for up to 45 minutes; social units of about 12 females and young",
+  "NOAA Fisheries, killer whale species page: up to 32 feet (about 9.8 m)",
+  "Pitman R.L., Ballance L.T., Mesnick S.I., Chivers S.J. (2001) Killer whale predation on sperm whales: observations and implications. Marine Mammal Science 17(3): 494-507: Oct 1997, ~130 km off central California, ~35 killer whales attacked 9 sperm whales; rosette (marguerite) formation, heads in, tails out; one killed, the rest wounded",
+  "GREMM / Baleines en direct (2016), 'Do sperm whales have any predators?': when one was pulled out, one or two others tried to bring it back; young and vulnerable in the centre"
+ ],
+ "facts": [
+  "Sperm whale male up to 16 m / 45 t, head 1/3 of body, dives ~600 m up to 45 min (NOAA).",
+  "1997 California: 35 orcas vs 9 sperm whales, rosette formation; the orcas won (Pitman et al. 2001)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "orca": {
+   "voice_id": "GBv7mTt0atIp3Br8iCZE",
+   "speed": 1.04
+  },
+  "spermwhale": {
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "spermwhale",
+   "tone": "proud, booming",
+   "text": "Minha cabeça é um TERÇO do meu corpo.",
+   "text_pt": "Minha cabeça é um TERÇO do meu corpo."
+  },
+  {
+   "who": "orca",
+   "tone": "laughs, mocking",
+   "text": "Cabeção! E a gente caça em BANDO.",
+   "text_pt": "Cabeção! E a gente caça em BANDO."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Lanche na ORCA! Ela espantou até o tubarão-branco!",
+   "text_pt": "Lanche na ORCA! Ela espantou até o tubarão-branco!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Cachalote macho: até dezesseis metros. A orca: quase dez.",
+   "text_pt": "Cachalote macho: até dezesseis metros. A orca: quase dez."
+  },
+  {
+   "who": "spermwhale",
+   "tone": "smug",
+   "text": "E eu mergulho seiscentos metros. Até quarenta e cinco minutos sem respirar.",
+   "text_pt": "E eu mergulho seiscentos metros. Até quarenta e cinco minutos sem respirar."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Califórnia, 1997: trinta e cinco orcas contra nove cachalotes.",
+   "text_pt": "Califórnia, 1997: trinta e cinco orcas contra nove cachalotes."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps, shouts",
+   "text": "TRINTA E CINCO?!",
+   "text_pt": "TRINTA E CINCO?!"
+  },
+  {
+   "who": "spermwhale",
+   "tone": "shouts, commanding",
+   "text": "Formação MARGARIDA! Cabeças no meio, caudas pra fora!",
+   "text_pt": "Formação MARGARIDA! Cabeças no meio, caudas pra fora!"
+  },
+  {
+   "who": "hoot",
+   "tone": "serious",
+   "text": "As orcas venceram. Mas cada cachalote puxado pra fora era buscado de volta.",
+   "text_pt": "As orcas venceram. Mas cada cachalote puxado pra fora era buscado de volta."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Veredito: em bando, as orcas. Mas cachalote também anda em grupo.",
+   "text_pt": "Veredito: em bando, as orcas. Mas cachalote também anda em grupo."
+  },
+  {
+   "who": "zip",
+   "tone": "whining, pleading",
+   "text": "Me põe no meio da margarida! Com o lanche!",
+   "text_pt": "Me põe no meio da margarida! Com o lanche!"
+  },
+  {
+   "who": "spermwhale",
+   "tone": "amused, gentle",
+   "text": "O meio é dos filhotes, Zeca.",
+   "text_pt": "O meio é dos filhotes, Zeca."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts, offended",
+   "text": "Eu SOU filhote!",
+   "text_pt": "Eu SOU filhote!"
+  }
+ ],
+ "module": "cartoon/duels/qv12-orca-vs-cachalote.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "orca": "ORCA",
+  "spermwhale": "CACHALOTE"
+ }
+}

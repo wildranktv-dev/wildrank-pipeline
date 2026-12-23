@@ -1667,6 +1667,79 @@ def sheet10(out):
     surf.write_to_png(out)
 
 
+# ---------- qv12 (23/12/2026): cachalote (sperm whale) ----------
+def spermwhale(c, x, yb, s, expr, seed, t=0.0, mouth_open=None):
+    """Sperm whale (cachalote), side view facing right, yb = belly line: dark grey-brown body with wrinkled skin, the huge
+    square head (about a third of the body, NOAA), a narrow lower jaw underneath with the teeth (teeth only on the lower
+    jaw, NOAA), a low hump and knuckles instead of a tall fin, wide triangular flukes; a big cartoon eye with a visible
+    pupil near the jaw corner. The lower jaw drops with the voice (design_b.TALK) or with mouth_open 0..1."""
+    skin, dk, lt = (0.36, 0.33, 0.36), (0.24, 0.22, 0.25), (0.62, 0.6, 0.64)
+    w = 18 * math.sin(t * 2.6)
+    # flukes (behind the body)
+    shape(c, smooth([(x - 420 * s, yb - 120 * s), (x - 520 * s, yb - (210 + w) * s), (x - 560 * s, yb - (200 + w) * s), (x - 500 * s, yb - 118 * s),
+                     (x - 560 * s, yb - (40 - w) * s), (x - 520 * s, yb - (30 - w) * s)], 3), skin, LW, seed)
+    body = smooth([(x - 440 * s, yb - 115 * s), (x - 300 * s, yb - 160 * s), (x - 160 * s, yb - 205 * s), (x - 90 * s, yb - 225 * s), (x - 40 * s, yb - 240 * s),
+                   (x + 120 * s, yb - 250 * s), (x + 330 * s, yb - 245 * s), (x + 345 * s, yb - 160 * s), (x + 330 * s, yb - 80 * s),
+                   (x + 200 * s, yb - 60 * s), (x + 20 * s, yb - 20 * s), (x - 200 * s, yb - 30 * s), (x - 380 * s, yb - 80 * s)], 6)
+    shape(c, body, skin, LW + 0.6, seed + 1)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    for k in range(9):  # wrinkled skin behind the head
+        bx = x - 330 * s + k * 42 * s
+        line(c, smooth([(bx, yb - 190 * s), (bx + 14 * s, yb - 140 * s), (bx - 4 * s, yb - 90 * s)], 3, False), 2.2, seed + 2 + k, dk)
+    shape(c, smooth([(x - 300 * s, yb - 40 * s), (x - 60 * s, yb - 40 * s), (x + 180 * s, yb - 70 * s), (x + 180 * s, yb), (x - 300 * s, yb)], 4), lt, 2, seed + 12)
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.6, seed + 1, closed=True)
+    line(c, smooth([(x + 40 * s, yb - 245 * s), (x + 50 * s, yb - 160 * s), (x + 60 * s, yb - 90 * s)], 3, False), 2.4, seed + 13, dk)  # where the head ends
+    for k in range(3):  # hump + knuckles
+        hx = x - 150 * s - k * 70 * s
+        shape(c, smooth([(hx - 30 * s, yb - (200 - 28 * k) * s), (hx, yb - (232 - 28 * k) * s), (hx + 30 * s, yb - (205 - 28 * k) * s)], 3), skin, 2.4, seed + 14 + k)
+    shape(c, smooth([(x - 40 * s, yb - 70 * s), (x - 80 * s, yb + 10 * s), (x - 120 * s, yb + 20 * s), (x - 70 * s, yb - 60 * s)], 3), skin, LW, seed + 18)  # flipper
+    # lower jaw: long and narrow, hinged at the back (x + 80), drops with the voice
+    k = _tk() if mouth_open is None else mouth_open
+    a = 0.05 + 0.42 * k
+    jx, jy = x + 80 * s, yb - 70 * s
+    L = 250 * s
+    tip = (jx + L * math.cos(a), jy + L * math.sin(a))
+    if k > 0.05:
+        shape(c, [(jx, jy), (x + 330 * s, yb - 80 * s), tip], (0.55, 0.18, 0.2), 2.4, seed + 19)
+    jaw = [(jx, jy - 6 * s), tip, (tip[0] - 10 * s, tip[1] + 22 * s), (jx, jy + 26 * s)]
+    shape(c, jaw, lt, LW, seed + 20)
+    for j in range(7):  # teeth on the lower jaw only
+        u = 0.2 + 0.11 * j
+        px, py = jx + (tip[0] - jx) * u, jy - 4 * s + (tip[1] - jy) * u
+        shape(c, [(px - 6 * s, py), (px + 6 * s, py), (px, py - 16 * s)], (1, 0.99, 0.94), 1.3, seed + 21 + j)
+    lid = {"smug": 0.4, "scared": 0.0, "proud": 0.3, "calm": 0.35}.get(expr, 0.12)
+    ex_, ey = x + 20 * s, yb - 112 * s
+    shape(c, ell(ex_, ey, 40 * s, 40 * s, 18), (1, 1, 0.98), 2.4, seed + 30)
+    eye(c, ex_, ey, 34 * s, (0.5, 0.1) if expr != "scared" else (-0.3, -0.4), lid, -0.2 if expr == "smug" else 0, bag=False, skin=skin, seed=seed + 31, lw=LW, pupil=0.42)
+    if expr == "angry":
+        line(c, [(ex_ - 40 * s, ey - 50 * s), (ex_ + 36 * s, ey - 34 * s)], 7 * s, seed + 32)
+    if expr == "scared":
+        C.sweat(c, x + 300 * s, yb - 280 * s, s, 3, seed + 33)
+
+
+def sheet11(out):
+    """qv11-qv12 (23/12/2026): cachalote (new), orca, sucuri and jacaré poses used in the two episodes."""
+    W, H = 2200, 1500
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — cachalote (qv12) + sucuri/jacaré (qv11)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    for k, (e, tk) in enumerate((("calm", None), ("proud", 0.9), ("angry", 0.5), ("scared", None))):
+        B.TALK = tk
+        spermwhale(c, 600 + (k % 2) * 1050, 420 + (k // 2) * 420, 0.75, e, 1 + 10 * k, t=0.4 * k)
+        B.TALK = None
+        label(c, f"{e} talk={tk}", 600 + (k % 2) * 1050, 450 + (k // 2) * 420, 22)
+    B.TALK = 0.8
+    anaconda(c, 400, 1400, 0.6, "smug", 50, swim=True)
+    caiman(c, 1100, 1400, 0.7, "scared", 60, swim=True)
+    B.TALK = None
+    orca(c, 1800, 1400, 0.5, "smug", 70)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -1685,4 +1758,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

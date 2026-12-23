@@ -65,7 +65,7 @@ def studio(c, cam, t, seed):
     D.shape(c, [(sx, sy), (ex_, sy), (ex_, ey), (sx, ey)], (0.95, 0.85, 0.35), 4, seed)
     sc = cam.scale(7) / 300
     c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
-    text(c, SIGN[0], (sx + ex_) / 2, sy + (ey - sy) * 0.45, 120 * sc * min(1.0, 10 / max(10, len(SIGN[0]))), (0.6, 0.14, 0.12))
+    text(c, SIGN[0], (sx + ex_) / 2, sy + (ey - sy) * 0.45, 120 * sc * min(1.0, 9 / max(9, len(SIGN[0]))), (0.6, 0.14, 0.12))
     text(c, SIGN[1], (sx + ex_) / 2, sy + (ey - sy) * 0.85, 60 * sc, D.INK)
     # floor
     yf = cam.p(0, 0, 7)[1]
