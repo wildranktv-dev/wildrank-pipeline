@@ -685,10 +685,10 @@ def cast_list():
         ("Pisca-pisca", "sai da caixa todo ano enrolado; metade dele queimou em 2019", lambda c, x, yb, s, seed: pisca(c, x, yb, s, seed)),
         ("Tampa", "a tampa azul da gaveta: jura que serve em todo pote", lambda c, x, yb, s, seed: tampa(c, x, yb, s, seed)),
         ("Guarda-roupa", "a vó jura que esconde os presentes nele; ele é só a isca", lambda c, x, yb, s, seed: guarda(c, x, yb, s, "nervous", seed)),
-        # 23/12/2026: o papel de presente que a vó reaproveita há nove Natais
-        ("Presente", "embrulhado no papel que a vó reaproveita desde 2015; já rodou a família inteira", lambda c, x, yb, s, seed: presente(c, x, yb, s, seed)),
         # 22/12/2026: série semanal "Vó Raiz x Vó Moderna" (a Vó Raiz é a nossa Vó; a Vó Moderna é a outra avó dos netos)
         ("Vó Moderna", "a outra avó: tudo pelo aplicativo, foto de tudo pro grupo da família", Hm(**VO_MODERNA, mood="sly")),
+        # 23/12/2026: o papel de presente que a vó reaproveita há nove Natais
+        ("Presente", "embrulhado no papel que a vó reaproveita desde 2015; já rodou a família inteira", lambda c, x, yb, s, seed: presente(c, x, yb, s, seed)),
     ]
     return L
 

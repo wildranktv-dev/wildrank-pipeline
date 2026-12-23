@@ -468,5 +468,105 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "daily run; ep54-56 (2D) for 22/12 (slots empty); subscribers 137 -> 149; ventilador 16013 at 39 h (channel record); liquidificador weak 1055 at 14.6 h; Ceia p9 1478 at 8.7 h; 2D 48 h median 1600 (n=22) vs 3D 1361 (n=9)"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "09:50",
+  "channel": "hootzip",
+  "source": "metricool",
+  "subscribers": 27,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "daily run; subscribers 26 -> 27; hz04 555 at 89 h (plateau); hz05 18 at 48 h; 7 shorts private waiting for the PT track (task suspended since 18/12); hz16 scheduled for 24/12"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "14:55",
+  "channel": "Geladeira da Vó",
+  "source": "studio",
+  "subscribers": 151,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Studio 28d: 106.9k views, 596.8 h, +149 subs, continuaram a ver 59.9%, Shorts feed 96%, search 2.8%, 99.7% new viewers, TV 47.9% of watch time, Brasil 82%, age 35-44 27.8%"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "16:50",
+  "channel": "Geladeira da Vó",
+  "source": "studio",
+  "subscribers": 152,
+  "views_28d": 106900,
+  "watch_hours_28d": 596.8,
+  "notes": "Studio 2nd read. 7d (14-20/12): 66.5k views, 400.5 h, +88 subs; 48h: 28,989 views; continuaram a ver 28d 59.9%; subscribers = 5.6% of watch time; audience peak 18-20h weekdays"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "17:20",
+  "channel": "hootzip",
+  "source": "studio",
+  "subscribers": 27,
+  "views_28d": 26600,
+  "watch_hours_28d": 149.5,
+  "notes": "Quem Venceria? baseline before the first Portuguese Short (all 73 old Shorts + 6 long videos private). 7d (14-20/12): 1.9k views, 12.6 h, +2 subs; 48h: 64 views; Shorts 28d: 25.3k views, 10.1k engaged, continued watching 41.3%, feed 92.7%, search 5.0%; new viewers 99.8%; Brazil not in the top 5 countries (5th = 4.2%); men 79%"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "21:05",
+  "channel": "hootzip",
+  "source": "metricool",
+  "subscribers": 27,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Quem Venceria? produção 20:41: qv01 público desde 18:05 (58 views em 2,2 h), qv02 às 21:00; qv03-qv05 agendados 22/12 12:00, 18:00 e 23/12 12:00"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "04:59",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 149,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Produção 22/12: 149 inscritos (YTEV01 21/12); API 35 episódios: 91,2 mil views, 175 inscritos (1,92/mil); ep57-59 agendados 23/12 12:00/18:00/21:00"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "09:58",
+  "channel": "hootzip",
+  "source": "youtube-api",
+  "subscribers": null,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Quem Venceria? produção 09:34: qv01 831 views/15,3 h (54/h), qv02 16 views/12,3 h; qv03-qv08 agendados 22/12 12:00 a 24/12 18:00 (inscritos não lidos nesta rodada)"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "17:05",
+  "channel": "Geladeira da Vó",
+  "source": "studio",
+  "subscribers": 153,
+  "views_28d": 112300,
+  "watch_hours_28d": 627.2,
+  "notes": "Studio Insights 22/12. 28d (24/11-21/12): 112.3k views, 53.0k engaged, +192 subs (Shorts tab), continued 60.0%, Shorts feed 95.8%, search 2.8%; 7d (15-21/12): 63.1k views, 31.0k engaged, +107 subs, 657 likes; monthly audience 44.1k, new 99.4%; TV 47.9%, Brasil 89.6%; 'Canais que o seu público vê' has data for the 1st time"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "17:20",
+  "channel": "hootzip",
+  "source": "studio",
+  "subscribers": 29,
+  "views_28d": 27400,
+  "watch_hours_28d": 153.7,
+  "notes": "Quem Venceria? Insights 3a leitura: 28d (até 21/12) 27,4 mil views, +28 inscritos, total 29; 48h 1.353 views; continuaram a ver qv01 36,9% / qv02 11,4% / qv03 51,8% (5 h); novos 99,8%; países 28d ainda estrangeiros (EUA 11,1%, Reino Unido 9,4%); legendas português 0,6% no canal, qv01 98,7% sem legenda"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "04:55",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 158,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Geladeira produção 23/12: inscritos 152 -> 158 (Metricool YTEV01); ep54b Ceia 11 1.500 views em 9,4 h (ritmo do melhor capítulo); ep56 senta aí 1.132 em 6,4 h; ep55 1.130 em 15 h (lento)"
  }
 ]

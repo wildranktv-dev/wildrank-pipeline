@@ -812,5 +812,19 @@
   "onair": true,
   "approved": "",
   "from": "2026-12-23T21:00:00-03:00"
+ },
+ {
+  "n": 62,
+  "name": "Presente",
+  "desc": "embrulhado no papel que a vó reaproveita desde 2015; já rodou a família inteira",
+  "group": "Natal",
+  "img": "img/62.webp",
+  "voice": "Grampa Werthers - Old & Cranky",
+  "audio": "voz/presente.mp3",
+  "line": "Cuidado com a minha DOBRA! Eu sou de dois mil e QUINZE!",
+  "ep": "ep60-papel-de-presente",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-24T12:00:00-03:00"
  }
 ]
