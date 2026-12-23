@@ -106,6 +106,7 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [x] Onça vs sucuri — insights — 22/12 12:00 — qv03 (2,5 mi, 14x, há 2 meses; encontros reais filmados no Pantanal)
 - [x] Leão vs tigre — insights — 22/12 18:00 — qv04 (1º em "leão vs"; 1,1 mi, 43x)
 - [x] Orca vs tubarão-branco — insights — qv05, 23/12 12:00 (2,1 mi em 1 dia; fatos em hz15: os tubarões vão embora)
+- [ ] O que faz a orca desistir? — insights 23/12 (Investigação: "Os únicos 3 animais que fazem as orcas fugirem", 264 mil, 29x; o qv05 orca x tubarão fez 1,1 mil em 5 h). Só fatos com fonte (cachalotes em roda, jubartes que atrapalham caçadas); depois do qv12 e não no mesmo dia de outra orca
 - [ ] Onça vs bando de javalis/queixadas — insights (2º em "onça vs"; 659 mil, 45x). Javali é invasor, queixada é nativa: dizer qual é
 - [x] Hipopótamo vs rinoceronte — insights — qv06, 23/12 18:00 (3,6 mi; fatos de hz07 conferidos de novo)
 - [x] Tamanduá-bandeira vs onça — insights — qv10, 25/12 18:00 (desenho novo do tamanduá; caso real do Pantanal 2017, Nat Geo Brasil)

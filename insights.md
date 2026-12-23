@@ -1007,3 +1007,9 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   sem contexto de arco. Hipótese: acima de 70% é a porta; a premissa universal é o que faz o feed empurrar.
 - **Decisão:** manter gente abrindo em TODO episódio (arco incluso); cada Short fecha a própria piada antes do gancho; 4 premissas
   novas com demanda (pavê/último pedaço, passa no arroz com gente, 1º dia de férias às 6 h, "o neto que toda família tem") em topics-geladeira.md.
+
+## 2026-12-23 17:20 — Quem Venceria?: 4ª leitura do Studio (agente de Insights)
+- Continuaram a ver: qv03 onça x sucuri (susto) **68,6%**, +9 inscritos, Brasil 73% | qv05 orca x tubarão 43,4%, 1,1 mil em 5 h |
+  qv01 37,9% (48 h, 1.166) | qv04 leão x tigre 21,2% | qv02 10,0% (48 h, 205). Canal 39 inscritos (+10 em 1 dia); Brasil no top 5 pela 1ª vez.
+- Decisão: abertura de susto por bicho em 1 de cada 2 (alternada); par terrestre estrangeiro no máximo 1 em 4 (previsão do qv04 confirmada);
+  Brasil e mar/orca são os dois caminhos que seguram; 45–55 s mantém (o 1º segundo pesa mais que a duração); horários sem mudança.
