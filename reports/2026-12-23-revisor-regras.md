@@ -30,4 +30,5 @@ Nenhum atualizado. Tentei corrigir o prompt da "Geladeira — coletânea A Ceia 
 
 ## Atualização 23/12/2026 17:47 — dono respondeu "sim"
 - Prompt "Geladeira — coletânea A Ceia da Vó (25/12)" CORRIGIDO: usa ep54b/ep57b, parte 10 (privada) fica de fora com cena-ponte nova, título "A Ceia da Vó — o arco completo" sem "todas as partes", 3 miniaturas `_thumb_a/b/c.jpg` (a `_thumb_a` no Metricool) e relatório em reports/<data>-geladeira-coletanea.md. Vale para a execução de amanhã, 24/12 às 10:20.
-- Pendente (opcional, sem resposta): 3 miniaturas também nos prompts dos dois longos semanais (o CLAUDE.md já cobre).
+- Dono respondeu "sim" também ao item 2: prompts "Quem Venceria? — vídeo longo semanal" (quinta) e "Geladeira — vídeo longo semanal" (sexta) ATUALIZADOS: 3 miniaturas `_thumb_a/b/c.jpg` (a `_thumb_a` no Metricool; sem Chrome, o agente de Insights do canal sobe o "Testar e comparar"), leitura do bloco REVISOR DE REGRAS e, na Geladeira, nunca usar Short que já está em outro vídeo longo.
+- Precisa do dono: nada pendente.
