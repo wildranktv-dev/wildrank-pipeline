@@ -27,12 +27,12 @@
    "at": "r"
   },
   "neto": {
-   "at": "c",
-   "dx": -0.25
+   "at": "front",
+   "dx": -0.75
   },
   "neta": {
    "at": "l",
-   "dx": -0.45
+   "dx": -0.4
   }
  },
  "characters": {
