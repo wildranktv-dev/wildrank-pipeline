@@ -5,6 +5,14 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **QUEM VENCERIA? ÀS 12:02 E 18:02 (dono, 24/12/2026 00:45, "sim"):** em 23/12 o duelo das 18:00 não subiu porque os dois
+> canais enviaram pelo Metricool no mesmo minuto e o YouTube recusou ("Quota exceeded ... Video Uploads per minute"); saiu às
+> 20:15. Desde 24/12 os Shorts do Quem Venceria? vão PÚBLICOS às **12:02 e 18:02** (a Geladeira continua 12:00/18:00/21:00);
+> todos os posts já agendados foram movidos. Onde um prompt ou outra regra disser "12:00 e 18:00" para o Quem Venceria?, leia
+> 12:02 e 18:02 (os vídeos longos de sábado continuam 16:00; a Geladeira de domingo 16:00 não colide). Caça-falhas e
+> Supervisor conferem também o status dos posts JÁ publicados do dia (ERROR/FAILED = falha crítica: reagendar para o próximo
+> minuto livre longe dos horários da Geladeira e avisar no relatório).
+
 > **DECISÃO DO DONO 23/12/2026 ("siga as recomendações", 4ª leitura de Insights do Quem Venceria?):** (1) **Bichos
 > pré-históricos no Quem Venceria?**: no máximo 1 em cada 7 episódios (nunca 2 na mesma semana-calendário), contando como
 > duelo normal nos 2 por dia. Ciência honesta: dizer na fala e na descrição que o bicho está extinto e que tamanho/peso são
@@ -313,7 +321,7 @@ Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Por
   para a produção) e `recomendacoes.md` (seção Quem Venceria?), aplicar os itens "Aplicar já" e marcar "aplicado em
   <data>"; itens "Para o dono decidir" só com o "sim" do dono (regra AGENTES DE INSIGHTS).
 - Formato e regras: bloco "CANAL BRASILEIRO" no topo + o prompt da tarefa "Quem Venceria? — duelos em português".
-  2 duelos por dia, PÚBLICOS às 12:00 e 18:00 (Metricool no horário real), timezone America/Sao_Paulo, network "youtube".
+  2 duelos por dia, PÚBLICOS às 12:02 e 18:02 (desde 24/12/2026; antes 12:00 e 18:00), timezone America/Sao_Paulo, network "youtube".
 - Pipeline: cartoon/duels/<slug>.json (qvNN-a-vs-b, "language": "pt", "handle", "sign_text", "names_pt") + módulo .py
   (cartoon/duels/powers_common.py, cartoon/design_duel.py) -> .github/workflows/duel.yml (disparar pela API REST) ->
   release com <slug>_pt.mp4 e <slug>_grid.jpg. Referências: qv01-onca-vs-jacare, qv02-urso-polar-vs-hipopotamo.
