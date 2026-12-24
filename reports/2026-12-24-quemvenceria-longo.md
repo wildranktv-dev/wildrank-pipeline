@@ -79,3 +79,14 @@
   "na natureza, às vezes um ganha, às vezes ganha o outro" evita apresentar a onça como vilã.
 - Sem Chrome nesta sessão: sem "Testar e comparar", sem "Vídeo relacionado" nos Shorts (PONTE SHORTS -> LONGO, depois que
   o longo sair) e sem sino do Studio.
+
+## Atualização do Supervisor (24/12 19:50) — LEIA ANTES DE DISPARAR QUALQUER COISA
+- O vídeo **já foi renderizado**: o `longvideo` run 51644799289 (24/12 15:34–15:41, disparado da conversa principal depois da recarga
+  da ElevenLabs) terminou com sucesso, com vozes, 8 partes e montagem. O release já tem `_pt.mp4` (120 MB), `_grid.jpg`, `_thumb_a/b/c.jpg`,
+  `_chapters.txt`, `_timeline.json`, `_mix.wav` e `_voices.txt`. O `_voices_partial.tgz` **não existe mais**.
+- **NÃO disparar o `longvideo` de novo sem `audio_from`**: sem o tgz parcial, ele pagaria TODAS as vozes outra vez (nunca pagar TTS duas
+  vezes). Se precisar de re-render, use `-f "inputs[audio_from]=qvl01-animais-que-fazem-a-onca-fugir/qvl01-animais-que-fazem-a-onca-fugir"`.
+- QA do Supervisor: 1920x1080, áudio −16,4 dB, sem tela preta (blackdetect 0), grade ok (Corujão, Zeca, onças, tamanduá, ariranhas,
+  queixadas, cartões com números, textos em português), miniatura A legível ("ONÇA COM MEDO?"). **Único problema: duração de 7:57
+  (477 s), abaixo da faixa de 8–12 min.** Capítulos: 00:00 Abertura · 00:44 Nº 5 · 01:47 Nº 4 · 03:13 Nº 3 · 04:46 Nº 2 · 06:19 Nº 1 · 07:14 Veredito.
+- Ainda **não está agendado** (26/12 16:00 continua livre nas duas marcas). A decisão sobre os 7:57 foi para o resumo das 20:40.
