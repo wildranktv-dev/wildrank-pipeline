@@ -104,6 +104,8 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 
 ## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
 - [ ] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz)
+  > 24/12/2026: roteiro pronto (qvl01, 5 capítulos + veredito, 1.067 palavras, fontes no JSON), ariranha desenhada, renderizador
+  > horizontal pronto; PARADO nas vozes (créditos da ElevenLabs zerados). Nova tentativa automática em 25/12 10:00.
   > Revisor 23/12/2026: gerar 3 miniaturas `<slug>_thumb_a/b/c.jpg` 1280x720 (CLAUDE.md MINIATURA EM TESTE; a `_thumb_a` vai no
   > Metricool) e, sem Chrome, dizer no relatório que o "Testar e comparar" fica para o agente de Insights do QV no mesmo dia.
 - [ ] 02/01: "Torneio: 8 animais brasileiros, quem vence?"

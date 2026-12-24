@@ -344,6 +344,15 @@ Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Por
 - NUMBERS: metrics/hootzip_velocity.csv (hourly) has public views, views per hour, 24 h / 48 h views and privacy of each
   upload; use it before Metricool, whose per-video data lags days. Compare only the Portuguese episodes (qv*) with each
   other. Duel scripts: tamanho no bloco "REVISOR DE REGRAS 22/12/2026" item 3 (v3 creative voices are slow).
+- VÍDEO LONGO SEMANAL (sáb 16:00, 1920x1080; renderizador criado em 24/12/2026): `cartoon/long2d.py` + workflow
+  `longvideo.yml` (vozes 1 vez com voices.py, 8 partes renderizadas em paralelo, montagem com trilha e efeitos). Tudo é
+  DADO no JSON `cartoon/duels/qvlNN-<tema>.json` (sem .py por episódio): cada fala tem "shot" (studio wide/hoot/zip/both
+  ou habitat pantanal/river/tree/forest/night com "actors", "card" de números com fonte, "boom", "zoom"), cada capítulo é
+  um {"event": "chapter", "num", "title", "yt"}; "thumbs" = as 3 miniaturas (MINIATURA EM TESTE). Saídas no release:
+  `_pt.mp4`, `_grid.jpg` (1 quadro a cada 10 s), `_thumb_a/b/c.jpg`, `_chapters.txt` (minutagem para a descrição).
+  QA local sem pagar voz: `python3 cartoon/long2d.py still <json> <timeline> <t> out.png` (timeline estimada).
+  Se as vozes pararem (cota da ElevenLabs), as falas já pagas ficam em `<slug>_voices_partial.tgz` no release e a próxima
+  execução retoma dali (nunca pagar duas vezes). Cota: workflow `elevenlabs-quota.yml` (a chave atual não lê a cota).
 - Capa: cartoon/quemvenceria_art.py (cartoon/branding/banner_quemvenceria.jpg). Vídeos antigos em inglês: privados desde
   21/12/2026 e EXCLUÍDOS de vez em 21/12/2026 20:50 com o "sim" do dono (lembrete de 28/12 desligado).
 
