@@ -210,7 +210,8 @@ def main(ep_path, out_dir):
         # strong emotions (owner, 11/12/2026: more shouting, real disappointment) use v3's creative setting
         inline = set(re.findall(r"\[([^\]]{1,30})\]", ln["text"]))
         stab = ln.get("stability", cc.get("stability", 0.0))  # owner 14/12/2026: same expressive mode as the casting test (v3 creative = 0.0) for everyone
-        tts(c["_vid"], spoken, mp3, stab)
+        if not (mp3.exists() and mp3.stat().st_size > 1000):  # resume after a quota stop: never pay a line twice (24/12/2026)
+            tts(c["_vid"], spoken, mp3, stab)
         to_wav(mp3, wav, c.get("pitch", 1.0), max(c.get("speed", 1.0), cc.get("speed_min", 0)), cc.get("pitch_rb"), cc.get("treble"))
         a = read(wav)
         tl.append({"who": ln["who"], "text": clean(ln["text"]), "start": t, "end": t + len(a) / SR,

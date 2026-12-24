@@ -60,10 +60,22 @@ jobs:
           json.dump(tl, open(sys.argv[2], "w"), ensure_ascii=False, indent=1)
           EOF
           else
+            # resume: lines already paid in a run that stopped (e.g. ElevenLabs quota) are reused, never paid twice
+            gh release download "${{ github.event.inputs.release }}" -p "${slug}_voices_partial.tgz" -D aud 2>/dev/null && tar -xzf aud/${slug}_voices_partial.tgz -C aud && echo "resumed $(ls aud/_${slug}/*.mp3 | wc -l) paid lines" || true
             python cartoon/voices.py aud/ep_main.json aud
           fi
           touch aud/${slug}_voices.txt
           python -c "import json;t=json.load(open('aud/${slug}_timeline.json'));print('voice length', round(t[-1]['end'],1), 's')"
+      - name: Keep the paid lines if the voices stopped
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          S=${{ steps.v.outputs.slug }}; TAG="${{ github.event.inputs.release }}"
+          [ -d aud/_$S ] || exit 0
+          tar -czf ${S}_voices_partial.tgz -C aud _$S
+          (gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Quem Venceria? vídeo longo semanal") && \
+            gh release upload "$TAG" ${S}_voices_partial.tgz --clobber
       - uses: actions/upload-artifact@v4
         with:
           name: aud

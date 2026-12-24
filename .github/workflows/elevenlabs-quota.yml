@@ -1,0 +1,23 @@
+name: elevenlabs-quota
+# Read-only: prints the ElevenLabs plan usage (characters used / limit) and the next reset date (24/12/2026: the quota ran
+# out during the long-video voices). No TTS, no cost.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quota:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          curl -s -H "xi-api-key: $ELEVENLABS_API_KEY" https://api.elevenlabs.io/v1/user/subscription | python3 -c "
+          import json,sys,datetime
+          d=json.load(sys.stdin)
+          r=d.get('next_character_count_reset_unix')
+          print('tier', d.get('tier'), 'status', d.get('status'))
+          print('used', d.get('character_count'), 'of', d.get('character_limit'))
+          print('next reset (UTC)', datetime.datetime.utcfromtimestamp(r) if r else None)
+          print('can extend', d.get('can_extend_character_limit'), 'usage-based', d.get('allowed_to_extend_character_limit'))
+          "
