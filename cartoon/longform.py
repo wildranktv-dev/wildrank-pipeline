@@ -240,6 +240,16 @@ def card_audio(path, secs, kind="open"):
         s = MU.pluck(MU.NOTE[nn] * 2, 0.9, 1.2)
         i = int((t + 0.13 * k) * SR)
         out[i:i + len(s)] += s[: n - i] * 0.45
+    tt = np.arange(n) / SR  # soft held chord under the whole card, so the sound never drops out
+    env = np.minimum(1, tt / 0.25) * np.minimum(1, (secs - tt) / 0.35)
+    for nn in ("C", "E", "G"):
+        f0 = MU.NOTE[nn]
+        out += (0.035 * env * (np.sin(2 * np.pi * f0 * tt) + 0.3 * np.sin(4 * np.pi * f0 * tt)) * (1 + 0.15 * np.sin(2 * np.pi * 3 * tt))).astype(np.float32)
+    if secs > 4:  # long end card: a second strum halfway
+        for k, nn in enumerate(("C", "E", "G", "C")):
+            s2 = MU.pluck(MU.NOTE[nn] * (4 if k == 3 else 2), 1.2, 1.1)
+            i = int((secs / 2 + 0.12 * k) * SR)
+            out[i:i + len(s2)] += s2[: max(0, n - i)] * 0.35
     L = int(0.3 * SR); tt = np.arange(L) / SR  # soft whoosh at the start
     out[:L] += (np.random.default_rng(3).normal(0, 1, L) * np.exp(-((tt - 0.12) / 0.07) ** 2) * 0.08).astype(np.float32)
     out = np.clip(out, -1, 1)

@@ -1,0 +1,60 @@
+name: longform2d
+
+# Geladeira da Vó long video (16:9, owner 13/12 + 21/12/2026): chapters + new scenes (rendered by episode2d.yml)
+# composed over a drawn set by cartoon/longform.py -> release <tag> with <slug>.mp4, _chapters.txt, _grid.jpg and the
+# 3 test thumbnails _thumb_a/b/c.jpg (MINIATURA EM TESTE).
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: "manifest JSON path"
+        default: "cartoon/longform/ceia.json"
+      release:
+        description: "release tag (normally the manifest slug)"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg libcairo2 fontconfig
+          pip install -q cairocffi numpy requests
+          mkdir -p ~/.fonts && cp cartoon/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - name: Download clips
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          man="${{ github.event.inputs.manifest }}"
+          slug=$(python -c "import json;print(json.load(open('$man'))['slug'])")
+          tag="${{ github.event.inputs.release }}"; [ -z "$tag" ] && tag="$slug"
+          echo "SLUG=$slug" >> "$GITHUB_ENV"; echo "TAG=$tag" >> "$GITHUB_ENV"
+          mkdir -p clips
+          for r in $(python -c "import json;print(' '.join(s['release'] for s in json.load(open('$man'))['segments'] if s['kind']=='scene'))"); do
+            gh release download "$r" -p "${r}_2d.mp4" -p "${r}_timeline.json" -D clips --clobber
+          done
+          ls -la clips | head -60
+      - name: Build
+        run: |
+          set -o pipefail
+          python cartoon/longform.py build "${{ github.event.inputs.manifest }}" clips out 2>&1 | tail -60
+          python cartoon/longform.py thumbs "${{ github.event.inputs.manifest }}" out
+      - name: Upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3 4 5; do
+            (gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Geladeira da Vó - vídeo longo") && \
+            gh release upload "$TAG" out/${SLUG}.mp4 out/${SLUG}_chapters.txt out/${SLUG}_grid.jpg out/${SLUG}_thumb_a.jpg out/${SLUG}_thumb_b.jpg out/${SLUG}_thumb_c.jpg --clobber && break
+            sleep 20
+          done

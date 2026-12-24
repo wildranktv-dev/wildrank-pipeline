@@ -79,7 +79,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-01-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-01-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-01-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -97,7 +98,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-02-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-02-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-02-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -115,7 +117,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-03-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-03-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-03-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -133,7 +136,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-04-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-04-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-04-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -151,7 +155,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-05-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-05-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-05-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -169,7 +174,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-06-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-06-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-06-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -187,7 +193,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-07-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-07-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-07-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -205,7 +212,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-08-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-08-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-08-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -250,7 +258,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-11-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-11-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-11-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
@@ -268,7 +277,8 @@
   {
    "kind": "scene",
    "release": "lc-ceia-12-ponte",
-   "ep": "cartoon/longform/ceia/lc-ceia-12-ponte.json"
+   "ep": "cartoon/longform/ceia/lc-ceia-12-ponte.json",
+   "tail": 1.4
   },
   {
    "kind": "card",
