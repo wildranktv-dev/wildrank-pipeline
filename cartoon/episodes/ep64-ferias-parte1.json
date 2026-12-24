@@ -1,0 +1,164 @@
+{
+ "slug": "ep64-ferias-parte1",
+ "title": "Cadê as malas? A mãe vem buscar os netos hoje | Férias na Casa da Vó, parte 1",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 1,
+ "ending": "gancho",
+ "scene": "sala",
+ "star": "vo",
+ "detalhes": [
+  "malas",
+  "dia de reis",
+  "sobra da ceia",
+  "ligação pra mãe"
+ ],
+ "primeiro_quadro": "sala no dia seguinte ao Natal: a neta de mochila nas costas apontando pra vó, o neto do lado com o casaco na mão; a vó tranquila, de avental",
+ "thesis": [
+  "O DIA DEPOIS DO NATAL",
+  "NA CASA DA VÓ:"
+ ],
+ "card": {
+  "text": "AMANHÃ: QUEM DORME NO SOFÁ?"
+ },
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "pote": {
+   "at": "fridge:mid_c"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "pote": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Vó! CADÊ nossas malas? A mãe vem buscar a gente HOJE!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, mischievously",
+   "text": "Malas? Que malas, meu amor?"
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, nervous",
+   "text": "As AZUIS! Tavam do lado da porta na ceia!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Ah... essas eu guardei. BEM guardadinhas.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "whispers, nervous",
+   "text": "Psiu... a vó fez comida pra QUINZE dias. Tem coisa aí."
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, curious",
+   "text": "Vó... você ligou pra mãe?"
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, laughs",
+   "text": "Alô, filha? As crianças ficam mais um pouquinho... até o Dia de REIS!",
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "FÉRIAS NA CASA DA VÓÓÓ!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "fx": [
+     "confetti"
+    ],
+    "react": {
+     "neta": "excited"
+    }
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "shouts, panicking",
+   "text": "Até o Dia de REIS?! A sobra da ceia só aguenta até TERÇA!",
+   "shot": {
+    "cam": "xclose",
+    "on": "pote",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "crying, dramatically",
+   "text": "E eles vão dormir ONDE?!",
+   "shot": {
+    "cam": "low",
+    "on": "pote",
+    "fx": [
+     "rays"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "slug": "ep63-ultimo-pedaco-pave",
+ "title": "Sobrou UM pedaço de pavê e todo mundo jura que tá cheio",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "cozinha",
+ "star": "pave",
+ "detalhes": [
+  "pavê",
+  "último pedaço",
+  "tô cheio"
+ ],
+ "primeiro_quadro": "mesa do dia de Natal: a travessa com UM pedaço de pavê no meio; a Tia apontando pra ele, o neto do lado fingindo que nem olha",
+ "thesis": [
+  "DIA DE NATAL.",
+  "SOBROU UM PEDAÇO:"
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "pave": {
+   "at": "sobre_mesa",
+   "size": 0.44
+  },
+  "tia": {
+   "at": "r"
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  }
+ },
+ "characters": {
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.1
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "pave": {
+   "pitch": 1.0,
+   "speed": 1.07
+  }
+ },
+ "lines": [
+  {
+   "who": "tia",
+   "tone": "sighs, dramatically",
+   "text": "Ai, NÃO aguento mais. Último pedaço de pavê... alguém quer?",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pave"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "tia",
+    "on2": "pave",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Imagina, Tia. Pode ficar. EU tô cheio.",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "sarcastic, bossy",
+   "text": "Cheio? Você tá do lado do pavê desde o CAFÉ da manhã!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "laughs, sweetly",
+   "text": "Então fica pra neta, a mais novinha."
+  },
+  {
+   "who": "neta",
+   "tone": "nervous, laughs",
+   "text": "Eu? Nããão... deixa pra Tia, que é visita!"
+  },
+  {
+   "who": "pave",
+   "tone": "whining, shouts",
+   "text": "GENTE! Eu tô aqui há DOZE horas! Alguém me COME!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "xclose",
+    "on": "pave",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "pave",
+   "tone": "crying, dramatically",
+   "text": "O ano TODO foi \"é pavê ou pacomê?\"... e agora NINGUÉM come?!",
+   "shot": {
+    "cam": "low",
+    "on": "pave",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "sighs, mischievously",
+   "text": "Bom... já que NINGUÉM quer...",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "pave"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "tia",
+    "on2": "pave",
+    "react": {
+     "neto": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, crying",
+   "text": "TIIIA! Era MEU!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "laughs, sarcastic",
+   "text": "Ué. Você não tava CHEIO?",
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "move": "push",
+    "react": {
+     "pave": "happy"
+    }
+   }
+  }
+ ]
+}

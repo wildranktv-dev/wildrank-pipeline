@@ -1,0 +1,144 @@
+{
+ "slug": "ep65-nomes-da-familia",
+ "title": "Quando a vó fala o nome da família inteira antes de acertar o seu",
+ "arc": "avulso",
+ "ending": "loop",
+ "scene": "sala",
+ "star": "controle",
+ "detalhes": [
+  "nomes trocados",
+  "cachorra",
+  "o negócio"
+ ],
+ "primeiro_quadro": "sala: a vó em pé apontando pro neto e contando nos dedos, o neto de braços abertos indignado, a neta rindo no tapete, o controle no sofá",
+ "thesis": [
+  "TODA VÓ",
+  "CHAMA ASSIM:"
+ ],
+ "publico": "a neta pergunta pra quem assiste se a vó dela também troca os nomes",
+ "cast": {
+  "controle": {
+   "at": "sofa_c"
+  },
+  "neto": {
+   "at": "floor_l"
+  },
+  "neta": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "controle": {
+   "pitch": 0.98,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, bossy",
+   "text": "Carlos! Paulo! Roberto! Ô... ESSE AÍ! Vem cá!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neto"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, offended",
+   "text": "Vó! Você falou o tio, o primo e o VIZINHO!"
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sweetly",
+   "text": "Ué, é tudo da família. Uma hora eu acerto."
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, mischievously",
+   "text": "Comigo ela acerta de PRIMEIRA. Sou a preferida."
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Ô Marlene... Sandra... FIFI! Me passa o negócio ali!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neta"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, offended",
+   "text": "FIFI?! Fifi era a CACHORRA, vó!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neta",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "neto": "happy"
+    }
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "sighs, sarcastic",
+   "text": "Relaxa. Eu sou o controle... e faz VINTE anos que eu sou \"o negócio\".",
+   "shot": {
+    "cam": "close",
+    "on": "controle",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "curious, laughs",
+   "text": "E a sua vó? Acerta o seu nome de primeira?",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "still"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, mischievously",
+   "text": "Vem cá, Fifi... digo... ESSA AÍ!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neta"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "react": {
+     "vo": "happy"
+    }
+   }
+  }
+ ]
+}
