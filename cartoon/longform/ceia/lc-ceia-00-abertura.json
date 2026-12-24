@@ -47,13 +47,13 @@
    "who": "neta",
    "tone": "shouts, excited",
    "text": "VÓ! Conta de novo! Como foi que a geladeira virou uma BAGUNÇA nesse Natal?",
-   "acao": {
-    "tipo": "ir_ate",
-    "alvo": "vo"
-   },
    "shot": {
-    "cam": "wide",
-    "move": "push"
+    "cam": "close",
+    "on": "neta",
+    "move": "push",
+    "react": {
+     "vo": "happy"
+    }
    }
   },
   {
@@ -61,8 +61,9 @@
    "tone": "laughs, excited",
    "text": "Teve suco escondido, peru brigando... e um FRANGO fantasiado!",
    "shot": {
-    "cam": "close",
+    "cam": "two",
     "on": "neto",
+    "on2": "neta",
     "move": "push"
    }
   },

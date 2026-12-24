@@ -1,0 +1,329 @@
+{
+ "slug": "ceia-arco-completo",
+ "title": "A Ceia da Vó — o arco completo",
+ "list_title": "A CEIA DA VÓ",
+ "parts": [
+  {
+   "part": 1,
+   "name": "O aviso"
+  },
+  {
+   "part": 2,
+   "name": "A lista na porta"
+  },
+  {
+   "part": 3,
+   "name": "Operação Esconderijo"
+  },
+  {
+   "part": 4,
+   "name": "O amigo secreto"
+  },
+  {
+   "part": 5,
+   "name": "O peru convidado"
+  },
+  {
+   "part": 6,
+   "name": "Pudim x Peru"
+  },
+  {
+   "part": 7,
+   "name": "Uva-passa no arroz"
+  },
+  {
+   "part": 8,
+   "name": "Pavê ou pacomê?"
+  },
+  {
+   "part": 9,
+   "name": "A luz da geladeira"
+  },
+  {
+   "part": 10,
+   "name": "Vem mais gente"
+  },
+  {
+   "part": 11,
+   "name": "O suco \"pro Natal\""
+  },
+  {
+   "part": 12,
+   "name": "O peru da Tia"
+  },
+  {
+   "part": 13,
+   "name": "A ceia"
+  }
+ ],
+ "segments": [
+  {
+   "kind": "scene",
+   "release": "lc-ceia-00-abertura",
+   "ep": "cartoon/longform/ceia/lc-ceia-00-abertura.json",
+   "chapter": "Abertura: a vó conta a história (cena nova)"
+  },
+  {
+   "kind": "card",
+   "part": 1,
+   "name": "O aviso",
+   "star": "vo",
+   "mood": "happy",
+   "chapter": "Parte 1 — O aviso"
+  },
+  {
+   "kind": "scene",
+   "release": "ep24-ceia-parte1",
+   "ep": "cartoon/episodes/ep24-ceia-parte1.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-01-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-01-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 2,
+   "name": "A lista na porta",
+   "star": "garrafa",
+   "mood": "scared",
+   "chapter": "Parte 2 — A lista na porta"
+  },
+  {
+   "kind": "scene",
+   "release": "ep27-ceia-parte2",
+   "ep": "cartoon/episodes/ep27-ceia-parte2.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-02-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-02-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 3,
+   "name": "Operação Esconderijo",
+   "star": "pote",
+   "mood": "happy",
+   "chapter": "Parte 3 — Operação Esconderijo"
+  },
+  {
+   "kind": "scene",
+   "release": "ep30-ceia-parte3",
+   "ep": "cartoon/episodes/ep30-ceia-parte3.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-03-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-03-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 4,
+   "name": "O amigo secreto",
+   "star": "limao",
+   "mood": "sarcastic",
+   "chapter": "Parte 4 — O amigo secreto"
+  },
+  {
+   "kind": "scene",
+   "release": "ep33-ceia-parte4",
+   "ep": "cartoon/episodes/ep33-ceia-parte4.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-04-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-04-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 5,
+   "name": "O peru convidado",
+   "star": "peru",
+   "mood": "happy",
+   "chapter": "Parte 5 — O peru convidado"
+  },
+  {
+   "kind": "scene",
+   "release": "ep36-ceia-parte5",
+   "ep": "cartoon/episodes/ep36-ceia-parte5.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-05-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-05-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 6,
+   "name": "Pudim x Peru",
+   "star": "pudim",
+   "mood": "dramatic",
+   "chapter": "Parte 6 — Pudim x Peru"
+  },
+  {
+   "kind": "scene",
+   "release": "ep39-ceia-parte6",
+   "ep": "cartoon/episodes/ep39-ceia-parte6.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-06-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-06-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 7,
+   "name": "Uva-passa no arroz",
+   "star": "ovo",
+   "mood": "scared",
+   "chapter": "Parte 7 — Uva-passa no arroz"
+  },
+  {
+   "kind": "scene",
+   "release": "ep42-ceia-parte7",
+   "ep": "cartoon/episodes/ep42-ceia-parte7.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-07-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-07-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 8,
+   "name": "Pavê ou pacomê?",
+   "star": "pave",
+   "mood": "scared",
+   "chapter": "Parte 8 — Pavê ou pacomê?"
+  },
+  {
+   "kind": "scene",
+   "release": "ep45-ceia-parte8",
+   "ep": "cartoon/episodes/ep45-ceia-parte8.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-08-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-08-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 9,
+   "name": "A luz da geladeira",
+   "star": "ovo",
+   "mood": "happy",
+   "chapter": "Parte 9 — A luz da geladeira"
+  },
+  {
+   "kind": "scene",
+   "release": "ep48-ceia-parte9",
+   "ep": "cartoon/episodes/ep48-ceia-parte9.json"
+  },
+  {
+   "kind": "card",
+   "part": 10,
+   "name": "Vem mais gente",
+   "star": "peru",
+   "mood": "scared",
+   "chapter": "Parte 10 — Vem mais gente (cena nova)",
+   "note": "cena nova, só nesta versão"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-10-vem-mais-gente",
+   "ep": "cartoon/longform/ceia/lc-ceia-10-vem-mais-gente.json"
+  },
+  {
+   "kind": "card",
+   "part": 11,
+   "name": "O suco \"pro Natal\"",
+   "star": "garrafa",
+   "mood": "happy",
+   "chapter": "Parte 11 — O suco \"pro Natal\""
+  },
+  {
+   "kind": "scene",
+   "release": "ep54b-ceia-parte11",
+   "ep": "cartoon/episodes/ep54b-ceia-parte11.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-11-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-11-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 12,
+   "name": "O peru da Tia",
+   "star": "peru2",
+   "mood": "happy",
+   "chapter": "Parte 12 — O peru da Tia"
+  },
+  {
+   "kind": "scene",
+   "release": "ep57b-ceia-parte12",
+   "ep": "cartoon/episodes/ep57b-ceia-parte12.json"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-12-ponte",
+   "ep": "cartoon/longform/ceia/lc-ceia-12-ponte.json"
+  },
+  {
+   "kind": "card",
+   "part": 13,
+   "name": "A ceia",
+   "star": "neta",
+   "mood": "happy",
+   "chapter": "Parte 13 — A ceia"
+  },
+  {
+   "kind": "scene",
+   "release": "ep61-ceia-parte13",
+   "ep": "cartoon/episodes/ep61-ceia-parte13.json"
+  },
+  {
+   "kind": "card",
+   "part": 14,
+   "big": "FINAL EXTRA",
+   "name": "Só nesta versão",
+   "star": "pave",
+   "mood": "happy",
+   "chapter": "Final extra (só nesta versão): e o pavê?"
+  },
+  {
+   "kind": "scene",
+   "release": "lc-ceia-99-final",
+   "ep": "cartoon/longform/ceia/lc-ceia-99-final.json",
+   "keep_end": true
+  },
+  {
+   "kind": "card",
+   "part": 14,
+   "big": "CONTINUA...",
+   "name": "Férias na casa da vó",
+   "star": "vo",
+   "mood": "happy",
+   "secs": 6.0,
+   "sound": "close"
+  }
+ ],
+ "thumbs": {
+  "a": {
+   "focus": "vo",
+   "text": "A CEIA\nDA VÓ",
+   "mood": "happy"
+  },
+  "b": {
+   "focus": "peru",
+   "text": "A CEIA\nDA VÓ",
+   "mood": "scared"
+  },
+  "c": {
+   "focus": "vo",
+   "text": "OUTRO\nPERU?!",
+   "mood": "happy"
+  }
+ }
+}
