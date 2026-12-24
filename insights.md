@@ -1043,3 +1043,14 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Canal: 177 inscritos (+15 em 1 dia); 48 h 11.406 views (6.917 ontem); continuaram 60,0% (28 d), parado.
 - **Decisão:** avulsos das 12:00/21:00 com a receita do ep60 até 06/01; Vó Raiz x Moderna parte 2 abre com os netos entre as duas vós e
   título com a situação antes do nome da série; `"detalhes"` sempre, conferindo também a comida do dia. Ler ep60 com 48 h (26/12).
+
+## 2026-12-24 17:20 — Quem Venceria?: 5ª leitura do Studio (agente de Insights)
+- Canal 42 inscritos (+3); 28 d 31,2 mil views, 169,9 h; Shorts 41,2% continuaram; Brasil 4,3% (janela ainda com o público antigo).
+- Fechados com 48 h: qv03 onça x sucuri 68,2% (+9), qv05 orca x tubarão 43,7% e 1.180 views (o mar começa rápido e para em ~1,2 mil),
+  qv04 leão x tigre 20,5% e 550 (0 inscritos). 1º dia: qv06 rinoceronte x hipopótamo 25,6% (abriu com fato estranho parado), **qv07 leão x
+  gorila 49,6%, 58% assistido, +7 inscritos em 5 h** (abriu com provocação em ação; 1º título com a fórmula).
+- Aberturas por "continuaram": susto 68% > provocação/ameaça ~50% > final primeiro 44% > fato estranho 21–26%.
+- Investigação: "Escolha 10 animais/aves pra te defender" (8,3 mi; 372 mil em 5 dias), cabo de guerra humanos x animais (208 mil em 4 dias),
+  gorila em alta, curiosidades da onça (laranja 11x; não ataca gente 20x).
+- **Decisão:** formato extra já (28/12 12:02); fato estranho só quando é ação no 1º quadro; gorila em observação até a leitura de 48 h do
+  qv07 (26/12) antes de mudar a regra do par estrangeiro; fórmula de título continua 1 em 4.

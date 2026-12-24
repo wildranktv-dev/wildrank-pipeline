@@ -96,6 +96,8 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] Guarda-costas do Pantanal: onça, sucuri ou jacaré? — qv08, 24/12 18:00 (1º "Quem você escolheria?"; tamanduá-bandeira fica para quando tiver desenho)
 - [ ] Humano vs animal: quem ganha no cabo de guerra? (números reais de força)
 - [ ] Quantas pessoas para vencer um gorila no cabo de guerra?
+- [ ] Escolha 3 aves brasileiras pra te defender (harpia, ema, seriema...) — insights 24/12 ("Escolha 10 AVES pra te Defender", 372 mil em 5 dias; "Escolha 10 Animais", 8,3 mi, 13x). Só fatos com fonte (garra da harpia, chute da ema); sem veredito inventado
+- [ ] Por que a onça quase nunca ataca gente? (humano x onça, com dados de ataques registrados e fonte) — insights 24/12 ("Por que a onça-pintada não ataca o ser humano?" 20x, 497 mil). Num dia sem outra onça
 ## Pré-históricos (dono 23/12/2026: aprovado; no máximo 1 em cada 7 episódios; dizer que está extinto e que os números são estimativas de fósseis, com fonte)
 - [x] Titanoboa vs sucuri de hoje — qv14, 27/12 18:02 — insights 22/12 (Titanoboa na Amazônia 1,4 mi). Titanoboa: Colômbia, ~60 milhões de anos, ~13 m estimados (Head et al., Nature 2009); final "eles nunca se encontram" + comparação de tamanho
 - [ ] Livyatan vs cachalote de hoje — insights (Livyatan 1,5 mi, 24x). Fósseis do Peru, ~9–10 milhões de anos (Lambert et al., Nature 2010)
@@ -116,6 +118,7 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [x] Onça vs sucuri — insights — 22/12 12:00 — qv03 (2,5 mi, 14x, há 2 meses; encontros reais filmados no Pantanal)
 - [x] Leão vs tigre — insights — 22/12 18:00 — qv04 (1º em "leão vs"; 1,1 mi, 43x)
 - [x] Orca vs tubarão-branco — insights — qv05, 23/12 12:00 (2,1 mi em 1 dia; fatos em hz15: os tubarões vão embora)
+- [ ] Por que a onça é laranja se a mata é verde? (gancho de abertura para um duelo da onça; visão das presas com fonte) — insights 24/12 (11x, 319 mil em 9 dias)
 - [ ] O que faz a orca desistir? — insights 23/12 (Investigação: "Os únicos 3 animais que fazem as orcas fugirem", 264 mil, 29x; o qv05 orca x tubarão fez 1,1 mil em 5 h). Só fatos com fonte (cachalotes em roda, jubartes que atrapalham caçadas); depois do qv12 e não no mesmo dia de outra orca
 - [x] Onça vs bando de javalis/queixadas — qv13, 27/12 12:02 — insights (2º em "onça vs"; 659 mil, 45x). Javali é invasor, queixada é nativa: dizer qual é
 - [x] Hipopótamo vs rinoceronte — insights — qv06, 23/12 18:00 (3,6 mi; fatos de hz07 conferidos de novo)
