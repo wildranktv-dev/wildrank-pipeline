@@ -129,9 +129,9 @@ def s_family(c, t, u, dt, b, K):
 def s_lunch(c, t, u, dt, b, K):
     """The sucuri slides to Zeca's lunch box and wraps its coils around it, talking; Zeca leans back, sad."""
     q = P.back_out(min(1.0, dt / 0.6))
-    P.act(c, K, "gecko", 665, 1250, 0.55, "nervous", 150 + b, rot=0.1 * q)
+    P.act(c, K, "gecko", 630, 1250, 0.5, "nervous", 150 + b, rot=0.1 * q)
     lunchbox(c, 450, 1180, 0.8, 480 + b)
-    P.act(c, K, "anaconda", 300, 1260, 0.75, "smug", 300 + b, who="anaconda", t=t, wrap=(150, -140, 176, 120), flick=max(0, math.sin(t * 7)))
+    P.act(c, K, "anaconda", 200, 1260, 0.6, "smug", 300 + b, who="anaconda", t=t, wrap=(250, -140, 176, 120), flick=max(0, math.sin(t * 7)))
     if u > 0.6:
         P.boom(c, K, "MEU!", 450, 900, 70, -0.08, P.RED)
 
