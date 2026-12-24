@@ -1,0 +1,2761 @@
+{
+ "slug": "qvl01-animais-que-fazem-a-onca-fugir",
+ "title": "Os 5 animais que fazem a onça-pintada fugir (um deles deixou a onça 10 horas na árvore)",
+ "language": "pt",
+ "format": "longo",
+ "arc": "longo-semanal",
+ "ending": "veredito + reviravolta (nós)",
+ "handle": "@QuemVenceriaTV",
+ "title_card": [
+  "OS ANIMAIS QUE FAZEM A ONÇA FUGIR",
+  "o que a ciência registrou"
+ ],
+ "title_until": 9.0,
+ "tail": 4.5,
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "jaguar": "ONÇA",
+  "rival": "ONÇA RIVAL",
+  "anteater": "TAMANDUÁ",
+  "otter": "ARIRANHA",
+  "peccary": "QUEIXADA"
+ },
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "jaguar": {
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "speed": 1.05
+  },
+  "rival": {
+   "voice_id": "2EiwWnXFnvU5JabPnv8n",
+   "speed": 1.05
+  },
+  "anteater": {
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "speed": 1.06
+  },
+  "otter": {
+   "voice_id": "jsCqWAovK2LkecY7zXl4",
+   "speed": 1.1
+  },
+  "peccary": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "jaguar",
+   "tone": "whispers, nervous",
+   "text": "Descer? Eu NÃO desço. Já faz quase DEZ horas que eu tô nessa árvore.",
+   "text_pt": "Descer? Eu NÃO desço. Já faz quase DEZ horas que eu tô nessa árvore.",
+   "shot": {
+    "scene": "tree",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 448,
+      "s": 0.6,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.7
+      },
+      "who": "jaguar"
+     },
+     {
+      "n": "peccary",
+      "x": 1000,
+      "y": 900,
+      "s": 0.72,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": 170,
+      "dy": -12,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "who": null
+     }
+    ],
+    "sfx": "tec",
+    "boom": [
+     [
+      "TEC!",
+      1150,
+      560,
+      70
+     ],
+     [
+      "TEC!",
+      1500,
+      520,
+      70
+     ],
+     [
+      "TEC!",
+      1780,
+      600,
+      60
+     ]
+    ],
+    "zoom": [
+     1.25,
+     1.1,
+     640,
+     420
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Isso aconteceu de verdade, no Pantanal. E a culpa não foi de nenhum leão.",
+   "text_pt": "Isso aconteceu de verdade, no Pantanal. E a culpa não foi de nenhum leão.",
+   "shot": {
+    "scene": "tree",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 448,
+      "s": 0.6,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.7
+      },
+      "who": null
+     },
+     {
+      "n": "peccary",
+      "x": 1000,
+      "y": 900,
+      "s": 0.72,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": 170,
+      "dy": -12,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "who": null
+     }
+    ],
+    "sfx": "tec",
+    "boom": [
+     [
+      "TEC!",
+      1150,
+      560,
+      70
+     ],
+     [
+      "TEC!",
+      1500,
+      520,
+      70
+     ],
+     [
+      "TEC!",
+      1780,
+      600,
+      60
+     ]
+    ]
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "shocked, shouts",
+   "text": "Foi de QUEM, então? Quem tem coragem de assustar uma ONÇA?",
+   "text_pt": "Foi de QUEM, então? Quem tem coragem de assustar uma ONÇA?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "shout",
+    "shake": 6
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "A onça-pintada é o maior felino das Américas. E, para o tamanho dela, tem a mordida mais forte entre todos os felinos.",
+   "text_pt": "A onça-pintada é o maior felino das Américas. E, para o tamanho dela, tem a mordida mais forte entre todos os felinos.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 520,
+      "y": 890,
+      "s": 0.95,
+      "e": "smug",
+      "from": [
+       -300,
+       890
+      ],
+      "dur": 1.0,
+      "move_kw": {
+       "walk": true
+      }
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "ONÇA-PINTADA",
+     "big": "MORDIDA",
+     "sub": "a mais forte dos felinos, para o tamanho dela",
+     "src": "Panthera"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Mesmo assim, tem bicho que faz ela mudar de caminho. Hoje são cinco. Do quinto ao primeiro.",
+   "text_pt": "Mesmo assim, tem bicho que faz ela mudar de caminho. Hoje são cinco. Do quinto ao primeiro.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "curious",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "excited, laughs",
+   "text": "Eu aposto o meu lanche que o número um é um bicho GIGANTE. Tipo... um elefante!",
+   "text_pt": "Eu aposto o meu lanche que o número um é um bicho GIGANTE. Tipo... um elefante!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Zeca, não tem elefante solto no Brasil.",
+   "text_pt": "Zeca, não tem elefante solto no Brasil.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "sarcastic",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, mischievously",
+   "text": "Então eu aposto num elefante MUITO bem escondido.",
+   "text_pt": "Então eu aposto num elefante MUITO bem escondido.",
+   "shot": {
+    "scene": "studio",
+    "cam": "wide",
+    "hoot": "sarcastic",
+    "zip": "happy"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.0,
+   "num": 5,
+   "title": "OUTRA ONÇA",
+   "yt": "Nº 5: outra onça",
+   "actors": [
+    {
+     "n": "jaguar",
+     "x": 1180,
+     "y": 830,
+     "s": 0.75,
+     "e": "angry"
+    },
+    {
+     "n": "jaguar",
+     "x": 1700,
+     "y": 830,
+     "s": 0.75,
+     "e": "scared",
+     "flip": true,
+     "seed": 40
+    }
+   ]
+  },
+  {
+   "who": "hoot",
+   "tone": "mysterious",
+   "text": "Número cinco. O bicho que mais incomoda uma onça... é outra onça.",
+   "text_pt": "Número cinco. O bicho que mais incomoda uma onça... é outra onça.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "dramatic",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "rival",
+   "tone": "growls, threatening",
+   "text": "Esse pedaço do rio é MEU. Tá vendo essa árvore arranhada? É a minha assinatura.",
+   "text_pt": "Esse pedaço do rio é MEU. Tá vendo essa árvore arranhada? É a minha assinatura.",
+   "shot": {
+    "scene": "forest",
+    "trunk": 960,
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 1350,
+      "y": 900,
+      "s": 0.85,
+      "e": "angry",
+      "who": "rival",
+      "flip": true,
+      "seed": 40,
+      "from": [
+       1900,
+       900
+      ],
+      "dur": 0.8,
+      "move_kw": {
+       "walk": true
+      }
+     },
+     {
+      "n": "jaguar",
+      "x": 470,
+      "y": 900,
+      "s": 0.85,
+      "e": "calm",
+      "seed": 0
+     }
+    ]
+   }
+  },
+  {
+   "who": "jaguar",
+   "tone": "sarcastic",
+   "text": "Assinatura? Eu nem sei ler.",
+   "text_pt": "Assinatura? Eu nem sei ler.",
+   "shot": {
+    "scene": "forest",
+    "trunk": 960,
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 1350,
+      "y": 900,
+      "s": 0.85,
+      "e": "angry",
+      "flip": true,
+      "seed": 40
+     },
+     {
+      "n": "jaguar",
+      "x": 470,
+      "y": 900,
+      "s": 0.85,
+      "e": "smug",
+      "who": "jaguar"
+     }
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "A onça costuma viver sozinha. Ela marca o território com xixi, cheiro e arranhões nas árvores.",
+   "text_pt": "A onça costuma viver sozinha. Ela marca o território com xixi, cheiro e arranhões nas árvores.",
+   "shot": {
+    "scene": "forest",
+    "trunk": 960,
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 470,
+      "y": 900,
+      "s": 0.85,
+      "e": "calm"
+     }
+    ],
+    "card": {
+     "type": "list",
+     "title": "COMO A ONÇA MARCA TERRITÓRIO",
+     "items": [
+      "xixi borrifado",
+      "cheiro do rosto",
+      "arranhões no tronco e no chão"
+     ],
+     "src": "San Diego Zoo Wildlife Alliance"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "E quando duas se encontram? É PANCADARIA?",
+   "text_pt": "E quando duas se encontram? É PANCADARIA?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "shout",
+    "shake": 5
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Um estudo de treze anos no Pantanal acompanhou cento e sessenta e sete encontros entre onças.",
+   "text_pt": "Um estudo de treze anos no Pantanal acompanhou cento e sessenta e sete encontros entre onças.",
+   "shot": {
+    "scene": "river",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 250,
+      "y": 830,
+      "s": 0.7,
+      "e": "calm"
+     },
+     {
+      "n": "jaguar",
+      "x": 760,
+      "y": 860,
+      "s": 0.7,
+      "e": "calm",
+      "flip": true,
+      "seed": 40
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "13 ANOS NO PANTANAL",
+     "big": "167",
+     "sub": "encontros entre onças registrados",
+     "src": "Boron et al., Animal Behaviour"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Em cerca de um a cada quatro houve conflito. No resto, elas se ignoraram... ou foram até amigáveis.",
+   "text_pt": "Em cerca de um a cada quatro houve conflito. No resto, elas se ignoraram... ou foram até amigáveis.",
+   "shot": {
+    "scene": "river",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 250,
+      "y": 830,
+      "s": 0.7,
+      "e": "happy"
+     },
+     {
+      "n": "jaguar",
+      "x": 760,
+      "y": 860,
+      "s": 0.7,
+      "e": "smug",
+      "flip": true,
+      "seed": 40
+     }
+    ],
+    "card": {
+     "type": "bars",
+     "title": "COMO FORAM OS ENCONTROS",
+     "rows": [
+      [
+       "amigáveis",
+       "38,9%",
+       0.389
+      ],
+      [
+       "neutros",
+       "36,5%",
+       0.365
+      ],
+      [
+       "conflito",
+       "24,5%",
+       0.245
+      ]
+     ],
+     "src": "Boron et al., Animal Behaviour"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "confused",
+   "text": "Amigáveis? Tipo... churrasco de domingo?",
+   "text_pt": "Amigáveis? Tipo... churrasco de domingo?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "happy"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Tipo família. A maioria das amizades era entre parentes, principalmente entre machos.",
+   "text_pt": "Tipo família. A maioria das amizades era entre parentes, principalmente entre machos.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "sarcastic",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "jaguar",
+   "tone": "hopeful",
+   "text": "Então... a gente é parente?",
+   "text_pt": "Então... a gente é parente?",
+   "shot": {
+    "scene": "forest",
+    "trunk": 960,
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 1350,
+      "y": 900,
+      "s": 0.85,
+      "e": "angry",
+      "flip": true,
+      "seed": 40
+     },
+     {
+      "n": "jaguar",
+      "x": 470,
+      "y": 900,
+      "s": 0.85,
+      "e": "happy",
+      "who": "jaguar"
+     }
+    ]
+   }
+  },
+  {
+   "who": "rival",
+   "tone": "shouts",
+   "text": "Não. SAI DAQUI.",
+   "text_pt": "Não. SAI DAQUI.",
+   "shot": {
+    "scene": "forest",
+    "trunk": 960,
+    "shake": 8,
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 1250,
+      "y": 900,
+      "s": 0.85,
+      "e": "angry",
+      "who": "rival",
+      "flip": true,
+      "seed": 40,
+      "from": [
+       1350,
+       900
+      ],
+      "dur": 0.3
+     },
+     {
+      "n": "jaguar",
+      "x": 120,
+      "y": 900,
+      "s": 0.85,
+      "e": "scared",
+      "flip": true,
+      "from": [
+       470,
+       900
+      ],
+      "dur": 0.7,
+      "hop": 60,
+      "move_kw": {
+       "leap": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "excited, laughs",
+   "text": "Primeira fuga da noite! Placar: onça um, onça zero!",
+   "text_pt": "Primeira fuga da noite! Placar: onça um, onça zero!",
+   "shot": {
+    "scene": "studio",
+    "cam": "wide",
+    "hoot": "sarcastic",
+    "zip": "excited"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.0,
+   "num": 4,
+   "title": "TAMANDUÁ-BANDEIRA",
+   "yt": "Nº 4: tamanduá-bandeira",
+   "actors": [
+    {
+     "n": "anteater",
+     "x": 1450,
+     "y": 840,
+     "s": 0.8,
+     "e": "proud",
+     "kw": {
+      "stand": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "who": "hoot",
+   "tone": "mysterious",
+   "text": "Número quatro. Ele não tem nenhum dente.",
+   "text_pt": "Número quatro. Ele não tem nenhum dente.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "dramatic",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, smug",
+   "text": "Sem dente?! Esse aí eu derrubo com um peteleco.",
+   "text_pt": "Sem dente?! Esse aí eu derrubo com um peteleco.",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "happy"
+   }
+  },
+  {
+   "who": "anteater",
+   "tone": "whispers, threatening",
+   "text": "Chega mais, lagartixa. Eu dou um ABRAÇO.",
+   "text_pt": "Chega mais, lagartixa. Eu dou um ABRAÇO.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "anteater",
+      "x": 900,
+      "y": 900,
+      "s": 0.95,
+      "e": "angry",
+      "who": "anteater",
+      "from": [
+       900,
+       900
+      ],
+      "dur": 0.6,
+      "kw": {
+       "stand": 1.0
+      },
+      "move_kw": {
+       "stand": 0.4
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "Retiro o peteleco.",
+   "text_pt": "Retiro o peteleco.",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "O tamanduá-bandeira come até trinta mil formigas e cupins por dia, com uma língua de cerca de meio metro.",
+   "text_pt": "O tamanduá-bandeira come até trinta mil formigas e cupins por dia, com uma língua de cerca de meio metro.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "anteater",
+      "x": 560,
+      "y": 900,
+      "s": 0.85,
+      "e": "happy",
+      "kw": {
+       "tongue": 1.0
+      }
+     }
+    ],
+    "card": {
+     "type": "list",
+     "title": "TAMANDUÁ-BANDEIRA",
+     "items": [
+      "até 30 mil formigas e cupins/dia",
+      "língua de ~50 cm",
+      "nenhum dente"
+     ],
+     "src": "BBC Wildlife"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Ele mede de um metro e oitenta a dois metros e quarenta, contando o rabo. E pesa de vinte e sete a quarenta e cinco quilos.",
+   "text_pt": "Ele mede de um metro e oitenta a dois metros e quarenta, contando o rabo. E pesa de vinte e sete a quarenta e cinco quilos.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "anteater",
+      "x": 560,
+      "y": 900,
+      "s": 0.85,
+      "e": "proud",
+      "kw": {
+       "walk": true
+      }
+     }
+    ],
+    "card": {
+     "type": "bars",
+     "title": "TAMANHO",
+     "rows": [
+      [
+       "comprimento com o rabo",
+       "1,8 a 2,4 m",
+       0.8
+      ],
+      [
+       "peso",
+       "27 a 45 kg",
+       0.45
+      ]
+     ],
+     "src": "Smithsonian's National Zoo"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "E a onça? A onça pesa quanto?",
+   "text_pt": "E a onça? A onça pesa quanto?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "No Pantanal, um macho pesa, em média, cem quilos. Mais que o dobro do tamanduá.",
+   "text_pt": "No Pantanal, um macho pesa, em média, cem quilos. Mais que o dobro do tamanduá.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 430,
+      "y": 900,
+      "s": 0.85,
+      "e": "smug"
+     },
+     {
+      "n": "anteater",
+      "x": 1060,
+      "y": 900,
+      "s": 0.7,
+      "e": "calm",
+      "flip": true
+     }
+    ],
+    "card": {
+     "type": "bars",
+     "title": "PESO",
+     "rows": [
+      [
+       "onça macho (Pantanal)",
+       "~100 kg",
+       1.0
+      ],
+      [
+       "tamanduá-bandeira",
+       "27 a 45 kg",
+       0.45
+      ]
+     ],
+     "src": "Animal Diversity Web; Smithsonian"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Então PRONTO! Lanche apostado na onça!",
+   "text_pt": "Então PRONTO! Lanche apostado na onça!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "shout",
+    "shake": 5
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Mas, quando se sente ameaçado, o tamanduá fica de pé, se apoia no rabo e abre as garras. As mesmas garras que abrem cupinzeiro.",
+   "text_pt": "Mas, quando se sente ameaçado, o tamanduá fica de pé, se apoia no rabo e abre as garras. As mesmas garras que abrem cupinzeiro.",
+   "shot": {
+    "scene": "pantanal",
+    "zoom": [
+     1.0,
+     1.2,
+     1000,
+     600
+    ],
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 330,
+      "y": 900,
+      "s": 0.8,
+      "e": "scared"
+     },
+     {
+      "n": "anteater",
+      "x": 1150,
+      "y": 900,
+      "s": 0.95,
+      "e": "angry",
+      "flip": true,
+      "from": [
+       1150,
+       900
+      ],
+      "dur": 0.9,
+      "kw": {
+       "stand": 1.0
+      },
+      "move_kw": {
+       "stand": 0.3
+      },
+      "tilt": false
+     }
+    ]
+   }
+  },
+  {
+   "who": "anteater",
+   "tone": "proud",
+   "text": "É o meu abraço. Ninguém quer.",
+   "text_pt": "É o meu abraço. Ninguém quer.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 330,
+      "y": 900,
+      "s": 0.8,
+      "e": "scared"
+     },
+     {
+      "n": "anteater",
+      "x": 1150,
+      "y": 900,
+      "s": 0.95,
+      "e": "smug",
+      "flip": true,
+      "who": "anteater",
+      "kw": {
+       "stand": 1.0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Segundo a BBC Wildlife, com essas garras ele consegue afastar até pumas e onças.",
+   "text_pt": "Segundo a BBC Wildlife, com essas garras ele consegue afastar até pumas e onças.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 150,
+      "y": 900,
+      "s": 0.8,
+      "e": "scared",
+      "flip": true,
+      "from": [
+       400,
+       900
+      ],
+      "dur": 0.8,
+      "move_kw": {
+       "walk": true
+      }
+     },
+     {
+      "n": "anteater",
+      "x": 1150,
+      "y": 900,
+      "s": 0.9,
+      "e": "proud",
+      "flip": true,
+      "kw": {
+       "stand": 1.0
+      }
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "AS GARRAS",
+     "big": "afastam onças",
+     "sub": "e até pumas",
+     "src": "BBC Wildlife",
+     "side": "left"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Em 2017, perto de Aquidauana, no Mato Grosso do Sul, uma onça chegou perto de um tamanduá que bebia água. Ela deitou atrás dele... e não atacou.",
+   "text_pt": "Em 2017, perto de Aquidauana, no Mato Grosso do Sul, uma onça chegou perto de um tamanduá que bebia água. Ela deitou atrás dele... e não atacou.",
+   "shot": {
+    "scene": "river",
+    "actors": [
+     {
+      "n": "anteater",
+      "x": 730,
+      "y": 820,
+      "s": 0.7,
+      "e": "calm"
+     },
+     {
+      "n": "jaguar",
+      "x": 150,
+      "y": 860,
+      "s": 0.62,
+      "e": "calm",
+      "kw": {
+       "crouch": 1.0
+      },
+      "from": [
+       -250,
+       860
+      ],
+      "dur": 1.5,
+      "overshoot": false,
+      "move_kw": {
+       "walk": true
+      }
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "PANTANAL, 2017",
+     "big": "não atacou",
+     "sub": "perto de Aquidauana (MS)",
+     "src": "National Geographic Brasil"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Medo das garras!",
+   "text_pt": "Medo das garras!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Talvez. Um pesquisador acha que ela estava de barriga cheia. Outro acha que foram as garras. Nem os cientistas concordam.",
+   "text_pt": "Talvez. Um pesquisador acha que ela estava de barriga cheia. Outro acha que foram as garras. Nem os cientistas concordam.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "curious",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "jaguar",
+   "tone": "nervous, sarcastic",
+   "text": "Eu só tava descansando. Do lado. BEM longe das unhas.",
+   "text_pt": "Eu só tava descansando. Do lado. BEM longe das unhas.",
+   "shot": {
+    "scene": "river",
+    "actors": [
+     {
+      "n": "anteater",
+      "x": 730,
+      "y": 820,
+      "s": 0.7,
+      "e": "smug"
+     },
+     {
+      "n": "jaguar",
+      "x": 150,
+      "y": 860,
+      "s": 0.62,
+      "e": "nervous",
+      "who": "jaguar",
+      "kw": {
+       "crouch": 1.0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.0,
+   "num": 3,
+   "title": "ARIRANHAS",
+   "yt": "Nº 3: ariranhas",
+   "actors": [
+    {
+     "n": "otter",
+     "x": 1300,
+     "y": 840,
+     "s": 0.95,
+     "e": "angry",
+     "kw": {
+      "stand": 1.0
+     }
+    },
+    {
+     "n": "otter",
+     "x": 1650,
+     "y": 850,
+     "s": 0.8,
+     "e": "angry",
+     "seed": 30
+    }
+   ]
+  },
+  {
+   "who": "hoot",
+   "tone": "mysterious",
+   "text": "Número três. No rio, a onça encontra a... onça d'água.",
+   "text_pt": "Número três. No rio, a onça encontra a... onça d'água.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "dramatic",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "confused",
+   "text": "Onça d'água? Uma onça que sabe nadar?",
+   "text_pt": "Onça d'água? Uma onça que sabe nadar?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "who": "otter",
+   "tone": "shouts, angry",
+   "text": "Ê-Ê-Ê-Ê! Quem deixou ESSA gata chegar perto da nossa toca?!",
+   "text_pt": "Ê-Ê-Ê-Ê! Quem deixou ESSA gata chegar perto da nossa toca?!",
+   "shot": {
+    "scene": "river",
+    "water": 800,
+    "water_x": [
+     700,
+     1940
+    ],
+    "sfx": "splash",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 330,
+      "y": 860,
+      "s": 0.75,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.3
+      }
+     },
+     {
+      "n": "otter",
+      "x": 1150,
+      "y": 800,
+      "s": 1.0,
+      "e": "angry",
+      "who": "otter",
+      "flip": true,
+      "kw": {
+       "swim": true,
+       "splash": 1.0
+      },
+      "from": [
+       1600,
+       860
+      ],
+      "dur": 0.6,
+      "hop": 0
+     }
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "É a ariranha. A maior lontra do mundo: pode chegar a um metro e oitenta.",
+   "text_pt": "É a ariranha. A maior lontra do mundo: pode chegar a um metro e oitenta.",
+   "shot": {
+    "scene": "river",
+    "actors": [
+     {
+      "n": "otter",
+      "x": 400,
+      "y": 830,
+      "s": 1.0,
+      "e": "proud",
+      "kw": {
+       "walk": true
+      }
+     }
+    ],
+    "card": {
+     "type": "bars",
+     "title": "ARIRANHA",
+     "rows": [
+      [
+       "comprimento",
+       "até ~1,8 m",
+       0.9
+      ],
+      [
+       "família",
+       "em geral 5 a 8",
+       0.5
+      ]
+     ],
+     "src": "BBC Wildlife; Animal Diversity Web"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Alguns povos indígenas chamam a ariranha de onça d'água. Ela é caçadora, rápida, e vive em família.",
+   "text_pt": "Alguns povos indígenas chamam a ariranha de onça d'água. Ela é caçadora, rápida, e vive em família.",
+   "shot": {
+    "scene": "river",
+    "water": 820,
+    "water_x": [
+     700,
+     1940
+    ],
+    "actors": [
+     {
+      "n": "otter",
+      "x": 1000,
+      "y": 820,
+      "s": 0.85,
+      "e": "happy",
+      "kw": {
+       "swim": true
+      }
+     },
+     {
+      "n": "otter",
+      "x": 1350,
+      "y": 830,
+      "s": 0.75,
+      "e": "calm",
+      "seed": 30,
+      "kw": {
+       "swim": true
+      }
+     },
+     {
+      "n": "otter",
+      "x": 1650,
+      "y": 840,
+      "s": 0.7,
+      "e": "happy",
+      "seed": 60,
+      "kw": {
+       "swim": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "Família de quantos?",
+   "text_pt": "Família de quantos?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Em geral, de cinco a oito. E a família toda defende o território.",
+   "text_pt": "Em geral, de cinco a oito. E a família toda defende o território.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "neutral",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "otter",
+   "tone": "laughs, shouts",
+   "text": "Mãe, pai, irmão, irmã... e todo mundo GRITANDO!",
+   "text_pt": "Mãe, pai, irmão, irmã... e todo mundo GRITANDO!",
+   "shot": {
+    "scene": "river",
+    "water": 830,
+    "water_x": [
+     700,
+     1940
+    ],
+    "sfx": "splash",
+    "actors": [
+     {
+      "n": "otter",
+      "x": 900,
+      "y": 830,
+      "s": 0.9,
+      "e": "angry",
+      "who": "otter",
+      "kw": {
+       "swim": true,
+       "splash": 0.8
+      }
+     },
+     {
+      "n": "otter",
+      "x": 1200,
+      "y": 840,
+      "s": 0.8,
+      "e": "angry",
+      "seed": 30,
+      "kw": {
+       "swim": true,
+       "splash": 0.8
+      }
+     },
+     {
+      "n": "otter",
+      "x": 1480,
+      "y": 840,
+      "s": 0.75,
+      "e": "angry",
+      "seed": 60,
+      "kw": {
+       "swim": true
+      }
+     },
+     {
+      "n": "otter",
+      "x": 1740,
+      "y": 850,
+      "s": 0.7,
+      "e": "angry",
+      "seed": 90,
+      "kw": {
+       "swim": true,
+       "splash": 0.6
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Em outubro de 2017, no Pantanal, uma única ariranha encarou duas onças jovens, irmãs, na beira do rio.",
+   "text_pt": "Em outubro de 2017, no Pantanal, uma única ariranha encarou duas onças jovens, irmãs, na beira do rio.",
+   "shot": {
+    "scene": "river",
+    "water": 830,
+    "water_x": [
+     700,
+     1940
+    ],
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 220,
+      "y": 850,
+      "s": 0.6,
+      "e": "calm"
+     },
+     {
+      "n": "jaguar",
+      "x": 500,
+      "y": 880,
+      "s": 0.6,
+      "e": "calm",
+      "seed": 20
+     },
+     {
+      "n": "otter",
+      "x": 1050,
+      "y": 830,
+      "s": 1.0,
+      "e": "angry",
+      "flip": true,
+      "kw": {
+       "swim": true
+      }
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "PANTANAL, OUT/2017",
+     "big": "1 x 2",
+     "sub": "uma ariranha contra duas onças jovens",
+     "src": "Panthera; National Geographic"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Com chamados altos e investidas rápidas. Depois de uns quinze minutos, as duas onças recuaram.",
+   "text_pt": "Com chamados altos e investidas rápidas. Depois de uns quinze minutos, as duas onças recuaram.",
+   "shot": {
+    "scene": "river",
+    "water": 830,
+    "water_x": [
+     700,
+     1940
+    ],
+    "sfx": "splash",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 90,
+      "y": 850,
+      "s": 0.6,
+      "e": "scared",
+      "flip": true,
+      "from": [
+       220,
+       850
+      ],
+      "dur": 0.8,
+      "move_kw": {
+       "walk": true
+      }
+     },
+     {
+      "n": "jaguar",
+      "x": 330,
+      "y": 880,
+      "s": 0.6,
+      "e": "scared",
+      "flip": true,
+      "seed": 20,
+      "from": [
+       500,
+       880
+      ],
+      "dur": 0.9,
+      "move_kw": {
+       "walk": true
+      }
+     },
+     {
+      "n": "otter",
+      "x": 950,
+      "y": 830,
+      "s": 1.0,
+      "e": "angry",
+      "flip": true,
+      "kw": {
+       "swim": true,
+       "splash": 1.0
+      },
+      "from": [
+       1050,
+       830
+      ],
+      "dur": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "shocked, shouts",
+   "text": "UMA ariranha botou DUAS onças pra correr?!",
+   "text_pt": "UMA ariranha botou DUAS onças pra correr?!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "shout",
+    "shake": 7
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "E não foi a única vez. Semanas antes, uma família de ariranhas cercou outra onça, espirrando água e gritando. A onça foi embora.",
+   "text_pt": "E não foi a única vez. Semanas antes, uma família de ariranhas cercou outra onça, espirrando água e gritando. A onça foi embora.",
+   "shot": {
+    "scene": "river",
+    "water": 830,
+    "water_x": [
+     600,
+     1940
+    ],
+    "sfx": "splash",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 260,
+      "y": 860,
+      "s": 0.7,
+      "e": "scared",
+      "flip": true
+     },
+     {
+      "n": "otter",
+      "x": 800,
+      "y": 830,
+      "s": 0.85,
+      "e": "angry",
+      "flip": true,
+      "kw": {
+       "swim": true,
+       "splash": 1.0
+      }
+     },
+     {
+      "n": "otter",
+      "x": 1100,
+      "y": 840,
+      "s": 0.8,
+      "e": "angry",
+      "flip": true,
+      "seed": 30,
+      "kw": {
+       "swim": true,
+       "splash": 1.0
+      }
+     },
+     {
+      "n": "otter",
+      "x": 1400,
+      "y": 840,
+      "s": 0.75,
+      "e": "angry",
+      "flip": true,
+      "seed": 60,
+      "kw": {
+       "swim": true,
+       "splash": 0.8
+      }
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "RIO SÃO LOURENÇO",
+     "big": "a família venceu",
+     "sub": "a onça foi embora",
+     "src": "National Geographic (2018)",
+     "side": "right"
+    }
+   }
+  },
+  {
+   "who": "jaguar",
+   "tone": "sulking",
+   "text": "Eu nem queria nadar mesmo.",
+   "text_pt": "Eu nem queria nadar mesmo.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 760,
+      "y": 900,
+      "s": 0.95,
+      "e": "sad",
+      "who": "jaguar"
+     }
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Mas atenção: dentro d'água, a ariranha é muito mais rápida. Fora d'água, ela fica vulnerável.",
+   "text_pt": "Mas atenção: dentro d'água, a ariranha é muito mais rápida. Fora d'água, ela fica vulnerável.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "curious",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Há registro de uma onça caçando uma ariranha que dormia em terra firme, na Amazônia. Então a regra é: no rio, quem manda é a família.",
+   "text_pt": "Há registro de uma onça caçando uma ariranha que dormia em terra firme, na Amazônia. Então a regra é: no rio, quem manda é a família.",
+   "shot": {
+    "scene": "river",
+    "water": 830,
+    "water_x": [
+     700,
+     1940
+    ],
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 330,
+      "y": 860,
+      "s": 0.7,
+      "e": "smug"
+     },
+     {
+      "n": "otter",
+      "x": 1150,
+      "y": 830,
+      "s": 0.9,
+      "e": "proud",
+      "flip": true,
+      "kw": {
+       "swim": true
+      }
+     }
+    ],
+    "card": {
+     "type": "list",
+     "title": "QUEM MANDA ONDE",
+     "items": [
+      "na água: a família de ariranhas",
+      "em terra: a onça leva vantagem"
+     ],
+     "src": "Panthera; National Geographic"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "nervous, laughs",
+   "text": "Anotado: nunca discutir com ariranha. Nem no rio, nem no grupo da família.",
+   "text_pt": "Anotado: nunca discutir com ariranha. Nem no rio, nem no grupo da família.",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.0,
+   "num": 2,
+   "title": "BANDO DE QUEIXADAS",
+   "yt": "Nº 2: bando de queixadas",
+   "actors": [
+    {
+     "n": "peccary",
+     "x": 1330,
+     "y": 840,
+     "s": 0.6,
+     "e": "angry",
+     "flip": true,
+     "herd": 3,
+     "dx": 200,
+     "kw": {
+      "crest": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "who": "hoot",
+   "tone": "mysterious",
+   "text": "Número dois. Lembra da onça na árvore? Chegou a hora.",
+   "text_pt": "Número dois. Lembra da onça na árvore? Chegou a hora.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "dramatic",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "peccary",
+   "tone": "shouts, angry",
+   "text": "TEC-TEC-TEC! Aqui ninguém anda sozinho!",
+   "text_pt": "TEC-TEC-TEC! Aqui ninguém anda sozinho!",
+   "shot": {
+    "scene": "pantanal",
+    "sfx": "tec",
+    "boom": [
+     [
+      "TEC!",
+      600,
+      560,
+      80
+     ],
+     [
+      "TEC!",
+      1000,
+      500,
+      80
+     ],
+     [
+      "TEC!",
+      1400,
+      560,
+      70
+     ]
+    ],
+    "actors": [
+     {
+      "n": "peccary",
+      "x": 1700,
+      "y": 900,
+      "s": 0.8,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": -260,
+      "who": "peccary",
+      "from": [
+       2400,
+       900
+      ],
+      "dur": 0.9,
+      "move_kw": {
+       "run": true
+      },
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "laughs",
+   "text": "Olha os porquinhos!",
+   "text_pt": "Olha os porquinhos!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "happy"
+   }
+  },
+  {
+   "who": "peccary",
+   "tone": "offended, shouts",
+   "text": "Porquinho NÃO! Queixada! Olha o meu queixo BRANCO!",
+   "text_pt": "Porquinho NÃO! Queixada! Olha o meu queixo BRANCO!",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "peccary",
+      "x": 820,
+      "y": 900,
+      "s": 1.15,
+      "e": "angry",
+      "who": "peccary",
+      "from": [
+       1100,
+       900
+      ],
+      "dur": 0.5,
+      "move_kw": {
+       "walk": true
+      },
+      "kw": {
+       "crest": 1.0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "A queixada é nativa do Brasil. O nome vem da mancha branca no queixo. Um adulto pesa de vinte e cinco a quarenta quilos.",
+   "text_pt": "A queixada é nativa do Brasil. O nome vem da mancha branca no queixo. Um adulto pesa de vinte e cinco a quarenta quilos.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "peccary",
+      "x": 520,
+      "y": 900,
+      "s": 1.0,
+      "e": "proud"
+     }
+    ],
+    "card": {
+     "type": "bars",
+     "title": "QUEIXADA",
+     "rows": [
+      [
+       "peso do adulto",
+       "25 a 40 kg",
+       0.4
+      ],
+      [
+       "onça macho (Pantanal)",
+       "~100 kg",
+       1.0
+      ]
+     ],
+     "src": "Ultimate Ungulate; Animal Diversity Web"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Quarenta quilos? A onça pesa CEM! Lanche apostado na onça!",
+   "text_pt": "Quarenta quilos? A onça pesa CEM! Lanche apostado na onça!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "shout",
+    "shake": 5
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Sozinha, a queixada não tem chance. O problema é o bando. Pode ter de dez a mais de trezentas.",
+   "text_pt": "Sozinha, a queixada não tem chance. O problema é o bando. Pode ter de dez a mais de trezentas.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "peccary",
+      "x": 1840,
+      "y": 900,
+      "s": 0.55,
+      "e": "angry",
+      "flip": true,
+      "herd": 9,
+      "dx": -190,
+      "dy": 0,
+      "kw": {
+       "walk": true
+      },
+      "move_kw": {
+       "walk": true
+      }
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "TAMANHO DO BANDO",
+     "big": "10 a 300+",
+     "sub": "queixadas juntas",
+     "src": "Rampim et al., Acta Ethologica (2020)",
+     "side": "left"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "shocked, shouts",
+   "text": "TREZENTAS? Isso não é bando, é TORCIDA ORGANIZADA!",
+   "text_pt": "TREZENTAS? Isso não é bando, é TORCIDA ORGANIZADA!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "shout",
+    "shake": 7
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Quando se sentem ameaçadas, elas cercam o inimigo, arrepiam os pelos das costas e batem os dentes.",
+   "text_pt": "Quando se sentem ameaçadas, elas cercam o inimigo, arrepiam os pelos das costas e batem os dentes.",
+   "shot": {
+    "scene": "pantanal",
+    "sfx": "tec",
+    "boom": [
+     [
+      "TEC!",
+      960,
+      480,
+      80
+     ]
+    ],
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 960,
+      "y": 860,
+      "s": 0.62,
+      "e": "scared"
+     },
+     {
+      "n": "peccary",
+      "x": 330,
+      "y": 900,
+      "s": 0.7,
+      "e": "angry",
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "from": [
+       -200,
+       900
+      ],
+      "dur": 0.7,
+      "move_kw": {
+       "run": true
+      }
+     },
+     {
+      "n": "peccary",
+      "x": 1580,
+      "y": 880,
+      "s": 0.7,
+      "e": "angry",
+      "flip": true,
+      "seed": 50,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "from": [
+       2100,
+       880
+      ],
+      "dur": 0.7,
+      "move_kw": {
+       "run": true
+      }
+     },
+     {
+      "n": "peccary",
+      "x": 1700,
+      "y": 990,
+      "s": 0.75,
+      "e": "angry",
+      "flip": true,
+      "seed": 90,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "from": [
+       2300,
+       990
+      ],
+      "dur": 0.8,
+      "move_kw": {
+       "run": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "peccary",
+   "tone": "shouts",
+   "text": "TEC-TEC-TEC-TEC!",
+   "text_pt": "TEC-TEC-TEC-TEC!",
+   "shot": {
+    "scene": "tree",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 448,
+      "s": 0.6,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.7
+      },
+      "who": null
+     },
+     {
+      "n": "peccary",
+      "x": 1000,
+      "y": 900,
+      "s": 0.72,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": 170,
+      "dy": -12,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "who": "peccary"
+     }
+    ],
+    "sfx": "tec",
+    "boom": [
+     [
+      "TEC!",
+      1150,
+      560,
+      70
+     ],
+     [
+      "TEC!",
+      1500,
+      520,
+      70
+     ],
+     [
+      "TEC!",
+      1780,
+      600,
+      60
+     ]
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "No Refúgio Ecológico Caiman, no Pantanal, cientistas registraram três vezes queixadas cercando onças.",
+   "text_pt": "No Refúgio Ecológico Caiman, no Pantanal, cientistas registraram três vezes queixadas cercando onças.",
+   "shot": {
+    "scene": "tree",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 448,
+      "s": 0.6,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.7
+      },
+      "who": null
+     },
+     {
+      "n": "peccary",
+      "x": 1000,
+      "y": 900,
+      "s": 0.72,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": 170,
+      "dy": -12,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "who": null
+     }
+    ],
+    "sfx": null,
+    "card": {
+     "type": "big",
+     "title": "REFÚGIO ECOLÓGICO CAIMAN (MS)",
+     "big": "3 cercos",
+     "sub": "queixadas contra onças, registrados por cientistas",
+     "src": "Rampim et al., Acta Ethologica (2020)"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Numa delas, uma onça e o filhote subiram numa árvore. Cada vez que tentavam descer, o bando mandava os dois de volta.",
+   "text_pt": "Numa delas, uma onça e o filhote subiram numa árvore. Cada vez que tentavam descer, o bando mandava os dois de volta.",
+   "shot": {
+    "scene": "tree",
+    "sfx": "tec",
+    "boom": [
+     [
+      "TEC!",
+      1150,
+      560,
+      70
+     ]
+    ],
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 448,
+      "s": 0.6,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.7
+      },
+      "from": [
+       640,
+       700
+      ],
+      "dur": 0.6,
+      "hop": 0
+     },
+     {
+      "n": "jaguar",
+      "x": 820,
+      "y": 440,
+      "s": 0.35,
+      "e": "scared",
+      "seed": 20,
+      "kw": {
+       "crouch": 0.5
+      }
+     },
+     {
+      "n": "peccary",
+      "x": 1000,
+      "y": 900,
+      "s": 0.72,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": 170,
+      "dy": -12,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "jaguar",
+   "tone": "whining",
+   "text": "Eu avisei. Quase DEZ horas.",
+   "text_pt": "Eu avisei. Quase DEZ horas.",
+   "shot": {
+    "scene": "tree",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 448,
+      "s": 0.6,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.7
+      },
+      "who": "jaguar"
+     },
+     {
+      "n": "peccary",
+      "x": 1000,
+      "y": 900,
+      "s": 0.72,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": 170,
+      "dy": -12,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "who": null
+     }
+    ],
+    "sfx": "tec",
+    "boom": [
+     [
+      "TEC!",
+      1150,
+      560,
+      70
+     ],
+     [
+      "TEC!",
+      1500,
+      520,
+      70
+     ],
+     [
+      "TEC!",
+      1780,
+      600,
+      60
+     ]
+    ],
+    "zoom": [
+     1.3,
+     1.35,
+     640,
+     420
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Quase dez horas na árvore. E a presa que a onça tinha caçado ficou largada por cerca de vinte e duas horas.",
+   "text_pt": "Quase dez horas na árvore. E a presa que a onça tinha caçado ficou largada por cerca de vinte e duas horas.",
+   "shot": {
+    "scene": "tree",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 448,
+      "s": 0.6,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.7
+      },
+      "who": null
+     },
+     {
+      "n": "peccary",
+      "x": 1000,
+      "y": 900,
+      "s": 0.72,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": 170,
+      "dy": -12,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "who": null
+     }
+    ],
+    "sfx": null,
+    "card": {
+     "type": "bars",
+     "title": "O CERCO",
+     "rows": [
+      [
+       "onça e filhote na árvore",
+       "~10 h",
+       0.45
+      ],
+      [
+       "presa abandonada",
+       "~22 h",
+       1.0
+      ]
+     ],
+     "src": "Rampim et al., Acta Ethologica (2020)"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "worried",
+   "text": "E o meu lanche?!",
+   "text_pt": "E o meu lanche?!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "As queixadas comem frutos e sementes. O seu lanche era de quê?",
+   "text_pt": "As queixadas comem frutos e sementes. O seu lanche era de quê?",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "sarcastic",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "crying, dramatically",
+   "text": "Banana... e coquinho.",
+   "text_pt": "Banana... e coquinho.",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "nervous",
+    "sfx": "sad"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Mas lembre: a onça também caça queixadas. Na natureza, às vezes um ganha, às vezes ganha o outro.",
+   "text_pt": "Mas lembre: a onça também caça queixadas. Na natureza, às vezes um ganha, às vezes ganha o outro.",
+   "shot": {
+    "scene": "studio",
+    "cam": "wide",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.0,
+   "num": 1,
+   "title": "???",
+   "yt": "Nº 1: o ser humano",
+   "actors": [
+    {
+     "n": "jaguar",
+     "x": 1400,
+     "y": 830,
+     "s": 0.75,
+     "e": "nervous"
+    }
+   ],
+   "kicker": "NÚMERO 1"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Número UM! Se não é o elefante escondido, é o quê? Um dragão?",
+   "text_pt": "Número UM! Se não é o elefante escondido, é o quê? Um dragão?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "shout"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "mysterious",
+   "text": "É um bicho que anda em duas pernas, faz barulho, acende luz de noite...",
+   "text_pt": "É um bicho que anda em duas pernas, faz barulho, acende luz de noite...",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "dramatic",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, nervous",
+   "text": "O saci?",
+   "text_pt": "O saci?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Nós. O ser humano.",
+   "text_pt": "Nós. O ser humano.",
+   "shot": {
+    "scene": "studio",
+    "cam": "both",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "who": "jaguar",
+   "tone": "calm, whispers",
+   "text": "Gente? Eu evito. Sempre que dá.",
+   "text_pt": "Gente? Eu evito. Sempre que dá.",
+   "shot": {
+    "scene": "night",
+    "camtrap": 1350,
+    "flash": true,
+    "flash_at": 0.9,
+    "sfx": "click",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 760,
+      "y": 900,
+      "s": 0.85,
+      "e": "calm",
+      "who": "jaguar",
+      "kw": {
+       "walk": true
+      },
+      "from": [
+       300,
+       900
+      ],
+      "dur": 2.0,
+      "overshoot": false,
+      "move_kw": {
+       "walk": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Na Colômbia, pesquisadores espalharam câmeras escondidas em oitenta e sete pontos da mata, perto de fazendas e estradas.",
+   "text_pt": "Na Colômbia, pesquisadores espalharam câmeras escondidas em oitenta e sete pontos da mata, perto de fazendas e estradas.",
+   "shot": {
+    "scene": "night",
+    "camtrap": 1350,
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 900,
+      "s": 0.75,
+      "e": "calm"
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "CÂMERAS NA MATA",
+     "big": "87 pontos",
+     "sub": "8.717 noites de câmera, 2014 a 2016",
+     "src": "Figel et al., Journal of Mammalogy (2021)",
+     "side": "left"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Onde tinha muita gente, onça e gente quase não se cruzavam: só treze por cento de sobreposição nos horários.",
+   "text_pt": "Onde tinha muita gente, onça e gente quase não se cruzavam: só treze por cento de sobreposição nos horários.",
+   "shot": {
+    "scene": "night",
+    "camtrap": 1350,
+    "flash": true,
+    "flash_at": 0.6,
+    "sfx": "click",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 900,
+      "s": 0.75,
+      "e": "nervous"
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "ONDE TEM MUITA GENTE",
+     "big": "13%",
+     "sub": "dos horários da onça coincidem com os nossos",
+     "src": "Figel et al., Journal of Mammalogy (2021)",
+     "side": "left"
+    }
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "Então a onça faz plantão noturno pra fugir da gente?",
+   "text_pt": "Então a onça faz plantão noturno pra fugir da gente?",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Mais ou menos isso. E ela tem motivo: a onça já sumiu de quase metade da área onde vivia.",
+   "text_pt": "Mais ou menos isso. E ela tem motivo: a onça já sumiu de quase metade da área onde vivia.",
+   "shot": {
+    "scene": "night",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 760,
+      "y": 900,
+      "s": 0.85,
+      "e": "sad"
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "ONÇA-PINTADA HOJE",
+     "big": "~50%",
+     "sub": "da área antiga perdida; quase ameaçada (UICN)",
+     "src": "Panthera"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "E uma boa notícia: o Brasil tem a maior população de onças das Américas.",
+   "text_pt": "E uma boa notícia: o Brasil tem a maior população de onças das Américas.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "curious",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "jaguar",
+   "tone": "proud",
+   "text": "Não é medo. É... prudência.",
+   "text_pt": "Não é medo. É... prudência.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 760,
+      "y": 900,
+      "s": 0.95,
+      "e": "smug",
+      "who": "jaguar"
+     }
+    ]
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "sad",
+   "text": "Poxa. O número um é a gente...",
+   "text_pt": "Poxa. O número um é a gente...",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 2.6,
+   "num": "?",
+   "title": "O VEREDITO",
+   "yt": "O veredito",
+   "kicker": "E ENTÃO?",
+   "actors": [
+    {
+     "n": "peccary",
+     "x": 1250,
+     "y": 840,
+     "s": 0.6,
+     "e": "proud",
+     "flip": true,
+     "herd": 3,
+     "dx": 180
+    },
+    {
+     "n": "jaguar",
+     "x": 1000,
+     "y": 840,
+     "s": 0.5,
+     "e": "scared",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "O veredito. Entre os bichos, quem mais faz a onça recuar é o bando de queixadas.",
+   "text_pt": "O veredito. Entre os bichos, quem mais faz a onça recuar é o bando de queixadas.",
+   "shot": {
+    "scene": "pantanal",
+    "actors": [
+     {
+      "n": "peccary",
+      "x": 1700,
+      "y": 900,
+      "s": 0.75,
+      "e": "proud",
+      "flip": true,
+      "herd": 5,
+      "dx": -230,
+      "kw": {
+       "crest": 0.6
+      }
+     }
+    ],
+    "card": {
+     "type": "big",
+     "title": "VEREDITO",
+     "big": "QUEIXADAS",
+     "sub": "o bando que cerca a onça",
+     "side": "left"
+    }
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "O cerco que deixou uma onça quase dez horas na árvore foi registrado por cientistas.",
+   "text_pt": "O cerco que deixou uma onça quase dez horas na árvore foi registrado por cientistas.",
+   "shot": {
+    "scene": "tree",
+    "actors": [
+     {
+      "n": "jaguar",
+      "x": 640,
+      "y": 448,
+      "s": 0.6,
+      "e": "scared",
+      "kw": {
+       "crouch": 0.7
+      },
+      "who": null
+     },
+     {
+      "n": "peccary",
+      "x": 1000,
+      "y": 900,
+      "s": 0.72,
+      "e": "angry",
+      "flip": true,
+      "herd": 5,
+      "dx": 170,
+      "dy": -12,
+      "kw": {
+       "crest": 1.0,
+       "clack": 1.0
+      },
+      "who": null
+     }
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "thoughtful",
+   "text": "E quem faz a onça mudar de caminho todo dia... somos nós.",
+   "text_pt": "E quem faz a onça mudar de caminho todo dia... somos nós.",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "nervous"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "warm",
+   "text": "Por isso, a melhor ajuda que a gente pode dar é deixar espaço pra ela.",
+   "text_pt": "Por isso, a melhor ajuda que a gente pode dar é deixar espaço pra ela.",
+   "shot": {
+    "scene": "studio",
+    "cam": "hoot",
+    "hoot": "curious",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "crying, dramatically",
+   "text": "E eu perdi o lanche. DE NOVO.",
+   "text_pt": "E eu perdi o lanche. DE NOVO.",
+   "shot": {
+    "scene": "studio",
+    "cam": "wide",
+    "hoot": "sarcastic",
+    "zip": "nervous",
+    "sfx": "sad"
+   }
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Ei, você aí! Semana que vem tem torneio de oito bichos brasileiros. Qual você colocaria nele? Eu já aposto na capivara!",
+   "text_pt": "Ei, você aí! Semana que vem tem torneio de oito bichos brasileiros. Qual você colocaria nele? Eu já aposto na capivara!",
+   "shot": {
+    "scene": "studio",
+    "cam": "zip",
+    "hoot": "neutral",
+    "zip": "excited"
+   }
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "A capivara agradece a confiança, Zeca.",
+   "text_pt": "A capivara agradece a confiança, Zeca.",
+   "shot": {
+    "scene": "studio",
+    "cam": "wide",
+    "hoot": "sarcastic",
+    "zip": "happy"
+   }
+  }
+ ],
+ "thumbs": [
+  {
+   "scene": "tree",
+   "text": [
+    "ONÇA",
+    "COM MEDO?"
+   ],
+   "tx": 1450,
+   "tw": 780,
+   "actors": [
+    {
+     "n": "jaguar",
+     "x": 560,
+     "y": 462,
+     "s": 1.15,
+     "e": "scared",
+     "kw": {
+      "crouch": 0.7
+     }
+    },
+    {
+     "n": "peccary",
+     "x": 1080,
+     "y": 1060,
+     "s": 0.85,
+     "e": "angry",
+     "flip": true,
+     "herd": 4,
+     "dx": 230,
+     "kw": {
+      "crest": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "scene": "tree",
+   "text": [
+    "ONÇA",
+    "COM MEDO?"
+   ],
+   "tx": 1450,
+   "tw": 780,
+   "actors": [
+    {
+     "n": "jaguar",
+     "x": 470,
+     "y": 450,
+     "s": 0.55,
+     "e": "scared",
+     "kw": {
+      "crouch": 0.7
+     }
+    },
+    {
+     "n": "peccary",
+     "x": 1250,
+     "y": 1060,
+     "s": 1.5,
+     "e": "angry",
+     "flip": true,
+     "kw": {
+      "crest": 1.0,
+      "clack": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "scene": "tree",
+   "text": [
+    "QUASE 10H",
+    "NA ÁRVORE"
+   ],
+   "tx": 1450,
+   "tw": 780,
+   "actors": [
+    {
+     "n": "jaguar",
+     "x": 560,
+     "y": 462,
+     "s": 1.15,
+     "e": "scared",
+     "kw": {
+      "crouch": 0.7
+     }
+    },
+    {
+     "n": "peccary",
+     "x": 1080,
+     "y": 1060,
+     "s": 0.85,
+     "e": "angry",
+     "flip": true,
+     "herd": 4,
+     "dx": 230,
+     "kw": {
+      "crest": 1.0
+     }
+    }
+   ]
+  }
+ ]
+}

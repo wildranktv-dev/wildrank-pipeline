@@ -1828,6 +1828,109 @@ def peccary(c, x, yb, s, expr, seed, t=0.0, walk=False, run=False, crest=0.0, cl
         C.sweat(c, hx + 40 * s, hy - 80 * s, s, 2, seed + 58)
 
 
+def otter(c, x, yb, s, expr, seed, t=0.0, swim=False, stand=0.0, splash=0.0, walk=False):
+    """Ariranha / giant otter (long video "Os animais que fazem a onça fugir", 24/12/2026; side view, facing right): long
+    sleek dark-brown body, the cream throat patch (unique to each animal), small round ears, whiskers, webbed feet, a flat
+    paddle tail. stand 0..1: the "periscope" alarm pose, up on the hind legs with the head high (giant otters raise the head
+    to look and call); swim: only head, neck and the top of the back above the waterline yb (the caller draws the water in
+    front); splash 0..1: water thrown up around it (the family's mobbing). Mouth opens with the voice (design_b.TALK) and
+    when expr == "angry" (its loud alarm call). expr: calm, proud, angry, scared, happy, smug."""
+    col, dk, thr = (0.36, 0.24, 0.16), (0.22, 0.14, 0.09), (0.96, 0.9, 0.74)
+    st = max(0.0, min(1.0, stand))
+    ph = t * 9
+    bob = 5 * math.sin(t * 3) * s if swim else (4 * abs(math.sin(ph)) * s if walk else 0)
+    Y = yb + bob
+    ang = -1.05 * st  # body rotates up around the hips when it stands
+    ca, sa = math.cos(ang), math.sin(ang)
+    hipx, hipy = x - 60 * s, Y - 40 * s
+
+    def R(px, py):  # rotate a body point around the hips
+        dx, dy = px - hipx, py - hipy
+        return hipx + dx * ca - dy * sa, hipy + dx * sa + dy * ca
+    if not swim:
+        # paddle tail on the ground behind
+        shape(c, smooth([(x - 70 * s, Y - 60 * s), (x - 190 * s, Y - 40 * s), (x - 260 * s, Y - 14 * s), (x - 250 * s, Y - 4 * s),
+                         (x - 170 * s, Y - 18 * s), (x - 70 * s, Y - 24 * s)], 4), col, LW, seed)
+        for lx, ph0, cc in ((-70, math.pi, dk), (60, 0, dk)):  # far legs
+            f = 16 * math.sin(ph + ph0) * s if walk else 0
+            X, Yt = R(x + lx * s, Y - 50 * s)
+            if st > 0.5 and lx > 0:
+                continue
+            shape(c, [(X - 14 * s, Yt), (X + 14 * s, Yt), (x + lx * s + 18 * s + f, yb), (x + lx * s - 16 * s + f, yb)], cc, LW, seed + 1 + int(lx))
+    body = [R(px, py) for px, py in [(x - 90 * s, Y - 30 * s), (x - 110 * s, Y - 80 * s), (x - 40 * s, Y - 120 * s), (x + 80 * s, Y - 118 * s),
+                                     (x + 150 * s, Y - 100 * s), (x + 150 * s, Y - 50 * s), (x + 60 * s, Y - 26 * s)]]
+    shape(c, smooth(body, 6), col, LW + 0.6, seed + 4)
+    C.soft(c, smooth(body, 6), (0.05, 0.03, 0.02), 0.18)
+    for j in range(9):  # sleek wet-fur strokes
+        px, py = R(x - 80 * s + j * 25 * s, Y - 95 * s + 8 * s * math.sin(j * 1.7))
+        line(c, [(px, py), (px + 14 * s, py + 4 * s)], 1.8, seed + 5 + j, (0.5, 0.36, 0.26))
+    if not swim:
+        for lx, ph0 in ((-40, 0), (110, math.pi)):  # near legs + webbed feet
+            f = 16 * math.sin(ph + ph0) * s if walk else 0
+            X, Yt = R(x + lx * s, Y - 45 * s)
+            if st > 0.5 and lx > 0:  # standing: the front paws hang in front of the chest
+                cx_, cy_ = R(x + 140 * s, Y - 60 * s)
+                shape(c, smooth([(X - 10 * s, Yt), (cx_ + 10 * s, cy_ + 10 * s), (cx_ + 26 * s, cy_ + 36 * s), (cx_ - 4 * s, cy_ + 34 * s)], 4), col, LW, seed + 20)
+                continue
+            fx = x + lx * s + f
+            shape(c, [(X - 15 * s, Yt), (X + 15 * s, Yt), (fx + 16 * s, yb - 8 * s), (fx - 16 * s, yb - 8 * s)], col, LW, seed + 21 + int(lx))
+            shape(c, smooth([(fx - 20 * s, yb - 10 * s), (fx + 30 * s, yb - 10 * s), (fx + 36 * s, yb), (fx - 20 * s, yb)], 3), dk, 1.8, seed + 22 + int(lx))
+    # neck + head (front end of the body)
+    nx, ny = R(x + 150 * s, Y - 90 * s)
+    hx, hy = nx + 70 * s, ny - 40 * s - 30 * s * st
+    shape(c, smooth([(nx - 30 * s, ny + 30 * s), (nx - 20 * s, ny - 40 * s), (hx - 20 * s, hy - 30 * s), (hx + 10 * s, hy + 30 * s), (nx + 30 * s, ny + 40 * s)], 4), col, LW, seed + 30)
+    # cream throat patch with its own blotchy outline
+    shape(c, smooth([(nx - 6 * s, ny + 6 * s), (nx + 20 * s, ny - 20 * s), (hx - 6 * s, hy + 16 * s), (hx + 22 * s, hy + 34 * s), (nx + 40 * s, ny + 30 * s), (nx + 10 * s, ny + 34 * s)], 4),
+          thr, 2.0, seed + 31)
+    head = smooth([(hx - 50 * s, hy - 10 * s), (hx - 30 * s, hy - 48 * s), (hx + 30 * s, hy - 50 * s), (hx + 80 * s, hy - 26 * s), (hx + 96 * s, hy + 2 * s),
+                   (hx + 70 * s, hy + 22 * s), (hx, hy + 26 * s), (hx - 44 * s, hy + 16 * s)], 5)
+    shape(c, head, col, LW + 0.4, seed + 32)
+    shape(c, ell(hx - 30 * s, hy - 44 * s, 14 * s, 12 * s, 12), dk, LW, seed + 33)  # round ear
+    shape(c, ell(hx + 92 * s, hy - 6 * s, 13 * s, 10 * s, 12), (0.12, 0.08, 0.06), 2, seed + 34)  # nose
+    k = max(_tk(), (0.55 + 0.45 * math.sin(t * 30)) if expr == "angry" and B.TALK is None else 0.0)
+    if k > 0.05:  # open mouth: dark gap + little teeth
+        gap = (6 + 26 * k) * s
+        shape(c, smooth([(hx + 20 * s, hy + 12 * s), (hx + 88 * s, hy + 10 * s), (hx + 70 * s, hy + 14 * s + gap), (hx + 26 * s, hy + 16 * s + gap * 0.6)], 3),
+              (0.5, 0.13, 0.15), 2, seed + 35)
+        for j in range(3):
+            tx_ = hx + 40 * s + j * 16 * s
+            shape(c, [(tx_ - 4 * s, hy + 12 * s), (tx_ + 4 * s, hy + 12 * s), (tx_, hy + 22 * s)], (1, 0.99, 0.94), 1.2, seed + 36 + j)
+    else:
+        line(c, smooth([(hx + 30 * s, hy + 14 * s), (hx + 60 * s, hy + 18 * s), (hx + 84 * s, hy + 12 * s)], 3, False), 2.4, seed + 35)
+    for j in range(3):  # whiskers
+        line(c, [(hx + 78 * s, hy + 4 * s + j * 5 * s), (hx + 128 * s, hy - 8 * s + j * 12 * s)], 1.5, seed + 40 + j)
+    lid = {"smug": 0.45, "calm": 0.3, "proud": 0.35, "angry": 0.25}.get(expr, 0.0)
+    eye(c, hx + 36 * s, hy - 22 * s, 13 * s, (0.6, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.25 if expr == "angry" else 0,
+        bag=False, skin=col, seed=seed + 45, lw=LW, pupil=0.42)
+    if expr == "angry":
+        line(c, [(hx + 18 * s, hy - 44 * s), (hx + 54 * s, hy - 34 * s)], 5 * s + 1, seed + 46)
+    if expr == "scared":
+        C.sweat(c, hx + 40 * s, hy - 70 * s, s, 2, seed + 47)
+    if splash > 0:
+        for j in range(7):
+            a = -math.pi / 2 + (j - 3) * 0.35
+            L = (60 + 30 * math.sin(t * 12 + j)) * s * splash
+            sx_, sy_ = x + (j - 3) * 40 * s, yb
+            line(c, [(sx_, sy_), (sx_ + L * math.cos(a), sy_ + L * math.sin(a))], 4 * s + 1, seed + 50 + j, (0.75, 0.88, 0.95))
+            shape(c, ell(sx_ + L * 1.15 * math.cos(a), sy_ + L * 1.15 * math.sin(a), 7 * s, 9 * s, 10), (0.82, 0.92, 0.98), 1.5, seed + 60 + j)
+
+
+def sheet13(out):
+    """Long video 24/12/2026: the new ariranha (giant otter) in its poses."""
+    W, H = 2200, 1100
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — ariranha (vídeo longo 26/12)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    for k, (e, kw, tk) in enumerate((("calm", {}, None), ("angry", {"t": 0.1}, None), ("proud", {"walk": True, "t": 0.3}, 0.9),
+                                     ("angry", {"stand": 1.0}, 0.8), ("scared", {"swim": True}, None), ("happy", {"swim": True, "splash": 1.0, "t": 0.4}, 0.7))):
+        px, py = 380 + (k % 3) * 720, 420 + (k // 3) * 480
+        B.TALK = tk
+        otter(c, px, py, 1.0, e, 1 + 100 * k, **kw)
+        B.TALK = None
+        label(c, f"{e} {kw} talk={tk}", px, py + 36, 20)
+    surf.write_to_png(out)
+
+
 def sheet12(out):
     """qv13-qv14 (24/12/2026): queixada (new), Titanoboa (new palette on the boid body) next to today's sucuri."""
     W, H = 2200, 1500
@@ -1868,4 +1971,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

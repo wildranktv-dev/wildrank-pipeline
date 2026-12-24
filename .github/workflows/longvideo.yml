@@ -1,0 +1,147 @@
+name: longvideo
+
+# Quem Venceria? weekly LONG video (owner, 21/12/2026 14:47: one long video every Saturday 16:00, 1920x1080).
+# voices (ElevenLabs, once; or reuse with audio_from) -> cartoon/long2d.py renders 8 parts in parallel -> assemble with the
+# music bed + sound effects -> release <tag>: <slug>_pt.mp4, <slug>_grid.jpg (a frame every 10 s), <slug>_thumb_a/b/c.jpg
+# (MINIATURA EM TESTE), <slug>_chapters.txt (YouTube chapter timestamps), <slug>_timeline.json, <slug>_mix.wav.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode JSON (cartoon/duels/qvlNN-*.json)"
+      release:
+        description: "release tag"
+      audio_from:
+        description: "optional <tag>/<slug> whose timeline/mix to reuse (never pay TTS twice)"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      slug: ${{ steps.v.outputs.slug }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy requests
+      - name: Voices
+        id: v
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ep="${{ github.event.inputs.episode }}"
+          slug=$(python -c "import json;print(json.load(open('$ep'))['slug'])")
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          mkdir -p aud
+          python -c "import json;e=json.load(open('$ep'));e['lines']=[dict(l,text=l.get('text_pt',l.get('text',''))) if l.get('who') else l for l in e['lines']];json.dump(e,open('aud/ep_main.json','w'),ensure_ascii=False)"
+          af="${{ github.event.inputs.audio_from }}"
+          if [ -n "$af" ]; then
+            gh release download "${af%%/*}" -p "${af#*/}_timeline.json" -p "${af#*/}_mix.wav" -D aud
+            if [ "${af#*/}" != "$slug" ]; then mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json; mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav; fi
+            # the shots may have changed since the voices were made: copy the current shot/event fields onto the old timing
+            python - "$ep" aud/${slug}_timeline.json <<'EOF'
+          import json, sys
+          ep = json.load(open(sys.argv[1])); tl = json.load(open(sys.argv[2]))
+          assert len(ep["lines"]) == len(tl), "the script changed: new voices needed"
+          for ln, it in zip(ep["lines"], tl):
+              keep = {k: it[k] for k in ("who", "text", "start", "end", "event") if k in it}
+              it.clear(); it.update({k: v for k, v in ln.items() if k not in ("tone", "text_pt", "text", "dur", "stability")}); it.update(keep)
+          json.dump(tl, open(sys.argv[2], "w"), ensure_ascii=False, indent=1)
+          EOF
+          else
+            python cartoon/voices.py aud/ep_main.json aud
+          fi
+          touch aud/${slug}_voices.txt
+          python -c "import json;t=json.load(open('aud/${slug}_timeline.json'));print('voice length', round(t[-1]['end'],1), 's')"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aud
+          path: aud/*_*.*
+
+  render:
+    needs: voices
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg libcairo2 fontconfig
+          pip install -q cairocffi numpy
+          mkdir -p ~/.fonts && cp cartoon/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          name: aud
+          path: aud
+      - name: Render part
+        run: |
+          S=${{ needs.voices.outputs.slug }}
+          mkdir -p parts
+          python cartoon/long2d.py frames "${{ github.event.inputs.episode }}" aud/${S}_timeline.json aud/${S}_mix.wav parts/part_${{ matrix.part }}.mp4 ${{ matrix.part }} 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: parts/part_${{ matrix.part }}.mp4
+
+  assemble:
+    needs: [voices, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg libcairo2 fontconfig
+          pip install -q cairocffi numpy
+          mkdir -p ~/.fonts && cp cartoon/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          name: aud
+          path: aud
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+          merge-multiple: true
+      - name: Assemble, grid, thumbnails
+        run: |
+          S=${{ needs.voices.outputs.slug }}; EP="${{ github.event.inputs.episode }}"
+          mkdir -p out
+          python cartoon/long2d.py assemble "$EP" aud/${S}_timeline.json aud/${S}_mix.wav parts out/${S}_pt.mp4
+          ffmpeg -loglevel error -y -i out/${S}_pt.mp4 -vf "fps=1/10,scale=192:-1,tile=10x7" -frames:v 1 out/${S}_grid.jpg
+          python cartoon/long2d.py thumbs "$EP" out
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/${S}_pt.mp4
+          cat out/${S}_chapters.txt
+      - name: Upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          S=${{ needs.voices.outputs.slug }}; TAG="${{ github.event.inputs.release }}"
+          for i in 1 2 3 4 5; do
+            (gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Quem Venceria? vídeo longo semanal") && \
+            gh release upload "$TAG" out/${S}_pt.mp4 out/${S}_grid.jpg out/${S}_thumb_a.jpg out/${S}_thumb_b.jpg out/${S}_thumb_c.jpg \
+              out/${S}_chapters.txt aud/${S}_timeline.json aud/${S}_mix.wav aud/${S}_voices.txt --clobber && break
+            sleep 15
+          done
