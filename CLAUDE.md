@@ -5,6 +5,20 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **TUDO PARA DECIDIR VEM PARA A CONVERSA PRINCIPAL (dono, 24/12/2026 15:27: "quando todas as tarefas rodarem, aqui seja o
+> resumo de tudo para eu decidir tudo nessa conversa"):** a conversa principal do dono (a sessão do "Resumo diário dos canais",
+> 20:40, depois do Supervisor das 19:41) é o ÚNICO lugar onde ele decide. Regras: (1) toda tarefa e todo agente (produção, vídeos
+> longos, Revisor, Caça-falhas, Supervisor, Insights, revisão semanal) escreve o que precisa do dono na seção "Precisa do dono:" do
+> seu relatório em `reports/` (Insights também em "Para o dono decidir" de recomendacoes.md), com a pergunta pronta, a opção
+> recomendada e o que acontece se ele não responder; mensagem direta ao dono fora do resumo só para falha CRÍTICA (canal sem post,
+> algo errado publicado, tarefa suspensa). (2) O resumo das 20:40 lê TODOS os relatórios do dia (Supervisor primeiro) e TODOS os
+> "Para o dono decidir" ainda abertos e traz numa só mensagem: o que saiu, os números que importam, o que falhou e o que já foi
+> corrigido, e a lista numerada "Preciso de você:" com TODAS as decisões pendentes (de hoje e as antigas ainda sem resposta), cada
+> uma com a recomendação; se não houver, "nada pendente". (3) O dono responde aqui (pelo número, "sim", "siga as recomendações",
+> "pode seguir"); a mesma sessão registra a decisão (bloco datado no topo deste arquivo, recomendacoes.md "Aprovados pelo dono",
+> 1 linha em metrics/events.csv) e aplica na hora o que for seguro, ou deixa a instrução para a próxima execução da tarefa certa.
+> (4) Um "sim" aprova só os itens listados naquela mensagem. (5) O resumo se reagenda para o dia seguinte às 20:40.
+
 > **QUEM VENCERIA? ÀS 12:02 E 18:02 (dono, 24/12/2026 00:45, "sim"):** em 23/12 o duelo das 18:00 não subiu porque os dois
 > canais enviaram pelo Metricool no mesmo minuto e o YouTube recusou ("Quota exceeded ... Video Uploads per minute"); saiu às
 > 20:15. Desde 24/12 os Shorts do Quem Venceria? vão PÚBLICOS às **12:02 e 18:02** (a Geladeira continua 12:00/18:00/21:00);
