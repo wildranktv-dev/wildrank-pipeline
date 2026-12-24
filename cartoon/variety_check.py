@@ -125,6 +125,12 @@ def check(new_path):
             warns.append("the star object opens talking about itself: weakest opening in our numbers")
         if new.get("abertura_sem_gente") and any(e.get("abertura_sem_gente") for e in hist[-3:]):
             errs.append('"abertura_sem_gente" already used in the last 3 episodes (max 1 in 4)')
+        # Revisor 24/12/2026 (TÍTULOS E FORMATO item 5: abertura nunca igual em 2 episódios seguidos): the 24/12 batch
+        # (ep60, ep61, ep62) all opened with the neto+neta pair. Alternate who opens: vó, Tia, netos, Vó Moderna...
+        prev_sp = spoken(hist[-1]) if hist else []
+        if len(whos) > 1 and len(prev_sp) > 1 and {whos[0], whos[1]} == {prev_sp[0]["who"], prev_sp[1]["who"]}:
+            warns.append(f"same opening pair {sorted({whos[0], whos[1]})} as the previous episode: vary who opens "
+                         "(vó, Tia, netos, Vó Moderna...; rule REVISOR DE REGRAS 24/12/2026)")
         if len(set(whos)) > 4:
             errs.append(f"{len(set(whos))} speaking characters: max 4 in a Short (5 voices in ep51 = 42,6% continued)")
         objs = [e for e in hist[-3:] if not any(l.get("who") in HUMANS for l in spoken(e))]

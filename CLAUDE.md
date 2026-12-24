@@ -16,6 +16,19 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > 45–55 s com ~100–105 palavras (a duração manda) e os pré-históricos (bloco de 23/12); os prompts do Caça-falhas e do
 > Supervisor conferem o status dos posts já publicados. "Brasil contra o mundo" = 28/12 18:02.
 
+> **REVISOR DE REGRAS 24/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Nunca dois envios no mesmo minuto, nos dois canais:** a lição do erro de cota de 23/12 vale para TODO post novo ou
+> reagendado (Shorts, vídeos longos, episódios extras, republicação de post com ERROR): nunca no mesmo minuto de outro post
+> não-rascunho de qualquer um dos dois canais (Metricool usa uma cota só de "uploads por minuto"); fique a 2 minutos ou mais.
+> Os horários fixos já cumprem isso (Geladeira 12:00/18:00/21:00 e dom 16:00; QV 12:02/18:02 e sáb 16:00; coletânea 25/12
+> 16:00). Quem cria um post fora desses horários confere getScheduledPosts das DUAS marcas antes.
+> (2) **Quem abre varia (Geladeira, TÍTULOS E FORMATO item 5 + ABERTURA COM GENTE):** abrir com gente continua obrigatório,
+> mas o MESMO par de abertura (ex.: neto + neta) não abre 2 episódios seguidos: alternar vó, Tia, netos, Vó Moderna, neto x
+> vó etc. Em 24/12 os 3 episódios (ep60, ep61, ep62) abriram com neto + neta. `cartoon/variety_check.py` agora AVISA
+> (WARN) quando o par das 2 primeiras falas é o mesmo do episódio anterior: a produção corrige o roteiro antes do render.
+> (3) **recomendacoes.md (QV, item 6 "Horários 12:00 e 18:00: não mexer")** foi escrito antes da decisão de 24/12: vale
+> 12:02/18:02; "não mexer" = não trocar a hora do dia.
+
 > **DECISÃO DO DONO 23/12/2026 ("siga as recomendações", 4ª leitura de Insights do Quem Venceria?):** (1) **Bichos
 > pré-históricos no Quem Venceria?**: no máximo 1 em cada 7 episódios (nunca 2 na mesma semana-calendário), contando como
 > duelo normal nos 2 por dia. Ciência honesta: dizer na fala e na descrição que o bicho está extinto e que tamanho/peso são

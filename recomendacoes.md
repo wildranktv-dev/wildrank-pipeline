@@ -100,7 +100,7 @@ episódios novos já é maioria (qv03 73%, qv01 51%).
    é o 1º segundo. Medir o duelo curto (qv09/qv10) em 27/12.
 5. **Playlist "Onça-pintada: quem vence a onça?"** continua marcada para 25/12 (qv01, qv03, qv08). Com o qv12 no ar, criar também
    "Duelos no mar: orca, tubarão e cachalote" (qv05, qv12) numa sessão com Chrome (o playlists.json só põe cada vídeo numa playlist).
-6. **Horários 12:00 e 18:00: não mexer.** O mapa de público on-line ainda mistura o público antigo; reler quando o Brasil passar de 30%
+6. **Horários 12:00 e 18:00: não mexer.** (Revisor 24/12/2026: desde 24/12 o dono pôs o Quem Venceria? às **12:02 e 18:02**, bloco do topo do CLAUDE.md; "não mexer" = não trocar a hora do dia, nunca voltar para 12:00/18:00.) O mapa de público on-line ainda mistura o público antigo; reler quando o Brasil passar de 30%
    dos 28 dias.
 #### Continuam valendo (de 22/12)
 - Abertura por bicho em todos os duelos (**aplicado** qv03–qv12). Bicho brasileiro no 1º quadro e no título (**aplicado em 23/12**).
