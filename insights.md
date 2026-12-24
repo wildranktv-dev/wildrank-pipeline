@@ -1028,3 +1028,8 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   o último pedaço que todo mundo jura que não quer; os netos que deviam ir embora e a vó que esconde as malas (cap. 1 do Arco 2);
   a vó que fala o nome da família inteira antes de acertar o seu. Par de abertura diferente em cada um (Tia+neto, neta+vó, vó+neto),
   cumprindo o Revisor de 24/12.
+
+### Quem Venceria? — produção 2026-12-24 09:34 (decisão)
+- Números (hootzip_velocity.csv, 12:23 UTC 24/12): qv01 Onça vs jacaré 1.161 views em 48 h (1.167 agora); qv02 Urso-polar vs hipopótamo 206 em 48 h; qv03 Onça vs sucuri 1.118 em 48 h (24,7/h); qv04 Leão vs tigre 285 em 24 h (464 agora, 39 h); qv05 Orca vs tubarão-branco 1.175 em 24 h (55,3/h, o melhor do canal); qv06 Hipopótamo vs rinoceronte 477 em 13 h (36,3/h; publicado às 20:15 por causa do erro de cota).
+- Leitura de 48 h: bicho brasileiro (qv01, qv03) e o mar com a orca (qv05) ficam acima de 1 mil; os pares terrestres estrangeiros (qv02, qv04) ficam em 200–460. Confirma o "Aplicar já" de 23/12.
+- Decisão: 27/12 sem par estrangeiro (qv13 onça x queixadas, brasileiros; qv14 Titanoboa x sucuri, o 1º pré-histórico, ligado à sucuri). Formato extra está atrasado (o último foi o qv08, 6 duelos atrás): a próxima rodada faz o 28/12 12:02 como "Quem você escolheria?" (sem par terrestre estrangeiro), e 28/12 18:02 é "Brasil contra o mundo". Ler o qv14 com 48 h (29/12) antes do 2º pré-histórico.

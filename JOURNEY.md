@@ -465,3 +465,10 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - 28 dias: 112,3 mil views, +192 inscritos (153 no total), "continuaram a ver" 60,0%. 7 dias: 63,1 mil views, +107 inscritos.
 - Os 3 únicos episódios acima de 70% no 1º segundo (sacola, ventilador, TV) são os 3 maiores; o ep55 (dois netos, 12:00 de hoje) está em 53,8%: ter gente em cena não basta, o 1º quadro precisa mostrar a situação absurda já acontecendo, entendida sem som.
 - Aprendizado: o título não deve contar o final (o do ep55 entregava o bilhete). Pela 1ª vez o Studio mostrou os canais que o nosso público vê (historinhas curtas com emoção, público jovem).
+
+### 2026-12-24 (manhã) — Quem Venceria?, produção
+- Os posts de 23/12 saíram (qv05 às 12:00; qv06 às 20:15, depois do erro de cota por minuto). Desde hoje o canal publica às 12:02 e 18:02.
+- Agendados para 27/12: qv13 "Não é porco, é queixada. E o bando assusta até a onça" (12:02) e qv14 "Titanoboa vs sucuri: 13 metros contra 9, separadas por 60 milhões de anos" (18:02), o 1º bicho pré-histórico do canal, com "extinta" e "estimativa" na fala e na descrição.
+- Personagens novos: a queixada (com a mancha branca no queixo que dá o nome), o javali (só para mostrar que é invasor) e a Titanoboa (meio transparente, porque é de outro tempo).
+- Números de 48 h: bicho brasileiro e orca passam de 1 mil views (qv01 1.161, qv03 1.118, qv05 1.175 em 24 h); os pares estrangeiros ficam em 200–460.
+- Aprendizado: o par de bichos decide mais que a abertura. Corrigido o letreiro cortado da placa no close do Zeca.

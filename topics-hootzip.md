@@ -89,13 +89,15 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] qv10 Tamanduá vs Onça ("Por que a onça pensa duas vezes antes de encarar um tamanduá-bandeira?") — 25/12 18:00 (abre: ameaça, o tamanduá de pé com as garras abertas; final: pergunta em aberto + o tamanduá limpa as formigas do lanche; 43 s; exp: abertura-bicho, duelo-curto)
 - [x] qv11 Sucuri vs Jacaré ("Dois pares de olhos no rio. Um deles não era do jacaré") — 26/12 12:00 (abre: susto, só os olhos dos dois no rio e a sucuri sussurra; gags: olhos no topo, "o grandão é o macho?" -> a fêmea, o cardápio; final: reviravolta, a sucuri só come a cada poucas semanas e o jacaré de folga pega o lanche; 50 s; sem onça porque o longo das 16:00 é sobre a onça; exp: abertura-bicho, duelo-curto)
 - [x] qv12 Orca vs Cachalote ("35 orcas contra 9 cachalotes: a defesa em forma de flor") — 26/12 18:00 (desenho novo do cachalote; abre: fato estranho, a cabeça é 1/3 do corpo e a orca mede com fita; Califórnia 1997, formação margarida vista de cima; final: veredito "em bando, as orcas" + o Zeca quer o meio da margarida, "Eu SOU filhote!"; 53 s; exp: abertura-bicho, duelo-curto)
+- [x] qv13 Onça vs Queixadas ("Não é porco, é queixada. E o bando assusta até a onça") — 27/12 12:02 (desenhos novos: queixada e javali; abre: susto, o bando sai do mato batendo os dentes na onça que bebia água; gags: "porco nenhum" -> queixada nativa, o javali invasor do outro lado da cerca, a balança, o contador até 300 "é torcida!", a onça vai pescar; final: reviravolta, o bando come a fruta do lanche do Zeca; ~102 palavras; exp: abertura-bicho, duelo-curto)
+- [x] qv14 Titanoboa vs Sucuri ("Titanoboa vs sucuri: 13 metros contra 9, separadas por 60 milhões de anos") — 27/12 18:02 (1º PRÉ-HISTÓRICO: o próximo só a partir do qv21 e em outra semana; desenho novo da Titanoboa, meio transparente; abre: o final primeiro, "Eu sou só um fóssil."; extinta + estimativas de vértebras (Head et al., Nature 2009) na fala e na descrição; final: "nunca se encontram" + comparação, e a sucuri leva o lanche: "aposta em fóssil não vale"; ~106 palavras; exp: abertura-bicho, duelo-curto, pre-historico)
 
 ## Formato extra "Quem você escolheria?" (dono 21/12/2026: aprovado; 1 em cada 4 episódios)
 - [x] Guarda-costas do Pantanal: onça, sucuri ou jacaré? — qv08, 24/12 18:00 (1º "Quem você escolheria?"; tamanduá-bandeira fica para quando tiver desenho)
 - [ ] Humano vs animal: quem ganha no cabo de guerra? (números reais de força)
 - [ ] Quantas pessoas para vencer um gorila no cabo de guerra?
 ## Pré-históricos (dono 23/12/2026: aprovado; no máximo 1 em cada 7 episódios; dizer que está extinto e que os números são estimativas de fósseis, com fonte)
-- [ ] Titanoboa vs sucuri de hoje — insights 22/12 (Titanoboa na Amazônia 1,4 mi). Titanoboa: Colômbia, ~60 milhões de anos, ~13 m estimados (Head et al., Nature 2009); final "eles nunca se encontram" + comparação de tamanho
+- [x] Titanoboa vs sucuri de hoje — qv14, 27/12 18:02 — insights 22/12 (Titanoboa na Amazônia 1,4 mi). Titanoboa: Colômbia, ~60 milhões de anos, ~13 m estimados (Head et al., Nature 2009); final "eles nunca se encontram" + comparação de tamanho
 - [ ] Livyatan vs cachalote de hoje — insights (Livyatan 1,5 mi, 24x). Fósseis do Peru, ~9–10 milhões de anos (Lambert et al., Nature 2010)
 - [ ] Megalodon vs orca — insights 23/12 (Megalodon 1,3 mi, 15x). Tamanho só como faixa de estimativa; nunca afirmar que ainda existe
 - [ ] Um dinossauro carnívoro brasileiro vs T. rex — insights (11x). Escolher espécie com fonte de museu brasileiro; nunca veredito como fato
@@ -113,7 +115,7 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [x] Leão vs tigre — insights — 22/12 18:00 — qv04 (1º em "leão vs"; 1,1 mi, 43x)
 - [x] Orca vs tubarão-branco — insights — qv05, 23/12 12:00 (2,1 mi em 1 dia; fatos em hz15: os tubarões vão embora)
 - [ ] O que faz a orca desistir? — insights 23/12 (Investigação: "Os únicos 3 animais que fazem as orcas fugirem", 264 mil, 29x; o qv05 orca x tubarão fez 1,1 mil em 5 h). Só fatos com fonte (cachalotes em roda, jubartes que atrapalham caçadas); depois do qv12 e não no mesmo dia de outra orca
-- [ ] Onça vs bando de javalis/queixadas — insights (2º em "onça vs"; 659 mil, 45x). Javali é invasor, queixada é nativa: dizer qual é
+- [x] Onça vs bando de javalis/queixadas — qv13, 27/12 12:02 — insights (2º em "onça vs"; 659 mil, 45x). Javali é invasor, queixada é nativa: dizer qual é
 - [x] Hipopótamo vs rinoceronte — insights — qv06, 23/12 18:00 (3,6 mi; fatos de hz07 conferidos de novo)
 - [x] Tamanduá-bandeira vs onça — insights — qv10, 25/12 18:00 (desenho novo do tamanduá; caso real do Pantanal 2017, Nat Geo Brasil)
 - [x] Leão vs gorila — insights — qv07, 24/12 12:00 (2º em "leão vs" e 1º em "gorila vs")

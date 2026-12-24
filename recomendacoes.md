@@ -87,11 +87,11 @@ episódios novos já é maioria (qv03 73%, qv01 51%).
 1. **Abertura de susto/ataque surpresa em 1 de cada 2 episódios** (antes: 1 em 3), sempre alternando com outro tipo (a regra de
    formato não deixa repetir a mesma abertura em 2 seguidos). Evidência: qv03 (susto) 68,6% "continuaram a ver", o 1º episódio da
    história do canal acima da meta de 55%, contra 37,9–43,4% das outras aberturas. O susto precisa ser de um BICHO no 1º quadro
-   (caiu, saltou, emergiu), nunca o Zeca.
+   (caiu, saltou, emergiu), nunca o Zeca. **Aplicado em 24/12** (qv13 susto: o bando sai do mato; qv14 o final primeiro).
 2. **Par terrestre estrangeiro (sem bicho brasileiro e sem mar) no máximo 1 em cada 4 episódios.** A previsão de ontem fechou: o qv04
    (leão x tigre) ficou em 21,2% mesmo com abertura por bicho, então o problema do qv02 era o PAR, e não só a abertura. Já agendados
    e que ficam como estão: qv07 leão x gorila (24/12) e qv09 kodiak x tigre (25/12); ler os dois com 48 h antes de escrever outro par
-   desse tipo. Na fila, priorizar: bicho brasileiro (onça, sucuri, jacaré, tamanduá, queixada, ariranha) ou **duelo no mar com a orca**.
+   desse tipo. **Aplicado em 24/12** (qv13 e qv14 com bicho brasileiro; nenhum par terrestre estrangeiro). Na fila, priorizar: bicho brasileiro (onça, sucuri, jacaré, tamanduá, queixada, ariranha) ou **duelo no mar com a orca**.
 3. **O mar com a orca é o 2º caminho, junto com o Brasil.** qv05 fez 1,1 mil views em 5 h (o mais rápido do canal; o qv01 levou ~39 h
    para chegar lá) e a Investigação de hoje traz "Os únicos 3 animais que fazem as orcas fugirem" (29x, 264 mil). O qv12 (orca x
    cachalote, 26/12) já está no caminho. Acrescentado à fila de topics-hootzip.md marcado "insights": "O que faz a orca desistir?"
