@@ -18,13 +18,13 @@
   "NA CASA DA VÓ:"
  ],
  "card": {
-  "text": "AMANHÃ: QUEM DORME NO SOFÁ?"
+  "text": "AMANHÃ: O SOFÁ"
  },
  "cast": {
-  "neta": {
+  "neto": {
    "at": "floor_l"
   },
-  "neto": {
+  "neta": {
    "at": "floor_c"
   },
   "vo": {
@@ -58,13 +58,11 @@
    "tone": "shouts, bossy",
    "text": "Vó! CADÊ nossas malas? A mãe vem buscar a gente HOJE!",
    "acao": {
-    "tipo": "ameacar",
+    "tipo": "apontar",
     "alvo": "vo"
    },
    "shot": {
-    "cam": "two",
-    "on": "neta",
-    "on2": "vo",
+    "cam": "wide",
     "move": "push"
    }
   },
@@ -80,6 +78,13 @@
    "acao": {
     "tipo": "apontar",
     "alvo": "vo"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
    }
   },
   {
@@ -98,12 +103,23 @@
   {
    "who": "pote",
    "tone": "whispers, nervous",
-   "text": "Psiu... a vó fez comida pra QUINZE dias. Tem coisa aí."
+   "text": "Psiu... a vó fez comida pra QUINZE dias. Tem coisa aí.",
+   "shot": {
+    "scene": "fridge",
+    "cam": "close",
+    "on": "pote",
+    "move": "push"
+   }
   },
   {
    "who": "neta",
    "tone": "gasps, curious",
-   "text": "Vó... você ligou pra mãe?"
+   "text": "Vó... você ligou pra mãe?",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
   },
   {
    "who": "vo",
@@ -141,7 +157,8 @@
    "tone": "shouts, panicking",
    "text": "Até o Dia de REIS?! A sobra da ceia só aguenta até TERÇA!",
    "shot": {
-    "cam": "xclose",
+    "scene": "fridge",
+    "cam": "close",
     "on": "pote",
     "fx": [
      "shake"
@@ -153,6 +170,7 @@
    "tone": "crying, dramatically",
    "text": "E eles vão dormir ONDE?!",
    "shot": {
+    "scene": "fridge",
     "cam": "low",
     "on": "pote",
     "fx": [

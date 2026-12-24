@@ -63,9 +63,7 @@
     "alvo": "pave"
    },
    "shot": {
-    "cam": "two",
-    "on": "tia",
-    "on2": "pave",
+    "cam": "wide",
     "move": "push"
    }
   },
@@ -118,7 +116,7 @@
    "tone": "crying, dramatically",
    "text": "O ano TODO foi \"é pavê ou pacomê?\"... e agora NINGUÉM come?!",
    "shot": {
-    "cam": "low",
+    "cam": "close",
     "on": "pave",
     "fx": [
      "rays"

@@ -18,7 +18,7 @@
  "publico": "a neta pergunta pra quem assiste se a vó dela também troca os nomes",
  "cast": {
   "controle": {
-   "at": "sofa_c"
+   "at": "tv"
   },
   "neto": {
    "at": "floor_l"
@@ -67,7 +67,14 @@
   {
    "who": "neto",
    "tone": "whining, offended",
-   "text": "Vó! Você falou o tio, o primo e o VIZINHO!"
+   "text": "Vó! Você falou o tio, o primo e o VIZINHO!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
   },
   {
    "who": "vo",
@@ -93,7 +100,7 @@
    "tone": "gasps, offended",
    "text": "FIFI?! Fifi era a CACHORRA, vó!",
    "shot": {
-    "cam": "xclose",
+    "cam": "close",
     "on": "neta",
     "fx": [
      "shake"
