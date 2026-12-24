@@ -32,7 +32,7 @@
   },
   "neta": {
    "at": "l",
-   "dx": -0.4
+   "dx": -0.8
   }
  },
  "characters": {
@@ -84,6 +84,11 @@
    "acao": {
     "tipo": "apontar",
     "alvo": "neto"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
    }
   },
   {

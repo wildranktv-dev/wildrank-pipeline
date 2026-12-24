@@ -568,5 +568,45 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "Geladeira produção 23/12: inscritos 152 -> 158 (Metricool YTEV01); ep54b Ceia 11 1.500 views em 9,4 h (ritmo do melhor capítulo); ep56 senta aí 1.132 em 6,4 h; ep55 1.130 em 15 h (lento)"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "09:55",
+  "channel": "hootzip",
+  "source": "youtube-api",
+  "subscribers": null,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Quem Venceria? produção 23/12: qv01 1.105 views (39 h), qv02 139 (36 h), qv03 408 (21 h), qv04 186 (15 h); inscritos não lidos nesta rodada (último: 29 em 22/12, Studio); qv11/qv12 agendados para 26/12"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "16:55",
+  "channel": "Geladeira da Vó",
+  "source": "studio",
+  "subscribers": 162,
+  "views_28d": 116400,
+  "watch_hours_28d": 648.9,
+  "notes": "Studio Insights 23/12. 28d (25/11-22/12): 116.4k views (Shorts tab), 55.1k engaged, +198 subs (Shorts tab; overview +158), continued 60.1%, Shorts feed 95.7%, search 2.8%; 7d (16-22/12): 61.0k views, 362.6 h, +80 subs; 48 h 6,917 views; monthly audience 46.1k, new 99.4%, occasional 0.6%, regular 0.0%; subscriber watch time 5.5%; TV 47.6%, Brasil 94.5%; age 13-17 22.3%, 25-34 25.2%, 35-44 27.8%; F 54.9%"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "17:20",
+  "channel": "hootzip",
+  "source": "studio",
+  "subscribers": 39,
+  "views_28d": 28400,
+  "watch_hours_28d": 157.5,
+  "notes": "Quem Venceria? Insights 4a leitura: 28d (25/11-22/12) 28,4 mil views, 157,5 h, +30 inscritos, total 39 (+10 em 1 dia); 48 h 3.940 views; continuaram qv01 37,9% / qv02 10,0% / qv03 68,6% / qv04 21,2% / qv05 43,4% (5 h); Brasil entra no top 5 (4,8%; EUA 10,7%, Reino Unido 9,1%); qv03 Brasil 73%; novos 99,8%; origem 28d sugeridos 49%, navegação 42%"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "04:55",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 169,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Produção 24/12: inscritos 169 (Metricool YTEV01; 158 em 23/12, +11). ep60-62 saem hoje; ep63-65 renderizados para 25/12 (12:00 pavê, 18:00 Férias parte 1, 21:00 nomes da família)"
  }
 ]
