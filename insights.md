@@ -1033,3 +1033,13 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - Números (hootzip_velocity.csv, 12:23 UTC 24/12): qv01 Onça vs jacaré 1.161 views em 48 h (1.167 agora); qv02 Urso-polar vs hipopótamo 206 em 48 h; qv03 Onça vs sucuri 1.118 em 48 h (24,7/h); qv04 Leão vs tigre 285 em 24 h (464 agora, 39 h); qv05 Orca vs tubarão-branco 1.175 em 24 h (55,3/h, o melhor do canal); qv06 Hipopótamo vs rinoceronte 477 em 13 h (36,3/h; publicado às 20:15 por causa do erro de cota).
 - Leitura de 48 h: bicho brasileiro (qv01, qv03) e o mar com a orca (qv05) ficam acima de 1 mil; os pares terrestres estrangeiros (qv02, qv04) ficam em 200–460. Confirma o "Aplicar já" de 23/12.
 - Decisão: 27/12 sem par estrangeiro (qv13 onça x queixadas, brasileiros; qv14 Titanoboa x sucuri, o 1º pré-histórico, ligado à sucuri). Formato extra está atrasado (o último foi o qv08, 6 duelos atrás): a próxima rodada faz o 28/12 12:02 como "Quem você escolheria?" (sem par terrestre estrangeiro), e 28/12 18:02 é "Brasil contra o mundo". Ler o qv14 com 48 h (29/12) antes do 2º pré-histórico.
+
+## 2026-12-24 16:50 — Geladeira: 5ª leitura do Studio (agente de Insights)
+- ep60 papel de presente (neta x neto pelo presente, a vó grita "NÃO RASGA O PAPEL!"): **3,9 mil em 4 h 40, 84% assistido, 69,0%**
+  "continuaram a ver", 553 views na última hora — o melhor 1º dia do canal. Mesma receita dos 3 maiores: dois netos + um objeto + o momento que toda casa viveu.
+- Com 48 h: Ceia 11 refeita 71,7% (1,8 mil); "senta aí" 62,0% (1,15 mil). Com ~1 dia: Ceia 12 refeita 64,9% (1,4 mil); foto 58,8% (1,55 mil);
+  **Vó Raiz x Vó Moderna 1: 47,7%, parada em 1,1 mil** — abriu com duas vós e uma personagem que ninguém conhece.
+- ep57b e ep59 saíram sem `"detalhes"` e repetiram "peru" no mesmo dia (23/12).
+- Canal: 177 inscritos (+15 em 1 dia); 48 h 11.406 views (6.917 ontem); continuaram 60,0% (28 d), parado.
+- **Decisão:** avulsos das 12:00/21:00 com a receita do ep60 até 06/01; Vó Raiz x Moderna parte 2 abre com os netos entre as duas vós e
+  título com a situação antes do nome da série; `"detalhes"` sempre, conferindo também a comida do dia. Ler ep60 com 48 h (26/12).
