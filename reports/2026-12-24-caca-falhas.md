@@ -48,3 +48,6 @@ métricas atualizadas, QA por amostra ok.
 - **Produção Geladeira (25/12 04:37):** se a voz falhar por cota, NÃO tentar de novo em loop; registrar no relatório que 26/12 ficou sem episódios e, quando os créditos voltarem, preencher 26/12 primeiro. Nunca republicar episódio antigo para "tapar" horário (conteúdo reutilizado).
 - **Produção QV (25/12 09:34):** precisa de 28/12 12:02 (formato "Quem você escolheria?") e manter 28/12 18:02 para "Brasil contra o mundo"; mesma orientação se a cota falhar.
 - **Supervisor (hoje 19:41):** conferir se o dono já foi avisado e se a cota voltou (dá para testar disparando `elevenlabs-quota`, mas a chave não lê a cota; o teste real é a primeira fala).
+
+## Atualização 24/12 15:45 (conversa principal)
+- **RESOLVIDO:** o dono recarregou a ElevenLabs (créditos avulsos; total 186 mil, ~55 mil livres até a renovação de 27/12). O `longvideo` do qvl01 foi disparado de novo (run 51644799289) e o job `voices` passou. A produção da Geladeira de 25/12 04:37 deve produzir normalmente os 3 episódios de 26/12. O dono NÃO quer "Auto top up": os agentes avisam no relatório quando o saldo estiver baixo.
