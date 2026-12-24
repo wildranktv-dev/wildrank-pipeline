@@ -1,0 +1,64 @@
+{
+ "slug": "lc-ceia-11-ponte",
+ "title": "A Ceia da Vó — o arco completo (ponte 11-12)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "ponte 11-12",
+ "ending": "plano_falha",
+ "scene": "cozinha",
+ "star": "garrafa",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "garrafa": {
+   "at": "sobre_mesa"
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "whispers, mischievously",
+   "text": "Fica atrás de mim, Suco. A Tia nem desconfia.",
+   "acao": {
+    "tipo": "esconder",
+    "quem": "garrafa",
+    "atras": "neta"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "garrafa"
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "whispers, nervous",
+   "text": "Tô vendo um peru ENORME entrando pela porta...",
+   "shot": {
+    "cam": "close",
+    "on": "garrafa",
+    "move": "push"
+   }
+  }
+ ]
+}

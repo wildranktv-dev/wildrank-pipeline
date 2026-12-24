@@ -1,0 +1,67 @@
+{
+ "slug": "lc-ceia-01-ponte",
+ "title": "A Ceia da Vó — o arco completo (ponte 1-2)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "ponte 1-2",
+ "ending": "final_feliz",
+ "scene": "cozinha",
+ "star": "vo",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "gasps, curious",
+   "text": "Vó! E quem era o PRIMEIRO nome da lista?!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Alguém que tava guardado desde o ano PASSADO...",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "neta": "scared",
+     "neto": "scared"
+    }
+   }
+  }
+ ]
+}

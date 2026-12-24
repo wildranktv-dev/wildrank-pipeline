@@ -1,0 +1,69 @@
+{
+ "slug": "lc-ceia-07-ponte",
+ "title": "A Ceia da Vó — o arco completo (ponte 7-8)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "ponte 7-8",
+ "ending": "inversao_papeis",
+ "scene": "cozinha",
+ "star": "neto",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Uva-passa no arroz, NÃO! Vó, por quê?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, mischievously",
+   "text": "Relaxa. Eu cato as minhas e dou TODAS pra você.",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto",
+    "react": {
+     "neto": "shout",
+     "vo": "happy"
+    }
+   }
+  }
+ ]
+}

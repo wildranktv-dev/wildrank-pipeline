@@ -1,0 +1,66 @@
+{
+ "slug": "lc-ceia-12-ponte",
+ "title": "A Ceia da Vó — o arco completo (ponte 12-13)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "ponte 12-13",
+ "ending": "final_feliz",
+ "scene": "cozinha",
+ "star": "tia",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "vo": {
+   "at": "l"
+  },
+  "tia": {
+   "at": "r",
+   "dx": 0.55
+  }
+ },
+ "characters": {
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "tia",
+   "tone": "sighs, embarrassed",
+   "text": "Tá bom, mãe. Era frango. Mas tava em PROMOÇÃO!",
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, cheerfully",
+   "text": "Senta, filha. Agora é a CEIA!",
+   "acao": {
+    "tipo": "abracar",
+    "com": "tia"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "tia",
+    "fx": [
+     "confetti"
+    ]
+   }
+  }
+ ]
+}

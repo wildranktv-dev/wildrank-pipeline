@@ -1,0 +1,58 @@
+{
+ "slug": "lc-ceia-08-ponte",
+ "title": "A Ceia da Vó — o arco completo (ponte 8-9)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "ponte 8-9",
+ "ending": "confissao",
+ "scene": "fridge",
+ "star": "pave",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "pudim": {
+   "at": "mid_l"
+  },
+  "pave": {
+   "at": "mid_c"
+  }
+ },
+ "characters": {
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "pave": {
+   "pitch": 1.0,
+   "speed": 1.07
+  }
+ },
+ "lines": [
+  {
+   "who": "pudim",
+   "tone": "sarcastic, sighs",
+   "text": "Pavê sem leite... é só biscoito molhado de MEDO.",
+   "shot": {
+    "cam": "close",
+    "on": "pudim",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pave",
+   "tone": "crying, dramatically",
+   "text": "Eu OUVI isso, Pudim!",
+   "shot": {
+    "cam": "xclose",
+    "on": "pave",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ],
+ "abertura_sem_gente": "cena-ponte de 5-10 s DENTRO do vídeo longo (não é Short): reação dos personagens da geladeira ao capítulo anterior; o vídeo longo abre com a vó e os netos na mesa"
+}

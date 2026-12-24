@@ -1,0 +1,101 @@
+{
+ "slug": "lc-ceia-00-abertura",
+ "title": "A Ceia da Vó — o arco completo (abertura)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "abertura",
+ "ending": "gancho",
+ "scene": "cozinha",
+ "star": "vo",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, excited",
+   "text": "VÓ! Conta de novo! Como foi que a geladeira virou uma BAGUNÇA nesse Natal?",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "Teve suco escondido, peru brigando... e um FRANGO fantasiado!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Começou com um telefonema... e uma lista colada na porta da geladeira.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "neto": "excited",
+     "neta": "excited"
+    }
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, cheerfully",
+   "text": "Senta, que essa história é COMPRIDA. A ceia... é AQUI!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "fx": [
+     "confetti"
+    ],
+    "react": {
+     "neto": "happy",
+     "neta": "happy"
+    }
+   }
+  }
+ ]
+}

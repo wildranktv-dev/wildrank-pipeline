@@ -1,0 +1,157 @@
+{
+ "slug": "lc-ceia-99-final",
+ "title": "A Ceia da Vó — o arco completo (final extra)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "final extra",
+ "ending": "final_feliz",
+ "scene": "cozinha",
+ "star": "pave",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "pave": {
+   "at": "sobre_mesa",
+   "size": 0.5
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "pave": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "curious",
+   "text": "Vó... e o PAVÊ? Ele ficou sem leite até o fim?",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, mischievously",
+   "text": "De madrugada eu fui na padaria. Olha quem tá na mesa!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pave"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "react": {
+     "pave": "happy"
+    }
+   }
+  },
+  {
+   "who": "pave",
+   "tone": "shouts, excited",
+   "text": "EU VIREI PAVÊ! Com creme, com biscoito, com TUDO!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "pave",
+    "fx": [
+     "confetti"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, mischievously",
+   "text": "Então, vó... é pavê... ou é pacomê?",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pave",
+   "tone": "crying, dramatically",
+   "text": "NÃÃÃO! Até a NETA?!",
+   "acao": {
+    "tipo": "cair"
+   },
+   "shot": {
+    "cam": "xclose",
+    "on": "pave",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, sweetly",
+   "text": "É pra comer, meu filho. Mas só depois da foto da família.",
+   "acao": {
+    "tipo": "abracar",
+    "com": "neta"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "react": {
+     "neto": "happy",
+     "pave": "happy"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, shouts",
+   "text": "Todo mundo junto! Até o FRANGO da pontinha!",
+   "shot": {
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ],
+    "react": {
+     "vo": "happy",
+     "neta": "happy",
+     "pave": "happy"
+    }
+   }
+  }
+ ]
+}

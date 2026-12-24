@@ -1,0 +1,66 @@
+{
+ "slug": "lc-ceia-03-ponte",
+ "title": "A Ceia da Vó — o arco completo (ponte 3-4)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "ponte 3-4",
+ "ending": "virada_interna",
+ "scene": "cozinha",
+ "star": "neto",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "neta": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "vo": {
+   "at": "r"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "laughs, curious",
+   "text": "DOIS asteriscos! Vó, o que eles queriam dizer?",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sarcastic, mischievously",
+   "text": "Segredo de vó, meu filho. Só no fim da história.",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto",
+    "react": {
+     "neto": "sad"
+    }
+   }
+  }
+ ]
+}

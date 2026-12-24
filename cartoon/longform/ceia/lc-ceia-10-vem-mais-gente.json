@@ -1,0 +1,108 @@
+{
+ "slug": "lc-ceia-10-vem-mais-gente",
+ "title": "A Ceia da Vó — o arco completo (parte 10 (cena nova))",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "parte 10 (cena nova)",
+ "ending": "gancho",
+ "scene": "fridge",
+ "star": "peru",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "peru": {
+   "at": "mid_c",
+   "size": 0.75
+  },
+  "pudim": {
+   "at": "mid_l"
+  },
+  "vo": {
+   "at": "cozinha:c"
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "peru": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, surprised",
+   "text": "VINTE E CINCO pessoas, Tia?! A mesa só tem DOZE cadeiras!",
+   "shot": {
+    "cam": "medium",
+    "on": "vo",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "gasps, nervous",
+   "text": "Vinte e cinco?! Vão me cortar em fatia de PAPEL!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "sarcastic, laughs",
+   "text": "Calma, querido. De papel, mas ainda é você a estrela.",
+   "shot": {
+    "cam": "two",
+    "on": "pudim",
+    "on2": "peru"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Ah, então traz o SEU peru também, filha!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "shouts, offended",
+   "text": "OUTRO PERU?! Na MINHA prateleira?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "peru",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "pudim": "scared"
+    }
+   }
+  }
+ ],
+ "card": {
+  "text": "CONTINUA..."
+ }
+}

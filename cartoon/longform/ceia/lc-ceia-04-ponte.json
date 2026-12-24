@@ -1,0 +1,68 @@
+{
+ "slug": "lc-ceia-04-ponte",
+ "title": "A Ceia da Vó — o arco completo (ponte 4-5)",
+ "arc": "avulso",
+ "longform_arc": "ceia-da-vo",
+ "longform": "ceia-arco-completo",
+ "role": "ponte 4-5",
+ "ending": "plano_falha",
+ "scene": "fridge",
+ "star": "pote",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "pote": {
+   "at": "mid_c"
+  },
+  "ovo": {
+   "at": "top_l"
+  },
+  "limao": {
+   "at": "top_c"
+  }
+ },
+ "characters": {
+  "pote": {
+   "pitch": 1.04,
+   "speed": 1.05
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "pote",
+   "tone": "sighs, sarcastic",
+   "text": "Uma prateleira INTEIRA pra um peru... e eu aqui, de feijão, espremido.",
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, excited",
+   "text": "Gente! Tocou a campainha! Ele CHEGOU!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "ovo",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "pote": "scared",
+     "limao": "scared"
+    }
+   }
+  }
+ ],
+ "abertura_sem_gente": "cena-ponte de 5-10 s DENTRO do vídeo longo (não é Short): reação dos personagens da geladeira ao capítulo anterior; o vídeo longo abre com a vó e os netos na mesa"
+}
