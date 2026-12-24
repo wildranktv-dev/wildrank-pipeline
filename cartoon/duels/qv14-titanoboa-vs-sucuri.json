@@ -1,0 +1,129 @@
+{
+ "slug": "qv14-titanoboa-vs-sucuri",
+ "title": "Titanoboa vs sucuri: 13 metros contra 9, separadas por 60 milhões de anos #shorts",
+ "description_pt": "Titanoboa vs sucuri: quem venceria? A maior cobra que já existiu encara a sucuri de hoje. Só que ela está extinta, e o tamanho dela é uma estimativa feita a partir de fósseis.\n\nOs fatos:\n• A Titanoboa está EXTINTA. Viveu onde hoje é a Colômbia (mina de Cerrejón), há cerca de 58 a 60 milhões de anos (Head et al., Nature, 2009; Universidade Queen Mary de Londres).\n• Dela foram achadas vértebras. A partir delas, os cientistas ESTIMAM cerca de 13 m e 1.135 kg (Head et al., Nature, 2009). A cor do desenho é imaginada: nenhum fóssil mostra a cor.\n• Os autores calculam que, para viver com esse tamanho, ela precisava de uma média anual de 30 a 34 °C (estimativa, Head et al., 2009).\n• Sucuri-verde de hoje: até cerca de 9 m e 250 kg (Smithsonian's National Zoo).\n• As duas são da família Boidae, a das jiboias. Veredito: não tem. Elas nunca se encontram.\n\nFontes: Head, J. J. et al. (2009), \"Giant boid snake from the Palaeocene neotropics reveals hotter past equatorial temperatures\", Nature 457; Queen Mary University of London, notícia de 04/02/2009; Smithsonian's National Zoo & Conservation Biology Institute, \"Green anaconda\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #titanoboa #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "never-meet",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "pre-historico"
+ ],
+ "note": "Quem Venceria? #14 (27/12/2026 18:02). 1º pré-histórico (máx. 1 em 7; próximo pré-histórico só a partir de qv21 e em outra semana). Abertura tipo 'o final primeiro': 'Eu sou só um fóssil.' A Titanoboa aparece meio transparente (de outro tempo). Ciência honesta: extinta, números = estimativas de vértebras (Head et al., Nature 2009), cor imaginada (descrição). Gags: 'tamanho é documento', 'quatro sucuris', a foto de família Boidae, 'aposta em fóssil não vale'. Final: nunca se encontram + comparação. Sem fala ao público.",
+ "sources": [
+  "Head et al. 2009, Nature 457:715-717: boid snake, body length 13 m and mass 1,135 kg estimated from vertebrae; minimum mean annual temperature 30-34 C",
+  "Queen Mary University of London news 2009: Cerrejón coal mine, northern Colombia, ~58-60 million years ago; size estimated from vertebrae",
+  "Smithsonian's National Zoo, green anaconda: up to about 9 m and 250 kg; family Boidae"
+ ],
+ "facts": [
+  "Titanoboa ~13 m, ~1.135 kg (estimativas; Head et al. 2009).",
+  "Colômbia, ~58-60 milhões de anos.",
+  "Média de 30-34 °C (estimativa).",
+  "Sucuri até ~9 m e 250 kg (Smithsonian)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "anaconda": {
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "speed": 1.0
+  },
+  "titanoboa": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "titanoboa",
+   "tone": "laughs, mysteriously",
+   "text": "Relaxa, sucuri. Eu sou só um fóssil.",
+   "text_pt": "Relaxa, sucuri. Eu sou só um fóssil."
+  },
+  {
+   "who": "anaconda",
+   "tone": "gasps, offended",
+   "text": "FÓSSIL?! E por que você é desse TAMANHO?",
+   "text_pt": "FÓSSIL?! E por que você é desse TAMANHO?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Lanche na COBRONA! Tamanho é documento!",
+   "text_pt": "Lanche na COBRONA! Tamanho é documento!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Zeca, a Titanoboa está EXTINTA. Viveu na Colômbia, há uns sessenta milhões de anos.",
+   "text_pt": "Zeca, a Titanoboa está EXTINTA. Viveu na Colômbia, há uns sessenta milhões de anos."
+  },
+  {
+   "who": "hoot",
+   "tone": "serious",
+   "text": "Acharam só vértebras. O tamanho é uma ESTIMATIVA dos cientistas.",
+   "text_pt": "Acharam só vértebras. O tamanho é uma ESTIMATIVA dos cientistas."
+  },
+  {
+   "who": "titanoboa",
+   "tone": "proud, dramatically",
+   "text": "Uns treze metros. E mais de uma TONELADA!",
+   "text_pt": "Uns treze metros. E mais de uma TONELADA!"
+  },
+  {
+   "who": "anaconda",
+   "tone": "sarcastic, sighs",
+   "text": "Eu chego a nove metros e duzentos e cinquenta quilos. HOJE!",
+   "text_pt": "Eu chego a nove metros e duzentos e cinquenta quilos. HOJE!"
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, shocked",
+   "text": "Ela pesava mais de QUATRO sucuris?!",
+   "text_pt": "Ela pesava mais de QUATRO sucuris?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "E precisava de calor: uns trinta graus de média, ou mais.",
+   "text_pt": "E precisava de calor: uns trinta graus de média, ou mais."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Veredito? Não tem. Elas NUNCA vão se encontrar.",
+   "text_pt": "Veredito? Não tem. Elas NUNCA vão se encontrar."
+  },
+  {
+   "who": "titanoboa",
+   "tone": "happy, warmly",
+   "text": "Mas somos da mesma família: a das jiboias!",
+   "text_pt": "Mas somos da mesma família: a das jiboias!"
+  },
+  {
+   "who": "anaconda",
+   "tone": "laughs, mischievously",
+   "text": "Aposta em fóssil não vale. O lanche é MEU!",
+   "text_pt": "Aposta em fóssil não vale. O lanche é MEU!"
+  }
+ ],
+ "module": "cartoon/duels/qv14-titanoboa-vs-sucuri.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "anaconda": "SUCURI",
+  "titanoboa": "TITANOBOA"
+ }
+}

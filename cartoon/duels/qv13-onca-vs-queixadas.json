@@ -1,0 +1,127 @@
+{
+ "slug": "qv13-onca-vs-queixadas",
+ "title": "Não é porco, é queixada. E o bando assusta até a onça #shorts",
+ "description_pt": "Onça vs queixadas: quem venceria? A onça só queria beber água. Aí o bando saiu do mato batendo os dentes.\n\nOs fatos:\n• Queixada (Tayassu pecari) é nativa do Brasil; o adulto pesa de 25 a 40 kg e vive em bandos de 20 a 300 animais. Come frutas, sementes e castanhas de palmeira (Ultimate Ungulate).\n• No bando, os queixadas batem os dentes e gritam: o barulho mantém o grupo junto e intimida predadores; em grupos grandes, já foram vistos espantando onças (Wikipedia, \"White-lipped peccary\").\n• A onça-pintada está entre os principais predadores da queixada (Ultimate Ungulate).\n• O javali (Sus scrofa) não é nativo: no Brasil ele é espécie exótica invasora, com manejo autorizado pelo Ibama (Instrução Normativa 03/2013).\n• Veredito: uma queixada sozinha é presa da onça; contra o bando inteiro, a onça às vezes recua.\n\nFontes: Ultimate Ungulate, \"Tayassu pecari\"; Wikipedia, \"White-lipped peccary\"; Ibama, Instrução Normativa nº 03/2013 (manejo do javali).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #animais #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "ending": "reversal",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto"
+ ],
+ "note": "Quem Venceria? #13 (27/12/2026 12:02). Abertura tipo susto: a onça bebendo água e o bando sai do mato batendo os dentes. Gags novos: 'Porco nenhum encara a onça' -> não é porco, é queixada; o javali invasor do outro lado da cerca; a balança; o contador até 300 ('é torcida!'); a onça vai pescar; o bando come a fruta do lanche do Zeca. Final: reviravolta. Sem fala ao público. Sem close extremo do Zeca (placa cortada, Caça-falhas 23/12).",
+ "sources": [
+  "Ultimate Ungulate, Tayassu pecari: adult weight 25-40 kg; very large herds of 20-300; clatter their teeth during conflicts; main predators jaguar and puma; diet fruits, nuts and seeds (especially palm nuts)",
+  "Wikipedia 'White-lipped peccary': groups under ten to as many as 300; scream and clack their teeth, which intimidates predators; in large groups they can drive away jaguars",
+  "Ibama, Instrução Normativa 03/2013: javali (Sus scrofa) espécie exótica invasora, manejo/controle autorizado"
+ ],
+ "facts": [
+  "Queixada 25-40 kg, bandos 20-300 (Ultimate Ungulate).",
+  "Bando bate os dentes e pode espantar onças (Wikipedia).",
+  "Javali é invasor no Brasil (Ibama IN 03/2013)."
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "jaguar": {
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "speed": 1.05
+  },
+  "peccary": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "peccary",
+   "tone": "shouts, angry",
+   "text": "TEC-TEC-TEC! Aqui ninguém anda sozinho!",
+   "text_pt": "TEC-TEC-TEC! Aqui ninguém anda sozinho!"
+  },
+  {
+   "who": "jaguar",
+   "tone": "gasps, nervous",
+   "text": "Opa... eu só vim beber ÁGUA!",
+   "text_pt": "Opa... eu só vim beber ÁGUA!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Lanche na ONÇA! Porco nenhum encara a onça!",
+   "text_pt": "Lanche na ONÇA! Porco nenhum encara a onça!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, amused",
+   "text": "Não é porco, Zeca. É QUEIXADA, nativa do Brasil.",
+   "text_pt": "Não é porco, Zeca. É QUEIXADA, nativa do Brasil."
+  },
+  {
+   "who": "hoot",
+   "tone": "serious",
+   "text": "O javali, sim, veio de fora. Aqui ele é espécie invasora.",
+   "text_pt": "O javali, sim, veio de fora. Aqui ele é espécie invasora."
+  },
+  {
+   "who": "peccary",
+   "tone": "laughs, proud",
+   "text": "Cada um de nós pesa de vinte e cinco a QUARENTA quilos.",
+   "text_pt": "Cada um de nós pesa de vinte e cinco a QUARENTA quilos."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "E o bando vai de vinte a trezentos queixadas.",
+   "text_pt": "E o bando vai de vinte a trezentos queixadas."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps, shouts",
+   "text": "TREZENTOS?! Isso não é bando, é TORCIDA!",
+   "text_pt": "TREZENTOS?! Isso não é bando, é TORCIDA!"
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers, serious",
+   "text": "A onça é uma das principais predadoras da queixada.",
+   "text_pt": "A onça é uma das principais predadoras da queixada."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Mas, contra o bando inteiro batendo os dentes, ela às vezes RECUA.",
+   "text_pt": "Mas, contra o bando inteiro batendo os dentes, ela às vezes RECUA."
+  },
+  {
+   "who": "jaguar",
+   "tone": "sighs, sarcastic",
+   "text": "Hoje o jantar é peixe. Tchau!",
+   "text_pt": "Hoje o jantar é peixe. Tchau!"
+  },
+  {
+   "who": "peccary",
+   "tone": "laughs, excited",
+   "text": "E o lanche do Zeca? Queixada ADORA fruta!",
+   "text_pt": "E o lanche do Zeca? Queixada ADORA fruta!"
+  }
+ ],
+ "module": "cartoon/duels/qv13-onca-vs-queixadas.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "jaguar": "ONÇA",
+  "peccary": "QUEIXADA"
+ }
+}

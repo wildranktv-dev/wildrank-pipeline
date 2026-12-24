@@ -1074,12 +1074,12 @@ def _rope(c, pts, w, col, bel, spot, seed, belly=(0.0, 0.28), spots=True):
             shape(c, ell(px, py - w * 0.1, w * 0.22, w * 0.16, 10), spot, 1.2, seed + 3 + j)
 
 
-def anaconda(c, x, yb, s, expr, seed, t=0.0, swim=False, rise=1.0, wrap=None, flick=0.0):
+def anaconda(c, x, yb, s, expr, seed, t=0.0, swim=False, rise=1.0, wrap=None, flick=0.0, pal=None):
     """Green anaconda (hz11, 19/12/2026; side view, head to the right): olive green with black oval spots, yellow belly,
     eyes and nostrils on TOP of the head (Smithsonian). Coiled on the ground with the head raised (rise 0..1); swim: humps
     along the waterline yb (cover the lower half with front_water); wrap=(bx, by, bw, bh): coils hugging a box the caller
     drew (Zip's lunch box); flick 0..1: forked tongue out. Jaw opens with the voice (design_b.TALK)."""
-    col, bel, spot = (0.4, 0.5, 0.22), (0.93, 0.84, 0.4), (0.1, 0.11, 0.06)
+    col, bel, spot = pal or ((0.4, 0.5, 0.22), (0.93, 0.84, 0.4), (0.1, 0.11, 0.06))
     w = 60 * s
     sway = 14 * s * math.sin(t * 2.0)
     if swim:
@@ -1740,6 +1740,116 @@ def sheet11(out):
     surf.write_to_png(out)
 
 
+# ---------- qv13-qv14 (24/12/2026): queixada (white-lipped peccary) and Titanoboa ----------
+def titanoboa(c, x, yb, s, expr, seed, **kw):
+    """Titanoboa (qv14, 24/12/2026): extinct giant boid of the Paleocene of Colombia, ~58-60 million years ago (Head et al.,
+    Nature 2009). Same body plan as the anaconda drawing (a boid), but an earthy brown-grey coat with dark saddle blotches
+    and a cream belly so it never reads as today's sucuri. The real colour is unknown (only vertebrae were found): the
+    episode says so. Jaw opens with the voice (design_b.TALK)."""
+    return anaconda(c, x, yb, s, expr, seed, pal=((0.55, 0.45, 0.32), (0.92, 0.86, 0.7), (0.24, 0.16, 0.1)), **kw)
+
+
+def peccary(c, x, yb, s, expr, seed, t=0.0, walk=False, run=False, crest=0.0, clack=0.0, kind="queixada"):
+    """Queixada / white-lipped peccary (qv13, 24/12/2026; side view, facing right): stocky barrel body with dark grey-black
+    bristly coat, the white patch on the lips and chin that gives the name, a pig-like snout with a round disc nose, small
+    round ears, short thin legs with little hooves, a crest of long bristles along the back (crest 0..1 raises it, the
+    alarm/threat pose), a tiny tusk. walk/run: legs step (run = faster, body tilted). clack 0..1: the jaw snaps open and
+    shut fast (teeth clattering, its warning; Ultimate Ungulate). The jaw also opens with the voice (design_b.TALK).
+    expr: calm, smug, proud, angry, scared, happy."""
+    col, dk, wht, nose = (0.27, 0.25, 0.25), (0.15, 0.14, 0.14), (0.97, 0.96, 0.92), (0.55, 0.42, 0.42)
+    boar = kind == "javali"  # qv13: the invasive wild boar (Ibama), shown once: brown coat, no white lips, bigger tusks
+    if boar:
+        col, dk, wht = (0.45, 0.33, 0.24), (0.3, 0.22, 0.16), (0.45, 0.33, 0.24)
+    ph = t * (16 if run else 9)
+    bob = (8 if run else 4) * abs(math.sin(ph)) * s if (walk or run) else 0
+    Y = yb - bob
+    # legs (far pair first)
+    def leg(lx, ph0, sd, cc):
+        f = (34 if run else 20) * math.sin(ph + ph0) * s if (walk or run) else 0
+        X = x + lx * s
+        shape(c, [(X - 17 * s, Y - 95 * s), (X + 17 * s, Y - 95 * s), (X + 11 * s + f, yb - 12 * s), (X - 11 * s + f, yb - 12 * s)], cc, LW, sd)
+        shape(c, [(X - 13 * s + f, yb - 14 * s), (X + 13 * s + f, yb - 14 * s), (X + 15 * s + f, yb), (X - 13 * s + f, yb)], (0.12, 0.1, 0.1), 1.6, sd + 1)
+    leg(-95, math.pi, seed, dk); leg(95, 0, seed + 2, dk)
+    # body: a barrel, higher at the shoulders
+    body = smooth([(x - 170 * s, Y - 120 * s), (x - 140 * s, Y - 190 * s), (x - 20 * s, Y - 215 * s), (x + 110 * s, Y - 205 * s),
+                   (x + 170 * s, Y - 160 * s), (x + 160 * s, Y - 95 * s), (x + 40 * s, Y - 72 * s), (x - 120 * s, Y - 78 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 4)
+    C.soft(c, body, (0.05, 0.05, 0.05), 0.16)
+    for j in range(16):  # bristle strokes on the coat
+        bx = x - 140 * s + j * 18 * s
+        line(c, [(bx, Y - 175 * s + 18 * s * math.sin(j)), (bx - 8 * s, Y - 150 * s + 18 * s * math.sin(j))], 1.8, seed + 5 + j, (0.42, 0.4, 0.4))
+    # the crest of long bristles on the back
+    cr = 0.25 + 0.75 * max(0.0, min(1.0, crest))
+    for j in range(11):
+        u = j / 10
+        bx = x - 140 * s + 260 * s * u
+        by = Y - (190 + 25 * math.sin(math.pi * u)) * s
+        L = (16 + 34 * cr * math.sin(math.pi * u)) * s
+        a = -1.9 + 0.5 * u - 0.15 * math.sin(t * 20 + j) * (1 if crest > 0.5 else 0)
+        line(c, [(bx, by), (bx + L * math.cos(a), by + L * math.sin(a))], 3.2 * s + 1, seed + 25 + j, dk)
+    leg(-60, 0, seed + 40, col); leg(130, math.pi, seed + 42, col)
+    # tail stub
+    line(c, smooth([(x - 168 * s, Y - 160 * s), (x - 190 * s, Y - 150 * s), (x - 186 * s, Y - 130 * s)], 3, False), 6 * s + 1, seed + 44, dk)
+    # head: wedge to the right, white lips/chin, disc nose; lower jaw hinged under the eye
+    hx, hy = x + 175 * s, Y - 150 * s
+    k = _tk()
+    if clack > 0:
+        k = max(k, clack * (0.5 + 0.5 * math.sin(t * 38)))
+    gap = 0.38 * k
+    jx, jy = hx + 10 * s, hy + 20 * s
+    jaw = [(jx, jy), (hx + 120 * s, jy + 12 * s), (hx + 118 * s, jy + 34 * s), (jx - 6 * s, jy + 38 * s)]
+    ca, sa = math.cos(gap), math.sin(gap)
+    jaw = [(jx + (px - jx) * ca - (py - jy) * sa, jy + (px - jx) * sa + (py - jy) * ca) for px, py in jaw]
+    if k > 0.03:
+        shape(c, [(jx, jy), (hx + 128 * s, jy + 6 * s), jaw[1]], (0.55, 0.15, 0.18), 2.2, seed + 45)
+        for j in range(4):  # little teeth on the upper jaw
+            tx_ = jx + 24 * s + j * 24 * s
+            shape(c, [(tx_ - 5 * s, jy + 7 * s), (tx_ + 5 * s, jy + 7 * s), (tx_, jy + 17 * s)], (1, 0.99, 0.94), 1.2, seed + 46 + j)
+    shape(c, smooth(jaw, 3), wht, LW, seed + 50)  # white chin
+    head = smooth([(hx - 50 * s, hy - 60 * s), (hx + 20 * s, hy - 62 * s), (hx + 120 * s, hy - 18 * s), (hx + 132 * s, hy + 24 * s),
+                   (hx + 20 * s, hy + 28 * s), (hx - 60 * s, hy + 40 * s)], 5)
+    shape(c, head, col, LW + 0.4, seed + 51)
+    shape(c, smooth([(hx + 40 * s, hy + 4 * s), (hx + 120 * s, hy + 8 * s), (hx + 130 * s, hy + 26 * s), (hx + 30 * s, hy + 28 * s)], 3), wht, 1.8, seed + 52)  # white lip band
+    shape(c, ell(hx + 132 * s, hy + 2 * s, 14 * s, 24 * s, 14), nose, LW, seed + 53)  # disc nose
+    for dy in (-8, 10):
+        c.new_path(); c.set_source_rgb(*INK); c.arc(hx + 134 * s, hy + dy * s, 3.5 * s, 0, 7); c.fill()
+    if boar:  # big curved tusks
+        line(c, smooth([(hx + 70 * s, hy + 22 * s), (hx + 88 * s, hy - 4 * s), (hx + 80 * s, hy - 22 * s)], 3, False), 9 * s + 2, seed + 54, (1, 0.99, 0.94))
+    else:
+        shape(c, [(hx + 62 * s, hy + 18 * s), (hx + 70 * s, hy + 18 * s), (hx + 64 * s, hy + 36 * s)], (1, 0.99, 0.94), 1.4, seed + 54)  # tusk
+    ears = -0.3 if expr in ("angry",) or crest > 0.5 else 0.2
+    shape(c, smooth([(hx - 40 * s, hy - 52 * s), (hx - 52 * s + 20 * ears * s, hy - 90 * s), (hx - 20 * s, hy - 58 * s)], 3), dk, LW, seed + 55)
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "angry": 0.3}.get(expr, 0.0)
+    eye(c, hx + 26 * s, hy - 26 * s, 15 * s, (0.6, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.25 if expr == "angry" else 0,
+        bag=False, skin=col, seed=seed + 56, lw=LW, pupil=0.4)
+    if expr == "angry":
+        line(c, [(hx + 6 * s, hy - 50 * s), (hx + 46 * s, hy - 38 * s)], 5 * s + 1, seed + 57)
+    if expr == "scared":
+        C.sweat(c, hx + 40 * s, hy - 80 * s, s, 2, seed + 58)
+
+
+def sheet12(out):
+    """qv13-qv14 (24/12/2026): queixada (new), Titanoboa (new palette on the boid body) next to today's sucuri."""
+    W, H = 2200, 1500
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — queixada (qv13) + Titanoboa (qv14)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    for k, (e, kw, tk) in enumerate((("calm", {}, None), ("angry", {"crest": 1.0}, None), ("proud", {"walk": True, "t": 0.3}, 0.9),
+                                     ("angry", {"run": True, "t": 0.2, "crest": 1.0, "clack": 1.0}, None), ("scared", {}, 0.6), ("smug", {}, None))):
+        px, py = 380 + (k % 3) * 720, 420 + (k // 3) * 420
+        B.TALK = tk
+        peccary(c, px, py, 0.9, e, 1 + 100 * k, **kw)
+        B.TALK = None
+        label(c, f"{e} {kw} talk={tk}", px, py + 36, 20)
+    B.TALK = 0.8
+    peccary(c, 1850, 1000, 0.6, "smug", 90, kind="javali")
+    titanoboa(c, 500, 1420, 0.75, "smug", 50)
+    B.TALK = None
+    titanoboa(c, 1150, 1420, 0.6, "proud", 60, swim=True)
+    anaconda(c, 1750, 1420, 0.5, "smug", 70)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -1758,4 +1868,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

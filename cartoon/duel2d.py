@@ -65,8 +65,14 @@ def studio(c, cam, t, seed):
     D.shape(c, [(sx, sy), (ex_, sy), (ex_, ey), (sx, ey)], (0.95, 0.85, 0.35), 4, seed)
     sc = cam.scale(7) / 300
     c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
-    text(c, SIGN[0], (sx + ex_) / 2, sy + (ey - sy) * 0.45, 120 * sc * min(1.0, 9 / max(9, len(SIGN[0]))), (0.6, 0.14, 0.12))
-    text(c, SIGN[1], (sx + ex_) / 2, sy + (ey - sy) * 0.85, 60 * sc, D.INK)
+    # Caça-falhas 23/12/2026: in Zeca's close-ups the sign runs off the frame and its letters were cut ("JEM VENCERIA?").
+    # The lettering now sits on the VISIBLE part of the sign, shrunk to fit it; if too little of the sign shows, no text.
+    vx0, vx1 = max(sx, 14), min(ex_, W - 14)
+    if vx1 - vx0 > 220:
+        mx = (vx0 + vx1) / 2
+        fit = lambda txt, size: min(size, 0.92 * (vx1 - vx0) / max(1, 0.56 * len(txt)))  # noqa: E731
+        text(c, SIGN[0], mx, sy + (ey - sy) * 0.45, fit(SIGN[0], 120 * sc * min(1.0, 9 / max(9, len(SIGN[0])))), (0.6, 0.14, 0.12))
+        text(c, SIGN[1], mx, sy + (ey - sy) * 0.85, fit(SIGN[1], 60 * sc), D.INK)
     # floor
     yf = cam.p(0, 0, 7)[1]
     c.set_source_rgb(0.3, 0.25, 0.32); c.rectangle(0, yf, W, H); c.fill()
