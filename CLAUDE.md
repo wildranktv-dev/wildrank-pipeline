@@ -12,6 +12,9 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > 12:02 e 18:02 (os vídeos longos de sábado continuam 16:00; a Geladeira de domingo 16:00 não colide). Caça-falhas e
 > Supervisor conferem também o status dos posts JÁ publicados do dia (ERROR/FAILED = falha crítica: reagendar para o próximo
 > minuto livre longe dos horários da Geladeira e avisar no relatório).
+> Também com o "pode fazer tudo" (Supervisor, 24/12 00:50): o prompt da produção do QV agora diz 12:02/18:02, duração
+> 45–55 s com ~100–105 palavras (a duração manda) e os pré-históricos (bloco de 23/12); os prompts do Caça-falhas e do
+> Supervisor conferem o status dos posts já publicados. "Brasil contra o mundo" = 28/12 18:02.
 
 > **DECISÃO DO DONO 23/12/2026 ("siga as recomendações", 4ª leitura de Insights do Quem Venceria?):** (1) **Bichos
 > pré-históricos no Quem Venceria?**: no máximo 1 em cada 7 episódios (nunca 2 na mesma semana-calendário), contando como
@@ -160,7 +163,7 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > fontes): segunda 28/12 às 18:00, no lugar do duelo daquele horário; continuam 2 por dia. Vira série semanal só com novo "sim" do
 > dono, depois da leitura de 48 h (30/12). (2) Os itens "Aplicar já" de recomendacoes.md (Quem Venceria?) valem: do qv03 em diante
 > um BICHO abre em ação e a aposta do Zeca sai da 1ª fala; duelos de 45–55 s a partir de 25/12; fila de "Insights 21/12" em
-> topics-hootzip.md; onça no máximo 1 por dia; nunca onça vs pitbull/cachorro; horários 12:00 e 18:00 iguais.
+> topics-hootzip.md; onça no máximo 1 por dia; nunca onça vs pitbull/cachorro; horários iguais todo dia (12:02 e 18:02 desde 24/12/2026).
 
 > **DECISÃO DO DONO 21/12/2026, fim da tarde ("pode seguir as recomendações", 2ª leitura de Insights da Geladeira):**
 > (1) **Arco 2 da Geladeira = "Férias na casa da vó"** (capítulos diários às 18:00, de 25/12 a 06/01; roteiro em
@@ -464,6 +467,10 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 
 # HISTÓRICO — regras antigas que NÃO valem mais (só registro; não seguir)
+
+## Trocado pelo Supervisor em 24/12/2026 (com o "pode fazer tudo" do dono)
+> Seção Quem Venceria? (antes): "2 duelos por dia, PÚBLICOS às 12:00 e 18:00 (Metricool no horário real)". Bloco "DECISÃO DO DONO
+> 21/12/2026 17:31", item 2 (antes): "horários 12:00 e 18:00 iguais". Agora 12:02 e 18:02 (bloco do topo de 24/12/2026).
 
 ## Trocado pelo Caça-falhas em 23/12/2026 (com o "pode seguir" do dono)
 > Bloco "REVISOR DE REGRAS 22/12/2026", item 3 (antes): "até 24/12, 60–70 s e até ~115 palavras faladas; a partir de 25/12,

@@ -63,3 +63,17 @@ descrição, 1º comentário e tags; só a hora mudou). O resto está em ordem: 
 - **qv06 PUBLICADO às 20:15** (Metricool status PUBLISHED, https://www.youtube.com/shorts/mm8z1GNUyfM). Saiu 2h15 depois do horário
   das 18:00 por causa do erro de cota; nenhum outro post foi afetado. A produção de amanhã só confere que ele aparece público no
   hootzip_velocity.csv (o 1º número dele vale como "publicado 20:15", não 18:00, na comparação de velocidade).
+
+## Atualização 24/12 00:45 — dono: "pode fazer tudo"
+- **Horários do Quem Venceria? = 12:02 e 18:02.** Bloco "DECISÃO DO DONO 24/12/2026" no topo do CLAUDE.md; a regra antiga
+  (12:00 e 18:00) foi para o HISTÓRICO; "Brasil contra o mundo" = 28/12 18:02 em topics-hootzip.md. Os 6 posts de 24 a 26/12
+  foram movidos no Metricool para :02, com todo o resto igual (novos ids: 483611422, 483610921, 483611438, 483611443,
+  483611455, 483611462). A Geladeira continua 12:00/18:00/21:00.
+- **Prompt da produção do QV atualizado:** 12:02/18:02; duração 45–55 s com ~100–105 palavras (a duração manda); pré-históricos
+  (1 em 7, ciência honesta); conferir no início se os posts de ontem saíram (status PUBLISHED); 1º comentário variando.
+- **Prompts do Caça-falhas e do Supervisor atualizados:** horários novos do QV; conferem o STATUS dos posts já publicados
+  (ERROR/FAILED = crítico, republicar alguns minutos depois e confirmar).
+- Não mexi no prompt do Insights do QV: está ligado ao computador do dono (precisa de aprovação no Dell). Ele só cita os
+  horários como informação; vale o CLAUDE.md.
+- metrics/events.csv: o evento nº 80 de 24/12 (escrito pela conversa principal, que aplicou a mesma decisão em paralelo) cobre isso.
+- Precisa do dono: nada pendente.

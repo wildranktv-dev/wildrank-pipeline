@@ -127,6 +127,6 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [ ] Bando de jacarés vs crocodilo — insights 22/12 ("20 jacarés contra um crocodilo" 1,6 mi, >100x): só tamanho/força, sem violência gráfica
 - [ ] Humano vs onça: por que a onça quase nunca ataca gente? — insights 22/12 (497 mil, 20x) — formato extra, com fonte
 - Fora: onça vs pitbull/cachorro (sofrimento de animal doméstico; ver recomendacoes.md)
-- [ ] **28/12 segunda 18:00: "Brasil contra o mundo"** — insights — aprovado pelo dono 21/12 17:31 (`exp: brasil-x-mundo`). 5 rodadas curtas, bichos brasileiros
+- [ ] **28/12 segunda 18:02: "Brasil contra o mundo"** (horário do QV 12:02/18:02 desde 24/12) — insights — aprovado pelo dono 21/12 17:31 (`exp: brasil-x-mundo`). 5 rodadas curtas, bichos brasileiros
   contra os de UM lugar (África, EUA ou Ásia); placar na tela; cada rodada com um fato e fonte; o Brasil só ganha onde a evidência diz. Ocupa o
   lugar do duelo das 18:00. Não repetir como rodada um duelo que saiu na mesma semana. Ler em 30/12.
