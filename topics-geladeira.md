@@ -67,7 +67,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
   a cena-ponte cobre o buraco). Gerar 3 miniaturas `_thumb_a/b/c.jpg` (CLAUDE.md MINIATURA EM TESTE), não só uma; a `_thumb_a` vai no Metricool.
 ### Arco 2 — Férias na casa da vó (capítulo das 18:00, 25/12 a 06/01; dono, 21/12/2026: aprovado)
 > Título: verdade do capítulo + " | Férias na Casa da Vó, parte N". Regras em cartoon/STORY_BIBLE.md.
-- [ ] parte 1 (25/12) — As malas: os netos iam embora depois da ceia, mas a vó já guardou as malas; o Pote conta quantos dias a sobra aguenta (cozinha + geladeira; final: gancho — "eles ficam até QUANDO?!")
+- [x] parte 1 (25/12) — As malas: os netos iam embora depois da ceia, mas a vó já guardou as malas; o Pote conta quantos dias a sobra aguenta (cozinha + geladeira; final: gancho — "eles ficam até QUANDO?!") (ep64-ferias-parte1; 25/12 18:00; sala + Pote na geladeira; neta x vó abrindo; a vó escondeu as malas e liga pra mãe: "até o Dia de Reis!"; o Pote: a sobra só aguenta até terça, "e eles vão dormir ONDE?!"; cartão "AMANHÃ: O SOFÁ"; exp: quadro-que-se-explica)
 - [ ] parte 2 (26/12) — Quem dorme no sofá: neto x neta pelo lado sem a capa de plástico; a Almofada tenta fugir (sala; final: inversao_papeis — quem dorme no sofá é a vó, vendo novela)
 - [ ] parte 3 (27/12) — A casa faz barulho à noite: os netos no escuro ouvem um ronco; geladeira e ventilador culpam um ao outro (sala + geladeira; final: revelacao)
 - [ ] parte 4 (28/12) — "Tá bom de comida?": o prato enche sozinho; os dois tentam passar comida um pro prato do outro (cozinha; final: plano_falha)
@@ -199,10 +199,10 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [virou a parte 9 do Arco 2; não fazer como avulso] (insights) A mãe vem dar bronca e o neto se esconde atrás da vó (sala; a vó defende... até descobrir o que ele fez; bronca só falada, ninguém bate em ninguém; premissa com 10 mi; final: virada_interna; personagem novo Mãe, desenho e voz antes)
 - [virou a parte 5 do Arco 2; não fazer como avulso] (insights) A água da geladeira da vó mora numa garrafa de refri e alguém não sabia (cozinha; neto x neta; objeto com segredo; sem marca; "água da geladeira da casa da vó" 1,2 mi, 15x)
 - [ ] (insights) Subir na fila: "Quando dois netos disputam quem dorme no colchão da sala da vó" e "a tomada boa da sala" (já listados; mesma receita do ventilador: 2 netos + 1 objeto) — candidatos ao teste `exp: disputa-as-21` em 26/12 e 28/12
-- [ ] (insights 23/12) Quando sobra UM pedaço de pavê depois da ceia e a família inteira finge que não quer (cozinha; neto x neta x Tia, a vó guarda pra ela; "o último pedaço" 822 mil, 24x no nicho; não repetir o final do ep do último pedaço de bolo de 18/12; 25–27/12)
+- [x] (insights 23/12; ep63-ultimo-pedaco-pave, 25/12 12:00, Tia x neto abrindo, final plano_falha — o neto finge que tá cheio e a Tia leva; exp: dois-na-disputa) Quando sobra UM pedaço de pavê depois da ceia e a família inteira finge que não quer (cozinha; neto x neta x Tia, a vó guarda pra ela; "o último pedaço" 822 mil, 24x no nicho; não repetir o final do ep do último pedaço de bolo de 18/12; 25–27/12)
 - [ ] (insights 23/12) Quando alguém põe uva-passa no arroz e a mesa vira tribunal (GENTE discutindo desta vez: neto contra, vó a favor, a Tia em cima do muro; "quem botou passa no arroz?" 1 mi, >100x; a nossa versão só com objetos, Ceia 7, teve 37,7%; avulso de 26–30/12; não chamar de "parte")
 - [ ] (insights 23/12) O primeiro dia de férias na casa da vó começa às 6 da manhã (sala; a vó já fez café, bolo e plano do dia; netos zumbis no colchão; "primeiro dia de férias" em alta; candidato a capítulo 1 ou 2 do Arco 2 — se não couber no arco, avulso)
-- [ ] (insights 23/12) Quando você é o neto que a vó chama de "esse aí" (o tipo de neto que toda família tem; abertura "Quando você tem um neto que..."; "todo mundo tem um filho assim" 1,7 mi, 40x; humor de carinho, ninguém humilhado)
+- [x] (insights 23/12; ep65-nomes-da-familia, 25/12 21:00, "Quando a vó fala o nome da família inteira antes de acertar o seu": vó x neto abrindo, a neta vira "Fifi", o Controle é "o negócio" há 20 anos, a neta fala com quem assiste; final loop; exp: dois-na-disputa) Quando você é o neto que a vó chama de "esse aí" (o tipo de neto que toda família tem; abertura "Quando você tem um neto que..."; "todo mundo tem um filho assim" 1,7 mi, 40x; humor de carinho, ninguém humilhado)
 
 ## Série semanal "Vó Raiz x Vó Moderna" (dono, 21/12/2026: aprovado) — toda quarta, 21:00, "Parte N"
 - [x] Parte 1 — 23/12 (quarta): a ceia (ep59-vo-raiz-moderna-1; 23/12 21:00; cozinha; Vó Raiz = a nossa Vó, Vó Moderna = desenho e voz novos; peru de aplicativo x peru temperado desde sexta; o neto prova os dois e escolhe o da Vó Raiz, que no fim pede pra Moderna fotografar o peru dela e ensinar a mandar no grupo; final: inversao_papeis; o neto fala com quem assiste)
@@ -216,3 +216,6 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
   > Natal + cenas novas; se não der 8 min, escolher outro tema e avisar no relatório.
 
 > 22/12/2026: ep57–59 (2D v2) ocupam 23/12 18:00 (ep57, Ceia parte 12), 12:00 (ep58) e 21:00 (ep59, Vó Raiz x Vó Moderna parte 1). Slots vazios; nenhum 3D agendado. 2 de 3 fora da geladeira (sala, cozinha).
+
+> 24/12/2026: ep63–65 (2D v2) ocupam 25/12 12:00 (pavê), 18:00 (Férias na Casa da Vó, parte 1) e 21:00 (nomes da família). 16:00 = coletânea da Ceia (tarefa própria). Slots estavam vazios; nenhum 3D substituído. 2 de 3 fora da cozinha/geladeira (sala).
+- [ ] (nova 24/12) Quando a vó guarda a sobra da ceia em pote de sorvete e ninguém sabe o que tem dentro (cozinha; neto x neta abrindo potes; o Pote de sorvete com feijão é o veterano; final: revelacao; sem marca)

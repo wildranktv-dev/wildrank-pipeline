@@ -21,18 +21,18 @@
   },
   "pave": {
    "at": "sobre_mesa",
-   "size": 0.44
+   "size": 0.5
   },
   "tia": {
    "at": "r"
   },
   "neto": {
-   "at": "front",
-   "dx": -0.2
+   "at": "c",
+   "dx": -0.25
   },
   "neta": {
    "at": "l",
-   "dx": -0.35
+   "dx": -0.45
   }
  },
  "characters": {
