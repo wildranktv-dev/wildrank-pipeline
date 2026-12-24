@@ -29,20 +29,20 @@ só 5,5% do tempo vem de inscritos.** A curva de 7 dias cai desde o pico do vent
    explicação na mesma fala ("o pote da vizinha, aquele que nunca voltou"); (c) o título do capítulo é entendido sem o
    " | Férias na casa da vó, parte N" (a etiqueta fica, mas a frase antes dela tem que vender sozinha). Já é regra do dono
    (item 3 do bloco de 22/12); hoje o Studio mostrou por quê. Os capítulos não perdem dos avulsos no índice 48 h (mediana 1,13 x
-   1,17), então a etiqueta do arco não atrapalha.
+   1,17), então a etiqueta do arco não atrapalha. **Aplicado em 24/12** (Férias parte 1: a piada da vó que escondeu as malas fecha antes do gancho do Pote).
 3. **(NOVO 23/12) Premissas com demanda provada nesta semana (Investigação, valores atípicos do nosso nicho; só a premissa, nada
    copiado), acrescentadas em topics-geladeira.md marcadas "insights":** "quem botou passa no arroz?" (1 mi, >100x em 9 dias, com
    GENTE discutindo; a nossa uva-passa só com objetos teve 37,7%: a premissa é boa, faltou a família), "o último pedaço" (822 mil,
    24x), "viajar no Natal" (95 mil, 12x), "primeiro dia de férias" (28 mil em 4 dias), "todo mundo tem um filho assim" (1,7 mi,
    40x: o tipo de neto que toda família tem). Uso: a briga pelo último pedaço do pavê na volta da ceia (25–26/12, gente
    disputando), "o primeiro dia de férias na casa da vó começa às 6 da manhã" (capítulo 1 ou 2 do Arco 2 pode usar a ideia), e
-   "o neto que toda família tem" como tipo de abertura (Quando você tem um neto que...).
+   "o neto que toda família tem" como tipo de abertura (Quando você tem um neto que...). **Aplicado em 24/12:** último pedaço de pavê (ep63, 25/12 12:00).
 4. **Continua: o 1º segundo mostra a situação absurda JÁ acontecendo, entendida sem som** (`exp: quadro-que-se-explica`, campo
    "primeiro_quadro"). **Aplicado em 23/12** (ep60–62). Ler os 3 em 25/12.
 5. **Continua: o título não conta o final.** O ep55 ("... Só tinha um bilhete") fechou em 53,9%, 0 inscritos e parou em 1,1 mil
    (previsão de 65% falhou). **Aplicado em 23/12** (ep60–62).
 6. **Continua: Arco 2 com "casa da vó / férias / dormir / comer na casa da vó" no título ou na 1ª linha da descrição**, estrutura
-   variada. Aplicado no gancho da Ceia 13; vale para os capítulos a partir de 25/12.
+   variada. Aplicado no gancho da Ceia 13; vale para os capítulos a partir de 25/12. **Aplicado em 24/12** (título da parte 1).
 7. **Continua: playlist "Férias na casa da vó"** quando o capítulo 1 sair (25/12), descrição "Todo dia às 18h um capítulo das
    férias dos netos na casa da vó: dormir na sala, almoço que não acaba...". Precisa do Chrome com escrita: pendente
    (este agente é só leitura). **Dono aprovou em 23/12/2026 ("pode fazer", "tudo"): a primeira sessão com o Chrome do dono

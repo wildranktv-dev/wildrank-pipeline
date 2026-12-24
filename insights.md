@@ -1013,3 +1013,18 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   qv01 37,9% (48 h, 1.166) | qv04 leão x tigre 21,2% | qv02 10,0% (48 h, 205). Canal 39 inscritos (+10 em 1 dia); Brasil no top 5 pela 1ª vez.
 - Decisão: abertura de susto por bicho em 1 de cada 2 (alternada); par terrestre estrangeiro no máximo 1 em 4 (previsão do qv04 confirmada);
   Brasil e mar/orca são os dois caminhos que seguram; 45–55 s mantém (o 1º segundo pesa mais que a duração); horários sem mudança.
+
+## Geladeira da Vó — 2026-12-24 (produção: ep63–65 para 25/12)
+- Números (geladeira_velocity 04:30 + analytics + Metricool): inscritos 158 -> **169** (+11 em 1 dia, o melhor dia desde 21/12).
+  Topo do índice 48 h segue: ventilador 10,4, novela 9,1, sacola 6,3 (todos situação universal com gente ou objeto da casa inteira).
+  Fundo: esconderijo ep55 0,64 (24 h), "senta aí" ep56 0,67 (24 h), pão de ontem 0,68, liquidificador 0,76.
+  Sem 48 h (só pistas): Ceia 11 refeita 1.769 (idx 24 h 1,03), foto de Natal 1.468 em 15 h, Ceia 12 1.312 em 9 h, Vó Raiz x Moderna 1 1.079 em 6 h
+  — os 3 de 23/12 começaram acima do ritmo dos de 22/12.
+- Terço de cima x terço de baixo (14 dias): em cima = 2 pessoas brigando por um objeto que toda casa tem, título "Quando..." ou verdade
+  universal, sala; embaixo = objeto sozinho com problema próprio (pão, liquidificador) ou título que contava o final (ep55).
+  % assistido médio (analytics) não separa os grupos (60–118% nos dois); inscritos/1.000 views também não (0,6–4,8, sem padrão).
+- `exp: dois-na-disputa`: 5º e 6º casos hoje (pavê: Tia x neto; nomes: vó x neto). Continua aberto até ler ep58–62 em 48 h (25–26/12).
+- **Decisão:** em 25/12 (dia de Natal, público de família em casa) as 3 premissas são verdades de toda casa brasileira com gente abrindo:
+  o último pedaço que todo mundo jura que não quer; os netos que deviam ir embora e a vó que esconde as malas (cap. 1 do Arco 2);
+  a vó que fala o nome da família inteira antes de acertar o seu. Par de abertura diferente em cada um (Tia+neto, neta+vó, vó+neto),
+  cumprindo o Revisor de 24/12.

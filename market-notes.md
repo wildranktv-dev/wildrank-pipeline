@@ -480,3 +480,11 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 - Evitar: visual fotorrealista de IA, romance/sensualidade nas frutas (comum nos virais chineses), dica de saúde.
 - Fontes: news.cgtn.com (2026-03-20, pet and fruit microdramas); tubefilter.com (2026-09-24, Shorts series/microdramas);
   deloitte.com (TMT Predictions 2026, short-form video series).
+
+## 2026-12-24 — Geladeira da Vó (produção)
+- Séries de Shorts e microdramas continuam o formato que o YouTube empurra (blog do YouTube "evolution of web series: microdramas";
+  Tubefilter 24/09/2026); microdramas de Natal desta semana destacam reencontro de família fora do padrão (SocialPeta, ranking semanal);
+  microdramas de frutas/bichos seguem fortes (CGTN 20/03/2026).
+- Adotado hoje: estreia de temporada (Arco 2) que se entende sozinha nos 2 primeiros segundos (malas, mãe vindo buscar) e fecha a
+  piada antes do gancho; avulsos de "verdade de toda família" no dia de Natal (último pedaço, nomes trocados).
+- Evitar: romance/sensualidade e drama pesado dos microdramas asiáticos; visual fotorrealista; copiar bordões de outros canais.
