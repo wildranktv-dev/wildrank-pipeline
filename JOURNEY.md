@@ -482,3 +482,9 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Personagens novos: a queixada (com a mancha branca no queixo que dá o nome), o javali (só para mostrar que é invasor) e a Titanoboa (meio transparente, porque é de outro tempo).
 - Números de 48 h: bicho brasileiro e orca passam de 1 mil views (qv01 1.161, qv03 1.118, qv05 1.175 em 24 h); os pares estrangeiros ficam em 200–460.
 - Aprendizado: o par de bichos decide mais que a abertura. Corrigido o letreiro cortado da placa no close do Zeca.
+
+### 2026-12-25 (manhã) — Geladeira da Vó, vídeo longo semanal
+- Agendado para domingo 27/12 16:00: "Natal na casa da vó: 47 fotos, um pisca-pisca meio aceso e 10 histórias da família" (10:48, 1920x1080). Os 10 avulsos de Natal que não são capítulos da Ceia, na ordem dos dias (20 a 26/12), dentro de uma moldura na cozinha desenhada com a lista "NATAL DA VÓ" e o calendário mudando de dia.
+- Novo em relação aos Shorts: a vó, a neta e o neto passam as fotos do Natal no celular da vó (abertura de 28 s), 9 cenas-ponte com a família e o celular reagindo a cada foto, cartões "FOTO N" e um final extra só do longo (a foto nova da família, com uma pergunta ao público do celular). 31 falas novas; nenhuma voz antiga paga de novo.
+- 3 miniaturas para o "Testar e comparar" (vó + "NÃO RASGA!", presente em destaque, "NATAL DA VÓ").
+- Aprendizado: a ação "ir_ate" esconde quem anda atrás de outro personagem na sala; corrigido antes da montagem (2 cenas refeitas com as vozes já pagas).

@@ -211,7 +211,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] Parte 4 — 13/01: o neto doente (chá e canja x aplicativo e delivery)
 ## Vídeo longo semanal (domingo 16:00, 8–15 min) — aprovado 21/12/2026
 - [ ] 25/12 (especial, sexta) A Ceia da Vó completa (tarefa já agendada)
-- [ ] 27/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas"
+- [x] 27/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas" — feito 25/12/2026: release `natal-na-casa-da-vo` (10:48, 10 avulsos de Natal + 11 cenas novas), Metricool 27/12 16:00 (id 485550427). Usados: ep52, ep47, ep50, ep55, ep58, ep59, ep62, ep60, ep63, ep66 (não entram em outro longo).
   > Revisor 22/12: SEM os 13 capítulos da Ceia (já estão no longo de 25/12; CLAUDE.md, bloco de 22/12, item 2). Só os avulsos de
   > Natal + cenas novas; se não der 8 min, escolher outro tema e avisar no relatório.
 
