@@ -30,6 +30,24 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > 45–55 s com ~100–105 palavras (a duração manda) e os pré-históricos (bloco de 23/12); os prompts do Caça-falhas e do
 > Supervisor conferem o status dos posts já publicados. "Brasil contra o mundo" = 28/12 18:02.
 
+> **REVISOR DE REGRAS 25/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Créditos da ElevenLabs (lição de 24/12, quando zeraram às 10:28):** o dono recarrega à mão e NÃO quer recarga automática
+> ("Auto top up"); o plano renova todo dia 27. Toda tarefa que gera voz anota no relatório o saldo quando o log mostrar (ou
+> "saldo não lido") e escreve em "Precisa do dono:" quando ficar abaixo de ~15 mil créditos (≈ 3 dias de Shorts dos dois canais +
+> 1 longo). Se a voz falhar por cota: NÃO tentar de novo em loop, NUNCA republicar episódio antigo para tapar horário (conteúdo
+> reutilizado), registrar quais horários ficaram vazios e preenchê-los primeiro quando os créditos voltarem; canal sem post no dia
+> seguinte = falha CRÍTICA (mensagem direta ao dono).
+> (2) **Vídeo longo já renderizado nunca é disparado de novo sem `audio_from`:** o `<slug>_voices_partial.tgz` só existe enquanto
+> as vozes estão incompletas e some quando o render termina; disparar `longvideo.yml` (ou `longform2d`) de novo sem
+> `inputs[audio_from]=<slug>/<slug>` paga TODAS as vozes outra vez. Antes de qualquer disparo, conferir no release se `_pt.mp4`
+> já existe. Vale também para tarefas de "retomada" e lembretes escritos antes do render terminar. Desde 25/12 o `longvideo.yml`
+> tem uma trava: se o release já tem `<slug>_mix.wav`, ele reutiliza as vozes sozinho (roteiro mudado = falha de propósito;
+> vozes novas só com outra tag de release).
+> (3) **Formatos extras do Quem Venceria? ("Quem você escolheria?", "Brasil contra o mundo") seguem a mesma faixa de 45–55 s**
+> dos duelos (a duração manda). Com 5 rodadas, cada rodada fica com ~9–10 s (1 fato com fonte na tela + 1 reação). Se o roteiro não
+> couber, cortar rodadas de fala, nunca passar da faixa sem o "sim" do dono. "Brasil contra o mundo" = 28/12 **18:02** (onde
+> recomendacoes.md ainda diz "18:00", leia 18:02).
+
 > **REVISOR DE REGRAS 24/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Nunca dois envios no mesmo minuto, nos dois canais:** a lição do erro de cota de 23/12 vale para TODO post novo ou
 > reagendado (Shorts, vídeos longos, episódios extras, republicação de post com ERROR): nunca no mesmo minuto de outro post

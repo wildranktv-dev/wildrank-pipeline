@@ -119,7 +119,7 @@ Nada pendente.
   brasileiro x T. rex" 11x. Ler o 1º com 48 h antes do 2º.
 - Itens "Aplicar já" de 23/12 confirmados.
 ### Aprovados pelo dono (21/12/2026)
-- 17:31: episódio de teste "Brasil contra o mundo" em 28/12 18:00 (ler em 30/12 e só então perguntar se vira série semanal). Os números
+- 17:31: episódio de teste "Brasil contra o mundo" em 28/12 18:00 [Revisor 25/12: desde 24/12 o horário do QV é **18:02**; 45–55 s] (ler em 30/12 e só então perguntar se vira série semanal). Os números
   de hoje (Brasil forte, par estrangeiro fraco) favorecem o teste: deixar o bicho brasileiro abrir cada rodada.
 - 14:47: formato extra "Quem você escolheria?" em 1 de cada 4 (1º: qv08, 24/12) e vídeo longo semanal sábado 16:00 (26/12: "Os animais
   que fazem a onça fugir").

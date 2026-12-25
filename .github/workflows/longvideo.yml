@@ -46,6 +46,12 @@ jobs:
           mkdir -p aud
           python -c "import json;e=json.load(open('$ep'));e['lines']=[dict(l,text=l.get('text_pt',l.get('text',''))) if l.get('who') else l for l in e['lines']];json.dump(e,open('aud/ep_main.json','w'),ensure_ascii=False)"
           af="${{ github.event.inputs.audio_from }}"
+          # guard (Revisor 25/12/2026, CLAUDE.md "nunca pagar TTS duas vezes"): if this release already has finished voices
+          # (timeline + mix from an earlier successful run), reuse them automatically instead of paying every line again.
+          # A changed script then fails on purpose ("the script changed"): use a new release tag for new voices.
+          if [ -z "$af" ] && gh release view "${{ github.event.inputs.release }}" --json assets -q '.assets[].name' 2>/dev/null | grep -qx "${slug}_mix.wav"; then
+            af="${{ github.event.inputs.release }}/$slug"; echo "voices already paid in release: reusing $af (no TTS)"
+          fi
           if [ -n "$af" ]; then
             gh release download "${af%%/*}" -p "${af#*/}_timeline.json" -p "${af#*/}_mix.wav" -D aud
             if [ "${af#*/}" != "$slug" ]; then mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json; mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav; fi
