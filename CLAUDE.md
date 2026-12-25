@@ -5,6 +5,24 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **VÍDEO LONGO = EPISÓDIO ESPECIAL NOVO, NUNCA TRECHOS DOS SHORTS (dono, 25/12/2026 18:16, os DOIS canais):** "nunca use no
+> vídeo longo trechos dos Shorts, que seja um episódio especial que complemente os Shorts [...] eu já tinha visto todos os Shorts
+> e, por já saber o que ia acontecer, não quis mais ver o vídeo longo". Regras para TODO vídeo longo, de qualquer canal:
+> (1) **zero trechos de Shorts** (nem centralizados numa moldura, nem com cenas-ponte, nem "versão estendida"): 100% cenas, falas e
+> animação NOVAS; (2) é uma **história nova e empolgante** que CONTINUA o universo dos Shorts (mesmos personagens, mesmas piadas
+> internas, o que aconteceu nos Shorts é passado que os personagens lembram), mas conta algo que os Shorts NÃO mostraram (ex.: a
+> Ceia da Vó de verdade, a família toda reunida à mesa, a geladeira e os personagens conversando, todos dando feliz Natal);
+> (3) estrutura que prende: gancho nos primeiros 15 s, um mistério ou objetivo, **investigação**, pelo menos 2 **reviravoltas**,
+> clímax e final emocionante, com mais animação/ação que os Shorts (cenas largas 16:9 com vários personagens se mexendo);
+> (4) os Shorts e o longo são continuação um do outro: quem vê o longo e quer saber mais vai aos Shorts (playlist/cartão), e os
+> Shorts levam ao longo (PONTE SHORTS -> LONGO); (5) quem já viu todos os Shorts tem que ter motivo para ver o longo: se o roteiro
+> conta algo que um Short já contou, reescrever; (6) Quem Venceria?: o longo também é história nova (ex.: torneio, expedição ou
+> investigação do Corujão e do Zeca com reviravoltas), nunca repete roteiro, cena ou fala de um Short; fatos podem repetir com
+> fonte, a cena não. Aplicado em 25/12/2026: o longo "A Ceia da Vó — o arco completo" (Shorts + pontes) ficou PRIVADO (o dono pediu
+> para apagar; excluir de vez só com a confirmação dele) e o longo "Natal na casa da vó" de 27/12 (Shorts + pontes) virou RASCUNHO
+> no Metricool (post uuid 591704065165052451); no lugar, um ESPECIAL NOVO "A Ceia da Vó" (a noite da ceia, história inédita) em
+> 27/12 16:00. A seção HISTÓRICO guarda a regra antiga de coletânea.
+
 > **TUDO PARA DECIDIR VEM PARA A CONVERSA PRINCIPAL (dono, 24/12/2026 15:27: "quando todas as tarefas rodarem, aqui seja o
 > resumo de tudo para eu decidir tudo nessa conversa"):** a conversa principal do dono (a sessão do "Resumo diário dos canais",
 > 20:40, depois do Supervisor das 19:41) é o ÚNICO lugar onde ele decide. Regras: (1) toda tarefa e todo agente (produção, vídeos
@@ -220,8 +238,7 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > (1) **Geladeira — série semanal "Vó Raiz x Vó Moderna"** (Shorts com "Parte N", uma parte por semana, toda quarta no
 > slot das 21:00; duas vós com jeitos opostos diante da mesma situação; personagens novos desenhados antes, voz nova no
 > cast; humor limpo, sem humilhar ninguém). (2) **Geladeira — vídeo longo semanal (8–15 min), domingo 16:00**:
-> coletânea com cenas NOVAS (abertura, pontes entre episódios e final inéditos, 1920x1080 com cenário desenhado, nunca
-> colagem simples), começando pela "A Ceia da Vó completa" (25/12). (3) **Quem Venceria? — formato extra "Quem você
+> episódio especial NOVO, sem trechos de Shorts (regra do topo de 25/12/2026; a versão "coletânea" está no HISTÓRICO). (3) **Quem Venceria? — formato extra "Quem você
 > escolheria?"** ("Escolha 3 animais pra te defender", "Humano vs animal: quem vence?", "Quantos humanos para vencer...")
 > em 1 de cada 4 episódios, com números reais e fontes. (4) **Quem Venceria? — vídeo longo semanal (8–12 min), sábado
 > 16:00**: ex. "Os animais que fazem a onça fugir", "Torneio: 8 animais brasileiros, quem vence?" (1920x1080, Corujão e
@@ -521,6 +538,12 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 
 # HISTÓRICO — regras antigas que NÃO valem mais (só registro; não seguir)
+
+## Trocado pela decisão do dono de 25/12/2026 (VÍDEO LONGO = EPISÓDIO ESPECIAL NOVO)
+> "DECISÕES DO DONO 21/12/2026 14:47", item 2 (antes): "Geladeira — vídeo longo semanal (8–15 min), domingo 16:00: coletânea com
+> cenas NOVAS (abertura, pontes entre episódios e final inéditos, 1920x1080 com cenário desenhado, nunca colagem simples), começando
+> pela 'A Ceia da Vó completa' (25/12)". E "REVISOR DE REGRAS 22/12/2026" item 2 e "23/12/2026" item 2 (coletânea com os capítulos da
+> Ceia). Agora: nenhum trecho de Short em vídeo longo; o longo é um episódio especial novo (bloco do topo de 25/12/2026).
 
 ## Trocado pelo Supervisor em 24/12/2026 (com o "pode fazer tudo" do dono)
 > Seção Quem Venceria? (antes): "2 duelos por dia, PÚBLICOS às 12:00 e 18:00 (Metricool no horário real)". Bloco "DECISÃO DO DONO
