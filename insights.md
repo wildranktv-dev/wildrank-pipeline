@@ -1089,3 +1089,11 @@ episódio único, sem prometer série antes da leitura de 30/12. Nada de gorila 
 - **Decisão:** de 27/12 em diante a 1ª fala é uma disputa declarada em ≤ 6 palavras com o objeto nomeado (frase variada); título com a
   frase gritada entre aspas em até 1 de 3; novas premissas "insights 25/12" (viagem pra casa da vó; "É MEU!" pelo travesseiro).
   Ao dono: quem sobe o teste de miniaturas dos longos.
+
+### 25/12/2026 17:25 — Quem Venceria? (Insights, 6ª leitura do Studio)
+qv07 leão x gorila fechou 48 h: 1.250 views, 53,6% continuaram, 10,4 h assistidas (~30 s por view, retenção acima de 100%), +10 inscritos;
+qv06 25,9% / 3,2 h / +1; qv05 43,7% / 4,4 h / +3; qv08 (formato extra) 39,1% / 3,4 h / +1 em 23 h; qv09 kodiak x tigre 961 em 5 h (o começo
+mais rápido), 45,7%, +3. Todos pararam entre 1,1 e 1,25 mil: o feed corta num teto e o que diferencia é tempo assistido e inscrito.
+Brasil 17,8% dos 28 dias (4,3% ontem). **Decisão:** final que liga com a 1ª cena (modelo do qv07) em todo duelo; gorila liberado como tema
+dentro do limite de par estrangeiro 1 em 4; fato estranho só em ação (qv09 45,7% x qv06 25,9%); formato extra mantém 1 em 4 mas abre
+com bicho em ação, não com a resposta.

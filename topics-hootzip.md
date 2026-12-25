@@ -95,9 +95,9 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] qv15 Aves do acampamento ("Acampar na mata com uma harpia, uma ema ou uma seriema: qual você levava?") — 28/12 12:02 (formato extra "Quem você escolheria?"; desenhos novos: harpia, ema, seriema; abre: susto, a harpia desce na barraca; gags: "só cabe 1 ave", asa = leme, a seriema bate a cobra-coral no chão (nuvem de poeira, nada gráfico), o Zeca escolhe a seriema e ganha um DESPERTADOR às 5h (canto em dueto); final: reviravolta; 101 palavras; sem onça, sem fala ao público; exp: abertura-bicho, duelo-curto, formato-extra)
 - [x] qv16 Brasil x África ("Brasil x África em 5 rodadas de bichos. Deu empate, e o desempate é seu") — 28/12 18:02 (1º "Brasil contra o mundo", exp: brasil-x-mundo, ler em 30/12; tela dividida Pantanal x savana + placar; abre: provocação, a onça encosta o focinho no leão; rodadas: mordida BFQ (Brasil), cobra mais pesada (Brasil), maior réptil (empate), maior turma (África), ave mais alta (África) = 2 x 2; gag: Zeca torcedor, "juiz ladrão!"; final: o Corujão pergunta o próximo continente (fala ao público); desenhos novos: avestruz, píton-africana; 104 palavras)
 ## Formato extra "Quem você escolheria?" (dono 21/12/2026: aprovado; 1 em cada 4 episódios)
+- [ ] Quantas pessoas para vencer um gorila no cabo de guerra? — insights 25/12 (o qv07 leão x gorila fechou 48 h com 53,6% e +10 inscritos, o melhor do canal novo; "Um gorila não tanka cem homens" em alta). Só força medida com fonte, sem número inventado; abrir com o gorila em ação na cara do Zeca
 - [x] Guarda-costas do Pantanal: onça, sucuri ou jacaré? — qv08, 24/12 18:00 (1º "Quem você escolheria?"; tamanduá-bandeira fica para quando tiver desenho)
 - [ ] Humano vs animal: quem ganha no cabo de guerra? (números reais de força)
-- [ ] Quantas pessoas para vencer um gorila no cabo de guerra?
 - [x] Escolha 3 aves brasileiras pra te defender (harpia, ema, seriema...) — feito como qv15, 28/12 12:02 ("qual você levava pro acampamento") — insights 24/12 ("Escolha 10 AVES pra te Defender", 372 mil em 5 dias; "Escolha 10 Animais", 8,3 mi, 13x). Só fatos com fonte (garra da harpia, chute da ema); sem veredito inventado
 - [ ] Por que a onça quase nunca ataca gente? (humano x onça, com dados de ataques registrados e fonte) — insights 24/12 ("Por que a onça-pintada não ataca o ser humano?" 20x, 497 mil). Num dia sem outra onça
 ## Pré-históricos (dono 23/12/2026: aprovado; no máximo 1 em cada 7 episódios; dizer que está extinto e que os números são estimativas de fósseis, com fonte)
@@ -126,6 +126,7 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [x] Hipopótamo vs rinoceronte — insights — qv06, 23/12 18:00 (3,6 mi; fatos de hz07 conferidos de novo)
 - [x] Tamanduá-bandeira vs onça — insights — qv10, 25/12 18:00 (desenho novo do tamanduá; caso real do Pantanal 2017, Nat Geo Brasil)
 - [x] Leão vs gorila — insights — qv07, 24/12 12:00 (2º em "leão vs" e 1º em "gorila vs")
+- [ ] Gorila vs urso-pardo — insights 25/12 (qv07 passou nas duas marcas; "gorila vs" é sugestão do YouTube). Conta no limite de par terrestre estrangeiro (1 em 4); "eles nunca se encontram" e comparação com fonte
 - [ ] Ariranhas vs onça — insights (o grupo contra uma; registro do UOL; está no que o YouTube completa)
 - [ ] Onça vs leão — insights (4,2 mi; nunca se encontram: dizer isso)
 - [x] Sucuri vs jacaré — insights — qv11, 26/12 12:00 (1º em "sucuri vs")
