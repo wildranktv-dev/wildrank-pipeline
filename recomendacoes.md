@@ -4,71 +4,71 @@ Regra em CLAUDE.md "AGENTES DE INSIGHTS DO CANAL". Cada agente reescreve a seç�
 "Aplicar já": a produção do canal lê e aplica na próxima rodada e marca "aplicado em <data>".
 "Para o dono decidir": só entra em produção depois do "sim" do dono (registrar a resposta aqui).
 
-## Geladeira da Vó — leitura do Studio 24/12/2026, 16:50 (5ª leitura, agente de Insights)
-Números (Studio): 28 dias (26/11–23/12) = 121,1 mil views (Shorts 120,8 mil), 57,4 mil ativas, 672,2 h, +170 inscritos (Vista
-geral; aba Shorts +212); **"continuaram a ver" 60,0%** (meta 70%; parado há 3 dias). 7 dias (17–23/12) = 59,9 mil views, 358,2 h,
-+85 inscritos. 48 h = **11.406** (ontem 6.917). **Total 177 inscritos** (162 ontem). Feed de Shorts 95,7%, busca 2,9%. Público
-99,4% novos, 0,0% habituais, 5,7% do tempo vem de inscritos. TV 47,0%. Brasil 91,1%, Portugal 3,3%. Idade 13–17 22,3%,
-25–34 25,2%, 35–44 27,8%; 54,9% mulheres.
-| Episódio (Studio, desde a publicação) | Abertura | Idade | Views | Continuaram a ver |
+## Geladeira da Vó — leitura do Studio 25/12/2026, 16:50 (6ª leitura, agente de Insights)
+Números (Studio): 28 dias (27/11–24/12) = 129,7 mil views, 62,0 mil ativas, 732,6 h, +186 inscritos (Vista geral; aba Conteúdo +242);
+**"continuaram a ver" 60,5%** (meta 70%; 60,0% ontem). 48 h = **13.679** (ontem 11.406). **Total 192 inscritos** (177 ontem).
+Feed de Shorts 95,8%, busca 2,8%. Público 99,4% novos, 0,6% ocasionais, 0,0% habituais; 5,9% do tempo vem de inscritos. TV 46,6%.
+Brasil 94,4%. "Vídeos que trazem quem volta" (90 dias): sacola de sacolas = muito alta; 3 da manhã, último pedaço de bolo e Ceia 7 = moderada.
+| Episódio (Studio, desde a publicação) | 1ª fala | Idade | Views | Continuaram a ver |
 |---|---|---|---|---|
-| **ep60 papel de presente (24/12 12:00)** | neta x neto disputando O presente | 4 h 40 | **3,9 mil** (553 na última hora) | **69,0%**, 84% assistido |
-| Ceia 11 refeita (ep54b) | vó/netos/Tia na cozinha | 47 h | 1,8 mil | **71,7%** |
-| Ceia 12 refeita (ep57b) | Tia x vó pelo peru | 23 h | 1,4 mil | 64,9% |
-| "senta aí" (ep56) | Tia x vó | 44 h | 1,15 mil | 62,0% |
-| foto de Natal (ep58) | neta x neto pelo meio da foto | 29 h | 1,55 mil | 58,8% |
-| **Vó Raiz x Vó Moderna 1 (ep59)** | vó x Vó Moderna (personagem nova) | 20 h | 1,1 mil (1 na última hora) | **47,7%** |
+| **ep60 papel de presente** | neta: "Me DÁ! Esse presente é MEU!" | 29 h | **5,8 mil** (45,5 h assistidas) | **70,3%** |
+| ep61 Ceia 13 (coxa do peru) | neto: "A COXA do peru é MINHA!" | 23 h | 1,76 mil | **68,5%** |
+| ep57b Ceia 12 refeita | Tia x vó pelo peru | 48 h | 1,75 mil | 67,0% |
+| ep58 foto de Natal | neta x neto pela foto | 48 h | 1,58 mil | 58,8% |
+| ep62 pudim | neta: "São NOVE horas! Eu não aguento..." | 20 h | 1,21 mil | 57,4% |
+| ep63 pavê (hoje 12:00) | Tia: "Ai, NÃO aguento mais... alguém quer?" | 5 h | 1,20 mil | **48,0%** |
+| ep59 Vó Raiz x Vó Moderna 1 | duas vós discutindo | 48 h | 1,21 mil | **48,0%** (fechado) |
+| Longo "A Ceia da Vó — o arco completo" | — | 44 min | **0** (0 impressões) | — |
 
-### Aplicar já (para a produção de 25/12 em diante; dentro das regras atuais)
-1. **(NOVO 24/12) A receita do ep60 é a mais forte que já tivemos no 1º dia: dois netos disputando UM objeto que toda casa tem
-   num momento que todo brasileiro viveu, e a vó entra com a frase que toda vó diz.** 3,9 mil em 4 h 40 (a foto de Natal tinha
-   1,3 mil na mesma idade; o ventilador, nosso recorde, tinha 8,9 mil em 24 h) e 84% assistido. É a mesma receita dos 3 maiores
-   (ventilador, sacola, TV). Usar nos avulsos das 12:00 e das 21:00 até 06/01: o título nomeia a frase da vó ou o momento
-   ("Quando a vó grita..."), o 1º quadro mostra os dois já puxando o objeto. Candidatos já na fila: colchão da sala, a tomada boa,
-   uva-passa no arroz (com gente), controle no almoço de domingo. Não repetir papel de presente nem a frase "NÃO RASGA".
-2. **(NOVO 24/12) "Vó Raiz x Vó Moderna" parte 2 (quarta 30/12, 21:00): abrir com os NETOS no meio das duas vós, título com a
-   situação antes do nome da série.** A parte 1 ficou em 47,7% e parou (1 view na última hora), a pior abertura desde a parte 10
-   antiga. Ela abriu com duas vós discutindo "peru de aplicativo", e uma delas o público nunca viu: quem desliza não sabe quem é a
-   Vó Moderna nem por que brigam. Na parte 2: (a) 1ª fala de um neto pedindo algo que obriga as duas a responder ("Vó, posso ficar
-   no celular até meia-noite?"), (b) a Vó Moderna se apresenta na própria fala ou no cartão do 1º quadro, (c) título com a situação
-   primeiro e a série depois, ex.: "O neto pediu celular até meia-noite. Cada vó respondeu de um jeito | Vó Raiz x Vó Moderna,
-   parte 2". A premissa tem demanda (no nicho, "Mãe Nutella x Mãe Raiz (Parte 3)", 549 mil, 37x); o problema foi a entrada.
-3. **(NOVO 24/12) `"detalhes"` faltou em ep57b e ep59, e os dois saíram em 23/12 com piada de PERU** (peru da Tia na Ceia 12 e
-   peru de aplicativo na Vó Raiz). Sem a lista, o variety_check não pegou a repetição (regra 4 do bloco de 22/12). Desde o ep60 a
-   lista está em todos: manter, e na Ceia/Arco 2 conferir também o tema da comida (peru, pudim, pavê) contra os 2 episódios do dia.
-4. **Continua (23/12): gente da família abrindo funciona também no capítulo do arco.** Confirmado com 48 h: Ceia 11 refeita 71,7%
-   e Ceia 12 refeita 64,9%, contra 41,4% da parte 10 antiga só com objetos. Aplicado em 24/12 (ep63–65).
-5. **Continua (23/12): cada Short é o primeiro episódio de quem assiste** (99,4% novos, 0,0% habituais): a piada fecha dentro do
-   episódio e o gancho vem depois; nenhum callback sem explicação; o título vende sozinho antes da etiqueta do arco. Aplicado em
-   24/12 (Férias parte 1).
-6. **Continua: premissas do nicho em topics-geladeira.md ("insights 23/12").** Pavê aplicado em 24/12 (ep63), "esse aí" aplicado
-   (ep65). Faltam: uva-passa no arroz COM gente (avulso 26–30/12) e o 1º dia de férias às 6 h (capítulo do Arco 2 ou avulso).
-7. **Continua: o 1º segundo mostra a situação já acontecendo, entendida sem som; o título não conta o final.** Aplicados desde 23/12.
-8. **Continua: Arco 2 com "casa da vó / férias / dormir / comer na casa da vó" no título ou na 1ª linha da descrição.** Aplicado
-   em 24/12 (parte 1).
-9. **Continua: playlist "Férias na casa da vó"** depois que o capítulo 1 sair (25/12 18:00), descrição "Todo dia às 18h um
-   capítulo das férias dos netos na casa da vó: dormir na sala, almoço que não acaba...". Aprovada pelo dono em 23/12: a 1ª
-   sessão com o Chrome do dono depois de 25/12 18:00 cria (só criar e pôr os capítulos). O ep60 (presente) entra na playlist
-   "Coisas que só acontecem na casa da vó".
-10. **Continua: o capítulo da noite do Arco 2 (27/12) pode abrir com susto engraçado** que vira riso; nada de terror.
+### Aplicar já (para a produção de 26/12 em diante; dentro das regras atuais)
+1. **(NOVO 25/12) A 1ª fala é alguém RECLAMANDO A POSSE aos gritos ("É MEU!", "é MINHA!"), não uma oferta, queixa ou pergunta.**
+   Os dois acima de 68% abriram assim (ep60 70,3%, ep61 68,5%); os dois que abriram com oferta educada ou queixa de tempo ficaram
+   em 48–57% (pavê "alguém quer?", pudim "São NOVE horas!"), mesmo com gente e objeto na tela. Em todo episódio novo: a 1ª fala é
+   uma disputa já declarada, em 6 palavras ou menos, com o objeto nomeado; a 2ª é a resposta do rival. O motivo da disputa vem
+   DEPOIS (3ª fala em diante). Variar quem abre (regra do par) e a frase (nunca "é MEU" em 2 episódios seguidos: "Eu vi PRIMEIRO",
+   "Larga que é da vó", "Tá escrito meu nome"...). Os 3 de 26/12 já estão prontos: não refazer, só aplicar de 27/12 em diante.
+2. **(NOVO 25/12) Título com a frase gritada entre aspas, como no ep60**, em no máximo 1 de cada 3 títulos (TÍTULOS E FORMATO: a
+   estrutura não repete em 2 seguidos). O público que nos vê também vê títulos curtos em caixa alta com uma ordem ("NÃO PUXE O FIO",
+   "NÃO DIGA TCHAU", 27–29 mil cada, canal Rhyku); o nosso único título assim (ep60) é o recorde do mês. Só a frase que o vídeo
+   realmente tem, nunca inventada para o título.
+3. **(NOVO 25/12) Premissas com demanda da Investigação de hoje, na fila marcadas "insights 25/12":** viajar pra casa da vó no
+   Natal (carro lotado e pote pra viagem; "Viajar no Natal" 12x, "5 regras pra sobreviver à viagem de Natal" 20x) e "É MEU!" pelo
+   último travesseiro/chinelo bom. Confirmado: "QUEM BOTOU PASSA NO ARROZ?" segue em 1,1 mi (83x): o ep66 de amanhã 12:00 está
+   no tema certo; ler com 48 h (28/12).
+4. **Continua (24/12): "Vó Raiz x Vó Moderna" parte 2 (quarta 30/12, 21:00) abre com os NETOS no meio das duas vós**, a Vó Moderna se
+   apresenta na fala ou no cartão do 1º quadro, título com a situação antes do nome da série. A parte 1 fechou 48 h com 48,0% e
+   1,2 mil (a pior entre os episódios com gente). Com o item 1: a 1ª fala é o neto pedindo algo que obriga as duas a responder.
+5. **Continua (24/12): `"detalhes"` em todo JSON e o tema da comida conferido contra os 2 do dia.** Aplicado em 25/12 (ep66–68).
+6. **Continua: cada Short é o primeiro episódio de quem assiste** (99,4% novos): piada fecha dentro do episódio; capítulo do arco
+   com a situação entendida em 2 s. Aplicado em 24–25/12.
+7. **Continua: o 1º segundo mostra a situação já acontecendo, entendida sem som; o título não conta o final.** Aplicado.
+8. **Continua: Arco 2 com "casa da vó / férias" no título ou na 1ª linha.** Aplicado (partes 1 e 2).
+9. **Continua: playlist "Férias na casa da vó"** (aprovada pelo dono em 23/12) e o ep60 na playlist "Coisas que só acontecem na casa
+   da vó": ainda NÃO feitas (a produção não teve Chrome; este agente só lê). A próxima sessão com o Chrome do dono que puder editar faz.
+10. **Continua: o capítulo da noite do Arco 2 (27/12, "o barulho") pode abrir com susto engraçado** que vira riso; nada de terror.
 #### Pendentes de antes (continuam valendo)
-- Dono, 22/12 13:43: pessoa nas 2 primeiras falas e no 1º quadro, de preferência duas em disputa; no máximo 4 vozes; capítulo que
-  funciona sozinho; o mesmo detalhe de piada nunca em 2 episódios do mesmo dia (`"detalhes"` obrigatório). Aplicado desde 22/12.
-- Revisor 24/12: o mesmo par de abertura não abre 2 episódios seguidos. Aplicado em 24/12 (Tia + neto, neta + vó, vó + neto).
-- Teste `exp: disputa-as-21`: em 26/12 e 28/12 o avulso de netos em disputa vai às 21:00; continuam 3 por dia. O ep60 reforça
-  que o candidato certo é "dois netos + um objeto".
-- Não usar a premissa novela/TV de novo por enquanto.
-- Títulos únicos, estrutura nunca repetida; 1º comentário sem a mesma frase-modelo em 2 seguidos; fala ao público no máximo 1 em 3.
+- Dono, 22/12 13:43: pessoa nas 2 primeiras falas e no 1º quadro; no máximo 4 vozes; capítulo que funciona sozinho; o mesmo detalhe
+  nunca em 2 episódios do mesmo dia. Aplicado desde 22/12.
+- Revisor 24/12: o mesmo par de abertura não abre 2 episódios seguidos. Aplicado em 25/12 (neto+Tia, vó+neta, neto+neta).
+- Teste `exp: disputa-as-21`: 26/12 (ep68 tomada, aplicado) e 28/12 às 21:00; continuam 3 por dia.
+- Não usar a premissa novela/TV de novo por enquanto. Títulos únicos; 1º comentário sem a mesma frase-modelo em 2 seguidos; fala ao
+  público no máximo 1 em 3.
 ### Previsões registradas
-- Fechadas hoje: "dos episódios de 23/12, o mais legível sem som (a foto, ep58) fica acima dos outros" → **falhou**: em
-  "continuaram a ver" a Ceia 12 refeita ganhou (64,9% x 58,8%); em views a foto ficou um pouco à frente (1,55 mil x 1,4 mil).
-- Abertas: ep61 Ceia 13 (18:00 de hoje) acima de 65%; ep62 pudim (21:00 de hoje) acima do ep60 presente → agora parece difícil
-  (o ep60 abriu com 69% e 84% assistido); ler os dois em 26/12. Nova: ep60 passa de 10 mil views em 48 h (ler 26/12 12:00).
-  Nova: a Vó Raiz x Vó Moderna parte 2, com os netos abrindo, passa de 60% (ler 01/01).
+- Fechadas hoje: ep61 Ceia 13 acima de 65% → **acertou** (68,5%). ep62 pudim acima do ep60 → **errou** (57,4% x 70,3%; 1,2 mil x 5,8 mil).
+  ep60 passa de 10 mil em 48 h → **vai errar** (5,8 mil em 29 h e desacelerando: o feed parou de empurrar depois de ~24 h).
+- Abertas: Vó Raiz x Vó Moderna parte 2 acima de 60% (01/01). Nova: ep66 uva-passa (26/12 12:00), que abre com o neto exigindo
+  julgamento, acima de 60% (28/12). Nova: o longo da Ceia passa de 100 views em 7 dias (01/01).
 ### Para o dono decidir
-Nada novo. Só informação para o resumo: o ep60 (papel de presente) teve o melhor 1º dia do canal (3,9 mil em 4 h 40, 84%
-assistido) e a série "Vó Raiz x Vó Moderna" começou fraca (47,7%); o ajuste da parte 2 cabe nas regras (item 2 acima). Se a
-parte 2 também ficar abaixo de 55%, aí sim levo ao dono se a série continua.
+1. **Quem sobe as 3 miniaturas do "Testar e comparar" dos vídeos longos?** A coletânea "A Ceia da Vó — o arco completo" saiu hoje
+   (16:06, pública) só com a miniatura A, porque a tarefa do longo roda sem Chrome; a regra MINIATURA EM TESTE manda o agente de
+   Insights subir as outras duas, mas o prompt deste agente diz "só leitura no Studio", e por isso não subi. Contexto: o longo
+   teve 0 impressões nos primeiros 44 min (pode ser só atraso dos dados; leio de novo amanhã). **Recomendo:** autorizar o agente de Insights da Geladeira a fazer só esta edição
+   (subir `_thumb_b` e `_thumb_c` do release no "Testar e comparar" e pôr o longo como "Vídeo relacionado" dos Shorts novos) no mesmo
+   dia em que um longo sair; o resto continua só leitura. **Se não responder:** o longo da Ceia e o de domingo 27/12 ficam sem teste de
+   miniatura e sem a ponte Shorts -> longo até alguém com Chrome fazer à mão.
+### Aprovados pelo dono (anteriores)
+- 23/12: playlist "Férias na casa da vó". 22/12: abertura com gente. 21/12: Arco 2 "Férias na casa da vó", série "Vó Raiz x Vó
+  Moderna" (quarta 21:00), longo semanal domingo 16:00, ponte Shorts -> longo, miniatura em teste.
 
 
 ## Quem Venceria? — leitura do Studio 24/12/2026, 17:20 (5ª leitura, agente de Insights)

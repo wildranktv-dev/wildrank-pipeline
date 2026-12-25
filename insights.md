@@ -1078,3 +1078,14 @@ ficaram abaixo de 600 em 48 h. O formato extra (qv08) começou mais rápido que 
 **Decisão:** manter o formato extra em 1 de cada 4 (o próximo depois do qv15 = qv19/qv20) e testar o "Brasil contra o mundo" (qv16) como
 episódio único, sem prometer série antes da leitura de 30/12. Nada de gorila novo antes da leitura de 48 h do qv07 (26/12). Fraco (<100 views em
 48 h): nenhum.
+
+## 2026-12-25 16:50 — Geladeira: 6ª leitura do Studio (agente de Insights)
+- Canal: 192 inscritos (+15 desde ontem), 48 h 13.679 views, "continuaram a ver" 60,5% (28 d), 99,4% público novo, Brasil 94,4%.
+- Por episódio: ep60 presente 5,8 mil / 70,3% (29 h, desacelerando); ep61 Ceia 13 1,76 mil / 68,5%; ep57b Ceia 12 1,75 mil / 67,0%
+  (48 h); ep58 foto 1,58 mil / 58,8%; ep62 pudim 1,21 mil / 57,4%; ep63 pavê 1,20 mil / 48,0% (5 h); ep59 Vó Raiz 1 1,21 mil / 48,0% (48 h).
+- Achado: com gente e objeto já garantidos, o que separa 68–70% de 48–57% é a 1ª fala: posse reclamada aos gritos ("Me DÁ! É MEU!",
+  "A COXA é MINHA!") x oferta/queixa ("alguém quer?", "São NOVE horas!").
+- Longo "A Ceia da Vó — o arco completo" (25/12 16:06): 0 impressões em 44 min; teste de miniaturas não subido (agente só lê).
+- **Decisão:** de 27/12 em diante a 1ª fala é uma disputa declarada em ≤ 6 palavras com o objeto nomeado (frase variada); título com a
+  frase gritada entre aspas em até 1 de 3; novas premissas "insights 25/12" (viagem pra casa da vó; "É MEU!" pelo travesseiro).
+  Ao dono: quem sobe o teste de miniaturas dos longos.
