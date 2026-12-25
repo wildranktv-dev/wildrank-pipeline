@@ -212,7 +212,8 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] Parte 3 — 06/01: a geladeira (pote de sorvete com feijão x tudo etiquetado)
 - [ ] Parte 4 — 13/01: o neto doente (chá e canja x aplicativo e delivery)
 ## Vídeo longo semanal (domingo 16:00, 8–15 min) — aprovado 21/12/2026
-- [ ] 25/12 (especial, sexta) A Ceia da Vó completa (tarefa já agendada)
+- [x] 25/12 (especial, sexta) A Ceia da Vó completa — SUBSTITUÍDA (dono 25/12: nunca coletânea de Shorts; o longo de coletânea foi excluído)
+- [x] **26/12 sábado 19:30 — ESPECIAL NOVO "A Ceia da Vó: o peru sumiu uma hora antes da meia-noite (especial de Natal)"** — feito 25/12/2026: história inédita (a noite da ceia: o peru some às 23:00, a neta detetive, suspeitos Pudim/neto/Tia/Frangão, trilha de molho, reviravolta 1 = o peru saiu andando sozinho, reviravolta 2 = foi buscar a toalha bordada do 1º Natal da vó com o vô no guarda-roupa, meia-noite com todos dando Feliz Natal; termina levando à parte 13). 8:38, 1920x1080 desenhado em 16:9 (`cartoon/especial16.py`), roteiro `cartoon/especial/build_ceia.py`, release `especial-ceia-da-vo`, Metricool id 486080624. Nenhum trecho de Short.
 - [x] 27/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas" — feito 25/12/2026: release `natal-na-casa-da-vo` (10:48, 10 avulsos de Natal + 11 cenas novas), Metricool 27/12 16:00 (id 485550427). Usados: ep52, ep47, ep50, ep55, ep58, ep59, ep62, ep60, ep63, ep66 (não entram em outro longo).
   > Revisor 22/12: SEM os 13 capítulos da Ceia (já estão no longo de 25/12; CLAUDE.md, bloco de 22/12, item 2). Só os avulsos de
   > Natal + cenas novas; se não der 8 min, escolher outro tema e avisar no relatório.
