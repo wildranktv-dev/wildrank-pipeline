@@ -53,10 +53,6 @@
    "who": "neta",
    "tone": "excited, bossy",
    "text": "Acabaram as fotos! Agora uma foto NOVA, de verdade, SEM dedão!",
-   "acao": {
-    "tipo": "ir_ate",
-    "alvo": "vo"
-   },
    "shot": {
     "cam": "two",
     "on": "neta",

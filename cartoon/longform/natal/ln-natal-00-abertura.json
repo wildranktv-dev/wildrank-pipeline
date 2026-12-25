@@ -63,10 +63,6 @@
    "who": "neta",
    "tone": "bossy, shouts",
    "text": "Deixa EU passar as fotos, vó! Você vai apertar o botão ERRADO!",
-   "acao": {
-    "tipo": "ir_ate",
-    "alvo": "vo"
-   },
    "shot": {
     "cam": "two",
     "on": "neta",
