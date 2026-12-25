@@ -1,0 +1,64 @@
+{
+ "slug": "ln-natal-02-ponte",
+ "title": "Natal na casa da vó — vídeo longo (ponte 2-3: panetone -> pão)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "ponte 2-3: panetone -> pão",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "neta",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "gasps, curious",
+   "text": "Vó... aquele laço do panetone era do Natal PASSADO mesmo?",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, cheerfully",
+   "text": "Laço bom a gente reaproveita! Igual pão duro... olha esse aqui.",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "react": {
+     "neta": "scared"
+    }
+   }
+  }
+ ]
+}

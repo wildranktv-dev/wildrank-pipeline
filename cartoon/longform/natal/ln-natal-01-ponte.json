@@ -1,0 +1,64 @@
+{
+ "slug": "ln-natal-01-ponte",
+ "title": "Natal na casa da vó — vídeo longo (ponte 1-2: pisca -> panetone)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "ponte 1-2: pisca -> panetone",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "neto",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "gasps, laughs",
+   "text": "A metade de baixo queimou em dois mil e DEZENOVE?! Vó!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sarcastic, mischievously",
+   "text": "Virada pra parede, ninguém vê. Próxima foto: o panetone da vizinha!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto",
+    "react": {
+     "neto": "scared"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "ln-natal-03-ponte",
+ "title": "Natal na casa da vó — vídeo longo (ponte 3-4: pão -> presentes)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "ponte 3-4: pão -> presentes",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "celular",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "excited, shouts",
+   "text": "RABANADA! O pão duro virou a estrela da ceia!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whispers, mischievously",
+   "text": "Próxima foto... alguém mexendo no guarda-roupa da vó.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push",
+    "react": {
+     "neto": "scared"
+    }
+   }
+  }
+ ]
+}

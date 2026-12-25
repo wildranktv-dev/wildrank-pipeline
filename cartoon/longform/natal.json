@@ -1,0 +1,329 @@
+{
+ "slug": "natal-na-casa-da-vo",
+ "title": "Natal na casa da vó — as fotos do Natal, com cenas novas",
+ "list_title": "NATAL DA VÓ",
+ "day": 26,
+ "parts": [
+  {
+   "part": 1,
+   "name": "O pisca-pisca"
+  },
+  {
+   "part": 2,
+   "name": "O panetone repassado"
+  },
+  {
+   "part": 3,
+   "name": "O pão de ontem"
+  },
+  {
+   "part": 4,
+   "name": "Os presentes"
+  },
+  {
+   "part": 5,
+   "name": "Só uma fotinho!"
+  },
+  {
+   "part": 6,
+   "name": "Vó Raiz x Moderna"
+  },
+  {
+   "part": 7,
+   "name": "Quem mexeu no pudim?"
+  },
+  {
+   "part": 8,
+   "name": "Não rasga o papel!"
+  },
+  {
+   "part": 9,
+   "name": "O último pavê"
+  },
+  {
+   "part": 10,
+   "name": "A uva-passa"
+  },
+  {
+   "part": 11,
+   "name": "A foto nova"
+  }
+ ],
+ "segments": [
+  {
+   "kind": "scene",
+   "release": "ln-natal-00-abertura",
+   "ep": "cartoon/longform/natal/ln-natal-00-abertura.json",
+   "day": 26,
+   "chapter": "Abertura: as fotos do Natal no celular da vó (cena nova)"
+  },
+  {
+   "kind": "card",
+   "part": 1,
+   "big": "FOTO 1",
+   "name": "O pisca-pisca do ano passado",
+   "star": "pisca",
+   "mood": "scared",
+   "chapter": "Foto 1 — O pisca-pisca do ano passado"
+  },
+  {
+   "kind": "scene",
+   "release": "ep52-pisca-pisca-enrolado",
+   "ep": "cartoon/episodes/ep52-pisca-pisca-enrolado.json",
+   "day": 20
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-01-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-01-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 2,
+   "big": "FOTO 2",
+   "name": "O panetone repassado",
+   "star": "panetone",
+   "mood": "excited",
+   "chapter": "Foto 2 — O panetone repassado"
+  },
+  {
+   "kind": "scene",
+   "release": "ep47-panetone-repassado",
+   "ep": "cartoon/episodes/ep47-panetone-repassado.json",
+   "day": 21
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-02-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-02-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 3,
+   "big": "FOTO 3",
+   "name": "O pão de ontem",
+   "star": "pao",
+   "mood": "sad",
+   "chapter": "Foto 3 — O pão de ontem"
+  },
+  {
+   "kind": "scene",
+   "release": "ep50-pao-de-ontem",
+   "ep": "cartoon/episodes/ep50-pao-de-ontem.json",
+   "day": 22
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-03-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-03-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 4,
+   "big": "FOTO 4",
+   "name": "O esconderijo dos presentes",
+   "star": "guarda",
+   "mood": "scared",
+   "chapter": "Foto 4 — O esconderijo dos presentes"
+  },
+  {
+   "kind": "scene",
+   "release": "ep55-presente-guarda-roupa",
+   "ep": "cartoon/episodes/ep55-presente-guarda-roupa.json",
+   "day": 23
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-04-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-04-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 5,
+   "big": "FOTO 5",
+   "name": "Só uma fotinho!",
+   "star": "celular",
+   "mood": "sarcastic",
+   "chapter": "Foto 5 — Só uma fotinho!"
+  },
+  {
+   "kind": "scene",
+   "release": "ep58-foto-da-familia",
+   "ep": "cartoon/episodes/ep58-foto-da-familia.json",
+   "day": 23
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-05-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-05-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 6,
+   "big": "FOTO 6",
+   "name": "Vó Raiz x Vó Moderna",
+   "star": "vomoderna",
+   "mood": "happy",
+   "chapter": "Foto 6 — Vó Raiz x Vó Moderna"
+  },
+  {
+   "kind": "scene",
+   "release": "ep59-vo-raiz-moderna-1",
+   "ep": "cartoon/episodes/ep59-vo-raiz-moderna-1.json",
+   "day": 24
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-06-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-06-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 7,
+   "big": "FOTO 7",
+   "name": "Quem mexeu no pudim?",
+   "star": "pudim",
+   "mood": "scared",
+   "chapter": "Foto 7 — Quem mexeu no pudim?"
+  },
+  {
+   "kind": "scene",
+   "release": "ep62-pudim-antes-da-meia-noite",
+   "ep": "cartoon/episodes/ep62-pudim-antes-da-meia-noite.json",
+   "day": 24
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-07-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-07-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 8,
+   "big": "FOTO 8",
+   "name": "Não rasga o papel!",
+   "star": "presente",
+   "mood": "scared",
+   "chapter": "Foto 8 — Não rasga o papel!"
+  },
+  {
+   "kind": "scene",
+   "release": "ep60-papel-de-presente",
+   "ep": "cartoon/episodes/ep60-papel-de-presente.json",
+   "day": 24
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-08-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-08-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 9,
+   "big": "FOTO 9",
+   "name": "O último pedaço de pavê",
+   "star": "pave",
+   "mood": "sad",
+   "chapter": "Foto 9 — O último pedaço de pavê"
+  },
+  {
+   "kind": "scene",
+   "release": "ep63-ultimo-pedaco-pave",
+   "ep": "cartoon/episodes/ep63-ultimo-pedaco-pave.json",
+   "day": 25
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-09-ponte",
+   "ep": "cartoon/longform/natal/ln-natal-09-ponte.json",
+   "tail": 1.4,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 10,
+   "big": "FOTO 10",
+   "name": "O tribunal da uva-passa",
+   "star": "passa",
+   "mood": "sneaky",
+   "chapter": "Foto 10 — O tribunal da uva-passa"
+  },
+  {
+   "kind": "scene",
+   "release": "ep66-uva-passa-tribunal",
+   "ep": "cartoon/episodes/ep66-uva-passa-tribunal.json",
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 11,
+   "big": "FINAL EXTRA",
+   "name": "A foto nova (só nesta versão)",
+   "star": "celular",
+   "mood": "happy",
+   "chapter": "Final extra (só nesta versão): a foto nova da família"
+  },
+  {
+   "kind": "scene",
+   "release": "ln-natal-99-final",
+   "ep": "cartoon/longform/natal/ln-natal-99-final.json",
+   "keep_end": true,
+   "day": 26
+  },
+  {
+   "kind": "card",
+   "part": 11,
+   "big": "CONTINUA...",
+   "name": "Férias na casa da vó",
+   "star": "vo",
+   "mood": "happy",
+   "secs": 6.0,
+   "sound": "close"
+  }
+ ],
+ "thumbs": {
+  "a": {
+   "main": "vo",
+   "mood": "shout",
+   "side": "presente",
+   "side_mood": "scared",
+   "text": "NÃO\nRASGA!"
+  },
+  "b": {
+   "main": "presente",
+   "mood": "scared",
+   "main_x": 860,
+   "main_y": 590,
+   "main_size": 1.35,
+   "side": "vo",
+   "side_mood": "shout",
+   "side_x": 1160,
+   "side_y": 880,
+   "side_size": 0.75,
+   "text": "NÃO\nRASGA!"
+  },
+  "c": {
+   "main": "vo",
+   "mood": "shout",
+   "side": "presente",
+   "side_mood": "scared",
+   "text": "NATAL\nDA VÓ"
+  }
+ }
+}

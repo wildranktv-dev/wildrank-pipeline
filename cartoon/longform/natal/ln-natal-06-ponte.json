@@ -1,0 +1,66 @@
+{
+ "slug": "ln-natal-06-ponte",
+ "title": "Natal na casa da vó — vídeo longo (ponte 6-7: vó raiz -> pudim)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "ponte 6-7: vó raiz -> pudim",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "vo",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, offended",
+   "text": "Peru de aplicativo! ...Mas ela me ensinou a mandar foto, viu?",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "nervous, whispers",
+   "text": "Vó... a próxima foto é do pudim. Às nove da noite.",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo",
+    "react": {
+     "vo": "shout"
+    }
+   }
+  }
+ ]
+}

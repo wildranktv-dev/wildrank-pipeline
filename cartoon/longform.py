@@ -157,7 +157,7 @@ def chapter_list(c, man, cur, seed):
             D.line(c, pts, 5, seed + 40 + k, RED, 1.0)
 
 
-def window(c, seed):
+def window(c, seed, day=24):
     x0, y0, x1, y1 = 1340, 150, 1840, 540
     D.shape(c, [(x0 - 18, y0 - 18), (x1 + 18, y0 - 18), (x1 + 18, y1 + 18), (x0 - 18, y1 + 18)], (0.94, 0.93, 0.9), 4, seed)
     D.shape(c, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], (0.12, 0.16, 0.32), 4, seed + 1)
@@ -175,7 +175,7 @@ def window(c, seed):
     D.shape(c, [(cx - 90, cy - 10), (cx + 90, cy - 4), (cx + 86, cy + 170), (cx - 86, cy + 166)], CREAM, 3.5, seed + 6)
     D.shape(c, [(cx - 90, cy - 10), (cx + 90, cy - 4), (cx + 90, cy + 40), (cx - 90, cy + 36)], RED, 3.5, seed + 7)
     text(c, "DEZEMBRO", cx, cy + 28, 26, CREAM)
-    text(c, "24", cx, cy + 132, 84, D.INK, "Luckiest Guy")
+    text(c, str(day), cx, cy + 132, 84, D.INK, "Luckiest Guy")
     D.line(c, D.ell(cx, cy + 102, 70, 52, 30, 0.2, 0.2 + 2 * math.pi), 4, seed + 8, RED, 1.0, closed=False)
 
 
@@ -186,12 +186,12 @@ def frame_border(c, seed):
         D.graphite(c, [(x, 0), (x + 18, 0), (x + 18, H), (x, H)], seed + x + 1, dark=0.5, side=(1, 0), dense=0.4)
 
 
-def set_frame(man, cur, phase, seed=11):
+def set_frame(man, cur, phase, seed=11, day=None):
     S = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
     c = cairo.Context(S)
     wall(c, seed)
     chapter_list(c, man, cur, seed + 20)
-    window(c, seed + 40)
+    window(c, seed + 40, day if day is not None else man.get("day", 24))
     garland(c, 18, 0, W, phase, seed + 60)
     table(c, 0, W, seed + 80)
     plate(c, 210, 975, 1.1, seed + 90, "farofa"); candle(c, 470, 1010, seed + 95)
@@ -295,12 +295,13 @@ def cut_point(seg, clip, tl_path):
 def render_scene(man, seg, cur, clips, out, tmp):
     clip = clips / f'{seg["release"]}_2d.mp4'
     T = cut_point(seg, clip, clips / f'{seg["release"]}_timeline.json')
-    bg = tmp / f"bg_{cur}"
+    day = seg.get("day", man.get("day", 24))  # the calendar under the window follows the story's day
+    bg = tmp / f"bg_{cur}_{day}"
     bg.mkdir(exist_ok=True)
     for ph in (0, 1):
         f = bg / f"{ph}.png"
         if not f.exists():
-            set_frame(man, cur, ph).write_to_png(str(f))
+            set_frame(man, cur, ph, day=day).write_to_png(str(f))
     fo = max(0.0, T - 0.18)
     sh(["ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-framerate", "1.25", "-i", str(bg / "%d.png"), "-i", str(clip),
         "-filter_complex",
@@ -358,7 +359,12 @@ def thumb(v, out):
         for k in range(30):
             D.line(c, [(k * 46, 582), (k * 46 - 12, 720)], 5, 4 + k, (0.82, 0.3, 0.28), 0.3)
         D.line(c, [(-20, 580), (TW + 20, 580)], 7, 8)
-    if v["focus"] == "vo":
+    if v.get("main"):                                                     # generic: one big subject, one small
+        draw_char(c, v["main"], v.get("main_x", 900), v.get("main_y", 800), v.get("main_size", 1.0), v["mood"], 5)
+        front_table()
+        if v.get("side"):
+            draw_char(c, v["side"], v.get("side_x", 1150), v.get("side_y", 660), v.get("side_size", 0.55), v.get("side_mood", "scared"), 9)
+    elif v["focus"] == "vo":
         draw_char(c, "vo", 900, 800, 1.0, v["mood"], 5)                  # the vó big, behind the table
         front_table()
         draw_char(c, "peru", 1150, 660, 0.55, "scared", 9)               # the peru on the table, small

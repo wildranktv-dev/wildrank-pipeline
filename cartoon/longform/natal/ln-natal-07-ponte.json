@@ -1,0 +1,67 @@
+{
+ "slug": "ln-natal-07-ponte",
+ "title": "Natal na casa da vó — vídeo longo (ponte 7-8: pudim -> papel)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "ponte 7-8: pudim -> papel",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "neto",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "sarcastic, mischievously",
+   "text": "A colher tava no MEU avental. Ninguém prova nada.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "excited, shouts",
+   "text": "Passa! Passa! MEIA-NOITE! Hora dos presentes!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "celular",
+    "fx": [
+     "confetti"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "ln-natal-00-abertura",
+ "title": "Natal na casa da vó — vídeo longo (abertura)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "abertura",
+ "ending": "gancho",
+ "scene": "sala",
+ "star": "vo",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "cheerfully, excited",
+   "text": "Netos! Vem ver as fotos do Natal! Tá TUDO aqui no celular!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "move": "push",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "bossy, shouts",
+   "text": "Deixa EU passar as fotos, vó! Você vai apertar o botão ERRADO!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "sighs, sarcastic",
+   "text": "Tarde demais. Ela já ligou a lanterna DUAS vezes.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push",
+    "fx": [
+     "light"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "Olha! A primeira foto é do PISCA-PISCA!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "celular"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "celular"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Cada foto tem uma história... Senta, que o Natal da vó começou CEDO.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "neto": "excited",
+     "neta": "excited"
+    }
+   }
+  }
+ ]
+}

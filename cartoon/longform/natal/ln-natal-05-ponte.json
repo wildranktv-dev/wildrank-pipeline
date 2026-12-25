@@ -1,0 +1,65 @@
+{
+ "slug": "ln-natal-05-ponte",
+ "title": "Natal na casa da vó — vídeo longo (ponte 5-6: foto -> vó raiz)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "ponte 5-6: foto -> vó raiz",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "celular",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "celular",
+   "tone": "sighs, sarcastic",
+   "text": "Essa foto sou eu. Quarenta e sete vezes. Todas com o dedão.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, curious",
+   "text": "E essa outra vó aqui? Com peru de APLICATIVO?!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "celular"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "celular"
+   }
+  }
+ ]
+}

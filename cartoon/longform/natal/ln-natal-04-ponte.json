@@ -1,0 +1,66 @@
+{
+ "slug": "ln-natal-04-ponte",
+ "title": "Natal na casa da vó — vídeo longo (ponte 4-5: presentes -> foto)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "ponte 4-5: presentes -> foto",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "neta",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "whining, shouts",
+   "text": "Vó! Até HOJE eu não sei onde você escondeu os presentes!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "E nunca vai saber, meu bem. Agora... a foto da família!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "react": {
+     "neta": "shout"
+    }
+   }
+  }
+ ]
+}

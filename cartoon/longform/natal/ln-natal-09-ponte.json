@@ -1,0 +1,66 @@
+{
+ "slug": "ln-natal-09-ponte",
+ "title": "Natal na casa da vó — vídeo longo (ponte 9-10: pavê -> passa)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "ponte 9-10: pavê -> passa",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "neto",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "whining, sad",
+   "text": "A Tia comeu o MEU pavê! Eu tava cheio de MENTIRA!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "sighs, sarcastic",
+   "text": "Última foto: dia vinte e seis. Arroz... com passa.",
+   "shot": {
+    "cam": "two",
+    "on": "celular",
+    "on2": "neto",
+    "react": {
+     "neto": "shout"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "slug": "ln-natal-99-final",
+ "title": "Natal na casa da vó — vídeo longo (final extra)",
+ "arc": "avulso",
+ "longform_arc": "natal-na-casa-da-vo",
+ "longform": "natal-na-casa-da-vo",
+ "role": "final extra",
+ "ending": "final_feliz",
+ "scene": "sala",
+ "star": "celular",
+ "thesis": [
+  "",
+  ""
+ ],
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "sofa_c"
+  },
+  "pisca": {
+   "at": "back",
+   "size": 0.55
+  }
+ },
+ "characters": {
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "excited, bossy",
+   "text": "Acabaram as fotos! Agora uma foto NOVA, de verdade, SEM dedão!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, excited",
+   "text": "Todo mundo junto! Celular, você tira SOZINHO?",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "celular"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "nervous, excited",
+   "text": "Temporizador ligado! Dez... nove... oito...",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Vó! O pisca-pisca tá virado pro lado ERRADO!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pisca"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "pisca"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Deixa. A metade queimada é a parte mais bonita da foto.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "neto": "scared"
+    }
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "laughs, excited",
+   "text": "Três, dois, um... XIIIIS!",
+   "acao": {
+    "tipo": "luz"
+   },
+   "shot": {
+    "cam": "group",
+    "on": "celular",
+    "fx": [
+     "light"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, shocked",
+   "text": "Vó... por que você tá de olho FECHADO?",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, cheerfully",
+   "text": "Ué! Tira de novo! Mais quarenta e sete!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whispers, sarcastic",
+   "text": "E aí na sua casa... quem sempre sai de olho fechado na foto do Natal?",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  }
+ ]
+}
