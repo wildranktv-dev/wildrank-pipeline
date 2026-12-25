@@ -900,12 +900,16 @@ def guarda(c, x, yb, s, expr, seed):
             line(c, smooth([(cx, dy0 + 26 * s), (cx + 7 * s, dy0 + 14 * s), (cx + 2 * s, dy0 + 8 * s)], 3, False), 2.4, seed + 24 + j)
             shape(c, smooth([(cx - 12 * s, dy0 + 34 * s), (cx - 40 * s, dy0 + 62 * s), (cx - 36 * s, dy0 + 230 * s), (cx + 36 * s, dy0 + 232 * s), (cx + 40 * s, dy0 + 62 * s), (cx + 12 * s, dy0 + 34 * s)], 3), col, 2.8, seed + 30 + j)
             line(c, [(cx, dy0 + 40 * s), (cx, dy0 + 228 * s)], 1.8, seed + 40 + j)
-        nx, ny = x, dy0 + 120 * s  # the note
+        nx, ny = x, dy0 + 120 * s  # the note ("|2" = open without the note: something else is inside, especial16)
+        if int(k or 0) == 2:
+            c.save(); c.translate(nx, ny); c.scale(0.001, 0.001); c.translate(-nx, -ny)
         c.save(); c.translate(nx, ny); c.rotate(-0.06); c.translate(-nx, -ny)
         shape(c, [(nx - 74 * s, ny - 50 * s), (nx + 74 * s, ny - 50 * s), (nx + 74 * s, ny + 58 * s), (nx - 74 * s, ny + 58 * s)], (1, 0.98, 0.86), 3, seed + 50)
         label(c, "EU SABIA!", nx, ny + 0 * s, 23 * s, (0.6, 0.14, 0.12))
         label(c, "ass: VÓ", nx, ny + 36 * s, 21 * s, (0.2, 0.2, 0.25))
         c.restore()
+        if int(k or 0) == 2:
+            c.restore()
         for side in (-1, 1):  # doors swung outwards (foreshortened)
             ex = L if side < 0 else R_
             d = [(ex, dy0), (ex + side * 86 * s, dy0 - 26 * s), (ex + side * 86 * s, dy1 + 30 * s), (ex, dy1)]

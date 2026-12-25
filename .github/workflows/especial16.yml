@@ -1,0 +1,182 @@
+name: especial16
+
+# Geladeira da Vó LONG SPECIAL (owner, 25/12/2026 18:16: "vídeo longo = episódio especial novo", never Shorts clips), 1920x1080.
+# Same pipeline as the Quem Venceria? longvideo.yml: voices once (cartoon/voices.py, cast.json voices; partial voices kept in the
+# release if ElevenLabs stops, resumed next run; never paid twice) -> cartoon/especial16.py renders 8 parts in parallel ->
+# assemble with music + sound effects -> release <tag>: <slug>_pt.mp4, _grid.jpg (a frame every 10 s), _thumb_a/b/c.jpg
+# (MINIATURA EM TESTE), _chapters.txt, _timeline.json, _mix.wav.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode JSON (cartoon/especial/<slug>.json)"
+      release:
+        description: "release tag"
+      audio_from:
+        description: "optional <tag>/<slug> or run:<run_id> (the 'aud' artifact of an earlier run) whose timeline/mix to reuse (never pay TTS twice)"
+        default: ""
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      slug: ${{ steps.v.outputs.slug }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy requests
+      - name: Voices
+        id: v
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ep="${{ github.event.inputs.episode }}"
+          slug=$(python -c "import json;print(json.load(open('$ep'))['slug'])")
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          mkdir -p aud
+          python -c "import json;e=json.load(open('$ep'));e['lines']=[dict(l,text=l.get('text_pt',l.get('text',''))) if l.get('who') else l for l in e['lines']];json.dump(e,open('aud/ep_main.json','w'),ensure_ascii=False)"
+          af="${{ github.event.inputs.audio_from }}"
+          # guard (Revisor 25/12/2026, CLAUDE.md "nunca pagar TTS duas vezes"): if this release already has finished voices
+          # (timeline + mix from an earlier successful run), reuse them automatically instead of paying every line again.
+          # A changed script then fails on purpose ("the script changed"): use a new release tag for new voices.
+          if [ -z "$af" ] && gh release view "${{ github.event.inputs.release }}" --json assets -q '.assets[].name' 2>/dev/null | grep -qx "${slug}_mix.wav"; then
+            af="${{ github.event.inputs.release }}/$slug"; echo "voices already paid in release: reusing $af (no TTS)"
+          fi
+          # 25/12/2026: a failed upload (--clobber) deleted the release's _mix.wav; the timeline stayed. Voices exist but the
+          # mix is not in the release: never pay again, stop and ask for audio_from=run:<id> (the 'aud' artifact keeps it).
+          if [ -z "$af" ] && gh release view "${{ github.event.inputs.release }}" --json assets -q '.assets[].name' 2>/dev/null | grep -qx "${slug}_timeline.json"; then
+            echo "::error::voices already paid for $slug (timeline in the release) but no mix: pass audio_from=run:<run_id>"; exit 1
+          fi
+          if [ "${af%%:*}" = "run" ]; then
+            gh run download "${af#run:}" -n aud -D aud_prev
+            cp aud_prev/${slug}_timeline.json aud_prev/${slug}_mix.wav aud/
+            af="artifact"
+          fi
+          if [ -n "$af" ]; then
+            [ "$af" = "artifact" ] || gh release download "${af%%/*}" -p "${af#*/}_timeline.json" -p "${af#*/}_mix.wav" -D aud
+            if [ "$af" != "artifact" ] && [ "${af#*/}" != "$slug" ]; then mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json; mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav; fi
+            # the shots may have changed since the voices were made: copy the current shot/event fields onto the old timing
+            python - "$ep" aud/${slug}_timeline.json <<'EOF'
+          import json, sys
+          ep = json.load(open(sys.argv[1])); tl = json.load(open(sys.argv[2]))
+          assert len(ep["lines"]) == len(tl), "the script changed: new voices needed"
+          for ln, it in zip(ep["lines"], tl):
+              keep = {k: it[k] for k in ("who", "text", "start", "end", "event") if k in it}
+              it.clear(); it.update({k: v for k, v in ln.items() if k not in ("tone", "text_pt", "text", "dur", "stability")}); it.update(keep)
+          json.dump(tl, open(sys.argv[2], "w"), ensure_ascii=False, indent=1)
+          EOF
+          else
+            # resume: lines already paid in a run that stopped (e.g. ElevenLabs quota) are reused, never paid twice
+            gh release download "${{ github.event.inputs.release }}" -p "${slug}_voices_partial.tgz" -D aud 2>/dev/null && tar -xzf aud/${slug}_voices_partial.tgz -C aud && echo "resumed $(ls aud/_${slug}/*.mp3 | wc -l) paid lines" || true
+            python cartoon/voices.py aud/ep_main.json aud
+          fi
+          python -c "import json;t=json.load(open('aud/${slug}_timeline.json'));print('voice length', round(t[-1]['end'],1), 's')"
+      - name: Keep the paid lines if the voices stopped
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          S=${{ steps.v.outputs.slug }}; TAG="${{ github.event.inputs.release }}"
+          [ -d aud/_$S ] || exit 0
+          tar -czf ${S}_voices_partial.tgz -C aud _$S
+          (gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Geladeira da Vó - especial (vídeo longo)") && \
+            gh release upload "$TAG" ${S}_voices_partial.tgz --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aud
+          path: aud/*_*.*
+
+  render:
+    needs: voices
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg libcairo2 fontconfig
+          pip install -q cairocffi numpy
+          mkdir -p ~/.fonts && cp cartoon/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          name: aud
+          path: aud
+      - name: Render part
+        run: |
+          S=${{ needs.voices.outputs.slug }}
+          mkdir -p parts
+          python cartoon/especial16.py frames "${{ github.event.inputs.episode }}" aud/${S}_timeline.json aud/${S}_mix.wav parts/part_${{ matrix.part }}.mp4 ${{ matrix.part }} 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: parts/part_${{ matrix.part }}.mp4
+
+  assemble:
+    needs: [voices, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*; (sudo apt-get update -qq || true)
+          sudo apt-get install -y -qq ffmpeg libcairo2 fontconfig
+          pip install -q cairocffi numpy
+          mkdir -p ~/.fonts && cp cartoon/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          name: aud
+          path: aud
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+          merge-multiple: true
+      - name: Assemble, grid, thumbnails
+        run: |
+          S=${{ needs.voices.outputs.slug }}; EP="${{ github.event.inputs.episode }}"
+          mkdir -p out
+          python cartoon/especial16.py assemble "$EP" aud/${S}_timeline.json aud/${S}_mix.wav parts out/${S}_pt.mp4
+          ffmpeg -loglevel error -y -i out/${S}_pt.mp4 -vf "fps=1/10,scale=192:-1,tile=10x7" -frames:v 1 out/${S}_grid.jpg
+          python cartoon/especial16.py thumbs "$EP" out
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/${S}_pt.mp4
+          cat out/${S}_chapters.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final
+          path: out/*
+      - name: Upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          S=${{ needs.voices.outputs.slug }}; TAG="${{ github.event.inputs.release }}"
+          # only non-empty files (25/12/2026: an empty _voices.txt failed the whole upload after --clobber had deleted the mp4 and the mix)
+          FILES=""; for f in out/${S}_pt.mp4 out/${S}_grid.jpg out/${S}_thumb_a.jpg out/${S}_thumb_b.jpg out/${S}_thumb_c.jpg out/${S}_chapters.txt aud/${S}_timeline.json aud/${S}_mix.wav aud/${S}_voices.txt; do
+            [ -s "$f" ] && FILES="$FILES $f"; done
+          for i in 1 2 3 4 5; do
+            (gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Geladeira da Vó - especial (vídeo longo)") && \
+            gh release upload "$TAG" $FILES --clobber && break
+            sleep 15
+          done

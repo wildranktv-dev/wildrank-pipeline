@@ -452,6 +452,21 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
    there after its first render. Keep at least 9 unchecked topics in topics-geladeira.md (write new original ones).
 7. Log the episode in `topics-geladeira.md` (date) and in JOURNEY.md / metrics like the other channel.
 
+## Vídeo longo da Geladeira = ESPECIAL NOVO em 16:9 (renderizador criado em 25/12/2026)
+- Regra do topo de 25/12/2026: nada de trechos de Shorts. O especial é desenhado direto em 1920x1080 por
+  `cartoon/especial16.py` (mesmo elenco v2 de render2d/E.FN, mesmos cenários em profundidade: "mesa" = cozinha com a mesa de
+  Natal, "cozinha", "sala" com árvore, "quarto", "fridge" alargada; vozes do cast.json via voices.py; lip-sync por fala).
+  Tudo é DADO no JSON `cartoon/especial/<slug>.json` (gerado por um `build_*.py` ao lado): cada fala tem "shot" (scene, cam
+  wide/close/medium/xclose/two ou [x,h,horizonte,z0], "pov" = rostos na porta da geladeira), "stage" (posição instantânea),
+  "move" (anda até lá), "acao" (as mesmas ações de SHOTS.md), "set" (bandeiras do cenário: trilha, toalha, travessa...),
+  "clock" (relógio da contagem); eventos "chapter" (cartão de capítulo) e "beat" (momento de ação sem fala).
+- Antes de pagar voz: `python3 cartoon/especial16.py faketl <json> tl.json` (tempo estimado, ~10,9 caracteres/s),
+  `still <json> tl.json <t> out.png` (olhar os quadros) e `check <json> tl.json` (quem fala aparece na própria fala).
+- Render: workflow `especial16.yml` (inputs episode, release[, audio_from]): vozes 1 vez (parciais guardadas no release se a
+  ElevenLabs parar; a trava do longvideo.yml também vale aqui: release com `_mix.wav` reaproveita as vozes), 8 partes em
+  paralelo, montagem com trilha/efeitos -> `<slug>_pt.mp4`, `_grid.jpg`, `_thumb_a/b/c.jpg`, `_chapters.txt`.
+- O variety_check dá FAIL só na regra de Shorts "máx. 4 vozes" num especial longo: vale por capítulo, não pelo vídeo todo.
+
 ## Owner, 14/12/2026: voices exactly as in the casting test, with the test's intensity (everyone)
 - The owner's picks are pinned in cast.json by the exact shared voice (shared_voice_id + public_owner_id; voices.py adds
   that exact voice): neto = teste das crianças 3B (Zozo, pitch_rb 1.19), neta = 6C (Keren, pitch_rb 1.26), limão = 4
