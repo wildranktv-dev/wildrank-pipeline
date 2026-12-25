@@ -107,7 +107,7 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [ ] Um dinossauro carnívoro brasileiro vs T. rex — insights (11x). Escolher espécie com fonte de museu brasileiro; nunca veredito como fato
 
 ## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
-- [ ] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz)
+- [x] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz) — qvl01, agendado 26/12 16:00 (8:04, Metricool 485542113)
   > 24/12/2026: roteiro pronto (qvl01, 5 capítulos + veredito, 1.067 palavras, fontes no JSON), ariranha desenhada, renderizador
   > horizontal pronto; PARADO nas vozes (créditos da ElevenLabs zerados). Nova tentativa automática em 25/12 10:00.
   > Revisor 23/12/2026: gerar 3 miniaturas `<slug>_thumb_a/b/c.jpg` 1280x720 (CLAUDE.md MINIATURA EM TESTE; a `_thumb_a` vai no

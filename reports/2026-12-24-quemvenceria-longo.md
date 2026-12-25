@@ -90,3 +90,22 @@
   queixadas, cartões com números, textos em português), miniatura A legível ("ONÇA COM MEDO?"). **Único problema: duração de 7:57
   (477 s), abaixo da faixa de 8–12 min.** Capítulos: 00:00 Abertura · 00:44 Nº 5 · 01:47 Nº 4 · 03:13 Nº 3 · 04:46 Nº 2 · 06:19 Nº 1 · 07:14 Veredito.
 - Ainda **não está agendado** (26/12 16:00 continua livre nas duas marcas). A decisão sobre os 7:57 foi para o resumo das 20:40.
+
+## Atualização 25/12/2026 10:35 (retomada automática) — AGENDADO
+- **Agendado no Metricool para sábado 26/12/2026 às 16:00** (post 485542113, vídeo público, FILM_ANIMATION, madeForKids false,
+  isAiGeneratedContent false, miniatura A, título/descrição/1º comentário deste relatório, capítulos do `_chapters.txt`).
+  26/12 15:00–17:00 estava vazio nas duas marcas.
+- **Duração: 8:04 (484,6 s).** Sem resposta do dono à escolha (a)/(b), segui a opção (b) recomendada pelo Supervisor, porque dava
+  tempo com folga e não custa voz: tela final de 12 s ("Obrigado por assistir! Fontes de cada fato na descrição") com a trilha por
+  baixo. Ela também dá espaço para os elementos da tela final do YouTube. Re-render com `audio_from` (0 créditos da ElevenLabs).
+- **Incidente e correção:** no 1º re-render, o `_voices.txt` vazio fez o `gh release upload --clobber` falhar depois de apagar o
+  `_pt.mp4` e o `_mix.wav` do release. O mix pago foi recuperado do artefato `aud` do workflow (`audio_from=run:<id>`, nova opção)
+  e o release está completo de novo. O `longvideo.yml` agora: sobe só arquivos não vazios, guarda o vídeo final também como
+  artefato, e PARA (em vez de pagar voz) quando o release tem a timeline mas não o mix. Uma parte do render travou (runner preso)
+  e foi cancelada e refeita só ela.
+- **QA (vídeo final baixado):** 1920x1080, h264 + aac, 8:04, áudio médio −16,4 dB, 0 trechos pretos, grade de 10 em 10 s ok (Corujão,
+  Zeca, onças, tamanduá, ariranhas, queixadas, cartões com fonte, tudo em português), 6 quadros seguidos de uma fala do Corujão em
+  close com o bico abrindo e fechando, tela final inteira, 3 miniaturas legíveis pequenas.
+- **Pendente (precisa do Chrome do dono):** "Testar e comparar" com as 3 miniaturas e o "Vídeo relacionado" nos Shorts novos
+  (PONTE SHORTS -> LONGO) a partir de sábado; ficam para o agente de Insights do QV. Créditos da ElevenLabs: nenhum gasto nesta
+  retomada (saldo não lido).
