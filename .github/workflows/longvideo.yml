@@ -12,11 +12,12 @@ on:
       release:
         description: "release tag"
       audio_from:
-        description: "optional <tag>/<slug> whose timeline/mix to reuse (never pay TTS twice)"
+        description: "optional <tag>/<slug> or run:<run_id> (the 'aud' artifact of an earlier run) whose timeline/mix to reuse (never pay TTS twice)"
         default: ""
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   voices:
@@ -52,9 +53,19 @@ jobs:
           if [ -z "$af" ] && gh release view "${{ github.event.inputs.release }}" --json assets -q '.assets[].name' 2>/dev/null | grep -qx "${slug}_mix.wav"; then
             af="${{ github.event.inputs.release }}/$slug"; echo "voices already paid in release: reusing $af (no TTS)"
           fi
+          # 25/12/2026: a failed upload (--clobber) deleted the release's _mix.wav; the timeline stayed. Voices exist but the
+          # mix is not in the release: never pay again, stop and ask for audio_from=run:<id> (the 'aud' artifact keeps it).
+          if [ -z "$af" ] && gh release view "${{ github.event.inputs.release }}" --json assets -q '.assets[].name' 2>/dev/null | grep -qx "${slug}_timeline.json"; then
+            echo "::error::voices already paid for $slug (timeline in the release) but no mix: pass audio_from=run:<run_id>"; exit 1
+          fi
+          if [ "${af%%:*}" = "run" ]; then
+            gh run download "${af#run:}" -n aud -D aud_prev
+            cp aud_prev/${slug}_timeline.json aud_prev/${slug}_mix.wav aud/
+            af="artifact"
+          fi
           if [ -n "$af" ]; then
-            gh release download "${af%%/*}" -p "${af#*/}_timeline.json" -p "${af#*/}_mix.wav" -D aud
-            if [ "${af#*/}" != "$slug" ]; then mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json; mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav; fi
+            [ "$af" = "artifact" ] || gh release download "${af%%/*}" -p "${af#*/}_timeline.json" -p "${af#*/}_mix.wav" -D aud
+            if [ "$af" != "artifact" ] && [ "${af#*/}" != "$slug" ]; then mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json; mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav; fi
             # the shots may have changed since the voices were made: copy the current shot/event fields onto the old timing
             python - "$ep" aud/${slug}_timeline.json <<'EOF'
           import json, sys
@@ -70,7 +81,6 @@ jobs:
             gh release download "${{ github.event.inputs.release }}" -p "${slug}_voices_partial.tgz" -D aud 2>/dev/null && tar -xzf aud/${slug}_voices_partial.tgz -C aud && echo "resumed $(ls aud/_${slug}/*.mp3 | wc -l) paid lines" || true
             python cartoon/voices.py aud/ep_main.json aud
           fi
-          touch aud/${slug}_voices.txt
           python -c "import json;t=json.load(open('aud/${slug}_timeline.json'));print('voice length', round(t[-1]['end'],1), 's')"
       - name: Keep the paid lines if the voices stopped
         if: failure()
@@ -152,14 +162,20 @@ jobs:
           python cartoon/long2d.py thumbs "$EP" out
           ffprobe -v error -show_entries format=duration -of csv=p=0 out/${S}_pt.mp4
           cat out/${S}_chapters.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final
+          path: out/*
       - name: Upload
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           S=${{ needs.voices.outputs.slug }}; TAG="${{ github.event.inputs.release }}"
+          # only non-empty files (25/12/2026: an empty _voices.txt failed the whole upload after --clobber had deleted the mp4 and the mix)
+          FILES=""; for f in out/${S}_pt.mp4 out/${S}_grid.jpg out/${S}_thumb_a.jpg out/${S}_thumb_b.jpg out/${S}_thumb_c.jpg out/${S}_chapters.txt aud/${S}_timeline.json aud/${S}_mix.wav aud/${S}_voices.txt; do
+            [ -s "$f" ] && FILES="$FILES $f"; done
           for i in 1 2 3 4 5; do
             (gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Quem Venceria? vídeo longo semanal") && \
-            gh release upload "$TAG" out/${S}_pt.mp4 out/${S}_grid.jpg out/${S}_thumb_a.jpg out/${S}_thumb_b.jpg out/${S}_thumb_c.jpg \
-              out/${S}_chapters.txt aud/${S}_timeline.json aud/${S}_mix.wav aud/${S}_voices.txt --clobber && break
+            gh release upload "$TAG" $FILES --clobber && break
             sleep 15
           done
