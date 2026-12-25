@@ -6,7 +6,7 @@
  "arc": "duels",
  "format": "quem-voce-escolheria",
  "ending": "reversal",
- "note": "Quem Venceria? #15 (28/12/2026 12:02). Formato extra 'Quem você escolheria?' (1 em 4; o anterior foi o qv08). exp: abertura-bicho, tipo susto (a harpia desce na barraca; qv14 abriu com o final primeiro). Desenhos novos: harpia, ema, seriema (sheet14). Gag nova: escolheu a seriema contra cobra e ganhou um despertador (canto em dueto de manhã). Final: reviravolta. Sem fala ao público (vai no qv16). Sem onça (a onça está no qv16).",
+ "note": "Quem Venceria? #15 (28/12/2026 12:02). Formato extra 'Quem você escolheria?' (1 em 4; o anterior foi o qv08). exp: abertura-bicho, tipo susto (a harpia desce na barraca; qv14 abriu com o final primeiro). Desenhos novos: harpia, ema, seriema (sheet14). Gag nova: escolheu a seriema contra cobra e ganhou um despertador (canto em dueto de manhã). Final: reviravolta. Sem fala ao público (vai no qv16). Sem onça (a onça está no qv16). 25/12: 1º render com 56,9 s (o cartão final de 3 s passava da faixa); end_at 54,1 -> ~54,9 s, sem pagar voz (re-render com audio_from).",
  "exp": [
   "abertura-bicho",
   "duelo-curto",
@@ -131,5 +131,6 @@
   "harpy": "HARPIA",
   "ema": "EMA",
   "seriema": "SERIEMA"
- }
+ },
+ "end_at": 54.1
 }

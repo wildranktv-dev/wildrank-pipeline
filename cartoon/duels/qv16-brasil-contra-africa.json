@@ -6,7 +6,7 @@
  "arc": "duels",
  "format": "brasil-contra-o-mundo",
  "ending": "audience-tiebreak",
- "note": "Quem Venceria? #16 (28/12/2026 18:02). Teste 'Brasil contra o mundo' (dono 21/12 17:31; ler em 30/12). 5 rodadas em 45-55 s: cada uma = 1 fato com fonte no cartão. Abertura tipo provocação (onça x leão); o qv15 abriu com susto. Placar 2x2 + 1 empate (o Brasil só ganha onde a evidência diz). Fala ao público no fim (Corujão), a 1ª desde o qv08. Gag: Zeca torcedor, 'juiz ladrão'. Nenhuma rodada repete duelo da semana (qv13 onça x queixadas, qv14 Titanoboa).",
+ "note": "Quem Venceria? #16 (28/12/2026 18:02). Teste 'Brasil contra o mundo' (dono 21/12 17:31; ler em 30/12). 5 rodadas em 45-55 s: cada uma = 1 fato com fonte no cartão. Abertura tipo provocação (onça x leão); o qv15 abriu com susto. Placar 2x2 + 1 empate (o Brasil só ganha onde a evidência diz). Fala ao público no fim (Corujão), a 1ª desde o qv08. Gag: Zeca torcedor, 'juiz ladrão'. Nenhuma rodada repete duelo da semana (qv13 onça x queixadas, qv14 Titanoboa). 25/12: 1º render saiu com 61,3 s; 2 falas sem fato (sucuri 'pode anotar', Zeca 'juiz ladrão') cortadas do áudio já pago e end_at 53,7 -> ~54,5 s, sem pagar voz.",
  "exp": [
   "abertura-bicho",
   "duelo-curto",
@@ -43,10 +43,6 @@
    "voice_id": "pFZP5JQG7iQjIQuC4Bku",
    "speed": 1.06
   },
-  "anaconda": {
-   "voice_id": "EXAVITQu4vr4xnSDxMaL",
-   "speed": 1.0
-  },
   "hyena": {
    "voice_id": "zrHiDhphv9ZnVXBqCLjz",
    "speed": 1.08
@@ -82,22 +78,10 @@
    "text_pt": "Rodada dois: cobra mais pesada. Sucuri, até duzentos e cinquenta quilos. Píton-africana, uns cinquenta."
   },
   {
-   "who": "anaconda",
-   "tone": "whispers, smug",
-   "text": "Dois a zero. Pode ANOTAR.",
-   "text_pt": "Dois a zero. Pode ANOTAR."
-  },
-  {
    "who": "hoot",
    "tone": "serious",
    "text": "Rodada três: jacaré-açu contra crocodilo-do-nilo. Os maiores passam dos cinco metros. Empate!",
    "text_pt": "Rodada três: jacaré-açu contra crocodilo-do-nilo. Os maiores passam dos cinco metros. Empate!"
-  },
-  {
-   "who": "zip",
-   "tone": "outraged, shouts",
-   "text": "EMPATE?! Juiz LADRÃO!",
-   "text_pt": "EMPATE?! Juiz LADRÃO!"
   },
   {
    "who": "hyena",
@@ -140,8 +124,8 @@
   "hoot": "PROF. CORUJÃO",
   "zip": "ZECA",
   "jaguar": "ONÇA",
-  "anaconda": "SUCURI",
   "hyena": "HIENA",
   "otter": "ARIRANHA"
- }
+ },
+ "end_at": 53.7
 }
