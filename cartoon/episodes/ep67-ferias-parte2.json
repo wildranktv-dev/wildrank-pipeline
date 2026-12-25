@@ -1,0 +1,170 @@
+{
+ "slug": "ep67-ferias-parte2",
+ "title": "Dois netos, um sofá e uma almofada que não quer ser travesseiro | Férias na Casa da Vó, parte 2",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 2,
+ "ending": "inversao_papeis",
+ "scene": "sala",
+ "star": "almofada",
+ "detalhes": [
+  "sofá",
+  "almofada",
+  "cama que range",
+  "barulho de noite"
+ ],
+ "primeiro_quadro": "sala à noite: a vó de pé com o dedo levantado, a neta já correndo pro sofá, o neto atrás, a almofada no meio do sofá",
+ "thesis": [
+  "NA CASA DA VÓ",
+  "SÓ TEM UM SOFÁ:"
+ ],
+ "card": {
+  "text": "AMANHÃ: O BARULHO"
+ },
+ "cast": {
+  "almofada": {
+   "at": "sofa_c"
+  },
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "almofada": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "cheerfully, bossy",
+   "text": "Hora de dormir! Um de vocês dorme no SOFÁ.",
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, excited",
+   "text": "EU! O lado sem plástico é MEU!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "almofada"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, offended",
+   "text": "Nada disso! Eu cheguei PRIMEIRO!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "almofada"
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "whining, scared",
+   "text": "Ai, ai... os dois puxando... eu vou RASGAR!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "almofada",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "mischievously",
+   "text": "Quem ficar com a almofada, fica com o sofá."
+  },
+  {
+   "who": "almofada",
+   "tone": "gasps, panicking",
+   "text": "Então eu SUMO!",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "vo"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, nervous",
+   "text": "Vó! A almofada fugiu pra trás de você!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sweetly",
+   "text": "Ótimo. Então quem dorme no sofá... sou EU.",
+   "shot": {
+    "cam": "low",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "crying, dramatically",
+   "text": "E a gente dorme ONDE, vó?!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Na minha cama, ué. Ela range... e de noite a casa faz barulho.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "neto": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "gasps, nervous",
+   "text": "Barulho?! Que barulho?!",
+   "shot": {
+    "cam": "close",
+    "on": "almofada",
+    "move": "push"
+   }
+  }
+ ]
+}

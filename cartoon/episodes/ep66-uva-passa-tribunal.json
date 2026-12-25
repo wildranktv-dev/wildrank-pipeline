@@ -1,0 +1,182 @@
+{
+ "slug": "ep66-uva-passa-tribunal",
+ "title": "Uva-passa no arroz: o neto abriu um tribunal no almoço da vó",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "passa",
+ "detalhes": [
+  "uva-passa",
+  "arroz",
+  "canto do prato",
+  "bisavó"
+ ],
+ "primeiro_quadro": "cozinha: o neto em pé apontando pra travessa de arroz com passas na mesa, a Tia do outro lado com o garfo no ar, a vó de avental",
+ "thesis": [
+  "TODA FAMÍLIA TEM",
+  "ESSE TRIBUNAL:"
+ ],
+ "callback": "a Uva-passa da Ceia, parte 7 ('todo ano me catam... e todo ano eu volto')",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "arroz": {
+   "at": "sobre_mesa",
+   "dx": -0.2,
+   "size": 0.46
+  },
+  "passa": {
+   "at": "sobre_mesa",
+   "dx": 0.45,
+   "dz": -0.05,
+   "size": 0.44
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.75
+  },
+  "tia": {
+   "at": "r"
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.8
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "passa": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, offended",
+   "text": "QUEM botou passa no arroz?! Tribunal AGORA!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "passa"
+   },
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "nervous, laughs",
+   "text": "Eu? Não boto... mas também não tiro."
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, bossy",
+   "text": "Fui EU! Natal sem passa não é Natal!"
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Vó, já é dia VINTE E SEIS!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "laughs, mischievously",
+   "text": "O Natal acaba. A passa... FICA.",
+   "shot": {
+    "cam": "close",
+    "on": "passa",
+    "move": "push",
+    "react": {
+     "neto": "scared"
+    }
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "whispers, mischievously",
+   "text": "Faz que nem eu: deixa tudo no cantinho."
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, nervous",
+   "text": "No canto do MEU prato tem o DOBRO!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "whispers, sarcastic",
+   "text": "Claro. Você vira e a vó passa as dela pra você.",
+   "shot": {
+    "cam": "close",
+    "on": "passa",
+    "move": "push",
+    "react": {
+     "vo": "nervous"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, offended",
+   "text": "VÓ?! Você NÃO GOSTA de passa?!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "xclose",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, laughs",
+   "text": "Nunca gostei. Mas minha mãe botava... então eu boto.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "laughs, excited",
+   "text": "Tribunal encerrado: culpa da BISAVÓ!",
+   "shot": {
+    "cam": "two",
+    "on": "tia",
+    "on2": "neto",
+    "react": {
+     "vo": "happy",
+     "neto": "sarcastic"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "slug": "ep68-tomada-boa",
+ "title": "Na casa da vó só uma tomada funciona. E os dois netos precisam dela",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "sala",
+ "star": "pisca",
+ "exp": "disputa-as-21",
+ "detalhes": [
+  "tomada",
+  "carregador",
+  "pisca-pisca",
+  "conta de luz",
+  "suco"
+ ],
+ "primeiro_quadro": "sala: neto e neta agachados lado a lado puxando cada um o seu carregador na mesma tomada, o pisca-pisca aceso no chão entre eles",
+ "thesis": [
+  "TODA CASA DE VÓ",
+  "TEM UMA TOMADA SÓ:"
+ ],
+ "callback": "o pisca-pisca de 21/12 (a metade queimada) e o carregador sumido de 17/12",
+ "cast": {
+  "pisca": {
+   "at": "floor_c",
+   "size": 0.6
+  },
+  "neto": {
+   "at": "floor_l"
+  },
+  "neta": {
+   "at": "floor_r"
+  },
+  "vo": {
+   "at": "back"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "pisca": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, offended",
+   "text": "Tira o seu carregador! Essa tomada é MINHA!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neta"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whining, shouts",
+   "text": "Meu celular tá no VERMELHO!"
+  },
+  {
+   "who": "pisca",
+   "tone": "sighs, sarcastic",
+   "text": "Gente... essa tomada é minha desde o dia PRIMEIRO.",
+   "shot": {
+    "cam": "close",
+    "on": "pisca",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... sem o pisca-pisca, sobra tomada pros dois.",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "neta"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, mischievously",
+   "text": "Fechado. VÓÓÓ! O pisca tá gastando LUZ!"
+  },
+  {
+   "who": "pisca",
+   "tone": "gasps, offended",
+   "text": "Traíras! Eu ILUMINEI o Natal!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "xclose",
+    "on": "pisca",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, bossy",
+   "text": "Gastando luz?! Desliga TUDO! Chegou a conta!",
+   "shot": {
+    "cam": "low",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "neto": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "crying, dramatically",
+   "text": "Tudo não, vó! O MEU carregador?!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Agora a tomada é do liquidificador. Vou fazer suco!",
+   "shot": {
+    "cam": "medium",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "pisca",
+   "tone": "laughs, sarcastic",
+   "text": "Bem-vindos ao clube dos desligados.",
+   "shot": {
+    "cam": "close",
+    "on": "pisca",
+    "move": "push",
+    "react": {
+     "neto": "sad",
+     "neta": "sad"
+    }
+   }
+  }
+ ]
+}
