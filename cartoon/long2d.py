@@ -529,6 +529,14 @@ class Renderer:
             badge = ch[1] if ch[0] == "?" else f"Nº {ch[0]} · {ch[1]}"
             c.set_source_rgba(0.2, 0.22, 0.32, 0.85); c.rectangle(30, 30, 330, 64); c.fill()
             text(c, badge, 195, 74, fit_size(c, badge, 32, 310), GOLD)
+        ec = self.ep.get("end_card")
+        if ec and t > self.tl[-1]["end"] + 0.6:  # end screen: room for YouTube's end-screen elements (last 5-20 s)
+            pop = back_out(min(1.0, (t - self.tl[-1]["end"] - 0.6) / 0.5))
+            c.save(); c.translate(W / 2, 920); c.scale(pop, pop); c.translate(-W / 2, -920)
+            panel(c, 460, 830, 1460, 830 + 110 + 90 * (len(ec) - 1), 41, alpha=1.0)
+            for j, ln in enumerate(ec):
+                text(c, ln, W / 2, 910 + 90 * j, fit_size(c, ln, 64 if j == 0 else 52, 940), RED if j == 0 else INK)
+            c.restore()
         if cur and not it.get("nocap"):
             caption(c, cur, t, onscreen)
         c.select_font_face("Comic Relief"); c.set_font_size(26); c.set_source_rgba(0.95, 0.92, 0.85, 0.75)
@@ -565,7 +573,7 @@ def sfx_track(tl, total):
     out = np.zeros(n, np.float32)
     rng = np.random.default_rng(7)
     spoken = [(it["start"], it["end"]) for it in tl if it.get("who")]
-    out += MU.bed(total + 0.5, spoken, spoken[-1][1] + 0.3)[:n]
+    out += MU.bed(total + 0.5, spoken, max(spoken[-1][1] + 0.3, total - 1.2))[:n]  # the music plays under the end screen
 
     def add(t0, sig, g):
         s0 = int(t0 * SR); e = min(n, s0 + len(sig))
