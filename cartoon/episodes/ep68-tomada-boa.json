@@ -71,7 +71,11 @@
   {
    "who": "neta",
    "tone": "whining, shouts",
-   "text": "Meu celular tá no VERMELHO!"
+   "text": "Meu celular tá no VERMELHO!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
   },
   {
    "who": "pisca",

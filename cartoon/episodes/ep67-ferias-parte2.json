@@ -68,7 +68,11 @@
    "text": "EU! O lado sem plástico é MEU!",
    "acao": {
     "tipo": "ir_ate",
-    "alvo": "almofada"
+    "alvo": "sofa_l"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neta"
    }
   },
   {
@@ -77,7 +81,11 @@
    "text": "Nada disso! Eu cheguei PRIMEIRO!",
    "acao": {
     "tipo": "ir_ate",
-    "alvo": "almofada"
+    "alvo": "sofa_r"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto"
    }
   },
   {
@@ -98,7 +106,12 @@
   {
    "who": "neta",
    "tone": "mischievously",
-   "text": "Quem ficar com a almofada, fica com o sofá."
+   "text": "Quem ficar com a almofada, fica com o sofá.",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
   },
   {
    "who": "almofada",
@@ -116,6 +129,10 @@
    "acao": {
     "tipo": "apontar",
     "alvo": "vo"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto"
    }
   },
   {

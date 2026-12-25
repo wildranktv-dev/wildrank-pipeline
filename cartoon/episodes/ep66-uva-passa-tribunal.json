@@ -34,14 +34,15 @@
   },
   "neto": {
    "at": "front",
-   "dx": -0.75
+   "dx": -0.45
   },
   "tia": {
-   "at": "r"
+   "at": "r",
+   "dx": 0.55
   },
   "vo": {
    "at": "l",
-   "dx": -0.8
+   "dx": 0.0
   }
  },
  "characters": {
@@ -84,7 +85,12 @@
   {
    "who": "vo",
    "tone": "sweetly, bossy",
-   "text": "Fui EU! Natal sem passa não é Natal!"
+   "text": "Fui EU! Natal sem passa não é Natal!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
   },
   {
    "who": "neto",
@@ -93,6 +99,10 @@
    "acao": {
     "tipo": "apontar",
     "alvo": "vo"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neto"
    }
   },
   {
@@ -147,7 +157,7 @@
     "alvo": "vo"
    },
    "shot": {
-    "cam": "xclose",
+    "cam": "medium",
     "on": "neto",
     "fx": [
      "shake"
@@ -169,12 +179,11 @@
    "tone": "laughs, excited",
    "text": "Tribunal encerrado: culpa da BISAVÓ!",
    "shot": {
-    "cam": "two",
+    "cam": "close",
     "on": "tia",
-    "on2": "neto",
+    "move": "push",
     "react": {
-     "vo": "happy",
-     "neto": "sarcastic"
+     "vo": "happy"
     }
    }
   }
