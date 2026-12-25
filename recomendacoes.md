@@ -82,15 +82,15 @@ a ver" (28 d), feed do Shorts 93,2%, pesquisa 4,6%. Brasil 4,3% dos 28 dias (a j
 | qv06 Hipopótamo vs rinoceronte | fato estranho (a boca de 150°) | 1,0 mil (21 h) | 25,6% | +1 | 1º dia |
 | qv07 Leão vs gorila | provocação (o gorila batuca) | 710 (**5 h**) | 49,6% | **+7** | 1º dia, 58% assistido |
 ### Aplicar já (produção de 25/12 em diante)
-1. **O formato extra "Quem você escolheria?" / humano x animal volta já (está 6 duelos atrasado).** Investigação de hoje: "Escolha 10
+1. **O formato extra "Quem você escolheria?" / humano x animal volta já (está 6 duelos atrasado).** **Aplicado em 25/12** (qv15, aves brasileiras, 28/12 12:02). Investigação de hoje: "Escolha 10
    Animais pra te Defender" 8,3 mi (13x), "Escolha 10 AVES pra te Defender" 372 mil em 5 dias, "Quantos humanos para vencer esses
    animais no cabo de guerra?" 208 mil em 4 dias, "Animais x humano, quem vence?" 557 mil. O qv08 (o nosso único) fica pronto para
    ler em 26/12. Novos temas na fila marcados "insights 24/12" em topics-hootzip.md (aves brasileiras guarda-costas; cabo de guerra só
    com força medida com fonte, nunca número inventado). A produção já reservou 28/12 12:02 para esse formato.
-2. **Ranking das aberturas até agora (só por "continuaram a ver"):** susto de bicho 68% (qv03) > provocação/ameaça 50% (qv07, 1º dia)
+2. **[aplicado em 25/12: qv15 susto com a harpia em ação no 1º quadro; qv16 provocação, sem fato estranho parado]** **Ranking das aberturas até agora (só por "continuaram a ver"):** susto de bicho 68% (qv03) > provocação/ameaça 50% (qv07, 1º dia)
    > o final primeiro 44% (qv05) > fato estranho 26% (qv06) e 21% (qv04 ruge sem ação). Usar o **fato estranho só quando ele é uma ação
    visível no 1º quadro** (o bicho fazendo, não a régua ou o número parado). Continua valendo susto em 1 de cada 2, alternado.
-3. **Par terrestre estrangeiro: a regra (1 em 4) continua, mas o gorila é a exceção em observação.** O qv07 (leão x gorila) começou
+3. **Par terrestre estrangeiro: a regra (1 em 4) continua, mas o gorila é a exceção em observação.** [25/12: nenhum gorila novo, nenhum par estrangeiro] O qv07 (leão x gorila) começou
    como o melhor 1º dia do canal em inscritos (+7 em 5 h, ~10 por mil) e 58% assistido, e a Investigação mostra gorila em alta no Brasil
    ("Shaquille x gorilas" 49x, "Um gorila não tanka cem homens", "Predadores de gorilas"). Não escrever outro gorila antes de ler o
    qv07 com 48 h (26/12); se passar de 40% e 1 mil views, a próxima Insights propõe uma fila do gorila.

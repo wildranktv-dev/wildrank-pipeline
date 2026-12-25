@@ -1068,3 +1068,13 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
 - **Decisão:** 26/12 = três disputas por um objeto concreto visível no 1º quadro: o arroz com passa (desta vez com GENTE: neto x Tia x vó;
   a versão só de objetos, Ceia 7, teve índice 0,98), o sofá (cap. 2 do Arco 2) e a única tomada boa da sala (21:00, `exp: disputa-as-21`,
   a receita do ep60/ventilador). Pares de abertura: neto+Tia, vó+neta, neto+neta (nenhum igual ao anterior).
+
+### Quem Venceria? — produção 2026-12-25 09:34 (decisão)
+Números (hootzip_velocity.csv, 25/12 manhã; só os episódios em português): qv08 Guarda-costas do Pantanal (formato extra) **1.052 views em
+15 h = 69/h, a maior velocidade do canal novo**; qv07 leão x gorila 1.239 em 21 h (59/h); qv06 hipopótamo x rinoceronte 1.081 em 37 h (29/h);
+qv05 orca x tubarão 1.213 em 45 h (27/h); qv03 onça x sucuri 1.118 em 48 h; qv01 onça x jacaré 1.161 em 48 h; qv04 leão x tigre 530 em 48 h;
+qv02 urso-polar x hipopótamo 206 em 48 h. Leitura: dos 8, só os 2 pares estrangeiros "clássicos" sem bicho brasileiro nem gancho novo (qv02, qv04)
+ficaram abaixo de 600 em 48 h. O formato extra (qv08) começou mais rápido que qualquer duelo, confirmando a Investigação do Insights.
+**Decisão:** manter o formato extra em 1 de cada 4 (o próximo depois do qv15 = qv19/qv20) e testar o "Brasil contra o mundo" (qv16) como
+episódio único, sem prometer série antes da leitura de 30/12. Nada de gorila novo antes da leitura de 48 h do qv07 (26/12). Fraco (<100 views em
+48 h): nenhum.
