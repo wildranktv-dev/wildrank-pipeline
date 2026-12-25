@@ -1915,6 +1915,221 @@ def otter(c, x, yb, s, expr, seed, t=0.0, swim=False, stand=0.0, splash=0.0, wal
             shape(c, ell(sx_ + L * 1.15 * math.cos(a), sy_ + L * 1.15 * math.sin(a), 7 * s, 9 * s, 10), (0.82, 0.92, 0.98), 1.5, seed + 60 + j)
 
 
+# ---------- qv15-qv16 (25/12/2026): harpia, ema / avestruz, seriema ----------
+def harpy(c, x, yb, s, expr, seed, t=0.0, wing=0.0, up=0.0, feet=True, crest=0.6):
+    """Harpia / harpy eagle (qv15, 25/12/2026; front view, same body plan as eagle()): slate-grey back and wings, white
+    belly, the black chest band, pale grey head with the forked double crest (crest 0..1 raises it), dark hooked beak,
+    thick yellow legs with HUGE black talons (rear talons ~7.6-10 cm, Peregrine Fund). Beak opens with the voice.
+    expr: proud, smug, scared, laugh, neutral, angry."""
+    col, dark, white, grey, yel = (0.33, 0.35, 0.38), (0.18, 0.19, 0.21), (0.98, 0.97, 0.94), (0.78, 0.79, 0.8), (0.98, 0.78, 0.24)
+    shape(c, smooth([(x - 46 * s, yb - 60 * s), (x + 46 * s, yb - 60 * s), (x + 62 * s, yb + 40 * s), (x, yb + 50 * s), (x - 62 * s, yb + 40 * s)], 4), col, LW, seed)  # tail
+    for k in range(3):
+        line(c, [(x - 54 * s, yb + (0 + 14 * k) * s), (x + 54 * s, yb + (0 + 14 * k) * s)], 3, seed + 1 + k, dark)
+    for side in (-1, 1):
+        if wing > 0.15:
+            _wing(c, x + side * 78 * s, yb - 235 * s, side, wing, s, col, dark, seed + 10 + 8 * side, up)
+    body = smooth([(x - 70 * s, yb - 24 * s), (x - 104 * s, yb - 150 * s), (x - 76 * s, yb - 262 * s), (x + 76 * s, yb - 262 * s), (x + 104 * s, yb - 150 * s), (x + 70 * s, yb - 24 * s), (x, yb)], 6)
+    shape(c, body, white, LW + 0.6, seed + 3)
+    C.soft(c, body, (0.1, 0.1, 0.12), 0.12)
+    band = smooth([(x - 84 * s, yb - 250 * s), (x + 84 * s, yb - 250 * s), (x + 92 * s, yb - 200 * s), (x, yb - 186 * s), (x - 92 * s, yb - 200 * s)], 4)
+    shape(c, band, dark, LW, seed + 4)  # the black chest band
+    for k in range(6):  # leg "trousers" stripes
+        px = x + ((k % 2) * 2 - 1) * 40 * s
+        line(c, smooth([(px - 14 * s, yb - (40 + 22 * (k // 2)) * s), (px, yb - (32 + 22 * (k // 2)) * s), (px + 14 * s, yb - (40 + 22 * (k // 2)) * s)], 3, False), 2.4, seed + 30 + k, grey)
+    if wing <= 0.15:
+        for side in (-1, 1):
+            _wing(c, x + side * 74 * s, yb - 225 * s, side, 0.0, s, col, dark, seed + 10 + 8 * side)
+    if feet:
+        for side in (-1, 1):
+            line(c, [(x + side * 38 * s, yb - 40 * s), (x + side * 40 * s, yb - 2 * s)], 22 * s, seed + 39, INK)
+            line(c, [(x + side * 38 * s, yb - 40 * s), (x + side * 40 * s, yb - 2 * s)], 17 * s, seed + 38, yel)
+            for j in (-1, 0, 1):
+                fx = x + side * 40 * s + j * 20 * s
+                line(c, [(x + side * 40 * s, yb - 6 * s), (fx, yb + 10 * s)], 11 * s, seed + 40 + j, yel)
+                shape(c, smooth([(fx - 7 * s, yb + 6 * s), (fx + 7 * s, yb + 6 * s), (fx + 4 * s, yb + 34 * s), (fx - 2 * s, yb + 40 * s)], 3), INK, 1.4, seed + 46 + j)  # big talons
+    hy = yb - 318 * s
+    cr = 0.3 + 0.7 * max(0.0, min(1.0, crest))
+    for side in (-1, 1):  # forked double crest
+        for j in range(3):
+            bx = x + side * (20 + 10 * j) * s
+            line(c, smooth([(bx, hy - 62 * s), (bx + side * (14 + 8 * j) * s, hy - (62 + 50 * cr + 10 * j) * s), (bx + side * (30 + 8 * j) * s, hy - (70 + 70 * cr) * s)], 3, False), 7 * s + 1, seed + 70 + 3 * side + j, dark)
+    head = smooth([(x - 80 * s, hy + 72 * s), (x, hy + 96 * s), (x + 80 * s, hy + 72 * s), (x + 90 * s, hy), (x + 62 * s, hy - 64 * s), (x, hy - 78 * s), (x - 62 * s, hy - 64 * s), (x - 90 * s, hy)], 5)
+    shape(c, head, grey, LW + 0.6, seed + 50)
+    lid = {"smug": 0.48, "scared": 0.0, "proud": 0.3, "laugh": 0.4, "angry": 0.28}.get(expr, 0.18)
+    look = {"scared": (0.3, -0.4), "smug": (0.5, 0.1)}.get(expr, (0.1, 0.1))
+    for side in (-1, 1):
+        eye(c, x + side * 42 * s, hy - 10 * s, 27 * s, look, lid, side * 0.25 if expr in ("proud", "smug", "angry") else 0, bag=False, skin=grey, seed=seed + 54 + side, lw=LW, pupil=0.24 if expr == "scared" else 0.38)
+        if expr != "scared":
+            line(c, [(x + side * 14 * s, hy - 26 * s), (x + side * 72 * s, hy - 40 * s)], 7 * s + 1, seed + 58 + side, dark)
+    k = _tk()
+    gap = (6 + 34 * k) * s if k else 0
+    by = hy + 12 * s
+    bc = (0.22, 0.22, 0.24)
+    if k:
+        shape(c, smooth([(x - 24 * s, by + 14 * s), (x + 24 * s, by + 14 * s), (x + 18 * s, by + 30 * s + gap), (x - 18 * s, by + 30 * s + gap)], 4), (0.45, 0.12, 0.12), 2.4, seed + 60)
+        shape(c, smooth([(x - 21 * s, by + 22 * s + gap), (x + 21 * s, by + 22 * s + gap), (x + 4 * s, by + 46 * s + gap), (x - 4 * s, by + 46 * s + gap)], 4), bc, LW, seed + 61)
+    shape(c, smooth([(x - 32 * s, by + 8 * s), (x - 16 * s, by - 14 * s), (x + 16 * s, by - 14 * s), (x + 32 * s, by + 8 * s), (x + 18 * s, by + 26 * s), (x + 4 * s, by + (46 if k else 66) * s), (x - 8 * s, by + 30 * s), (x - 22 * s, by + 24 * s)], 5), bc, LW, seed + 62)
+    if expr == "scared":
+        C.sweat(c, x + 108 * s, hy - 40 * s, s, 3, seed + 64)
+
+
+def _bird_leg(c, hx, hy, footx, yb, s, col, w, seed, lift=0.0):
+    """Two-segment bird leg from the hip (hx, hy) to the foot (footx, yb - lift): the 'knee' (ankle) bends backwards."""
+    fy = yb - lift
+    kx, ky = (hx + footx) / 2 - 26 * s, (hy + fy) / 2
+    line(c, [(hx, hy), (kx, ky), (footx, fy)], w + 3, seed, INK)
+    line(c, [(hx, hy), (kx, ky), (footx, fy)], w, seed + 1, col)
+    for a in (-0.25, 0.15, 0.55):
+        line(c, [(footx, fy), (footx + 34 * s * math.cos(a), fy + 10 * s * math.sin(a) + 4 * s)], w * 0.7, seed + 2, col)
+
+
+def _side_beak(c, hx, hy, s, L, col, seed, k, hook=0.0, h=1.0):
+    """Side beak pointing right from (hx, hy): the lower half opens with k (0..1)."""
+    ang = 0.42 * k
+    lower = [(hx, hy + 2 * s), (hx + L * s, hy + 6 * s), (hx, hy + 14 * s * h)]
+    ca, sa = math.cos(ang), math.sin(ang)
+    lower = [(hx + (px - hx) * ca - (py - hy) * sa, hy + (px - hx) * sa + (py - hy) * ca) for px, py in lower]
+    if k > 0.03:
+        shape(c, [(hx, hy), (hx + L * 0.9 * s, hy + 2 * s), lower[1]], (0.55, 0.15, 0.18), 2, seed)
+    shape(c, lower, col, LW, seed + 1)
+    shape(c, smooth([(hx, hy - 14 * s * h), (hx + L * 0.7 * s, hy - 6 * s * h), (hx + L * s, hy + (2 + 10 * hook) * s), (hx, hy + 4 * s)], 3), col, LW, seed + 2)
+
+
+def ratite(c, x, yb, s, expr, seed, t=0.0, walk=False, run=False, kick=0.0, kind="ema"):
+    """Ema / greater rhea (qv15-qv16, 25/12/2026; side view, facing right): grey-brown fluffy body, long grey neck with the
+    darker base, small head, flat grey beak, long grey legs with three toes (the rhea is 1.34-1.70 m tall, ADW).
+    kind="avestruz": the ostrich (qv16), black body with white wing plumes, pinkish-grey bare neck and legs, two toes,
+    taller (~2 m on average, Natural History Museum). walk/run step the legs; kick 0..1 swings the near leg forward and up.
+    Beak opens with the voice (design_b.TALK). expr: calm, smug, proud, angry, scared, happy."""
+    ost = kind == "avestruz"
+    body_c = (0.18, 0.17, 0.17) if ost else (0.62, 0.58, 0.52)
+    neck_c = (0.86, 0.72, 0.7) if ost else (0.7, 0.68, 0.64)
+    leg_c = (0.85, 0.68, 0.66) if ost else (0.6, 0.6, 0.58)
+    tall = 1.3 if ost else 1.0
+    ph = t * (16 if run else 8)
+    bob = (10 if run else 4) * abs(math.sin(ph)) * s if (walk or run) else 0
+    Y = yb - bob
+    hipy = Y - 300 * tall * s
+    sw = (60 if run else 34) * s
+    f1 = sw * math.sin(ph) if (walk or run) else 0
+    _bird_leg(c, x - 10 * s, hipy, x - 20 * s - f1, yb, s, leg_c, 12 * s, seed)  # far leg
+    body = smooth([(x - 150 * s, hipy - 40 * s), (x - 100 * s, hipy - 120 * s), (x + 40 * s, hipy - 140 * s), (x + 130 * s, hipy - 90 * s),
+                   (x + 120 * s, hipy + 10 * s), (x - 20 * s, hipy + 40 * s), (x - 130 * s, hipy + 10 * s)], 6)
+    shape(c, body, body_c, LW + 0.6, seed + 4)
+    C.soft(c, body, (0.05, 0.04, 0.03), 0.18)
+    for j in range(7):  # fluffy feather tips on the back / tail
+        bx = x - 150 * s + j * 30 * s
+        line(c, smooth([(bx, hipy - 60 * s - 10 * math.sin(j) * s), (bx - 16 * s, hipy - 20 * s), (bx - 8 * s, hipy + 10 * s)], 3, False), 3, seed + 5 + j,
+             (0.98, 0.97, 0.94) if ost else (0.48, 0.44, 0.4))
+    if ost:
+        for j in range(4):
+            shape(c, ell(x - 140 * s - 10 * j * s, hipy - 50 * s + 22 * j * s, 34 * s, 16 * s, 12), (0.98, 0.97, 0.94), 2.2, seed + 12 + j)
+    # neck: from the chest up to the head
+    nb = (x + 100 * s, hipy - 80 * s)
+    nh = (x + 150 * s, hipy - 330 * tall * s)
+    neck = smooth([(nb[0] - 34 * s, nb[1]), (nh[0] - 16 * s, nh[1] + 20 * s), (nh[0] + 16 * s, nh[1] + 20 * s), (nb[0] + 40 * s, nb[1] + 20 * s)], 4)
+    shape(c, neck, neck_c, LW, seed + 20)
+    if not ost:  # the rhea's darker neck base
+        shape(c, smooth([(nb[0] - 34 * s, nb[1]), (nb[0] - 20 * s, nb[1] - 70 * s), (nb[0] + 30 * s, nb[1] - 60 * s), (nb[0] + 40 * s, nb[1] + 20 * s)], 3), (0.25, 0.24, 0.24), 2.4, seed + 21)
+    hx, hy = nh
+    shape(c, ell(hx + 6 * s, hy, 40 * s, 32 * s, 18), neck_c, LW, seed + 22)
+    k = _tk()
+    _side_beak(c, hx + 36 * s, hy + 6 * s, s, 48, (0.45, 0.42, 0.4) if ost else (0.5, 0.48, 0.46), seed + 23, k, h=0.9)
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "angry": 0.3, "happy": 0.2}.get(expr, 0.0)
+    eye(c, hx + 10 * s, hy - 8 * s, (19 if ost else 16) * s, (0.5, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.25 if expr == "angry" else 0,
+        bag=False, skin=neck_c, seed=seed + 24, lw=LW, pupil=0.42)
+    if ost:  # long lashes
+        for j in range(3):
+            line(c, [(hx + (2 + 8 * j) * s, hy - 26 * s), (hx + (6 + 10 * j) * s, hy - 36 * s)], 2.2, seed + 25 + j)
+    if expr == "angry":
+        line(c, [(hx - 8 * s, hy - 30 * s), (hx + 30 * s, hy - 20 * s)], 5 * s + 1, seed + 28)
+    if expr == "scared":
+        C.sweat(c, hx + 30 * s, hy - 50 * s, s, 2, seed + 29)
+    # near leg (the kicking one)
+    kk = max(0.0, min(1.0, kick))
+    fx = x + 10 * s + f1 + 190 * s * kk
+    _bird_leg(c, x + 20 * s, hipy, fx, yb, s, leg_c, 14 * s, seed + 30, lift=200 * s * kk)
+    if kk > 0.6:
+        for j in range(3):
+            line(c, [(fx + 40 * s, yb - 200 * s * kk + (j - 1) * 24 * s), (fx + 80 * s, yb - 200 * s * kk + (j - 1) * 34 * s)], 4, seed + 34 + j, (0.6, 0.14, 0.12))
+
+
+def seriema(c, x, yb, s, expr, seed, t=0.0, walk=False, run=False, slam=0.0, call=0.0, prey=False):
+    """Seriema / red-legged seriema (qv15, 25/12/2026; side view, facing right): grey-brown streaky body, long tail, long RED
+    legs, short red beak, the tuft crest standing on the forehead, pale-blue skin around the eye. slam 0..1: the head swings
+    down and the beak hits the ground (it slams prey on hard ground to kill it, Peregrine Fund); prey=True puts a little
+    snake in its beak. call 0..1: head thrown back, beak wide open (its loud yelping call). Beak opens with the voice.
+    expr: calm, smug, proud, angry, scared, happy."""
+    body_c, red, dk = (0.66, 0.6, 0.5), (0.85, 0.2, 0.16), (0.42, 0.36, 0.28)
+    ph = t * (16 if run else 8)
+    bob = (8 if run else 3) * abs(math.sin(ph)) * s if (walk or run) else 0
+    Y = yb - bob
+    hipy = Y - 200 * s
+    sw = (50 if run else 28) * s
+    f1 = sw * math.sin(ph) if (walk or run) else 0
+    _bird_leg(c, x - 4 * s, hipy, x - 10 * s - f1, yb, s, red, 9 * s, seed)
+    shape(c, smooth([(x - 90 * s, hipy - 70 * s), (x - 250 * s, hipy - 40 * s), (x - 250 * s, hipy - 10 * s), (x - 80 * s, hipy - 20 * s)], 3), dk, LW, seed + 3)  # tail
+    for j in range(3):
+        line(c, [(x - (120 + 40 * j) * s, hipy - 52 * s), (x - (128 + 40 * j) * s, hipy - 22 * s)], 3, seed + 60 + j, (0.98, 0.95, 0.85))
+    body = smooth([(x - 100 * s, hipy - 50 * s), (x - 50 * s, hipy - 110 * s), (x + 50 * s, hipy - 110 * s), (x + 90 * s, hipy - 60 * s),
+                   (x + 60 * s, hipy + 10 * s), (x - 60 * s, hipy + 14 * s)], 6)
+    shape(c, body, body_c, LW + 0.6, seed + 4)
+    C.soft(c, body, (0.05, 0.04, 0.03), 0.15)
+    for j in range(8):
+        bx = x - 60 * s + j * 18 * s
+        line(c, [(bx, hipy - 80 * s + 8 * math.sin(j) * s), (bx - 6 * s, hipy - 50 * s)], 2, seed + 5 + j, dk)
+    sl = max(0.0, min(1.0, slam)); cl = max(0.0, min(1.0, call))
+    nb = (x + 70 * s, hipy - 80 * s)
+    hx = x + 130 * s + 80 * s * sl - 40 * s * cl
+    hy = hipy - 210 * s + 380 * s * sl - 20 * s * cl
+    shape(c, smooth([(nb[0] - 26 * s, nb[1]), (hx - 14 * s, hy + 10 * s), (hx + 14 * s, hy + 16 * s), (nb[0] + 30 * s, nb[1] + 14 * s)], 4), body_c, LW, seed + 20)
+    shape(c, ell(hx, hy, 32 * s, 28 * s, 18), body_c, LW, seed + 22)
+    for j in range(5):  # forehead tuft crest
+        a = -2.2 + 0.18 * j - 0.6 * cl
+        line(c, [(hx + 22 * s, hy - 18 * s), (hx + 22 * s + 52 * s * math.cos(a), hy - 18 * s + 52 * s * math.sin(a))], 3.4 * s + 1, seed + 30 + j, dk)
+    shape(c, ell(hx + 6 * s, hy - 6 * s, 18 * s, 15 * s, 14), (0.66, 0.8, 0.9), 2, seed + 23)  # bare blue skin
+    k = max(_tk(), 0.9 * cl)
+    c.save(); c.translate(hx + 26 * s, hy + 4 * s); c.rotate(-0.6 * cl + 0.9 * sl); c.translate(-(hx + 26 * s), -(hy + 4 * s))
+    _side_beak(c, hx + 26 * s, hy + 4 * s, s, 40, red, seed + 24, k, hook=0.5, h=0.9)
+    if prey:  # a little snake hanging from the beak
+        line(c, smooth([(hx + 56 * s, hy + 8 * s), (hx + 70 * s, hy + 40 * s), (hx + 50 * s, hy + 70 * s), (hx + 74 * s, hy + 100 * s)], 4, False), 9 * s + 1, seed + 26, (0.85, 0.3, 0.16))
+    c.restore(); c.new_path()
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "angry": 0.3, "happy": 0.2}.get(expr, 0.0)
+    eye(c, hx + 6 * s, hy - 6 * s, 13 * s, (0.5, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.25 if expr == "angry" else 0,
+        bag=False, skin=(0.66, 0.8, 0.9), seed=seed + 27, lw=LW, pupil=0.45)
+    if expr == "scared":
+        C.sweat(c, hx + 30 * s, hy - 50 * s, s, 2, seed + 28)
+    if cl > 0.4:  # sound arcs of the call
+        for j in range(3):
+            c.new_path(); c.set_source_rgba(0.6, 0.14, 0.12, 0.8); c.set_line_width(5)
+            c.arc(hx + 60 * s, hy - 30 * s, (40 + 30 * j + 20 * ((t * 3) % 1)) * s, -1.6, -0.2); c.stroke()
+    _bird_leg(c, x + 10 * s, hipy, x + 4 * s + f1, yb, s, red, 10 * s, seed + 40)
+
+
+def python_af(c, x, yb, s, expr, seed, **kw):
+    """Píton-africana / African rock python (qv16, 25/12/2026): the boid body of anaconda() with a tan coat and dark brown
+    blotches, so it never reads as the sucuri (Python sebae: 3-5 m, 44-55 kg on average, ADW)."""
+    return anaconda(c, x, yb, s, expr, seed, pal=((0.72, 0.6, 0.4), (0.95, 0.9, 0.76), (0.36, 0.24, 0.14)), **kw)
+
+
+def sheet14(out):
+    """qv15-qv16 (25/12/2026): harpia, ema, avestruz, seriema, píton-africana."""
+    W, H = 2400, 1600
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — harpia, ema, seriema (qv15) + avestruz, píton (qv16)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    items = [(harpy, "proud", {}, None), (harpy, "angry", {"wing": 1.0, "crest": 1.0}, 0.9), (ratite, "proud", {}, 0.8), (ratite, "angry", {"kick": 1.0}, None),
+             (seriema, "calm", {}, 0.8), (seriema, "angry", {"slam": 1.0, "prey": True}, None), (seriema, "happy", {"call": 1.0, "t": 0.3}, None),
+             (ratite, "smug", {"kind": "avestruz"}, 0.8), (ratite, "scared", {"run": True, "t": 0.2}, None), (python_af, "smug", {}, 0.8)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 260 + (k % 5) * 470, 720 + (k // 5) * 760
+        B.TALK = tk
+        fn(c, px, py, 0.8 if fn is not python_af else 0.5, e, 1 + 100 * k, **kw)
+        B.TALK = None
+        label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 50, 18)
+    surf.write_to_png(out)
+
+
 def sheet13(out):
     """Long video 24/12/2026: the new ariranha (giant otter) in its poses."""
     W, H = 2200, 1100
@@ -1971,4 +2186,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
