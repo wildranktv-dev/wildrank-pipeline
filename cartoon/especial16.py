@@ -558,8 +558,11 @@ class Renderer:
             ref = self.ref.get(k0)
             if ref is None:
                 seg = self.env[k0:k1]
-                ref = self.ref[k0] = float(np.percentile(seg, 85)) if len(seg) else 1.0
-            e = float(np.clip((self.env[fi] if fi < len(self.env) else 0.0) / max(ref, 0.05), 0, 1.2))
+                seg = seg[seg > 0.02] if (seg > 0.02).sum() > 5 else seg
+                # 26/12/2026 QA: with the 85th percentile the v3 lines (pauses, whispers) left the mouth almost shut
+                # (e ~0.3); the median of the voiced frames makes every syllable open the mouth wide and close again
+                ref = self.ref[k0] = float(np.percentile(seg, 55)) if len(seg) else 1.0
+            e = float(np.clip((self.env[fi] if fi < len(self.env) else 0.0) / max(ref, 0.03), 0, 1.2))
         elif cur is not None:
             e = 0.8 if (t * 7) % 1 < 0.55 else 0.0
         CUR = (cur["who"] if cur else None, e)
@@ -717,7 +720,7 @@ class Renderer:
             g_ = cairo.RadialGradient(0, 0, 0, 0, 0, rs); g_.add_color_stop_rgba(0, 0.1, 0.07, 0.05, 0.3); g_.add_color_stop_rgba(1, 0.1, 0.07, 0.05, 0)
             c.set_source(g_); c.arc(0, 0, rs, 0, 7); c.fill(); c.restore()
         spk, lvl = CUR
-        D.TALK = min(1.0, lvl * 1.15) if (n == spk and lvl > 0.12) else None
+        D.TALK = min(1.0, lvl * 1.4) if (n == spk and lvl > 0.1) else None
         lean += 0.015 * math.sin(t * 2.2 + X)
         c.save(); c.translate(x, yb); c.rotate(lean + rot)
         if D.TALK:
