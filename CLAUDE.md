@@ -18,8 +18,8 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > Shorts levam ao longo (PONTE SHORTS -> LONGO); (5) quem já viu todos os Shorts tem que ter motivo para ver o longo: se o roteiro
 > conta algo que um Short já contou, reescrever; (6) Quem Venceria?: o longo também é história nova (ex.: torneio, expedição ou
 > investigação do Corujão e do Zeca com reviravoltas), nunca repete roteiro, cena ou fala de um Short; fatos podem repetir com
-> fonte, a cena não. Aplicado em 25/12/2026: o longo "A Ceia da Vó — o arco completo" (Shorts + pontes) ficou PRIVADO (o dono pediu
-> para apagar; excluir de vez só com a confirmação dele) e o longo "Natal na casa da vó" de 27/12 (Shorts + pontes) virou RASCUNHO
+> fonte, a cena não. Aplicado em 25/12/2026: o longo "A Ceia da Vó — o arco completo" (Shorts + pontes) foi EXCLUÍDO de vez no Studio
+> em 25/12/2026 18:29 (o dono confirmou com "sim") e o longo "Natal na casa da vó" de 27/12 (Shorts + pontes) virou RASCUNHO
 > no Metricool (post uuid 591704065165052451); no lugar, um ESPECIAL NOVO "A Ceia da Vó" (a noite da ceia, história inédita, animação 16:9) no
 > sábado 26/12 19:30 (escolha do dono, "caprichado"). A seção HISTÓRICO guarda a regra antiga de coletânea.
 
