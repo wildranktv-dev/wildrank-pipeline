@@ -51,7 +51,11 @@ jobs:
           echo "SLUG=$slug" >> "$GITHUB_ENV"; echo "TAG=${{ github.event.inputs.release }}" >> "$GITHUB_ENV"
           mkdir -p aud
           af="${{ github.event.inputs.audio_from }}"
-          if [ -n "$af" ]; then
+          if [ "${af#repo:}" != "$af" ]; then
+            # 25/12/2026: audio already paid, edited offline (e.g. lines cut) and committed at <path>_timeline.json /
+            # <path>_mix.wav, because sessions cannot upload release assets. Never pays TTS.
+            p="${af#repo:}"; cp "${p}_timeline.json" aud/${slug}_timeline.json; cp "${p}_mix.wav" aud/${slug}_mix.wav
+          elif [ -n "$af" ]; then
             gh release download "${af%%/*}" -p "${af#*/}_timeline.json" -p "${af#*/}_mix.wav" -D aud
             if [ "${af#*/}" != "$slug" ]; then mv aud/${af#*/}_timeline.json aud/${slug}_timeline.json; mv aud/${af#*/}_mix.wav aud/${slug}_mix.wav; fi
           else
