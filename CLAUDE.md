@@ -20,8 +20,8 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > investigação do Corujão e do Zeca com reviravoltas), nunca repete roteiro, cena ou fala de um Short; fatos podem repetir com
 > fonte, a cena não. Aplicado em 25/12/2026: o longo "A Ceia da Vó — o arco completo" (Shorts + pontes) ficou PRIVADO (o dono pediu
 > para apagar; excluir de vez só com a confirmação dele) e o longo "Natal na casa da vó" de 27/12 (Shorts + pontes) virou RASCUNHO
-> no Metricool (post uuid 591704065165052451); no lugar, um ESPECIAL NOVO "A Ceia da Vó" (a noite da ceia, história inédita) em
-> 27/12 16:00. A seção HISTÓRICO guarda a regra antiga de coletânea.
+> no Metricool (post uuid 591704065165052451); no lugar, um ESPECIAL NOVO "A Ceia da Vó" (a noite da ceia, história inédita, animação 16:9) no
+> sábado 26/12 19:30 (escolha do dono, "caprichado"). A seção HISTÓRICO guarda a regra antiga de coletânea.
 
 > **TUDO PARA DECIDIR VEM PARA A CONVERSA PRINCIPAL (dono, 24/12/2026 15:27: "quando todas as tarefas rodarem, aqui seja o
 > resumo de tudo para eu decidir tudo nessa conversa"):** a conversa principal do dono (a sessão do "Resumo diário dos canais",
