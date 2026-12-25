@@ -1054,3 +1054,17 @@ arredondadas ("1,2 mil"). O Studio não mostra "porcentagem média assistida" ne
   gorila em alta, curiosidades da onça (laranja 11x; não ataca gente 20x).
 - **Decisão:** formato extra já (28/12 12:02); fato estranho só quando é ação no 1º quadro; gorila em observação até a leitura de 48 h do
   qv07 (26/12) antes de mudar a regra do par estrangeiro; fórmula de título continua 1 em 4.
+
+## Geladeira da Vó — 2026-12-25 (produção: ep66–68 para 26/12)
+- Números (geladeira_velocity 03:30 + Metricool YTEV01): inscritos 169 -> **186** (+17 em 1 dia, novo recorde diário). O ep60 (papel de
+  presente, neta x neto pelo MESMO objeto) tem 5.235 views em 15,4 h: no ritmo de ser o 2º ou 3º maior do canal em 24 h (ventilador 8.888,
+  sacola 4.906). Topo do índice 48 h continua: ventilador 10,4, sacola 6,3, bolo 1,4, pisca-pisca 1,33 — todos com gente/objeto da casa
+  inteira em disputa. Fundo: esconderijo 0,59, "senta aí" 0,63, pão de ontem 0,68, novela/liquidificador 0,76.
+  Sem 48 h (pistas): foto 1.565 (idx 24 h 0,95), Ceia 12 refeita 1.694 (0,99), Vó Raiz x Moderna 1 1.171 (0,77, parada), Ceia 13 1.293
+  em 9,5 h, pudim 1.193 em 6,5 h.
+- `exp: dois-na-disputa` — leitura parcial: dos 7 casos, o ep60 (dois netos + um objeto) é o único muito acima da mediana; Tia x vó
+  ("senta aí") e netos x bilhete (esconderijo) ficaram no fundo. O que separa não é "duas pessoas", é **um objeto físico disputado no
+  1º quadro** (ventilador, sacola, presente). Mantido aberto até ler ep58–62 com 48 h (26/12).
+- **Decisão:** 26/12 = três disputas por um objeto concreto visível no 1º quadro: o arroz com passa (desta vez com GENTE: neto x Tia x vó;
+  a versão só de objetos, Ceia 7, teve índice 0,98), o sofá (cap. 2 do Arco 2) e a única tomada boa da sala (21:00, `exp: disputa-as-21`,
+  a receita do ep60/ventilador). Pares de abertura: neto+Tia, vó+neta, neto+neta (nenhum igual ao anterior).
