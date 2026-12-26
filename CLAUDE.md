@@ -5,6 +5,14 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **GELADEIRA NO CLIMA DE ANO NOVO (dono, 26/12/2026 18:41: "no vídeo longo e nos Shorts do canal da vó precisa entrar no clima
+> de ano novo [...] lembrando que um nunca copia o outro"):** de 29/12 a 01/01 todo avulso das 12:00 e 21:00 é de virada/Ano Novo
+> (fila "Semana do Réveillon" em topics-geladeira.md, cada um com um detalhe só dele no campo "detalhes"); os capítulos das 18:00
+> (Férias, partes 5–8) já passam pela virada; a "Vó Raiz x Vó Moderna" parte 2 (qua 30/12 21:00) é de Ano Novo; o ESPECIAL longo de
+> quinta 31/12 16:00 é uma história NOVA da noite da virada na casa da vó (mistério, investigação, 2+ reviravoltas, contagem
+> regressiva e "Feliz Ano Novo" no clímax) que não usa nenhuma premissa, piada ou detalhe dos Shorts da semana (lista no
+> topics-geladeira.md "Vídeo longo semanal"). Títulos e descrições com as palavras buscadas ("ano novo", "réveillon", "virada").
+
 > **DECISÃO DO DONO 26/12/2026 18:34 (dia e horário dos vídeos longos):** hoje, sáb 26/12, saem os dois longos: Quem Venceria?
 > "Os 5 animais que fazem a onça-pintada fugir" (qvl01, tirado do rascunho) às 19:00 e o especial da Geladeira "A Ceia da Vó" às
 > 19:30. A partir desta semana, como padrão (teste de 4 semanas, a revisão semanal compara views em 48 h, CTR e horas assistidas):

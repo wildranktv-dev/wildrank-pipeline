@@ -185,12 +185,21 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 > 24 h). Mediana em 48 h: "Quando..." 6.167 (n = 2) x capítulos 1.787 x "POV:" avulsos 1.361. Título "Quando..." é o padrão de todo avulso.
 - [x] Faltam três horas pra ceia: quem mexeu no pudim da vó? (ep62-pudim-antes-da-meia-noite; 24/12 21:00, no horário real da história; cozinha; neta x neto e o Pudim; final: revelacao — a colher está no bolso do avental da vó; exp: dois-na-disputa, quadro-que-se-explica)
 
-### Semana do Réveillon (26–31/12; avulsos 12:00 e 21:00, título "Quando..."; verdades de toda família brasileira, piadas e personagens nossos)
+### Semana do Réveillon (dono 26/12/2026: 28/12 a 01/01 o canal entra no clima de Ano Novo; avulsos 12:00 e 21:00, título variado; verdades de toda família brasileira, piadas e personagens nossos)
+> Dono, 26/12/2026 18:41: "o vídeo longo e os Shorts do canal da vó precisam entrar no clima de ano novo [...] lembrando que um
+> nunca copia o outro". De 29/12 a 01/01 TODO avulso (12:00 e 21:00) é de virada/Ano Novo, cada um com um detalhe só dele
+> (campo "detalhes": lentilha, uvas, romã, branco, promessas, fogos, relógio... nunca o mesmo em 2 episódios e nunca o detalhe
+> que o especial de 31/12 usa); os capítulos das 18:00 (Férias, partes 5–8) já passam pela virada; a "Vó Raiz x Vó Moderna"
+> parte 2 (quarta 30/12 21:00) também é de Ano Novo (simpatias da vó raiz x o jeito da vó moderna, sem humilhar ninguém).
 - [ ] Quando a vó põe lentilha em tudo na virada "pra dar dinheiro" (verdade; cozinha; personagem novo Lentilha, desenho v2; o Arroz da Ceia volta reclamando da companhia; final: inversao_papeis)
 - [ ] Quando dá meia-noite e ninguém consegue comer as 12 uvas a tempo (verdade; sala; Uva-passa da parte 7 jura que já foi uva; contagem regressiva na tela; final: plano_falha)
 - [ ] Quando a vó guarda a semente de romã na carteira e esquece onde guardou a carteira (verdade; sala; personagem novo Romã; final: revelacao)
 - [ ] Quando a sobra da ceia dura até o Ano Novo (verdade; geladeira; o Peru volta em pedaços cada vez menores, um por dia; personagens do Arco 1; final: confissao)
 - [ ] Quando a vó manda todo mundo vestir branco e o neto só tem a camiseta do time (verdade; sala; neto x vó; sem marca nem time real na tela; final: virada_interna)
+- [ ] Quando a vó escreve as metas do ano novo na porta da geladeira e cada morador lê a sua (verdade; geladeira; o Ímã segura a lista e escolhe o que esconder; final: confissao; detalhe: lista de metas)
+- [ ] Quando os fogos começam e cada um se esconde num lugar da casa (verdade; sala + geladeira; o Ovo debaixo da almofada, a vó dormindo; sem assustar bicho de verdade; final: revelacao; detalhe: fogos)
+- [ ] Quando é dia 1º, todo mundo acorda meio-dia e a vó já fez o almoço com a sobra da virada (verdade; cozinha; neto x neta disputando o último pedaço; final: inversao_papeis; detalhe: sobra da virada)
+- [ ] Quando a família discute quem vai abraçar a vó primeiro à meia-noite (verdade; sala; neta x neto x Tia; contagem na tela; final: plano_falha; detalhe: abraço da meia-noite)
 
 ### Insights 21/12/2026 (Studio > Investigação; demanda provada no nicho, só a premissa; piadas e personagens nossos)
 > Prioridade para os avulsos de 26/12 em diante. Abrir com DOIS personagens já em disputa (recomendacoes.md, itens 1 e 2).
@@ -211,7 +220,7 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [ ] Parte 2 — 30/12: a virada (lentilha e romã x lista de metas no celular)
 - [ ] Parte 3 — 06/01: a geladeira (pote de sorvete com feijão x tudo etiquetado)
 - [ ] Parte 4 — 13/01: o neto doente (chá e canja x aplicativo e delivery)
-## Vídeo longo semanal (domingo 16:00, 8–15 min) — aprovado 21/12/2026
+## Vídeo longo semanal (QUINTA 16:00 desde 26/12/2026; antes domingo; 8–15 min) — aprovado 21/12/2026
 - [x] 25/12 (especial, sexta) A Ceia da Vó completa — SUBSTITUÍDA (dono 25/12: nunca coletânea de Shorts; o longo de coletânea foi excluído)
 - [x] **26/12 sábado 19:30 — ESPECIAL NOVO "A Ceia da Vó: o peru sumiu uma hora antes da meia-noite (especial de Natal)"** — feito 25/12/2026: história inédita (a noite da ceia: o peru some às 23:00, a neta detetive, suspeitos Pudim/neto/Tia/Frangão, trilha de molho, reviravolta 1 = o peru saiu andando sozinho, reviravolta 2 = foi buscar a toalha bordada do 1º Natal da vó com o vô no guarda-roupa, meia-noite com todos dando Feliz Natal; termina levando à parte 13). 8:38, 1920x1080 desenhado em 16:9 (`cartoon/especial16.py`), roteiro `cartoon/especial/build_ceia.py`, release `especial-ceia-da-vo`, Metricool id 486080624. Nenhum trecho de Short.
 - [x] 27/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas" — feito 25/12/2026: release `natal-na-casa-da-vo` (10:48, 10 avulsos de Natal + 11 cenas novas), Metricool 27/12 16:00 (id 485550427). Usados: ep52, ep47, ep50, ep55, ep58, ep59, ep62, ep60, ep63, ep66 (não entram em outro longo).
@@ -220,8 +229,15 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
   > Revisor 26/12/2026: esse post virou RASCUNHO em 25/12 (regra do dono de 18:16, coletânea com trechos de Shorts) e 27/12 16:00
   > fica SEM longo (decisão do dono 25/12 23:41); não reagendar. A lista "Usados" acima não vale mais como trava: longo nunca usa
   > trecho de Short.
-- [ ] 03/01 domingo 16:00 — próximo ESPECIAL NOVO (16:9, `cartoon/especial16.py`), feito pela tarefa de sexta 01/01: história inédita
-  das "Férias na casa da vó" que os capítulos diários não mostram (mistério, investigação, 2+ reviravoltas); zero trechos de Shorts.
+- [ ] **QUINTA 31/12 16:00 — ESPECIAL NOVO DE ANO NOVO** (dono 26/12/2026: longos da Geladeira passam a ser quinta 16:00 e este entra
+  no clima da virada), feito pela tarefa de terça 29/12 com `cartoon/especial16.py`: a noite da virada na casa da vó, uma história
+  inédita com mistério, investigação e 2+ reviravoltas, família e geladeira juntas, contagem regressiva no clímax e todos dando
+  "Feliz Ano Novo". Ideia de partida (a tarefa pode trocar se tiver uma melhor): faltando uma hora para a meia-noite, ninguém sabe a
+  hora certa — o relógio da cozinha, o celular da vó e a TV mostram horas diferentes e alguém mexeu num deles; os netos investigam
+  para a família não perder a virada. NUNCA repetir um Short: nada da parte 7 (todos dormem menos o Ovo) nem de avulso da semana
+  (12 uvas, lentilha, romã, roupa branca, metas na geladeira, fogos escondendo, abraço da meia-noite); esses ficam para os Shorts.
+  Callbacks como lembrança são bem-vindos (as Férias, a Ceia). Zero trechos de Shorts.
+- [x] 03/01 domingo 16:00 — CANCELADO (dono 26/12/2026: longo da Geladeira passa para quinta 16:00; o desta semana é o de 31/12).
 
 > 22/12/2026: ep57–59 (2D v2) ocupam 23/12 18:00 (ep57, Ceia parte 12), 12:00 (ep58) e 21:00 (ep59, Vó Raiz x Vó Moderna parte 1). Slots vazios; nenhum 3D agendado. 2 de 3 fora da geladeira (sala, cozinha).
 
