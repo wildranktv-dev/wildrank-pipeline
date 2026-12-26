@@ -5,6 +5,14 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **DECISÃO DO DONO 25/12/2026 23:41 ("pode seguir com as recomendações", resumo das 20:40):** (1) o 1º longo do Quem Venceria?
+> ("Os 5 animais que fazem a onça-pintada fugir", qvl01) virou RASCUNHO no Metricool (uuid 3952217320030225297; formato antigo:
+> lista, repete casos e falas de Shorts, Zeca perdendo); o 1º especial no formato novo (história nova + SEM FÓRMULA) sai no
+> sábado 02/01/2027 16:00, feito pela tarefa semanal de quinta 31/12; (2) os DOIS agentes de Insights podem, no Studio, subir o
+> "Testar e comparar" das 3 miniaturas e pôr o longo como "Vídeo relacionado" dos Shorts novos no dia em que um longo sair
+> (prompts atualizados; nada mais muda no Studio); (3) domingo 27/12 16:00 fica SEM longo na Geladeira (o especial "A Ceia da Vó"
+> sai sáb 26/12 19:30); o próximo especial novo da Geladeira é domingo 03/01/2027 16:00.
+
 > **QUEM VENCERIA? SEM FÓRMULA E COM CURIOSIDADE (dono, 25/12/2026 23:36: "o canal dos animais está ficando muito repetitivo [...]
 > sempre sabemos que o Zeca aposta em quem perde e perde o lanche [...] precisamos deixar o público com curiosidade [...] ainda
 > não saltamos o vídeo de views para mais de 1000, o YouTube não está recomendando"):** a análise de 25/12: 13 dos 14 duelos em
