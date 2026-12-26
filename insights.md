@@ -1137,3 +1137,12 @@ com bicho em ação, não com a resposta.
 - **Decisão:** a regra da 1ª fala passa de "posse" para "cobrança por objeto" (posse, CADÊ ou QUEM, palavra variada); capítulos do Arco 2
   abrem com prazo/ameaça concreta; Vó Raiz x Vó Moderna parte 2 abre com o neto cobrando as duas vós. Teste de miniaturas do especial:
   27/12 (o vídeo só sobe às 19:30 de hoje).
+
+## 2026-12-26 17:30 — Quem Venceria?: 7ª leitura do Studio (agente de Insights)
+- Canal 48 inscritos (+5 no dia, o melhor do canal novo); Brasil 20,7% dos 28 dias (17,8% ontem). Teto mantido: qv08 1.184 em 48 h, qv09 ~1,06 mil.
+- Tempo por view sobe a cada episódio: qv08 ~11 s (38,6% continuaram) → qv09 ~12 s (46,8%) → qv10 ~17 s (49,5%) → qv11 ~22 s e 66% assistido (53,6%, 5 h).
+  O qv11 juntou abertura de susto em ação (só os olhos no rio) com título-mistério ("Um deles não era do jacaré") e final que volta ao começo.
+- Pesquisa: qv09 (bichos no começo do título) 6% das views; qv08 (sem bicho no começo) 0%.
+- **Decisão:** título-mistério do qv11 vira modelo do campo "curiosidade" (no máx. 1 em 3, nunca 2 seguidos), com o bicho nas primeiras palavras;
+  formato extra só abre com bicho em ação (qv08 fraco; comparar com qv15 em 30/12); 3 temas novos da Investigação na fila ("qual é o bicho?"
+  cobra-coral, "dentista" do tubarão, mito do mato em silêncio). Previsões qv09/qv10 > 55% fechadas: erraram (46,8% e 49,5%).

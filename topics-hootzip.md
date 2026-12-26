@@ -140,7 +140,10 @@ tema, nunca a piada. Conferir cada fato com fonte antes de escrever. "Fatos em h
 - [x] Urso-de-kodiak vs tigre-siberiano — insights — qv09, 25/12 12:00 (nunca se encontram; o primo urso-pardo da Rússia, sim: Panthera)
 - [x] Orca vs cachalote — insights — qv12, 26/12 18:00 (1º em "orca vs"; Pitman et al. 2001)
 - [ ] Tigre, leão ou onça: quem você chamaria? — insights 22/12 ("Tigre, leão ou onça: qual é o mais perigoso?" 2,9 mi, 37x) — formato "Quem você escolheria?"; dia sem outro episódio de onça
-- [ ] Formigas vs cobra — insights 22/12 ("Até as cobras têm medo de formiga" 1,6 mi, 18x): formiga-de-correição ou lava-pés; o pequeno vence o grande, com fonte
+- [ ] Cobra-coral verdadeira ou falsa: qual é qual? — insights 26/12 ("Cobra-papagaio: uma é inofensiva e a outra é mortal. Você sabe diferenciar?" >100x, 125 mil) — formato "qual é o bicho?", bicho brasileiro; mensagem de segurança "não toque em nenhuma" (Instituto Butantan), nunca ensinar a manusear
+- [ ] O tubarão tem um "dentista" na boca? — insights 26/12 ("O tubarão tem um DENTISTA dentro da boca" 1,3 mi, 67x) — formato curiosidade de um bicho só (bodião/peixe-limpador e tubarão), com fonte
+- [ ] Quando o mato fica em silêncio, a onça está perto? — insights 26/12 (>100x, 600 mil) — formato mito ou verdade, Pantanal, com fonte; onça no máximo 1 por dia
+- [ ] Formigas vs cobra — insights 22/12 (sobe: segue em alta em 26/12) ("Até as cobras têm medo de formiga" 1,6 mi, 18x): formiga-de-correição ou lava-pés; o pequeno vence o grande, com fonte
 - [ ] Bando de jacarés vs crocodilo — insights 22/12 ("20 jacarés contra um crocodilo" 1,6 mi, >100x): só tamanho/força, sem violência gráfica
 - [ ] Humano vs onça: por que a onça quase nunca ataca gente? — insights 22/12 (497 mil, 20x) — formato extra, com fonte
 - Fora: onça vs pitbull/cachorro (sofrimento de animal doméstico; ver recomendacoes.md)

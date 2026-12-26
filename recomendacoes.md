@@ -66,59 +66,53 @@ Especial "A Ceia da Vó" (Metricool, hoje 19:30): ainda não está no Studio às
   Moderna" (quarta 21:00), longo semanal domingo 16:00, ponte Shorts -> longo, miniatura em teste.
 
 
-## Quem Venceria? — leitura do Studio 25/12/2026, 17:25 (6ª leitura, agente de Insights)
-Canal: **43 inscritos** (42 ontem); 28 dias (27/11–24/12) 34,3 mil views, 185,0 h, +42; 48 h 4.842 views. Origem (28 d): sugeridos 49%,
-navegação/feed 42%, página do canal 2%. **Brasil já é 17,8% dos 28 dias (ontem 4,3%)** e 74–94% de cada episódio novo; nos episódios
-em português o grupo principal é **mulheres de 25–44** (o canal todo, ainda com o público antigo, é 72,5% homens).
-| Episódio | Abertura | Views | Continuaram a ver | Horas assistidas | Inscritos | Leitura |
+## Quem Venceria? — leitura do Studio 26/12/2026, 17:30 (7ª leitura, agente de Insights)
+Canal: **48 inscritos** (43 ontem: +5, o melhor dia do canal novo); 28 dias (28/11–25/12) 35,7 mil views, 188,9 h, +42; 48 h 4.714 views.
+Shorts (28 d): feed 93,5%, pesquisa 4,4%; "continuaram a ver" 41,4% no canal todo (meta ≥ 55%). **Brasil = 20,7% dos 28 dias** (17,8% ontem,
+4,3% em 24/12) e 67–95% de cada episódio novo. Sem longo hoje (qvl01 virou rascunho por decisão do dono de 25/12 23:41): nada a fazer no 3b.
+| Episódio | Abertura / título | Views | Continuaram a ver | Horas (s por view) | Inscritos | Leitura |
 |---|---|---|---|---|---|---|
-| qv05 Orca vs tubarão | o final primeiro | 1,2 mil (77 h) | 43,7% | 4,4 h | +3 | fechado |
-| qv06 Hipopótamo vs rinoceronte | fato estranho parado | 1,1 mil (45 h) | 25,9% | 3,2 h | +1 | fechado |
-| qv07 Leão vs gorila | provocação (gorila batuca) | **1.250 em 48 h** | **53,6%** | **10,4 h** | **+10** | fechado: o melhor do canal novo |
-| qv08 Guarda-costas (formato extra) | o final primeiro | 1,1 mil (23 h) | 39,1% | 3,4 h | +1 | 1º dia |
-| qv09 Kodiak vs tigre | fato estranho EM AÇÃO (o kodiak de pé na régua) | **961 em 5 h** | 45,7% | 3,2 h | +3 | 1º dia, começo mais rápido do canal |
-**Teto de ~1,1–1,25 mil:** os 6 episódios de 22–24/12 pararam todos entre 1,1 e 1,25 mil views, qualquer que fosse a nota. O feed testa um
-lote e para. O que separa um episódio do outro não é o total, é o tempo assistido e os inscritos: o qv07 teve 3x as horas dos outros
-(~30 s por view contra 10–13 s) e a curva de retenção passa de 100% (gente reassistindo).
-### Aplicar já (produção de 26/12 em diante; dentro das regras atuais)
-1. **O final do qv07 é o modelo de "reassistir":** a última fala devolve para a 1ª cena (o gorila provocou o leão na abertura e fica com
-   o lanche no fim; "nem teve briga e eu perdi"). Em cada duelo novo, a última fala ou o último quadro **liga com a 1ª cena** (o mesmo
-   bicho, o mesmo objeto, a mesma provocação respondida), sem repetir o tipo de final dos 2 episódios anteriores (TÍTULOS E FORMATO).
-   Medir pela linha "Horas assistidas" desta tabela, não só por "continuaram a ver". [aplicado em 26/12: qv17 fecha com a orca "jantar SERVIDO" -> "CANCELADO"; qv18 com o Zeca devolvendo o cronômetro]
-2. **Gorila liberado como tema (qv07 passou nas duas marcas: 53,6% e 1.250 em 48 h; +10 inscritos, ~8 por mil).** Fila "insights 25/12"
-   em topics-hootzip.md: "Quantas pessoas para vencer um gorila no cabo de guerra?" sobe para o topo do formato extra (só força medida
-   com fonte) e "Gorila vs urso-pardo" entra nos duelos. **O par terrestre estrangeiro continua no máximo 1 em 4** (regra aprovada pelo
-   dono); o gorila conta nesse limite.
-3. **Fato estranho só quando é AÇÃO no 1º quadro, confirmado:** qv09 (o kodiak se levanta ao lado da régua) 45,7% contra 25,9% (qv06,
-   boca aberta parada) e 20,5% (qv04). Susto continua em 1 de cada 2, alternado. [aplicado em 26/12: qv17 susto em ação (a orca sobe da água), qv18 fato estranho em ação (a capivara entra no rio com o cronômetro)]
-4. **Formato extra: começa rápido, mas converte pouco** (qv08: 39,1%, +1 inscrito; abriu com "o final primeiro"). Manter 1 em 4, e o
-   próximo formato extra abre com um bicho EM AÇÃO na cara do Zeca (susto ou ameaça), não com a resposta. O qv15 (28/12) já abre com
-   susto: comparar com o qv08 em 30/12.
-5. **Nomes buscados nas primeiras palavras do título:** o qv09 recebeu 14% das views da última hora pela pesquisa ("urso-de-kodiak vs
-   tigre-siberiano" abre o título). Continuar pondo os dois bichos no começo do título (sem a fórmula exata "quem venceria?", que segue no
-   máximo 1 em 4). [aplicado em 26/12: "orca" e "capivara" nas primeiras palavras dos títulos do qv17/qv18; nenhum com a fórmula]
-6. **Investigação de hoje (só tema, nunca a piada de outro canal):** "O único animal que faz a ONÇA fugir" 2 mi (73x) confirma o tema do
-   longo de amanhã; "TIGRE, LEÃO ou ONÇA: qual é o mais perigoso?" 2,9 mi (37x) segue no topo da fila do formato extra (dia sem outra
-   onça); "Os únicos 3 animais que fazem as ORCAS fugirem" 264 mil (29x) confirma "O que faz a orca desistir?" [aplicado em 26/12: qv17, 29/12 12:02]; "Por que a onça é
-   laranja" 322 mil (11x). Nada de tema novo de fora das filas.
-7. Playlists "Onça-pintada: quem vence a onça?" e "Duelos no mar" continuam esperando uma sessão com Chrome que possa editar.
-   Horários 12:02 e 18:02: não mexer (o mapa de horários do Studio ainda não tem dados).
-#### Continuam valendo (de 22–24/12)
-- Abertura por bicho em todos os duelos (**aplicado** em todos desde o qv03). Prioridade a bicho brasileiro e ao mar com a orca.
-- Duelo de 45–55 s (a duração manda). Onça no máximo 1 por dia e nunca em 2 seguidos; nunca onça x pitbull/cachorro.
-- Fala ao público no máximo 1 em 3. Fórmula "A vs B: quem venceria?" no máximo 1 em 4.
-- [aplicado em 25/12] Formato extra em 28/12 12:02 (qv15); fato estranho só com ação (qv15/qv16 sem fato parado); nenhum gorila antes de 26/12.
+| qv07 Leão vs gorila | provocação | 1.250 em 48 h | 53,6% | 10,4 h (~30 s) | +10 | fechado: referência |
+| qv08 Guarda-costas (extra) | o final primeiro | **1.184 em 48 h** | 38,6% | 3,6 h (~11 s) | +1 | fechado: teto, converte pouco |
+| qv09 Kodiak vs tigre | fato estranho em ação; nomes no título | 1.061 (29 h) | 46,8% | 3,6 h (~12 s) | +4 | pesquisa 6% das views |
+| qv10 Tamanduá vs onça | ameaça; título-pergunta "por que" | 900 (23 h) | 49,5% | 4,2 h (~17 s) | +3 | começo lento, retenção melhor |
+| qv11 Sucuri vs jacaré | susto (só olhos no rio); **título-mistério** | 1,0 mil (5 h) | **53,6%** | **6,2 h (~22 s)**, 66% assistido | +3 | 1º dia: o mais forte desde o qv07 |
+**O teto continua** (qv08 fechou 1.184 em 48 h; qv09 parou em ~1,06 mil). O que melhora episódio a episódio é o tempo por view (11 → 12 → 17 → 22 s)
+e "continuaram a ver" (38,6 → 46,8 → 49,5 → 53,6%): a abertura em ação e o título que abre um mistério estão funcionando, e as regras SEM
+FÓRMULA (qv17/qv18, 29/12) vão nessa direção.
+### Aplicar já (produção de 27/12 em diante; dentro das regras atuais)
+1. **Título-mistério como o do qv11** ("Dois pares de olhos no rio. Um deles não era do jacaré": 53,6% e ~22 s por view em 5 h): um detalhe
+   concreto + uma lacuna que só o vídeo fecha. Serve de modelo para o campo `"curiosidade"` (bloco SEM FÓRMULA), sem virar fórmula: no máximo
+   1 em 3 títulos com essa estrutura e nunca 2 seguidos (TÍTULOS E FORMATO item 3); o vídeo tem de responder a pergunta (honestidade).
+2. **Nomes buscados nas primeiras palavras do título continuam** (qv09: 6% das views pela pesquisa em 48 h, o maior do canal; o qv08, sem
+   nome de bicho no começo, teve 0%). Dá para juntar com o item 1: o bicho no começo e o mistério depois. [continua de 25/12]
+3. **Formato extra: abrir com bicho em ação, nunca com a resposta** — qv08 fechou em 38,6% e +1 inscrito, o mais fraco dos últimos 5.
+   Comparar com o qv15 (abre com susto) em 30/12. Se o qv15 também ficar abaixo de 45%, o formato extra vira pergunta ao dono.
+4. **Temas novos da Investigação de hoje (só o tema; a cena e a piada são nossas, com fonte)**, entram em topics-hootzip.md como "insights 26/12":
+   - "Cobra-coral verdadeira ou falsa: qual é qual?" (formato **"qual é o bicho?"**, bicho brasileiro) — "Cobra-papagaio: uma é inofensiva e a
+     outra é mortal. Você sabe diferenciar?" >100x, 125 mil. Segurança: nunca ensinar a pegar/identificar para manusear; a mensagem é "não toque
+     em nenhuma" (Instituto Butantan).
+   - "O tubarão tem um 'dentista' na boca?" (formato **curiosidade de um bicho só**: peixe-limpador/bodião-limpador e tubarão) — 1,3 mi, 67x.
+   - "Quando o mato fica em silêncio, a onça está perto?" (formato **mito ou verdade**, Pantanal) — >100x, 600 mil. Só com fonte; respeitar
+     onça no máximo 1 por dia.
+   - Sobe na fila: "Formigas vs cobra" (o vídeo-fonte segue em alta, 1,6 mi, 18x).
+5. **Final que volta ao começo** (item 1 de 25/12) continua: o qv11 fecha com o jacaré de folga pegando o lanche que a sucuri recusou. [aplicado em 26/12 no qv17/qv18]
+6. Horários 12:02 e 18:02: não mexer (o mapa "Horas a que os seus visitantes estão no YouTube" ainda sem dados). Playlists "Onça-pintada: quem
+   vence a onça?" e "Duelos no mar" continuam esperando uma sessão com Chrome que possa editar.
+#### Continuam valendo (de 22–25/12)
+- Abertura por bicho em ação em todos os episódios; susto em 1 de cada 2, alternado. Prioridade a bicho brasileiro e ao mar com a orca.
+- Gorila liberado (fila "insights 25/12"), dentro de 1 par terrestre estrangeiro em 4. Duelo de 45–55 s (a duração manda).
+- Onça no máximo 1 por dia e nunca em 2 seguidos; nunca onça x pitbull/cachorro. Fala ao público (inclui "escolhe-o-publico") no máximo 1 em 3.
+  Fórmula "A vs B: quem venceria?" no máximo 1 em 4.
 ### Previsões registradas
-- Fechadas hoje: qv07 abaixo de 30% → **errou** (53,6%); qv08 acima de 1 mil em 48 h → **acertou** (1,1 mil em 23 h).
-- Abertas: qv09 abaixo de 30% → **deve errar** (45,7% em 5 h; ler 27/12). qv09/qv10 acima de 55% assistido (27/12). qv11 acima de 55% (28/12).
-  Novas: nenhum dos qv09–qv12 passa de 2 mil em 48 h (o teto de ~1,2 mil continua) — ler 28/12; o longo qvl01 passa de 4% de CTR nos
-  primeiros 3 dias (29/12).
+- Fechadas hoje: qv09 abaixo de 30% → **errou** (46,8%). qv09/qv10 acima de 55% → **erraram** (46,8% e 49,5%).
+- Abertas: qv11 acima de 55% (28/12; está em 53,6% com 5 h). Nenhum dos qv09–qv12 passa de 2 mil em 48 h (28/12). qv17 ou qv18 passa de
+  1,25 mil e de 55% (31/12). O longo qvl01 saiu da agenda: a previsão de CTR passa para o 1º especial novo (02/01/2027; ler 05/01).
 ### Para o dono decidir
-1. **Teste das 3 miniaturas e "Vídeo relacionado" do 1º longo (sáb 26/12 16:00).** O CLAUDE.md manda o agente de Insights do canal subir
-   o "Testar e comparar" (thumbs B e C) e pôr o longo como "Vídeo relacionado" dos Shorts novos quando a tarefa do longo não tem Chrome;
-   o prompt deste agente diz "só leitura no Studio". O vídeo só existe no YouTube a partir de amanhã 16:00, e o Insights do QV roda às
-   17:17. **Recomendo:** autorizar o agente de Insights do QV a fazer só essas duas coisas no Studio (mesmo pedido da Geladeira hoje).
-   **Se não responder:** o longo sobe só com a miniatura A e sem a ponte dos Shorts até alguém fazer à mão.
+- Nada pendente. (O item de 25/12 — miniaturas em teste e "Vídeo relacionado" pelo agente de Insights — foi aprovado em 25/12 23:41.)
+### Aprovados pelo dono (25/12/2026 23:41, "pode seguir com as recomendações")
+- O agente de Insights do QV pode, no Studio, subir o "Testar e comparar" das 3 miniaturas e pôr o longo como "Vídeo relacionado" dos Shorts
+  novos no dia em que um longo sair (nada mais muda no Studio). 1º especial no formato novo: sábado 02/01/2027 16:00.
 ### Aprovados pelo dono (23/12/2026, "siga as recomendações")
 - **Bichos pré-históricos: no máximo 1 em cada 7 episódios** (regra no topo do CLAUDE.md, 23/12). 1º: "Titanoboa vs sucuri de hoje",
   fila "Pré-históricos" em topics-hootzip.md. Evidência: Megalodon 1,3 mi (15x), Livyatan 1,5 mi (24x), Titanoboa 1,4 mi, "dinossauro
