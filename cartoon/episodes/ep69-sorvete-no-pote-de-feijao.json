@@ -162,9 +162,8 @@
    "tone": "sweetly, mischievously",
    "text": "O sorvete é seu, filha. Mas o pote tem MEU nome.",
    "acao": {
-    "tipo": "levar",
-    "quem": "pote",
-    "por": "vo"
+    "tipo": "ir_ate",
+    "alvo": "pote"
    },
    "shot": {
     "cam": "close",

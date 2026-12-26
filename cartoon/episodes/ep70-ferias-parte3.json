@@ -19,7 +19,7 @@
  ],
  "callback": "parte 2: a vó ficou com o sofá e avisou que 'de noite a casa faz barulho'; o Ventilador da briga dos netos (ep46)",
  "card": {
-  "text": "AMANHÃ: TÁ BOM DE COMIDA?"
+  "text": "AMANHÃ: COMIDA!"
  },
  "cast": {
   "neta": {
@@ -70,7 +70,7 @@
    "tone": "whispers, offended",
    "text": "Não sou EU! Tá vindo do SOFÁ!",
    "shot": {
-    "cam": "close",
+    "cam": "medium",
     "on": "neto"
    }
   },
@@ -167,8 +167,11 @@
    "tone": "gasps, laughs",
    "text": "O bicho... era a VÓ roncando!",
    "shot": {
-    "cam": "close",
+    "cam": "medium",
     "on": "neto"
+   },
+   "acao": {
+    "tipo": "aparecer"
    }
   },
   {

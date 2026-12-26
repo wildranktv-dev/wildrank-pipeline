@@ -27,7 +27,7 @@
   },
   "celular": {
    "at": "c",
-   "size": 0.62
+   "size": 0.75
   }
  },
  "characters": {
@@ -93,9 +93,15 @@
    "who": "vo",
    "tone": "shouts, angry",
    "text": "Apaga NADA! Cada flor é de uma comadre!",
-   "acao": {
-    "tipo": "ameacar",
-    "alvo": "neto"
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "neto": "scared"
+    }
    }
   },
   {
