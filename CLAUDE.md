@@ -5,6 +5,25 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **QUEM VENCERIA? SEM FÓRMULA E COM CURIOSIDADE (dono, 25/12/2026 23:36: "o canal dos animais está ficando muito repetitivo [...]
+> sempre sabemos que o Zeca aposta em quem perde e perde o lanche [...] precisamos deixar o público com curiosidade [...] ainda
+> não saltamos o vídeo de views para mais de 1000, o YouTube não está recomendando"):** a análise de 25/12: 13 dos 14 duelos em
+> português têm a piada do lanche do Zeca e a maioria termina nele perdendo; todos os duelos param em ~1.000–1.250 views (o YouTube
+> mostra a um grupo de teste nas primeiras 24 h e não amplia: de 24 h para 48 h quase nada cresce) e só ~41% continuam a ver no 1º
+> segundo (meta ≥ 55%). Regras novas para TODO episódio do canal (Shorts e longo): (1) **o Zeca não é mais "o que sempre aposta
+> errado"**: continua zoeiro, mas o papel dele muda a cada episódio (campo `"zeca"`: aposta-perde, aposta-ganha, sem-aposta,
+> sabe-o-fato, erra-o-corujao, escolhe-o-publico); "aposta-perde" no máximo 1 em cada 4 e nunca 2 seguidos; piada de lanche no
+> máximo 1 em cada 5; às vezes o Zeca acerta e o Corujão é quem se surpreende; (2) **curiosidade primeiro** (campo
+> `"curiosidade"`): a 1ª ou 2ª fala abre uma pergunta ou mistério concreto ("Qual bicho de 3 kg faz a onça mudar de caminho?",
+> "Por que o tubarão some por meses?") que só se responde nos últimos segundos; nada de anunciar o vencedor cedo; o fim volta ao
+> começo (loop) para quem quer rever; (3) **fato que ninguém espera** no centro de cada episódio (número real com fonte na tela),
+> não só "quem é mais forte"; (4) **formatos alternados** de verdade: duelo, "Quem você escolheria?", "Brasil contra o mundo",
+> mito ou verdade, "qual é o bicho?" (adivinhação), recorde/curiosidade de um bicho só, nunca o mesmo formato + papel do Zeca em 2
+> seguidos; (5) **engajamento honesto**: a pergunta ao público é uma escolha real com motivo ("Qual desses você nunca tinha
+> ouvido falar?"), nunca a mesma frase-modelo; (6) `cartoon/duel_variety_check.py` dá FAIL nisso tudo: nunca renderizar FAIL
+> (qv13 e qv14, já renderizados e agendados para 27/12, foram feitos antes e ficam como estão). O vídeo longo segue o bloco de
+> 25/12 18:16 (história nova com investigação e reviravoltas) e também estas regras.
+
 > **VÍDEO LONGO = EPISÓDIO ESPECIAL NOVO, NUNCA TRECHOS DOS SHORTS (dono, 25/12/2026 18:16, os DOIS canais):** "nunca use no
 > vídeo longo trechos dos Shorts, que seja um episódio especial que complemente os Shorts [...] eu já tinha visto todos os Shorts
 > e, por já saber o que ia acontecer, não quis mais ver o vídeo longo". Regras para TODO vídeo longo, de qualquer canal:
