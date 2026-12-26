@@ -360,6 +360,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Capa do canal e descrição trocadas no YouTube Studio (desenho 2D com a vó, o ovo, o pote, a neta, o tomate e o neto).
 - Primeiros números do 2D: controle remoto 2.568 views em 12 h; Ceia parte 1 1.322 em 6 h; neto 1.038 em 3 h.
 
+- 26/12/2026 (Geladeira, produção): ep69–71 agendados para 27/12 (12:00 pote de sorvete com "FEIJÃO" na tampa; 18:00 Férias na Casa da Vó, parte 3, o ronco no sofá; 21:00 o celular da vó cheio de flores de bom dia). Inscritos 186 -> 203 (+17 em 1 dia, 2º recorde seguido). Experimento "dois na disputa" fechado: o que sobe é objeto disputado no 1º quadro + 1ª fala reclamando a posse (papel de presente idx 4,2 em 24 h; Ceia 13 coxa 1,18) — vira regra. Aprendizado de QA: a ação "levar" cobre o rosto de quem fala com o objeto em close; usar "ir_ate" quando quem leva tem a fala.
+
 ## Passo a passo (versão atual do modelo — atualizar quando algo for comprovado)
 1. Escolher um nicho de rankings com demanda permanente e conteúdo verificável (animais; periféricos com afiliados).
 2. Montar a produção automatizada: roteiro pesquisado com fontes → narração por IA → imagens licenciadas → render no
