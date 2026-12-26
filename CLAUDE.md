@@ -5,6 +5,15 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **DECISÃO DO DONO 26/12/2026 18:34 (dia e horário dos vídeos longos):** hoje, sáb 26/12, saem os dois longos: Quem Venceria?
+> "Os 5 animais que fazem a onça-pintada fugir" (qvl01, tirado do rascunho) às 19:00 e o especial da Geladeira "A Ceia da Vó" às
+> 19:30. A partir desta semana, como padrão (teste de 4 semanas, a revisão semanal compara views em 48 h, CTR e horas assistidas):
+> **Quem Venceria? toda QUARTA às 16:00** (tarefa semanal roda na segunda) e **Geladeira toda QUINTA às 16:00** (tarefa roda na
+> terça). Motivo: estudos de 2026 discordam sobre o dia, mas o índice de atividade do nosso público no Metricool é maior de quarta a
+> sexta (fim de semana ≈ metade) e o pico é às 16:00 todos os dias. Primeiros: QV quarta 30/12 16:00, Geladeira quinta 31/12 16:00.
+> Onde outra regra disser "sábado 16:00" (QV) ou "domingo 16:00" (Geladeira) para o longo, leia quarta e quinta. O sáb 02/01 e o
+> dom 03/01 deixam de ter longo.
+
 > **DECISÃO DO DONO 25/12/2026 23:41 ("pode seguir com as recomendações", resumo das 20:40):** (1) o 1º longo do Quem Venceria?
 > ("Os 5 animais que fazem a onça-pintada fugir", qvl01) virou RASCUNHO no Metricool (uuid 3952217320030225297; formato antigo:
 > lista, repete casos e falas de Shorts, Zeca perdendo); o 1º especial no formato novo (história nova + SEM FÓRMULA) sai no
