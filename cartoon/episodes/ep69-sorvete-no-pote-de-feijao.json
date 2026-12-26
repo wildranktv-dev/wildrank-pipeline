@@ -1,0 +1,192 @@
+{
+ "slug": "ep69-sorvete-no-pote-de-feijao",
+ "title": "\"Esse pote tem meu NOME!\": a Tia escondeu sorvete no pote de feijão",
+ "arc": "avulso",
+ "ending": "loop",
+ "scene": "cozinha",
+ "star": "pote",
+ "detalhes": [
+  "pote de sorvete",
+  "etiqueta escrita feijão",
+  "sorvete escondido",
+  "nome no pote"
+ ],
+ "primeiro_quadro": "cozinha: a Tia e a neta dos dois lados da mesa, as duas de olho no pote de sorvete em cima da mesa",
+ "thesis": [
+  "TODA FAMÍLIA TEM",
+  "UM POTE ASSIM:"
+ ],
+ "callback": "o Pote de sorvete com feijão (veterano da geladeira) pela primeira vez cheio de sorvete de verdade; a Tia da Ceia volta escondendo coisa",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "pote": {
+   "at": "sobre_mesa",
+   "dx": 0.1,
+   "size": 0.5
+  },
+  "tia": {
+   "at": "r",
+   "dx": 0.55
+  },
+  "neta": {
+   "at": "front",
+   "dx": -0.45
+  },
+  "vo": {
+   "at": "l"
+  }
+ },
+ "characters": {
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "pote": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "tia",
+   "tone": "shouts, angry",
+   "text": "Larga! Esse pote tem meu NOME!",
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, mischievously",
+   "text": "Tá escrito FEIJÃO, Tia!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pote"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... hoje eu tô cheio de SORVETE.",
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, excited",
+   "text": "Sorvete?! No pote de FEIJÃO?",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "whispers, nervous",
+   "text": "Fui eu. Escrevi feijão pra ninguém pegar.",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, offended",
+   "text": "Escondeu sorvete da gente?! TIA!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "tia"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "laughs, excited",
+   "text": "Primeira vez na vida que eu sou de VERDADE!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, bossy",
+   "text": "Que briga é essa no meu pote?",
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "whining",
+   "text": "Vó, o sorvete é MEU!",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, mischievously",
+   "text": "O sorvete é seu, filha. Mas o pote tem MEU nome.",
+   "acao": {
+    "tipo": "levar",
+    "quem": "pote",
+    "por": "vo"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push",
+    "react": {
+     "tia": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "crying, dramatically",
+   "text": "Até o POTE é da vó?!",
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ]
+}

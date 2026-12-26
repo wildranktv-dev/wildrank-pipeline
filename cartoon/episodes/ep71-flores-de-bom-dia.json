@@ -1,0 +1,173 @@
+{
+ "slug": "ep71-flores-de-bom-dia",
+ "title": "Quantas flores de bom dia cabem no celular da vó?",
+ "arc": "avulso",
+ "ending": "virada_interna",
+ "scene": "quarto",
+ "star": "celular",
+ "detalhes": [
+  "flores de bom dia",
+  "celular cheio",
+  "joguinho",
+  "lixinho"
+ ],
+ "primeiro_quadro": "quarto da vó: o neto já com a mão no celular, a vó sentada na beira da cama esticando o braço",
+ "thesis": [
+  "TODO CELULAR DE VÓ",
+  "É ASSIM:"
+ ],
+ "callback": "o Celular da foto de Natal (ep58) e do carregador sumido (ep40); as férias dos netos na casa da vó",
+ "publico": "o Celular pergunta a quem assiste, no fim, se no celular da vó dele ainda cabe flor (opinião; sem pedido de curtida)",
+ "cast": {
+  "vo": {
+   "at": "l"
+  },
+  "neto": {
+   "at": "r"
+  },
+  "celular": {
+   "at": "c",
+   "size": 0.62
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "Esse celular agora é MEU, vó!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "celular"
+   },
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "gasps, offended",
+   "text": "Larga! Aí tem minhas FLORES de bom dia!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whining, exhausted",
+   "text": "Três mil flores de bom dia... eu tô CHEIO!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "mischievously",
+   "text": "Então eu apago umas flores e baixo meu joguinho.",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, angry",
+   "text": "Apaga NADA! Cada flor é de uma comadre!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "gasps, panicking",
+   "text": "Ele tá indo no LIXINHO! Socorro!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "Pronto! Apaguei a flor da dona Cida!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whispers, sarcastic",
+   "text": "Apagou a flor... e eu apaguei o seu JOGO.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "crying, dramatically",
+   "text": "O meu JOGO! Nããão!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sweetly",
+   "text": "Viu? Até o celular é time da vó.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whispers, mischievously",
+   "text": "E no celular da sua vó... ainda cabe flor?",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "slug": "ep70-ferias-parte3",
+ "title": "Um ronco no sofá da vó acordou os netos de madrugada | Férias na Casa da Vó, parte 3",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 3,
+ "ending": "revelacao",
+ "scene": "sala",
+ "star": "ventilador",
+ "detalhes": [
+  "ronco",
+  "ventilador no três",
+  "bicho no sofá",
+  "madrugada"
+ ],
+ "primeiro_quadro": "sala de madrugada, janela com estrela: a neta e o neto de pijama agachados no chão, o ventilador ao lado, o sofá ao fundo",
+ "thesis": [
+  "NA CASA DA VÓ,",
+  "DE MADRUGADA:"
+ ],
+ "callback": "parte 2: a vó ficou com o sofá e avisou que 'de noite a casa faz barulho'; o Ventilador da briga dos netos (ep46)",
+ "card": {
+  "text": "AMANHÃ: TÁ BOM DE COMIDA?"
+ },
+ "cast": {
+  "neta": {
+   "at": "floor_l"
+  },
+  "neto": {
+   "at": "floor_c"
+  },
+  "ventilador": {
+   "at": "floor_r",
+   "size": 0.68,
+   "dz": -0.3
+  },
+  "vo": {
+   "at": "sofa_c"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "ventilador": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "whispers, scared",
+   "text": "Para de RONCAR, menino!",
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, offended",
+   "text": "Não sou EU! Tá vindo do SOFÁ!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "nervous",
+   "text": "Nem olha pra mim. Eu faço vuuu... não faço RONC.",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "curious, scared",
+   "text": "Então tem um BICHO no sofá da vó?",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, scared",
+   "text": "Um BICHO?! Me esconde!",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "ventilador"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "panicking",
+   "text": "Atrás de mim NÃO! Eu sou magrinho!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "mischievously",
+   "text": "Liga ele no TRÊS. O vento espanta o bicho.",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "ventilador"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "shouts, dramatically",
+   "text": "No TRÊS?! Eu nunca fui no três!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "fx": [
+     "shake",
+     "whoosh"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, grumpy",
+   "text": "Quem ligou vento no meu COCHILO?!",
+   "acao": {
+    "tipo": "entrar",
+    "de": "direita"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ],
+    "react": {
+     "neto": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, laughs",
+   "text": "O bicho... era a VÓ roncando!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Ronco de vó é alarme. Já que acordaram... bora COMER.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  }
+ ]
+}
