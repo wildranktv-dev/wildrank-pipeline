@@ -1125,3 +1125,15 @@ com bicho em ação, não com a resposta.
   Zeca fazendo o quiz (o Corujão erra 2 palpites), no mar com a orca (prioridade das recomendações); qv18 = "mito ou verdade" com
   bicho brasileiro (capivara) e cronômetro na tela. Medir em 31/12: views em 24 h x 48 h (algum passa do teto?) e "continuaram a ver"
   (meta ≥ 55%), comparando com qv09–qv16 (formato antigo).
+
+## 2026-12-26 16:55 — Geladeira: 7ª leitura do Studio (agente de Insights)
+- Canal: 208 inscritos (+16 desde ontem), 48 h 14.940 views, "continuaram a ver" 60,6% (28 d), 99,4% público novo, mulheres 35–44.
+- Por episódio: ep64 Férias parte 1 3,9 mil / **72,9%** (recorde) / +11 em 23 h; ep60 presente 6,6 mil / 71,1% / +25 (53 h); ep61 Ceia 13
+  1,8 mil / 68,4%; ep66 uva-passa 1,2 mil / 68,1% (5 h); ep62 pudim 1,2 mil / 57,4%; ep65 nomes 2,0 mil / 54,1%; ep63 pavê 1,3 mil / 48,7%.
+- Achado: os 4 de 68–73% abrem COBRANDO alguém por um objeto nomeado (posse "é MEU", sumiço "CADÊ as malas?", culpa "QUEM botou
+  passa?"); os 3 abaixo de 58% não (queixa, oferta, vó errando nomes). Os inscritos vêm quase todos dos 2 melhores (36 de 56).
+- Investigação: "Mãe Nutella X Mãe Raiz (Parte 3)" 551 mil (35x) = demanda para "Vó Raiz x Vó Moderna"; "Deixando a criança na casa da
+  vó" 6,2 mi (7x) = tema do Arco 2.
+- **Decisão:** a regra da 1ª fala passa de "posse" para "cobrança por objeto" (posse, CADÊ ou QUEM, palavra variada); capítulos do Arco 2
+  abrem com prazo/ameaça concreta; Vó Raiz x Vó Moderna parte 2 abre com o neto cobrando as duas vós. Teste de miniaturas do especial:
+  27/12 (o vídeo só sobe às 19:30 de hoje).
