@@ -2,3 +2,5 @@
 # Usado por metrics/geladeira_views.py para o episódio entrar em geladeira_velocity.csv.
 # ep55-presente-guarda-roupa (título trocado no Metricool pelo Caça-falhas em 21/12/2026)
 Os netos acharam o esconderijo dos presentes da vó. Só tinha um bilhete
+# ep67-ferias-parte2 (título encurtado no Metricool para caber em 100 com #shorts; Supervisor 26/12/2026)
+Dois netos, um sofá e uma almofada que não vira travesseiro | Férias na Casa da Vó, parte 2
