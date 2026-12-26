@@ -89,22 +89,22 @@ lote e para. O que separa um episódio do outro não é o total, é o tempo assi
 1. **O final do qv07 é o modelo de "reassistir":** a última fala devolve para a 1ª cena (o gorila provocou o leão na abertura e fica com
    o lanche no fim; "nem teve briga e eu perdi"). Em cada duelo novo, a última fala ou o último quadro **liga com a 1ª cena** (o mesmo
    bicho, o mesmo objeto, a mesma provocação respondida), sem repetir o tipo de final dos 2 episódios anteriores (TÍTULOS E FORMATO).
-   Medir pela linha "Horas assistidas" desta tabela, não só por "continuaram a ver".
+   Medir pela linha "Horas assistidas" desta tabela, não só por "continuaram a ver". [aplicado em 26/12: qv17 fecha com a orca "jantar SERVIDO" -> "CANCELADO"; qv18 com o Zeca devolvendo o cronômetro]
 2. **Gorila liberado como tema (qv07 passou nas duas marcas: 53,6% e 1.250 em 48 h; +10 inscritos, ~8 por mil).** Fila "insights 25/12"
    em topics-hootzip.md: "Quantas pessoas para vencer um gorila no cabo de guerra?" sobe para o topo do formato extra (só força medida
    com fonte) e "Gorila vs urso-pardo" entra nos duelos. **O par terrestre estrangeiro continua no máximo 1 em 4** (regra aprovada pelo
    dono); o gorila conta nesse limite.
 3. **Fato estranho só quando é AÇÃO no 1º quadro, confirmado:** qv09 (o kodiak se levanta ao lado da régua) 45,7% contra 25,9% (qv06,
-   boca aberta parada) e 20,5% (qv04). Susto continua em 1 de cada 2, alternado.
+   boca aberta parada) e 20,5% (qv04). Susto continua em 1 de cada 2, alternado. [aplicado em 26/12: qv17 susto em ação (a orca sobe da água), qv18 fato estranho em ação (a capivara entra no rio com o cronômetro)]
 4. **Formato extra: começa rápido, mas converte pouco** (qv08: 39,1%, +1 inscrito; abriu com "o final primeiro"). Manter 1 em 4, e o
    próximo formato extra abre com um bicho EM AÇÃO na cara do Zeca (susto ou ameaça), não com a resposta. O qv15 (28/12) já abre com
    susto: comparar com o qv08 em 30/12.
 5. **Nomes buscados nas primeiras palavras do título:** o qv09 recebeu 14% das views da última hora pela pesquisa ("urso-de-kodiak vs
    tigre-siberiano" abre o título). Continuar pondo os dois bichos no começo do título (sem a fórmula exata "quem venceria?", que segue no
-   máximo 1 em 4).
+   máximo 1 em 4). [aplicado em 26/12: "orca" e "capivara" nas primeiras palavras dos títulos do qv17/qv18; nenhum com a fórmula]
 6. **Investigação de hoje (só tema, nunca a piada de outro canal):** "O único animal que faz a ONÇA fugir" 2 mi (73x) confirma o tema do
    longo de amanhã; "TIGRE, LEÃO ou ONÇA: qual é o mais perigoso?" 2,9 mi (37x) segue no topo da fila do formato extra (dia sem outra
-   onça); "Os únicos 3 animais que fazem as ORCAS fugirem" 264 mil (29x) confirma "O que faz a orca desistir?"; "Por que a onça é
+   onça); "Os únicos 3 animais que fazem as ORCAS fugirem" 264 mil (29x) confirma "O que faz a orca desistir?" [aplicado em 26/12: qv17, 29/12 12:02]; "Por que a onça é
    laranja" 322 mil (11x). Nada de tema novo de fora das filas.
 7. Playlists "Onça-pintada: quem vence a onça?" e "Duelos no mar" continuam esperando uma sessão com Chrome que possa editar.
    Horários 12:02 e 18:02: não mexer (o mapa de horários do Studio ainda não tem dados).

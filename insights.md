@@ -1112,3 +1112,16 @@ com bicho em ação, não com a resposta.
   (Tia x neta, pote na mesa), "Para de RONCAR, menino!" (neta x neto, susto engraçado no capítulo da noite, recomendação 10) e "Esse
   celular agora é MEU, vó!" (neto x vó, celular cheio de flores de bom dia). Título com frase gritada entre aspas só no das 12:00
   (1 de 3). Fala ao público só no das 21:00 (o Celular, 1 em 3).
+
+## 2026-12-26 — Quem Venceria? (produção)
+- hootzip_velocity (manhã de 26/12): qv07 leão x gorila 1.266 em 45 h (24 h: 1.243); qv08 Guarda-costas 1.151 em 39 h (24 h: 1.098);
+  qv09 kodiak 1.026 em 21 h; qv10 tamanduá x onça **316 em 15 h** (o começo mais lento desde o qv04). Nenhum episódio cresce depois
+  de 24 h: o teto de ~1,0–1,25 mil continua (de 24 h para 48 h, +2% a +4%).
+- O qv10 é o único caso abaixo do ritmo: título em pergunta longa, abertura de ameaça parada (o tamanduá de pé) e sem fato no 1º
+  quadro. Hipótese, não prova: sem ação no 1º segundo e sem pergunta curta na tela, o teste de 24 h nem começou bem. Ler com o Studio
+  ("continuaram a ver") no Insights de hoje.
+- **Decisão:** os dois episódios de hoje são os primeiros 100% nas regras SEM FÓRMULA (25/12 23:36) e testam o que o dono pediu:
+  curiosidade na tela no 1º quadro (pergunta curta e grande), resposta só no fim e loop na última fala. qv17 = "qual é o bicho?" com o
+  Zeca fazendo o quiz (o Corujão erra 2 palpites), no mar com a orca (prioridade das recomendações); qv18 = "mito ou verdade" com
+  bicho brasileiro (capivara) e cronômetro na tela. Medir em 31/12: views em 24 h x 48 h (algum passa do teto?) e "continuaram a ver"
+  (meta ≥ 55%), comparando com qv09–qv16 (formato antigo).

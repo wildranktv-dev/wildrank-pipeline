@@ -9,7 +9,7 @@
  "zeca": "sabe-o-fato",
  "curiosidade": "Quem faz a orca desistir de caçar a foca? (resposta só no fim: a jubarte)",
  "opening": "susto",
- "note": "Quem Venceria? #17 (29/12/2026 12:02). 1º episódio nas regras SEM FÓRMULA (dono 25/12 23:36): formato 'qual é o bicho?', o Zeca faz o quiz e sabe o fato, o Corujão erra 2 palpites. Abre com susto (a orca sobe na frente da foca, pergunta grande na tela; qv16 abriu com provocação). Desenhos novos: jubarte e foca-de-weddell (sheet15). Final: revelação do quiz; a orca fecha o loop ('jantar SERVIDO' -> 'CANCELADO'). Sem onça (a onça está no qv16 e no qv18 não), sem lanche, sem aposta, sem fala ao público. Fila 'O que faz a orca desistir?' (insights 23/12 e 25/12).",
+ "note": "Quem Venceria? #17 (29/12/2026 12:02). 1º episódio nas regras SEM FÓRMULA (dono 25/12 23:36): formato 'qual é o bicho?', o Zeca faz o quiz e sabe o fato, o Corujão erra 2 palpites. Abre com susto (a orca sobe na frente da foca, pergunta grande na tela; qv16 abriu com provocação). Desenhos novos: jubarte e foca-de-weddell (sheet15). Final: revelação do quiz; a orca fecha o loop ('jantar SERVIDO' -> 'CANCELADO'). Sem onça (a onça está no qv16 e no qv18 não), sem lanche, sem aposta, sem fala ao público. Fila 'O que faz a orca desistir?' (insights 23/12 e 25/12). 26/12: 1º render com 58,7 s (fala até 55,7 s + cartão); cortada do áudio já pago a fala do Corujão 'Zeca, como você sabia?' (−2,45 s) e end_at 54,0 -> ~54,8 s, sem pagar voz (audio_from=repo:).",
  "exp": [
   "abertura-bicho",
   "duelo-curto",
@@ -105,12 +105,6 @@
    "text_pt": "Ei, orca! Larga essa FOCA."
   },
   {
-   "who": "hoot",
-   "tone": "impressed, curious",
-   "text": "Zeca, como você sabia?",
-   "text_pt": "Zeca, como você sabia?"
-  },
-  {
    "who": "zip",
    "tone": "proud, cheerfully",
    "text": "No Brasil tem mais de trinta e cinco mil jubartes. Eu durmo ouvindo elas cantar!",
@@ -135,5 +129,6 @@
   "orca": "ORCA",
   "seal": "FOCA",
   "humpback": "JUBARTE"
- }
+ },
+ "end_at": 54.0
 }

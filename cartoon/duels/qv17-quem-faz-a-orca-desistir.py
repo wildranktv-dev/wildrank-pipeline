@@ -160,7 +160,6 @@ CFG = {
         {"k": "play", "hab": "ocean", "fn": s_clue3, "card": 3, "card_at": 0.45},
         {"k": "hoot", "moods": ["dramatic", "excited"], "shake": 6},
         {"k": "play", "fn": s_reveal, "shake": 8},
-        {"k": "wide", "moods": ["curious", "excited"]},
         {"k": "play", "hab": "ocean", "fn": s_song, "card": 4, "card_at": 0.3},
         {"k": "play", "fn": s_end},
     ],
