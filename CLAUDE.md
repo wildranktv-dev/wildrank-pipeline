@@ -75,6 +75,24 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > 45–55 s com ~100–105 palavras (a duração manda) e os pré-históricos (bloco de 23/12); os prompts do Caça-falhas e do
 > Supervisor conferem o status dos posts já publicados. "Brasil contra o mundo" = 28/12 18:02.
 
+> **REVISOR DE REGRAS 26/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Episódios do QV feitos antes de 25/12 23:36 ficam como estão:** qv11 a qv16 (agendados até 28/12 18:02) não têm os
+> campos `"zeca"` e `"curiosidade"`, então `cartoon/duel_variety_check.py` dá FAIL neles (conferido em qv15 e qv16). Isso é
+> esperado: a checagem vale para roteiros NOVOS, antes de pagar voz. Nunca refazer voz nem re-renderizar um episódio já
+> agendado só para passar na checagem (regra "nunca pagar TTS duas vezes"); trocar um deles só com o "sim" do dono. Para a
+> contagem de "aposta-perde" e da piada de lanche, o script infere o papel dos episódios antigos pelo texto.
+> (2) **"escolhe-o-publico" conta como a fala ao público** (PÚBLICO NA HISTÓRIA e TÍTULOS E FORMATO item 5: no máximo 1 em
+> cada 3 episódios). **O loop do fim** (bloco SEM FÓRMULA, item 2) é só a última fala ligando ao começo: o TIPO de final
+> (veredito, reviravolta, quiz, "nunca se encontram", rodada por rodada, desempate) continua mudando, nunca igual a um dos 2
+> anteriores.
+> (3) **Título ≤ 100 caracteres CONTANDO o " #shorts"** (lição do Caça-falhas de 25/12: um título de 103 ia falhar no
+> upload). Capítulo de arco da Geladeira gasta 39 caracteres com " | Férias na Casa da Vó, parte N #shorts": a parte livre
+> fica com ~60. Quem agenda confere o comprimento final antes do createScheduledPost.
+> (4) **metrics/events.csv:** o nº 89 saiu duas vezes em 25/12; não renumerar (o arquivo só recebe linhas novas). O próximo
+> evento é sempre o MAIOR `n` existente + 1.
+> (5) **Mensagens ao dono:** quando o prompt de uma tarefa ainda disser "termine com um relatório via SendUserMessage", vale o
+> bloco de 24/12 15:27 (mensagem direta só para falha CRÍTICA; o resto vai no relatório e no resumo das 20:40).
+
 > **REVISOR DE REGRAS 25/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Créditos da ElevenLabs (lição de 24/12, quando zeraram às 10:28):** o dono recarrega à mão e NÃO quer recarga automática
 > ("Auto top up"); o plano renova todo dia 27. Toda tarefa que gera voz anota no relatório o saldo quando o log mostrar (ou
@@ -165,7 +183,7 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > **CANAL BRASILEIRO (dono, 21/12/2026 12:32; "pode seguir" 12:37):** o Hoot & Zip deixa de ser em inglês e vira um canal
 > BRASILEIRO como a Geladeira da Vó. Nome novo **"Quem Venceria?"** (recomendado e aceito; o dono pode trocar). Duelos de
 > animais com ÁUDIO PRINCIPAL EM PORTUGUÊS (sem faixa dublada, sem trabalho dobrado). Os apresentadores viram o **Professor
-> Corujão** (a coruja séria) e o **Zeca**, a lagartixa zoeira que sempre aposta errado (dono, 21/12 12:46: o nome "Zica" foi
+> Corujão** (a coruja séria) e o **Zeca**, a lagartixa zoeira (desde 25/12/2026 23:36 o papel dele muda a cada episódio: bloco "QUEM VENCERIA? SEM FÓRMULA"; antes "que sempre aposta errado", ver HISTÓRICO) (dono, 21/12 12:46: o nome "Zica" foi
 > recusado; os dois mantêm as MESMAS vozes da dublagem em português: Corujão JBFqnCBsd6RMkjVDRZzb, Zeca IKne3meq5aSn9XLyUdCD). Episódio: `"language": "pt"` no JSON
 > -> duel.yml grava `text_pt` direto e solta `<slug>_pt.mp4` (sem _en.mp4, sem _pt_audio.m4a); `"handle"` = @ do canal na tela.
 > Título em português, único e sem fórmula repetida (regra TÍTULOS E FORMATO abaixo), descrição e fontes em português,
@@ -580,6 +598,10 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 
 # HISTÓRICO — regras antigas que NÃO valem mais (só registro; não seguir)
+
+## Trocado pela decisão do dono de 25/12/2026 23:36 (QUEM VENCERIA? SEM FÓRMULA E COM CURIOSIDADE)
+> Bloco "CANAL BRASILEIRO" (antes): "o **Zeca**, a lagartixa zoeira que sempre aposta errado". Agora o papel do Zeca muda a cada
+> episódio (campo `"zeca"`; "aposta-perde" no máximo 1 em 4 e nunca 2 seguidos). Movido pelo Revisor de regras em 26/12/2026.
 
 ## Trocado pela decisão do dono de 25/12/2026 (VÍDEO LONGO = EPISÓDIO ESPECIAL NOVO)
 > "DECISÕES DO DONO 21/12/2026 14:47", item 2 (antes): "Geladeira — vídeo longo semanal (8–15 min), domingo 16:00: coletânea com

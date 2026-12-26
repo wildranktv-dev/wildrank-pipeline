@@ -217,6 +217,11 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 - [x] 27/12 domingo: "Natal na casa da vó: todos os episódios + cenas novas" — feito 25/12/2026: release `natal-na-casa-da-vo` (10:48, 10 avulsos de Natal + 11 cenas novas), Metricool 27/12 16:00 (id 485550427). Usados: ep52, ep47, ep50, ep55, ep58, ep59, ep62, ep60, ep63, ep66 (não entram em outro longo).
   > Revisor 22/12: SEM os 13 capítulos da Ceia (já estão no longo de 25/12; CLAUDE.md, bloco de 22/12, item 2). Só os avulsos de
   > Natal + cenas novas; se não der 8 min, escolher outro tema e avisar no relatório.
+  > Revisor 26/12/2026: esse post virou RASCUNHO em 25/12 (regra do dono de 18:16, coletânea com trechos de Shorts) e 27/12 16:00
+  > fica SEM longo (decisão do dono 25/12 23:41); não reagendar. A lista "Usados" acima não vale mais como trava: longo nunca usa
+  > trecho de Short.
+- [ ] 03/01 domingo 16:00 — próximo ESPECIAL NOVO (16:9, `cartoon/especial16.py`), feito pela tarefa de sexta 01/01: história inédita
+  das "Férias na casa da vó" que os capítulos diários não mostram (mistério, investigação, 2+ reviravoltas); zero trechos de Shorts.
 
 > 22/12/2026: ep57–59 (2D v2) ocupam 23/12 18:00 (ep57, Ceia parte 12), 12:00 (ep58) e 21:00 (ep59, Vó Raiz x Vó Moderna parte 1). Slots vazios; nenhum 3D agendado. 2 de 3 fora da geladeira (sala, cozinha).
 

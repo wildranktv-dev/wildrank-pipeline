@@ -107,12 +107,17 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [ ] Um dinossauro carnívoro brasileiro vs T. rex — insights (11x). Escolher espécie com fonte de museu brasileiro; nunca veredito como fato
 
 ## Vídeo longo semanal (sábado 16:00, 8–12 min) — aprovado 21/12/2026
-- [x] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz) — qvl01, agendado 26/12 16:00 (8:04, Metricool 485542113)
+- [x] 26/12 sábado: "Os animais que fazem a onça fugir" (o que a ciência diz) — qvl01, agendado 26/12 16:00 (8:04, Metricool 485542113) — RASCUNHO desde 25/12 23:41 (decisão do dono), não sai
   > 24/12/2026: roteiro pronto (qvl01, 5 capítulos + veredito, 1.067 palavras, fontes no JSON), ariranha desenhada, renderizador
   > horizontal pronto; PARADO nas vozes (créditos da ElevenLabs zerados). Nova tentativa automática em 25/12 10:00.
   > Revisor 23/12/2026: gerar 3 miniaturas `<slug>_thumb_a/b/c.jpg` 1280x720 (CLAUDE.md MINIATURA EM TESTE; a `_thumb_a` vai no
   > Metricool) e, sem Chrome, dizer no relatório que o "Testar e comparar" fica para o agente de Insights do QV no mesmo dia.
 - [ ] 02/01: "Torneio: 8 animais brasileiros, quem vence?"
+  > Revisor 26/12/2026: o qvl01 acima virou RASCUNHO em 25/12 23:41 (decisão do dono: formato antigo de lista, repetia casos e
+  > falas de Shorts); não reagendar. O de 02/01 é o 1º especial no formato novo: história com mistério, investigação e 2+ reviravoltas
+  > (bloco "VÍDEO LONGO = EPISÓDIO ESPECIAL NOVO") e as regras "SEM FÓRMULA" (25/12 23:36): o Zeca NÃO é o apostador que perde o
+  > lanche (pode acertar, saber o fato, pegar o Corujão num erro); a pergunta do começo só se responde no fim; nenhum caso, cena ou
+  > fala de Short (fatos podem repetir com fonte). Se o tema "Torneio" não virar história, trocar e dizer no relatório.
 ## Insights 21/12 — duelos com demanda comprovada (priorizar; ordem revista às 17:20)
 Fontes: Studio > Investigação e o que o YouTube completa em português ("onça vs": jacaré, javali, pitbull, sucuri, tigre, leão...;
 "leão vs": tigre, gorila, crocodilo, hiena, urso, rinoceronte...; "orca vs": cachalote, tubarão...). As views são de outros canais: usar só o
