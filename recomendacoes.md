@@ -26,11 +26,11 @@ Brasil 94,4%. "Vídeos que trazem quem volta" (90 dias): sacola de sacolas = mui
    em 48–57% (pavê "alguém quer?", pudim "São NOVE horas!"), mesmo com gente e objeto na tela. Em todo episódio novo: a 1ª fala é
    uma disputa já declarada, em 6 palavras ou menos, com o objeto nomeado; a 2ª é a resposta do rival. O motivo da disputa vem
    DEPOIS (3ª fala em diante). Variar quem abre (regra do par) e a frase (nunca "é MEU" em 2 episódios seguidos: "Eu vi PRIMEIRO",
-   "Larga que é da vó", "Tá escrito meu nome"...). Os 3 de 26/12 já estão prontos: não refazer, só aplicar de 27/12 em diante.
+   "Larga que é da vó", "Tá escrito meu nome"...). Os 3 de 26/12 já estão prontos: não refazer, só aplicar de 27/12 em diante. **Aplicado em 26/12 (ep69–71).**
 2. **(NOVO 25/12) Título com a frase gritada entre aspas, como no ep60**, em no máximo 1 de cada 3 títulos (TÍTULOS E FORMATO: a
    estrutura não repete em 2 seguidos). O público que nos vê também vê títulos curtos em caixa alta com uma ordem ("NÃO PUXE O FIO",
    "NÃO DIGA TCHAU", 27–29 mil cada, canal Rhyku); o nosso único título assim (ep60) é o recorde do mês. Só a frase que o vídeo
-   realmente tem, nunca inventada para o título.
+   realmente tem, nunca inventada para o título. **Aplicado em 26/12 (ep69, 1 de 3).**
 3. **(NOVO 25/12) Premissas com demanda da Investigação de hoje, na fila marcadas "insights 25/12":** viajar pra casa da vó no
    Natal (carro lotado e pote pra viagem; "Viajar no Natal" 12x, "5 regras pra sobreviver à viagem de Natal" 20x) e "É MEU!" pelo
    último travesseiro/chinelo bom. Confirmado: "QUEM BOTOU PASSA NO ARROZ?" segue em 1,1 mi (83x): o ep66 de amanhã 12:00 está
@@ -45,7 +45,7 @@ Brasil 94,4%. "Vídeos que trazem quem volta" (90 dias): sacola de sacolas = mui
 8. **Continua: Arco 2 com "casa da vó / férias" no título ou na 1ª linha.** Aplicado (partes 1 e 2).
 9. **Continua: playlist "Férias na casa da vó"** (aprovada pelo dono em 23/12) e o ep60 na playlist "Coisas que só acontecem na casa
    da vó": ainda NÃO feitas (a produção não teve Chrome; este agente só lê). A próxima sessão com o Chrome do dono que puder editar faz.
-10. **Continua: o capítulo da noite do Arco 2 (27/12, "o barulho") pode abrir com susto engraçado** que vira riso; nada de terror.
+10. **Continua: o capítulo da noite do Arco 2 (27/12, "o barulho") pode abrir com susto engraçado** que vira riso; nada de terror. **Aplicado em 26/12 (ep70).**
 #### Pendentes de antes (continuam valendo)
 - Dono, 22/12 13:43: pessoa nas 2 primeiras falas e no 1º quadro; no máximo 4 vozes; capítulo que funciona sozinho; o mesmo detalhe
   nunca em 2 episódios do mesmo dia. Aplicado desde 22/12.

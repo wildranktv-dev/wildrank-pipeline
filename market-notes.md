@@ -488,3 +488,10 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 - Adotado hoje: estreia de temporada (Arco 2) que se entende sozinha nos 2 primeiros segundos (malas, mãe vindo buscar) e fecha a
   piada antes do gancho; avulsos de "verdade de toda família" no dia de Natal (último pedaço, nomes trocados).
 - Evitar: romance/sensualidade e drama pesado dos microdramas asiáticos; visual fotorrealista; copiar bordões de outros canais.
+
+## 2026-12-26 — Geladeira (produção ep69–71)
+- Busca de hoje: microdramas seguem crescendo como formato de série curta com gancho (Deloitte TMT 2026, VML "micro dramas go
+  mainstream"); marcas usaram o Natal para testar microdramas (Digiday); microdramas de frutas/bichos que falam seguem nas paradas
+  (CGTN, Rolling Stone Itália), muitos feitos em massa por IA e criticados como "slop".
+- Adotado: capítulo com susto engraçado e cartão do próximo capítulo ("AMANHÃ: TÁ BOM DE COMIDA?"); avulsos com a mesma regra dos
+  nossos números (objeto disputado + posse gritada). Evitar: estética fotorrealista de IA, romance/sensualidade, volume sem história.

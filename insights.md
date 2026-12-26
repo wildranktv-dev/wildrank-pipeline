@@ -1097,3 +1097,18 @@ mais rápido), 45,7%, +3. Todos pararam entre 1,1 e 1,25 mil: o feed corta num t
 Brasil 17,8% dos 28 dias (4,3% ontem). **Decisão:** final que liga com a 1ª cena (modelo do qv07) em todo duelo; gorila liberado como tema
 dentro do limite de par estrangeiro 1 em 4; fato estranho só em ação (qv09 45,7% x qv06 25,9%); formato extra mantém 1 em 4 mas abre
 com bicho em ação, não com a resposta.
+
+## Geladeira da Vó — 2026-12-26 (produção: ep69–71 para 27/12)
+- Números (geladeira_velocity 26/12 madrugada + Metricool YTEV01): inscritos 186 -> **203** (+17 de novo; 2º dia seguido de recorde).
+  Fecharam 48 h: Ceia 12 refeita idx 1,08 (1.736), foto de Natal 0,92 (1.571), Vó Raiz x Moderna 1 0,72 (1.197). Com 24 h: papel de
+  presente **4,2** (5.566 em 24 h, 6.265 agora; o 2º maior 1º dia do canal), Ceia 13 1,18, pudim 0,81. Sem 24 h: Férias parte 1 2.503
+  em 9 h (melhor começo de capítulo de arco até hoje), nomes da família 1.576 em 6 h, pavê 1.281 em 15 h.
+- `exp: dois-na-disputa` — **fechado**: dos 10 episódios com dois personagens em disputa, os que passaram de idx 1,0 têm um OBJETO
+  disputado no 1º quadro E a 1ª fala reclamando a posse (presente 4,2; Ceia 13 coxa 1,18; Ceia 12 peru 1,08). Disputa sem objeto ou
+  com oferta/queixa na 1ª fala ficou abaixo (Vó Raiz 0,72, pudim 0,81, foto 0,92, senta aí 0,63). Vira regra da casa (já em
+  recomendacoes.md item 1).
+- Retenção (analytics API, atrasa 2–3 dias): % médio visto segue maior nos episódios curtos com gente; nada novo que mude a decisão.
+- **Decisão:** 27/12 = três 1ªs falas com posse/acusação gritada e objeto nomeado, frases diferentes: "Larga! Esse pote tem meu NOME!"
+  (Tia x neta, pote na mesa), "Para de RONCAR, menino!" (neta x neto, susto engraçado no capítulo da noite, recomendação 10) e "Esse
+  celular agora é MEU, vó!" (neto x vó, celular cheio de flores de bom dia). Título com frase gritada entre aspas só no das 12:00
+  (1 de 3). Fala ao público só no das 21:00 (o Celular, 1 em 3).
