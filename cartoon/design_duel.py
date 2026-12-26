@@ -2112,6 +2112,172 @@ def python_af(c, x, yb, s, expr, seed, **kw):
     return anaconda(c, x, yb, s, expr, seed, pal=((0.72, 0.6, 0.4), (0.95, 0.9, 0.76), (0.36, 0.24, 0.14)), **kw)
 
 
+# ---------- qv17-qv18 (26/12/2026): jubarte (humpback), foca-de-weddell, capivara ----------
+def humpback(c, x, yb, s, expr, seed, t=0.0, flipper=0.0):
+    """Baleia-jubarte / humpback whale (qv17, 26/12/2026; side view facing right, yb = belly line): dark slate back, the
+    knobby head (tubercles), white throat pleats, the VERY long white pectoral flipper that gives the name Megaptera
+    ("big wing", NOAA), a small dorsal hump, wide flukes with a white underside; big cartoon eye with a visible pupil near
+    the mouth corner. flipper 0..1 raises the flipper (the slap/shield used in the episode). The lower jaw drops with the
+    voice (design_b.TALK)."""
+    top, wht, dk = (0.2, 0.22, 0.28), (0.96, 0.96, 0.94), (0.12, 0.13, 0.17)
+    w = 18 * math.sin(t * 2.4)
+    shape(c, smooth([(x - 420 * s, yb - 110 * s), (x - 520 * s, yb - (200 + w) * s), (x - 575 * s, yb - (185 + w) * s), (x - 500 * s, yb - 110 * s),
+                     (x - 575 * s, yb - (35 - w) * s), (x - 520 * s, yb - (20 - w) * s)], 3), top, LW, seed)
+    shape(c, smooth([(x - 555 * s, yb - (178 + w) * s), (x - 505 * s, yb - 120 * s), (x - 525 * s, yb - (190 + w) * s)], 3), wht, 1.6, seed + 1)
+    body = smooth([(x - 440 * s, yb - 105 * s), (x - 300 * s, yb - 150 * s), (x - 120 * s, yb - 190 * s), (x + 80 * s, yb - 200 * s),
+                   (x + 260 * s, yb - 175 * s), (x + 370 * s, yb - 120 * s), (x + 360 * s, yb - 80 * s), (x + 220 * s, yb - 20 * s),
+                   (x + 20 * s, yb - 5 * s), (x - 220 * s, yb - 35 * s), (x - 390 * s, yb - 75 * s)], 6)
+    shape(c, body, top, LW + 0.6, seed + 2)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    shape(c, smooth([(x + 360 * s, yb - 85 * s), (x + 200 * s, yb - 55 * s), (x - 40 * s, yb - 45 * s), (x - 260 * s, yb - 40 * s), (x - 260 * s, yb + 5 * s), (x + 380 * s, yb + 5 * s)], 4), wht, 2, seed + 3)
+    for k in range(7):  # throat pleats
+        py = yb - 40 * s + k * 6 * s
+        line(c, [(x - 60 * s + k * 10 * s, py), (x + 290 * s - k * 22 * s, py - 20 * s + k * 4 * s)], 1.8, seed + 4 + k, (0.55, 0.57, 0.62))
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.6, seed + 2, closed=True)
+    for k in range(7):  # knobs on the head
+        shape(c, ell(x + 220 * s + k * 20 * s, yb - 168 * s + k * 9 * s, 7 * s, 6 * s, 10), dk, 1.4, seed + 12 + k)
+    shape(c, smooth([(x - 230 * s, yb - 168 * s), (x - 205 * s, yb - 200 * s), (x - 175 * s, yb - 178 * s)], 3), top, 2.4, seed + 20)  # hump
+    # the long white flipper: from under the eye, swinging up with "flipper"
+    fa = 1.95 + 2.3 * max(0.0, min(1.0, flipper))
+    L = 300 * s
+    bx, by = x + 70 * s, yb - 40 * s
+    tipx, tipy = bx + L * math.cos(fa), by + L * math.sin(fa)
+    nx, ny = -math.sin(fa), math.cos(fa)
+    fl = smooth([(bx - 30 * nx * s, by - 30 * ny * s), (tipx - 18 * nx * s, tipy - 18 * ny * s), (tipx + 10 * nx * s, tipy + 10 * ny * s), (bx + 34 * nx * s, by + 34 * ny * s)], 4)
+    shape(c, fl, wht, LW, seed + 21)
+    for k in range(4):  # knobs on the flipper's front edge
+        u = 0.25 + 0.18 * k
+        shape(c, ell(bx + (tipx - bx) * u - 30 * nx * s * (1 - u), by + (tipy - by) * u - 30 * ny * s * (1 - u), 6 * s, 6 * s, 8), (0.8, 0.8, 0.8), 1.2, seed + 22 + k)
+    # mouth: long curved line; the lower jaw drops with the voice
+    k = _tk()
+    mx0, my0, mx1, my1 = x + 230 * s, yb - 78 * s, x + 362 * s, yb - 100 * s
+    if k > 0.05:
+        gap = (10 + 46 * k) * s
+        shape(c, smooth([(mx1, my1), (mx0, my0), (mx0 + 30 * s, my0 + gap * 0.6), (mx1 - 18 * s, my1 + gap)], 4), (0.5, 0.16, 0.2), LW, seed + 30)
+        for j in range(6):  # baleen plates (no teeth)
+            u = (j + 0.5) / 6
+            px = mx1 + (mx0 - mx1) * u
+            line(c, [(px, my1 + (my0 - my1) * u + 2 * s), (px - 4 * s, my1 + (my0 - my1) * u + 16 * s)], 2, seed + 31 + j, (0.85, 0.8, 0.6))
+    else:
+        line(c, smooth([(mx1, my1), ((mx0 + mx1) / 2, my1 + 12 * s), (mx0, my0)], 3, False), LW + 0.6, seed + 30)
+    lid = {"smug": 0.42, "scared": 0.0, "proud": 0.3, "calm": 0.35, "happy": 0.2}.get(expr, 0.1)
+    shape(c, ell(x + 215 * s, yb - 118 * s, 34 * s, 34 * s, 18), (1, 1, 0.98), 2.4, seed + 40)
+    eye(c, x + 215 * s, yb - 118 * s, 29 * s, (0.5, 0.1) if expr != "scared" else (-0.3, -0.4), lid, -0.2 if expr == "smug" else 0, bag=False, skin=top, seed=seed + 41, lw=LW, pupil=0.42)
+    if expr == "angry":
+        line(c, [(x + 180 * s, yb - 166 * s), (x + 250 * s, yb - 150 * s)], 6 * s + 1, seed + 42)
+    if expr == "scared":
+        C.sweat(c, x + 300 * s, yb - 230 * s, s, 3, seed + 43)
+
+
+def seal(c, x, yb, s, expr, seed, t=0.0):
+    """Foca-de-weddell / Weddell seal (qv17; side view facing right, lying on the ice, yb = ground): plump grey body with
+    silver-white blotches, small round head with no ear flaps, big dark eyes, whiskers, front flipper, rear flippers. Mouth
+    opens with the voice (design_b.TALK). expr: calm, happy, scared, smug, proud."""
+    col, lt, dk = (0.4, 0.43, 0.5), (0.78, 0.8, 0.85), (0.24, 0.26, 0.32)
+    br = 4 * math.sin(t * 3) * s
+    shape(c, smooth([(x - 150 * s, yb - 40 * s), (x - 230 * s, yb - 70 * s), (x - 250 * s, yb - 40 * s), (x - 235 * s, yb - 8 * s), (x - 160 * s, yb - 14 * s)], 3), dk, LW, seed)
+    body = smooth([(x - 170 * s, yb - 20 * s), (x - 140 * s, yb - 85 * s - br), (x - 20 * s, yb - 120 * s - br), (x + 90 * s, yb - 110 * s - br),
+                   (x + 140 * s, yb - 70 * s), (x + 120 * s, yb - 5 * s), (x - 120 * s, yb - 2 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 1)
+    rr = random.Random(seed)
+    for j in range(9):
+        shape(c, ell(x - 120 * s + rr.uniform(0, 210) * s, yb - rr.uniform(30, 95) * s, rr.uniform(8, 16) * s, rr.uniform(5, 10) * s, 10), lt, 1.2, seed + 2 + j)
+    hx, hy = x + 140 * s, yb - 120 * s
+    shape(c, smooth([(hx - 60 * s, hy + 10 * s), (hx - 40 * s, hy - 45 * s), (hx + 30 * s, hy - 50 * s), (hx + 75 * s, hy - 10 * s), (hx + 70 * s, hy + 30 * s), (hx - 20 * s, hy + 50 * s)], 5), col, LW + 0.4, seed + 15)
+    shape(c, ell(hx + 70 * s, hy + 2 * s, 11 * s, 9 * s, 12), (0.1, 0.1, 0.12), 2, seed + 16)
+    k = _tk()
+    if k > 0.05:
+        gap = (6 + 24 * k) * s
+        shape(c, smooth([(hx + 20 * s, hy + 22 * s), (hx + 66 * s, hy + 18 * s), (hx + 56 * s, hy + 22 * s + gap), (hx + 26 * s, hy + 24 * s + gap * 0.6)], 3), (0.55, 0.16, 0.2), 2, seed + 17)
+    else:
+        line(c, smooth([(hx + 22 * s, hy + 22 * s), (hx + 44 * s, hy + 28 * s), (hx + 66 * s, hy + 20 * s)], 3, False), 2.4, seed + 17)
+    for j in range(3):
+        line(c, [(hx + 62 * s, hy + 10 * s + j * 5 * s), (hx + 112 * s, hy - 2 * s + j * 12 * s)], 1.5, seed + 18 + j)
+    lid = {"smug": 0.45, "calm": 0.3, "proud": 0.35, "happy": 0.2}.get(expr, 0.0)
+    shape(c, ell(hx + 20 * s, hy - 14 * s, 20 * s, 20 * s, 16), (1, 1, 0.98), 2, seed + 21)
+    eye(c, hx + 20 * s, hy - 14 * s, 17 * s, (0.5, 0.0) if expr != "scared" else (-0.4, -0.3), lid, 0, bag=False, skin=col, seed=seed + 22, lw=LW, pupil=0.55)
+    shape(c, smooth([(x + 40 * s, yb - 40 * s), (x + 10 * s, yb + 4 * s), (x + 60 * s, yb + 2 * s)], 3), dk, LW, seed + 25)
+    if expr == "scared":
+        C.sweat(c, hx + 30 * s, hy - 70 * s, s, 3, seed + 26)
+
+
+def capybara(c, x, yb, s, expr, seed, t=0.0, walk=False, swim=False):
+    """Capivara / capybara (qv18, 26/12/2026; side view facing right): barrel body with coarse reddish-brown fur, no tail,
+    the big blunt square head, small round ears, eyes AND nostrils high on the head (so only the top of the head shows when
+    it swims, San Diego Zoo), slightly webbed feet, the orange incisors when it talks. swim: only the top of the head and
+    back above the waterline yb (the caller draws water in front). Mouth opens with the voice (design_b.TALK).
+    expr: calm, smug, proud, happy, scared, angry."""
+    col, dk, nose = (0.58, 0.4, 0.26), (0.36, 0.24, 0.15), (0.2, 0.13, 0.1)
+    ph = t * 9
+    Y = yb + (4 * math.sin(t * 2.5) * s if swim else (4 * abs(math.sin(ph)) * s if walk else 0))
+    if swim:
+        Y = yb + 95 * s + 4 * math.sin(t * 2.5) * s  # sinks: the head top stays above yb
+    if not swim:
+        for lx, ph0 in ((-90, math.pi), (60, 0)):
+            f = 14 * math.sin(ph + ph0) * s if walk else 0
+            shape(c, [(x + (lx - 14) * s, Y - 50 * s), (x + (lx + 14) * s, Y - 50 * s), (x + (lx + 14) * s + f, yb), (x + (lx - 14) * s + f, yb)], dk, LW, seed + 1 + lx)
+    body = smooth([(x - 150 * s, Y - 60 * s), (x - 140 * s, Y - 140 * s), (x - 40 * s, Y - 175 * s), (x + 80 * s, Y - 165 * s),
+                   (x + 130 * s, Y - 120 * s), (x + 120 * s, Y - 45 * s), (x - 20 * s, Y - 35 * s), (x - 130 * s, Y - 40 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 3)
+    C.soft(c, body, (0.05, 0.03, 0.02), 0.15)
+    for j in range(10):
+        px, py = x - 120 * s + j * 24 * s, Y - 150 * s + 10 * s * math.sin(j * 1.3)
+        line(c, [(px, py), (px + 10 * s, py + 12 * s)], 1.6, seed + 4 + j, (0.44, 0.3, 0.18))
+    if not swim:
+        for lx, ph0 in ((-60, 0), (90, math.pi)):
+            f = 14 * math.sin(ph + ph0) * s if walk else 0
+            fx = x + lx * s + f
+            shape(c, [(x + (lx - 16) * s, Y - 50 * s), (x + (lx + 16) * s, Y - 50 * s), (fx + 16 * s, yb - 6 * s), (fx - 16 * s, yb - 6 * s)], col, LW, seed + 20 + lx)
+            shape(c, smooth([(fx - 20 * s, yb - 8 * s), (fx + 26 * s, yb - 8 * s), (fx + 30 * s, yb), (fx - 20 * s, yb)], 3), dk, 1.6, seed + 21 + lx)
+    hx, hy = x + 150 * s, Y - 140 * s
+    head = smooth([(hx - 60 * s, hy - 20 * s), (hx - 40 * s, hy - 55 * s), (hx + 60 * s, hy - 58 * s), (hx + 120 * s, hy - 40 * s), (hx + 130 * s, hy + 20 * s),
+                   (hx + 110 * s, hy + 50 * s), (hx + 20 * s, hy + 55 * s), (hx - 50 * s, hy + 40 * s)], 6)
+    shape(c, head, col, LW + 0.4, seed + 30)
+    shape(c, ell(hx - 30 * s, hy - 58 * s, 16 * s, 13 * s, 12), dk, LW, seed + 31)  # small round ear on top
+    shape(c, ell(hx + 116 * s, hy - 22 * s, 12 * s, 8 * s, 12, rot=-0.4), nose, 2, seed + 32)  # high nostril
+    k = _tk()
+    if k > 0.05:
+        gap = (6 + 26 * k) * s
+        shape(c, smooth([(hx + 60 * s, hy + 28 * s), (hx + 120 * s, hy + 26 * s), (hx + 110 * s, hy + 30 * s + gap), (hx + 66 * s, hy + 32 * s + gap * 0.6)], 3), (0.5, 0.15, 0.16), 2, seed + 33)
+        shape(c, [(hx + 104 * s, hy + 26 * s), (hx + 120 * s, hy + 26 * s), (hx + 118 * s, hy + 42 * s), (hx + 106 * s, hy + 42 * s)], (0.96, 0.66, 0.3), 1.4, seed + 34)
+    else:
+        line(c, smooth([(hx + 70 * s, hy + 30 * s), (hx + 100 * s, hy + 36 * s), (hx + 124 * s, hy + 26 * s)], 3, False), 2.4, seed + 33)
+        shape(c, [(hx + 108 * s, hy + 28 * s), (hx + 120 * s, hy + 26 * s), (hx + 119 * s, hy + 36 * s), (hx + 109 * s, hy + 37 * s)], (0.96, 0.66, 0.3), 1.2, seed + 34)
+    lid = {"smug": 0.5, "calm": 0.45, "proud": 0.4, "happy": 0.3, "angry": 0.25}.get(expr, 0.0)
+    eye(c, hx + 40 * s, hy - 30 * s, 15 * s, (0.6, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.25 if expr == "angry" else 0,
+        bag=False, skin=col, seed=seed + 35, lw=LW, pupil=0.45)
+    if expr == "scared":
+        C.sweat(c, hx + 40 * s, hy - 80 * s, s, 2, seed + 36)
+
+
+def sheet15(out):
+    """qv17-qv18 (26/12/2026): jubarte, foca-de-weddell, capivara."""
+    W, H = 2400, 1500
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — jubarte + foca (qv17), capivara (qv18)", W / 2, 50, 32, (0.6, 0.14, 0.12))
+    for k, (e, kw, tk) in enumerate((("calm", {}, None), ("proud", {"flipper": 1.0}, 0.9))):
+        B.TALK = tk
+        humpback(c, 700 + k * 1100, 480, 0.85, e, 1 + 10 * k, **kw)
+        B.TALK = None
+        label(c, f"jubarte {e} {kw} talk={tk}", 700 + k * 1100, 520, 20)
+    items = [(seal, "calm", {}, None), (seal, "scared", {}, 0.8), (capybara, "calm", {}, None), (capybara, "smug", {"walk": True, "t": 0.3}, 0.9),
+             (capybara, "proud", {"swim": True}, 0.7), (capybara, "scared", {}, None)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 220 + k * 380, 1100
+        B.TALK = tk
+        fn(c, px, py, 0.8, e, 50 + 10 * k, **kw)
+        B.TALK = None
+        if kw.get("swim"):
+            c.set_source_rgba(0.2, 0.45, 0.6, 0.85); c.rectangle(px - 180, py, 360, 120); c.fill()
+        label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 150, 16)
+    surf.write_to_png(out)
+
+
 def sheet14(out):
     """qv15-qv16 (25/12/2026): harpia, ema, avestruz, seriema, píton-africana."""
     W, H = 2400, 1600
@@ -2186,4 +2352,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

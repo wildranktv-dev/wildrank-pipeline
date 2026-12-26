@@ -1,0 +1,121 @@
+{
+ "slug": "qv18-capivara-cinco-minutos",
+ "title": "A capivara aguenta 5 minutos sem respirar? O Corujão disse que era mito #shorts",
+ "description_pt": "Capivara debaixo d'água: mito ou verdade? O Prof. Corujão jura que um roedor não aguenta 5 minutos sem respirar. O Zeca segura o cronômetro.\n\nOs fatos:\n• A capivara pode ficar até 5 minutos debaixo d'água, para se esconder de predadores (San Diego Zoo Wildlife Alliance).\n• É o maior roedor do mundo: de 27 a 79 kg, conforme o sexo, e de 1 a 1,3 m de comprimento (San Diego Zoo Wildlife Alliance).\n• As patas têm um pouco de membrana, que ajuda a nadar; olhos, orelhas e narinas ficam no alto da cabeça, então ela vê e respira com o resto do corpo dentro d'água (San Diego Zoo Wildlife Alliance).\n• Estudos genéticos põem a capivara na mesma família do porquinho-da-índia, a Caviidae (San Diego Zoo Wildlife Alliance, fact sheet).\n• No vídeo, o cronômetro é acelerado: os 5 minutos passam em poucos segundos.\n\nFontes: San Diego Zoo Wildlife Alliance, Animals & Plants: Capybara; San Diego Zoo Wildlife Alliance Library, Capybara fact sheet (taxonomia); Natural History Museum (Londres), \"Things you might not know about capybaras\" (até 5 minutos; olhos, orelhas e narinas no alto).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #capivara #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "format": "mito-ou-verdade",
+ "ending": "timer-reveal",
+ "zeca": "erra-o-corujao",
+ "curiosidade": "A capivara aguenta 5 minutos debaixo d'água? (resposta só no fim, quando o cronômetro chega a 5:00)",
+ "opening": "fato-estranho-em-acao",
+ "note": "Quem Venceria? #18 (29/12/2026 18:02). Formato 'mito ou verdade'; o Corujão diz MITO e o Zeca acerta (erra-o-corujao). Abre com fato estranho em ação (a capivara vai pro rio com um cronômetro gigante; qv17 abriu com susto). Desenho novo: capivara (sheet15). Cronômetro acelerado avisado na tela e na descrição. Final: o cronômetro revela; o Zeca fecha o loop ('Segura o cronômetro'). Sem onça, sem lanche, sem aposta, sem fala ao público. Bicho brasileiro (prioridade das recomendações).",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula"
+ ],
+ "sources": [
+  "San Diego Zoo Wildlife Alliance, Capybara: can stay underwater for up to five minutes at a time to hide from predators; 27-79 kg; 100-130 cm; feet slightly webbed; eyes, ears and nostrils near the top of the head",
+  "San Diego Zoo Wildlife Alliance Library, Capybara fact sheet (taxonomy): recent genetic studies place Hydrochaeris within family Caviidae, which includes cavies, maras and guinea pigs; NHM London: can hold their breath underwater for up to five minutes"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "capybara": {
+   "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "capybara",
+   "tone": "smug, calm",
+   "text": "Segura o cronômetro. Vou MERGULHAR.",
+   "text_pt": "Segura o cronômetro. Vou MERGULHAR."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious, serious",
+   "text": "Mito ou verdade: a capivara fica CINCO minutos debaixo d'água?",
+   "text_pt": "Mito ou verdade: a capivara fica CINCO minutos debaixo d'água?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "VERDADE! Eu boto fé nela!",
+   "text_pt": "VERDADE! Eu boto fé nela!"
+  },
+  {
+   "who": "hoot",
+   "tone": "laughs, sarcastic",
+   "text": "Mito, Zeca. Ela é um ROEDOR. Prima do porquinho-da-índia.",
+   "text_pt": "Mito, Zeca. Ela é um ROEDOR. Prima do porquinho-da-índia."
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, nervous",
+   "text": "Um minuto... e nem sinal dela.",
+   "text_pt": "Um minuto... e nem sinal dela."
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, lecturing",
+   "text": "Bom, é o maior roedor do mundo: até setenta e nove quilos.",
+   "text_pt": "Bom, é o maior roedor do mundo: até setenta e nove quilos."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts, excited",
+   "text": "Dois minutos! Ela não subiu nem pra respirar!",
+   "text_pt": "Dois minutos! Ela não subiu nem pra respirar!"
+  },
+  {
+   "who": "hoot",
+   "tone": "hesitant, curious",
+   "text": "As patas têm um pouco de membrana. E olhos, orelhas e narinas ficam no ALTO da cabeça.",
+   "text_pt": "As patas têm um pouco de membrana. E olhos, orelhas e narinas ficam no ALTO da cabeça."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous, fast",
+   "text": "Quatro minutos e cinquenta e oito... cinquenta e nove...",
+   "text_pt": "Quatro minutos e cinquenta e oito... cinquenta e nove..."
+  },
+  {
+   "who": "capybara",
+   "tone": "cheerfully, relaxed",
+   "text": "CINCO minutos. É assim que eu me escondo.",
+   "text_pt": "CINCO minutos. É assim que eu me escondo."
+  },
+  {
+   "who": "hoot",
+   "tone": "gasps, embarrassed",
+   "text": "Verdade. Até cinco minutos. O Zeca ACERTOU?!",
+   "text_pt": "Verdade. Até cinco minutos. O Zeca ACERTOU?!"
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, proud",
+   "text": "Mito, professor? Agora segura o cronômetro VOCÊ!",
+   "text_pt": "Mito, professor? Agora segura o cronômetro VOCÊ!"
+  }
+ ],
+ "module": "cartoon/duels/qv18-capivara-cinco-minutos.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "capybara": "CAPIVARA"
+ }
+}

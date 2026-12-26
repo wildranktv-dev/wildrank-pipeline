@@ -1,0 +1,139 @@
+{
+ "slug": "qv17-quem-faz-a-orca-desistir",
+ "title": "Quem faz a orca largar a foca? Nem o Corujão acertou o bicho #shorts",
+ "description_pt": "Orca vs jubarte: quem faz a orca desistir da caçada? Hoje é o Zeca quem pergunta, e o Prof. Corujão erra os palpites até a última pista.\n\nOs fatos:\n• A baleia-jubarte chega a cerca de 18 m e até cerca de 40 toneladas; o nome científico, Megaptera, quer dizer \"asa grande\", por causa das nadadeiras peitorais longas (NOAA Fisheries).\n• Cientistas reuniram 115 registros de jubartes se aproximando de orcas que estavam caçando, de 1951 a 2012. Em cerca de 89% dos casos, a presa da orca era OUTRO bicho: focas, leões-marinhos, botos e até peixes-lua (Pitman et al., Marine Mammal Science, 2017; National Geographic, 2016). Na Antártida, uma foca-de-weddell foi vista em cima do peito de uma jubarte, longe das orcas.\n• Os cientistas ainda discutem o motivo: pode ser uma reação a qualquer ataque de orca, já que elas também caçam filhotes de jubarte.\n• No Brasil, a estimativa de 2022 passou de 35 mil jubartes; cerca de 90% delas vão para a região de Abrolhos, no sul da Bahia, de julho a outubro (Instituto Baleia Jubarte).\n\nFontes: NOAA Fisheries, Humpback whale; Pitman, Deecke, Gabriele et al. (2017), \"Humpback whales interfering when mammal-eating killer whales attack other species: mobbing behavior and interspecific altruism?\", Marine Mammal Science 33(1); National Geographic (2016), \"Why Do Humpback Whales Save Animals From Killer Whales?\"; Instituto Baleia Jubarte (via Agência Brasil/Jornal Grande Bahia, 2026).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #orca #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "format": "qual-e-o-bicho",
+ "ending": "quiz-reveal",
+ "zeca": "sabe-o-fato",
+ "curiosidade": "Quem faz a orca desistir de caçar a foca? (resposta só no fim: a jubarte)",
+ "opening": "susto",
+ "note": "Quem Venceria? #17 (29/12/2026 12:02). 1º episódio nas regras SEM FÓRMULA (dono 25/12 23:36): formato 'qual é o bicho?', o Zeca faz o quiz e sabe o fato, o Corujão erra 2 palpites. Abre com susto (a orca sobe na frente da foca, pergunta grande na tela; qv16 abriu com provocação). Desenhos novos: jubarte e foca-de-weddell (sheet15). Final: revelação do quiz; a orca fecha o loop ('jantar SERVIDO' -> 'CANCELADO'). Sem onça (a onça está no qv16 e no qv18 não), sem lanche, sem aposta, sem fala ao público. Fila 'O que faz a orca desistir?' (insights 23/12 e 25/12).",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula"
+ ],
+ "sources": [
+  "NOAA Fisheries, humpback whale: up to about 60 feet and 40 tons; long pectoral fins inspired the scientific name Megaptera ('big wing')",
+  "Pitman R.L., Deecke V.B., Gabriele C.M. et al. (2017) Humpback whales interfering when mammal-eating killer whales attack other species. Marine Mammal Science 33(1): 115 interactions recorded 1951-2012; the killer whales' prey were other species in ~89% of cases (humpbacks targeted ~11%)",
+  "National Geographic (2016), 'Why do humpback whales save animals from killer whales?': 115 interactions in 62 years; Weddell seal resting on a humpback's chest; seals, sea lions, porpoises, ocean sunfish",
+  "Instituto Baleia Jubarte via Jornal Grande Bahia (nov/2026): from ~1,500-2,000 in the early 1990s to more than 35,000 in the 2022 estimate; ~90% go to Abrolhos (BA), peak July-October"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "orca": {
+   "voice_id": "GBv7mTt0atIp3Br8iCZE",
+   "speed": 1.04
+  },
+  "seal": {
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "speed": 1.1
+  },
+  "humpback": {
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "orca",
+   "tone": "whispers, menacing",
+   "text": "Foca no gelo... jantar SERVIDO.",
+   "text_pt": "Foca no gelo... jantar SERVIDO."
+  },
+  {
+   "who": "zip",
+   "tone": "mischievously, excited",
+   "text": "Corujão, quem faz essa orca DESISTIR? Hoje quem pergunta sou eu!",
+   "text_pt": "Corujão, quem faz essa orca DESISTIR? Hoje quem pergunta sou eu!"
+  },
+  {
+   "who": "hoot",
+   "tone": "confident, calm",
+   "text": "Fácil. Outro bando de orcas, maior ainda.",
+   "text_pt": "Fácil. Outro bando de orcas, maior ainda."
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, excited",
+   "text": "Errou! Pista um: ele pesa até QUARENTA toneladas.",
+   "text_pt": "Errou! Pista um: ele pesa até QUARENTA toneladas."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious, hesitant",
+   "text": "Então... o cachalote?",
+   "text_pt": "Então... o cachalote?"
+  },
+  {
+   "who": "zip",
+   "tone": "shouts, excited",
+   "text": "Não! Pista dois: cientistas registraram cento e quinze encontros dele com orcas caçando.",
+   "text_pt": "Não! Pista dois: cientistas registraram cento e quinze encontros dele com orcas caçando."
+  },
+  {
+   "who": "seal",
+   "tone": "nervous, fast",
+   "text": "E em quase nove de cada dez, a orca caçava OUTRO bicho. Tipo EU!",
+   "text_pt": "E em quase nove de cada dez, a orca caçava OUTRO bicho. Tipo EU!"
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, mischievously",
+   "text": "Pista três: o nome científico dele quer dizer ASA GRANDE.",
+   "text_pt": "Pista três: o nome científico dele quer dizer ASA GRANDE."
+  },
+  {
+   "who": "hoot",
+   "tone": "gasps, surprised",
+   "text": "Megaptera... a JUBARTE?!",
+   "text_pt": "Megaptera... a JUBARTE?!"
+  },
+  {
+   "who": "humpback",
+   "tone": "booming, firm",
+   "text": "Ei, orca! Larga essa FOCA.",
+   "text_pt": "Ei, orca! Larga essa FOCA."
+  },
+  {
+   "who": "hoot",
+   "tone": "impressed, curious",
+   "text": "Zeca, como você sabia?",
+   "text_pt": "Zeca, como você sabia?"
+  },
+  {
+   "who": "zip",
+   "tone": "proud, cheerfully",
+   "text": "No Brasil tem mais de trinta e cinco mil jubartes. Eu durmo ouvindo elas cantar!",
+   "text_pt": "No Brasil tem mais de trinta e cinco mil jubartes. Eu durmo ouvindo elas cantar!"
+  },
+  {
+   "who": "orca",
+   "tone": "sighs, grumpy",
+   "text": "Foca no gelo... e o jantar foi CANCELADO.",
+   "text_pt": "Foca no gelo... e o jantar foi CANCELADO."
+  }
+ ],
+ "module": "cartoon/duels/qv17-quem-faz-a-orca-desistir.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "orca": "ORCA",
+  "seal": "FOCA",
+  "humpback": "JUBARTE"
+ }
+}
