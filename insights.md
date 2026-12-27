@@ -1206,3 +1206,13 @@ com bicho em ação, não com a resposta.
 - Especial "A Ceia da Vó" (21 h): 126 views, CTR 1,4%, duração média 0:56 (10%), 82% "vídeos sugeridos" vindos de vídeos INFANTIS. Teste de 3
   miniaturas iniciado 27/12 16:58; especial ligado como "Vídeo relacionado" do ep68 e do ep69. Para o especial de Ano Novo: mistério nos
   primeiros 15 s, título com "Ano Novo na casa da vó", miniatura com rosto de pessoa (recomendacoes.md item 3).
+
+## 2026-12-27 17:30 — Quem Venceria?: 8ª leitura do Studio (agente de Insights)
+- 53 inscritos (+5). 28 d: 38,4 mil views, 202 h, +49; "continuaram a ver" do canal 42,0%; Brasil 25,6% das views (20,7% ontem).
+- **qv13 onça x queixadas = 1º Short do canal novo acima da meta: 56,7%** (1,0 mil em 5 h, 190/h, o começo mais rápido). Abre com som + bando
+  ("TEC-TEC-TEC! Aqui ninguém anda sozinho!"); título que corrige um engano ("Não é porco, é queixada"). qv11 fechou 48 h com 1.044 e 52,9%.
+  qv12 orca x cachalote, que abre com o cachalote falando de si, ficou em 41,2%.
+- **Decisão:** 1ª fala sempre com o bicho FAZENDO algo (som, bando, susto), nunca se apresentando; "nome que corrige um engano" no máximo 1 em 4
+  títulos. O teto de ~1,0–1,25 mil em 48 h continua.
+- Longo qvl01: 30 impressões em 22 h, 9 views, duração média 7:02 de 8:05 (~87%). Quem abre fica; o YouTube quase não mostra. Teste de 3
+  miniaturas iniciado 27/12 17:27 (provavelmente sem vencedor com tão poucas impressões); qvl01 ligado como "Vídeo relacionado" do qv13.
