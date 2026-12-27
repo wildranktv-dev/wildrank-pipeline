@@ -1196,3 +1196,13 @@ com bicho em ação, não com a resposta.
   views dos longos (long_views.py no geladeira-views); playlist própria dos especiais do QV (_qvl). Para as tarefas dos longos desta
   semana (QV 30/12, Geladeira 31/12): título com as palavras buscadas no começo ("onça", "Ano Novo na casa da vó") e a 1ª frase da
   descrição repetindo-as; os Shorts de 30/12 e 31/12 ganham o "Vídeo relacionado" no mesmo dia (Insights).
+
+## 2026-12-27 16:55 — Geladeira: 8ª leitura do Studio (agente de Insights)
+- 237 inscritos (+29 em 1 dia). 48 h = 17.561 views. "Continuaram a ver" do canal 60,9% (meta 70%).
+- ep69 pote de feijão: 3,1 mil em 4,7 h, 90% do vídeo visto em média, 66,6%, +19 inscritos. ep64 Férias parte 1 fechou 48 h com 5,6 mil, 74,5% e
+  +15 (previsão acertada). ep68 tomada ("é MINHA!") 58,6% e ep67 Férias parte 2 (abre com ordem da vó) 54,4%.
+- **Decisão:** gritar posse não basta; o objeto da 1ª fala tem de ser uma "coisa de vó" que todo brasileiro reconhece sem som (pote de sorvete
+  com feijão, malas sumindo, papel de presente guardado, passa no arroz). Capítulo das 18:00 abre com neto cobrando, nunca com ordem da vó.
+- Especial "A Ceia da Vó" (21 h): 126 views, CTR 1,4%, duração média 0:56 (10%), 82% "vídeos sugeridos" vindos de vídeos INFANTIS. Teste de 3
+  miniaturas iniciado 27/12 16:58; especial ligado como "Vídeo relacionado" do ep68 e do ep69. Para o especial de Ano Novo: mistério nos
+  primeiros 15 s, título com "Ano Novo na casa da vó", miniatura com rosto de pessoa (recomendacoes.md item 3).
