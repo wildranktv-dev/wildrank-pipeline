@@ -495,3 +495,11 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
   (CGTN, Rolling Stone Itália), muitos feitos em massa por IA e criticados como "slop".
 - Adotado: capítulo com susto engraçado e cartão do próximo capítulo ("AMANHÃ: TÁ BOM DE COMIDA?"); avulsos com a mesma regra dos
   nossos números (objeto disputado + posse gritada). Evitar: estética fotorrealista de IA, romance/sensualidade, volume sem história.
+
+## 2026-12-27 — Geladeira (produção)
+- Busca de hoje: o YouTube está empurrando Shorts em série (recursos de série episódica e assinatura de séries de Shorts anunciados
+  no Made on YouTube/set-2026, MediaPost/TV Technology); microdramas seguem crescendo (Deloitte TMT 2026, VML) e os de frutas e bichos
+  que falam seguem virais, muitos feitos em massa e criticados como "slop" (CGTN).
+- Adotado: o capítulo diário com "parte N" no título e cartão do próximo capítulo ("AMANHÃ: A GARRAFA"), cada episódio com começo,
+  virada e fim. Aproximar os avulsos do Ano Novo (roupa branca, amarelo = dinheiro) só com verdades de família brasileira.
+- Evitar: volume sem história, visual fotorrealista, romance/sensualidade; nunca copiar episódio, personagem ou bordão de outro canal.

@@ -65,13 +65,15 @@
    "who": "vo",
    "tone": "cheerfully, sternly",
    "text": "Quando eu VOLTAR, esse prato tá LIMPO!",
-   "acao": {
-    "tipo": "sair",
-    "para": "esquerda"
-   },
    "shot": {
-    "cam": "wide",
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto",
     "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neto"
    }
   },
   {
@@ -84,6 +86,11 @@
     "fx": [
      "shake"
     ]
+   },
+   "acao": {
+    "tipo": "sair",
+    "quem": "vo",
+    "para": "esquerda"
    }
   },
   {

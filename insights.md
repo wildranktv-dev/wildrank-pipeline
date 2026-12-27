@@ -1146,3 +1146,15 @@ com bicho em ação, não com a resposta.
 - **Decisão:** título-mistério do qv11 vira modelo do campo "curiosidade" (no máx. 1 em 3, nunca 2 seguidos), com o bicho nas primeiras palavras;
   formato extra só abre com bicho em ação (qv08 fraco; comparar com qv15 em 30/12); 3 temas novos da Investigação na fila ("qual é o bicho?"
   cobra-coral, "dentista" do tubarão, mito do mato em silêncio). Previsões qv09/qv10 > 55% fechadas: erraram (46,8% e 49,5%).
+
+## Geladeira da Vó — 2026-12-27 (produção: ep72–74 para 28/12)
+- Números (geladeira_velocity ~03:20, Metricool YTEV01): inscritos 203 -> **217** (+14 no dia). 48 h fechados: papel de presente
+  **4,54** (6.431; 6.830 agora), Ceia 13 1,10, pudim 0,73, Vó Raiz x Moderna 1 0,72. 24 h: **Férias parte 1 2,81** (3.895; 5.291 agora),
+  nomes da família 1,44, pavê 0,87. Sem 24 h ainda: uva-passa 1.289 em 15 h, Férias parte 2 1.275 em 9 h, tomada 1.197 em 6 h.
+  Analytics (atraso de 2–3 dias): pudim 82% médio visto, Vó Raiz 1 64%.
+- Topo x fundo: o topo (presente, Férias 1, nomes) abre com uma pessoa cobrando alguém por um objeto ou com um prazo concreto, e é uma
+  situação que toda família reconhece no 1º quadro; o fundo (Vó Raiz 1, pudim, pavê) abre com conversa/queixa sem objeto cobrado.
+  Capítulo de arco com urgência (Férias 1) bateu os avulsos pela 1ª vez. Horário não explica (os três horários aparecem no topo).
+- Decisão (28/12): ep72 abre com cobrança ("QUEM vai ouvir esse áudio?!"), ep73 (Férias 4) com ultimato + prazo da vó ("Quando eu
+  VOLTAR, esse prato tá LIMPO!"), ep74 com posse gritada ("Essa camiseta BRANCA é MINHA!"; `exp: disputa-as-21`). ep74 é o 1º avulso de
+  Ano Novo (roupa branca/amarelo). `exp: posse-gritada` continua aberto (ler ep69–71 com 48 h em 29/12).
