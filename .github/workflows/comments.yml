@@ -1,0 +1,37 @@
+name: comments
+
+# Comentários do público dos dois canais (só leitura) -> metrics/comments_week.csv. Usado pela revisão semanal (PÚBLICO NA HISTÓRIA).
+on:
+  schedule:
+    - cron: "17 12 * * 0"   # domingo 09:17 BRT, antes da revisão semanal (10:23)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comments
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Read comments
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: cd metrics && python read_comments.py
+      - name: Commit
+        run: |
+          git config user.name "daathos-diogenes"
+          git config user.email "diogenes.lopes@daathos.com.br"
+          git add metrics/comments_week.csv
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Comments snapshot [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
