@@ -5,6 +5,20 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **REVISOR DE REGRAS 27/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Datas dos longos (pedido do Supervisor de 26/12):** valem só as do bloco de 26/12 18:34: Quem Venceria? toda QUARTA
+> 16:00 (tarefa de segunda; 1º especial no formato novo = quarta 30/12) e Geladeira toda QUINTA 16:00 (tarefa de terça; 1º =
+> quinta 31/12, especial de Ano Novo). Riscadas no bloco de 25/12 23:41 as datas antigas (QV sáb 02/01, Geladeira dom 03/01) e
+> marcados "sábado/domingo 16:00" nos blocos de 21/12 14:47, 24/12 00:45, Revisor 24/12 e na seção do QV (texto antigo no
+> HISTÓRICO). Sáb 02/01 e dom 03/01 não têm longo. A produção do QV nunca agenda Short às 16:00 de quarta; a da Geladeira nunca
+> às 16:00 de quinta.
+> (2) **Ano Novo, Shorts x especial de 31/12 (bloco do dono de 26/12 18:41, "um nunca copia o outro"):** a ordem das tarefas é
+> Shorts de 29/12 (produção de 28/12) -> especial (tarefa de terça 29/12) -> Shorts de 30/12 a 01/01 (produções de 29 a 31/12).
+> Por isso: (a) o especial não usa nenhuma premissa nem detalhe da fila "Semana do Réveillon", dos capítulos Férias 5–8 nem da
+> "Vó Raiz x Vó Moderna" parte 2 (lista completa em topics-geladeira.md "Vídeo longo semanal"); (b) o detalhe "relógio / hora
+> certa / relógios com horas diferentes" fica RESERVADO ao especial (é a ideia de partida dele): nenhum Short da semana usa; (c)
+> a tarefa do especial escreve em topics-geladeira.md os `"detalhes"` que ele usou, e as produções de 29 a 31/12 não os repetem.
+
 > **GELADEIRA NO CLIMA DE ANO NOVO (dono, 26/12/2026 18:41: "no vídeo longo e nos Shorts do canal da vó precisa entrar no clima
 > de ano novo [...] lembrando que um nunca copia o outro"):** de 29/12 a 01/01 todo avulso das 12:00 e 21:00 é de virada/Ano Novo
 > (fila "Semana do Réveillon" em topics-geladeira.md, cada um com um detalhe só dele no campo "detalhes"); os capítulos das 18:00
@@ -25,10 +39,10 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > **DECISÃO DO DONO 25/12/2026 23:41 ("pode seguir com as recomendações", resumo das 20:40):** (1) o 1º longo do Quem Venceria?
 > ("Os 5 animais que fazem a onça-pintada fugir", qvl01) virou RASCUNHO no Metricool (uuid 3952217320030225297; formato antigo:
 > lista, repete casos e falas de Shorts, Zeca perdendo); o 1º especial no formato novo (história nova + SEM FÓRMULA) sai no
-> sábado 02/01/2027 16:00, feito pela tarefa semanal de quinta 31/12; (2) os DOIS agentes de Insights podem, no Studio, subir o
+> ~~sábado 02/01/2027 16:00, feito pela tarefa semanal de quinta 31/12~~ [trocado pelo dono em 26/12 18:34: sai **quarta 30/12 16:00**, feito pela tarefa de segunda 28/12]; (2) os DOIS agentes de Insights podem, no Studio, subir o
 > "Testar e comparar" das 3 miniaturas e pôr o longo como "Vídeo relacionado" dos Shorts novos no dia em que um longo sair
 > (prompts atualizados; nada mais muda no Studio); (3) domingo 27/12 16:00 fica SEM longo na Geladeira (o especial "A Ceia da Vó"
-> sai sáb 26/12 19:30); o próximo especial novo da Geladeira é domingo 03/01/2027 16:00.
+> sai sáb 26/12 19:30); ~~o próximo especial novo da Geladeira é domingo 03/01/2027 16:00~~ [trocado pelo dono em 26/12 18:34: **quinta 31/12 16:00**, especial de Ano Novo feito pela tarefa de terça 29/12].
 
 > **QUEM VENCERIA? SEM FÓRMULA E COM CURIOSIDADE (dono, 25/12/2026 23:36: "o canal dos animais está ficando muito repetitivo [...]
 > sempre sabemos que o Zeca aposta em quem perde e perde o lanche [...] precisamos deixar o público com curiosidade [...] ainda
@@ -85,7 +99,7 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > canais enviaram pelo Metricool no mesmo minuto e o YouTube recusou ("Quota exceeded ... Video Uploads per minute"); saiu às
 > 20:15. Desde 24/12 os Shorts do Quem Venceria? vão PÚBLICOS às **12:02 e 18:02** (a Geladeira continua 12:00/18:00/21:00);
 > todos os posts já agendados foram movidos. Onde um prompt ou outra regra disser "12:00 e 18:00" para o Quem Venceria?, leia
-> 12:02 e 18:02 (os vídeos longos de sábado continuam 16:00; a Geladeira de domingo 16:00 não colide). Caça-falhas e
+> 12:02 e 18:02 (os vídeos longos continuam às 16:00, desde 26/12/2026 na quarta (QV) e na quinta (Geladeira): não colidem). Caça-falhas e
 > Supervisor conferem também o status dos posts JÁ publicados do dia (ERROR/FAILED = falha crítica: reagendar para o próximo
 > minuto livre longe dos horários da Geladeira e avisar no relatório).
 > Também com o "pode fazer tudo" (Supervisor, 24/12 00:50): o prompt da produção do QV agora diz 12:02/18:02, duração
@@ -132,7 +146,7 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > (1) **Nunca dois envios no mesmo minuto, nos dois canais:** a lição do erro de cota de 23/12 vale para TODO post novo ou
 > reagendado (Shorts, vídeos longos, episódios extras, republicação de post com ERROR): nunca no mesmo minuto de outro post
 > não-rascunho de qualquer um dos dois canais (Metricool usa uma cota só de "uploads por minuto"); fique a 2 minutos ou mais.
-> Os horários fixos já cumprem isso (Geladeira 12:00/18:00/21:00 e dom 16:00; QV 12:02/18:02 e sáb 16:00; coletânea 25/12
+> Os horários fixos já cumprem isso (Geladeira 12:00/18:00/21:00 e longo quinta 16:00; QV 12:02/18:02 e longo quarta 16:00, desde 26/12/2026; coletânea 25/12
 > 16:00). Quem cria um post fora desses horários confere getScheduledPosts das DUAS marcas antes.
 > (2) **Quem abre varia (Geladeira, TÍTULOS E FORMATO item 5 + ABERTURA COM GENTE):** abrir com gente continua obrigatório,
 > mas o MESMO par de abertura (ex.: neto + neta) não abre 2 episódios seguidos: alternar vó, Tia, netos, Vó Moderna, neto x
@@ -299,11 +313,11 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > **DECISÕES DO DONO 21/12/2026 14:47 ("Pode aplicar todas as recomendações" dos agentes de Insights):**
 > (1) **Geladeira — série semanal "Vó Raiz x Vó Moderna"** (Shorts com "Parte N", uma parte por semana, toda quarta no
 > slot das 21:00; duas vós com jeitos opostos diante da mesma situação; personagens novos desenhados antes, voz nova no
-> cast; humor limpo, sem humilhar ninguém). (2) **Geladeira — vídeo longo semanal (8–15 min), domingo 16:00**:
+> cast; humor limpo, sem humilhar ninguém). (2) **Geladeira — vídeo longo semanal (8–15 min), domingo 16:00** [QUINTA 16:00 desde 26/12/2026, decisão do dono 18:34]:
 > episódio especial NOVO, sem trechos de Shorts (regra do topo de 25/12/2026; a versão "coletânea" está no HISTÓRICO). (3) **Quem Venceria? — formato extra "Quem você
 > escolheria?"** ("Escolha 3 animais pra te defender", "Humano vs animal: quem vence?", "Quantos humanos para vencer...")
 > em 1 de cada 4 episódios, com números reais e fontes. (4) **Quem Venceria? — vídeo longo semanal (8–12 min), sábado
-> 16:00**: ex. "Os animais que fazem a onça fugir", "Torneio: 8 animais brasileiros, quem vence?" (1920x1080, Corujão e
+> 16:00** [QUARTA 16:00 desde 26/12/2026, decisão do dono 18:34]: ex. "Os animais que fazem a onça fugir", "Torneio: 8 animais brasileiros, quem vence?" (1920x1080, Corujão e
 > Zeca, cenas novas, fontes). Os vídeos longos são feitos pelas tarefas semanais "Geladeira — vídeo longo semanal" e
 > "Quem Venceria? — vídeo longo semanal". Horas de vídeo longo = caminho da monetização a partir de 01/02/2027.
 > PONTE SHORTS -> LONGO (dono, 21/12/2026 15:24, aprovado): depois que o vídeo longo da semana sair, TODO Short novo do
@@ -455,7 +469,7 @@ Brazilian: scripts, titles, descriptions and on-screen text are in Brazilian Por
 - NUMBERS: metrics/hootzip_velocity.csv (hourly) has public views, views per hour, 24 h / 48 h views and privacy of each
   upload; use it before Metricool, whose per-video data lags days. Compare only the Portuguese episodes (qv*) with each
   other. Duel scripts: tamanho no bloco "REVISOR DE REGRAS 22/12/2026" item 3 (v3 creative voices are slow).
-- VÍDEO LONGO SEMANAL (sáb 16:00, 1920x1080; renderizador criado em 24/12/2026): `cartoon/long2d.py` + workflow
+- VÍDEO LONGO SEMANAL (QUARTA 16:00 desde 26/12/2026, tarefa roda na segunda; 1920x1080; renderizador criado em 24/12/2026): `cartoon/long2d.py` + workflow
   `longvideo.yml` (vozes 1 vez com voices.py, 8 partes renderizadas em paralelo, montagem com trilha e efeitos). Tudo é
   DADO no JSON `cartoon/duels/qvlNN-<tema>.json` (sem .py por episódio): cada fala tem "shot" (studio wide/hoot/zip/both
   ou habitat pantanal/river/tree/forest/night com "actors", "card" de números com fonte, "boom", "zoom"), cada capítulo é
@@ -615,6 +629,13 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 
 # HISTÓRICO — regras antigas que NÃO valem mais (só registro; não seguir)
+
+## Trocado pela decisão do dono de 26/12/2026 18:34 (dia dos vídeos longos; movido pelo Revisor de regras em 27/12/2026)
+> Seção Quem Venceria? (antes): "VÍDEO LONGO SEMANAL (sáb 16:00, 1920x1080; ...". Bloco 24/12 00:45 (antes): "os vídeos longos de
+> sábado continuam 16:00; a Geladeira de domingo 16:00 não colide". Revisor 24/12 item 1 (antes): "Geladeira 12:00/18:00/21:00 e
+> dom 16:00; QV 12:02/18:02 e sáb 16:00". Bloco 25/12 23:41 (antes, sem risco): "o 1º especial no formato novo sai no sábado
+> 02/01/2027 16:00, feito pela tarefa semanal de quinta 31/12" e "o próximo especial novo da Geladeira é domingo 03/01/2027 16:00".
+> Blocos de 21/12 14:47 itens 2 e 4: "domingo 16:00" (Geladeira) e "sábado 16:00" (QV). Agora: QV quarta 16:00, Geladeira quinta 16:00.
 
 ## Trocado pela decisão do dono de 25/12/2026 23:36 (QUEM VENCERIA? SEM FÓRMULA E COM CURIOSIDADE)
 > Bloco "CANAL BRASILEIRO" (antes): "o **Zeca**, a lagartixa zoeira que sempre aposta errado". Agora o papel do Zeca muda a cada

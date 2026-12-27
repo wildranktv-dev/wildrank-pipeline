@@ -188,8 +188,8 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 ### Semana do Réveillon (dono 26/12/2026: 28/12 a 01/01 o canal entra no clima de Ano Novo; avulsos 12:00 e 21:00, título variado; verdades de toda família brasileira, piadas e personagens nossos)
 > Dono, 26/12/2026 18:41: "o vídeo longo e os Shorts do canal da vó precisam entrar no clima de ano novo [...] lembrando que um
 > nunca copia o outro". De 29/12 a 01/01 TODO avulso (12:00 e 21:00) é de virada/Ano Novo, cada um com um detalhe só dele
-> (campo "detalhes": lentilha, uvas, romã, branco, promessas, fogos, relógio... nunca o mesmo em 2 episódios e nunca o detalhe
-> que o especial de 31/12 usa); os capítulos das 18:00 (Férias, partes 5–8) já passam pela virada; a "Vó Raiz x Vó Moderna"
+> (campo "detalhes": lentilha, uvas, romã, branco, promessas, fogos... nunca o mesmo em 2 episódios e nunca o detalhe
+> que o especial de 31/12 usa; "relógio / hora certa" é RESERVADO ao especial, Revisor 27/12); os capítulos das 18:00 (Férias, partes 5–8) já passam pela virada; a "Vó Raiz x Vó Moderna"
 > parte 2 (quarta 30/12 21:00) também é de Ano Novo (simpatias da vó raiz x o jeito da vó moderna, sem humilhar ninguém).
 - [ ] Quando a vó põe lentilha em tudo na virada "pra dar dinheiro" (verdade; cozinha; personagem novo Lentilha, desenho v2; o Arroz da Ceia volta reclamando da companhia; final: inversao_papeis)
 - [ ] Quando dá meia-noite e ninguém consegue comer as 12 uvas a tempo (verdade; sala; Uva-passa da parte 7 jura que já foi uva; contagem regressiva na tela; final: plano_falha)
@@ -237,6 +237,14 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
   para a família não perder a virada. NUNCA repetir um Short: nada da parte 7 (todos dormem menos o Ovo) nem de avulso da semana
   (12 uvas, lentilha, romã, roupa branca, metas na geladeira, fogos escondendo, abraço da meia-noite); esses ficam para os Shorts.
   Callbacks como lembrança são bem-vindos (as Férias, a Ceia). Zero trechos de Shorts.
+  > Revisor 27/12/2026 — lista COMPLETA do que o especial NÃO usa (premissa nem detalhe), porque já é dos Shorts desta semana:
+  > avulsos "Semana do Réveillon" = lentilha em tudo, 12 uvas, semente de romã na carteira, sobra da ceia/Peru em pedaços até o Ano
+  > Novo, roupa branca x camiseta do time, metas na porta da geladeira, fogos e cada um se escondendo, almoço do dia 1º com a sobra
+  > da virada, quem abraça a vó primeiro; Férias parte 5 (água na garrafa de refri), 6 (joelho da vó prevê chuva x TV), 7 (todos
+  > dormem menos o Ovo), 8 (silêncio, a vó dormindo, quem fizer barulho lava a louça, Liquidificador); "Vó Raiz x Vó Moderna"
+  > parte 2 (simpatias da virada); mais qualquer avulso novo que a produção marcar nesta fila até 29/12. RESERVADO ao especial: o
+  > detalhe "relógio / hora certa" (nenhum Short da semana usa). Quando o especial ficar pronto, a tarefa escreve aqui os
+  > "detalhes" dele, para as produções de 29 a 31/12 não repetirem (CLAUDE.md, Revisor 27/12 item 2).
 - [x] 03/01 domingo 16:00 — CANCELADO (dono 26/12/2026: longo da Geladeira passa para quinta 16:00; o desta semana é o de 31/12).
 
 > 22/12/2026: ep57–59 (2D v2) ocupam 23/12 18:00 (ep57, Ceia parte 12), 12:00 (ep58) e 21:00 (ep59, Vó Raiz x Vó Moderna parte 1). Slots vazios; nenhum 3D agendado. 2 de 3 fora da geladeira (sala, cozinha).
