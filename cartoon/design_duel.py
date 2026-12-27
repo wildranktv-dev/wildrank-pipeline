@@ -1238,12 +1238,18 @@ def orca(c, x, yb, s, expr, seed, t=0.0):
         C.sweat(c, x + 330 * s, yb - 220 * s, s, 3, seed + 20)
 
 
-def shark(c, x, yb, s, expr, seed, t=0.0):
+def shark(c, x, yb, s, expr, seed, t=0.0, kind="white"):
     """Great white shark, side view facing right: slate-grey back, sharp white belly line, tall triangular dorsal fin,
-    crescent tail, five gill slits, pointed snout; big eye with a visible pupil; the jaw opens with the voice."""
-    top, wht = (0.47, 0.53, 0.6), (0.98, 0.97, 0.95)
+    crescent tail, five gill slits, pointed snout; big eye with a visible pupil; the jaw opens with the voice.
+    kind="thresher" (qv19, 27/12/2026): tubarão-raposa, bronze-violet back and the VERY long upper tail lobe (about half
+    the body length) that gives it its name."""
+    top, wht = ((0.5, 0.42, 0.52), (0.98, 0.97, 0.95)) if kind == "thresher" else ((0.47, 0.53, 0.6), (0.98, 0.97, 0.95))
     w = 16 * math.sin(t * 4)
-    shape(c, smooth([(x - 300 * s, yb - 120 * s), (x - 400 * s, yb - (290 + w) * s), (x - 380 * s, yb - 125 * s), (x - 430 * s, yb - (10 - w) * s)], 3), top, LW, seed)
+    if kind == "thresher":
+        shape(c, smooth([(x - 300 * s, yb - 130 * s), (x - 520 * s, yb - (230 + w) * s), (x - 760 * s, yb - (330 + 1.6 * w) * s), (x - 770 * s, yb - (315 + 1.6 * w) * s),
+                         (x - 530 * s, yb - (200 + w) * s), (x - 340 * s, yb - 110 * s), (x - 390 * s, yb - (40 - w) * s), (x - 360 * s, yb - (30 - w) * s)], 4), top, LW, seed)
+    else:
+        shape(c, smooth([(x - 300 * s, yb - 120 * s), (x - 400 * s, yb - (290 + w) * s), (x - 380 * s, yb - 125 * s), (x - 430 * s, yb - (10 - w) * s)], 3), top, LW, seed)
     shape(c, smooth([(x - 80 * s, yb - 190 * s), (x - 60 * s, yb - 300 * s), (x - 40 * s, yb - 390 * s), (x + 30 * s, yb - 280 * s), (x + 70 * s, yb - 195 * s)], 3), top, LW, seed + 1)
     body = smooth([(x - 320 * s, yb - 120 * s), (x - 180 * s, yb - 175 * s), (x + 60 * s, yb - 205 * s), (x + 250 * s, yb - 180 * s), (x + 370 * s, yb - 125 * s),
                    (x + 330 * s, yb - 85 * s), (x + 180 * s, yb - 30 * s), (x - 100 * s, yb - 30 * s), (x - 300 * s, yb - 95 * s)], 6)
@@ -2278,6 +2284,145 @@ def sheet15(out):
     surf.write_to_png(out)
 
 
+# ---------- qv19-qv20 (27/12/2026): bodião-limpador, garoupa, tubarão-raposa (shark kind), cobras-corais ----------
+def thresher(c, x, yb, s, expr, seed, **kw):
+    """Tubarão-raposa (qv19): the shark rig with the long thresher tail."""
+    return shark(c, x, yb, s, expr, seed, kind="thresher", **kw)
+
+
+def cleaner(c, x, yb, s, expr, seed, t=0.0, swim=True):
+    """Bodião-limpador / bluestreak cleaner wrasse (qv19, 27/12/2026; side view facing right, yb = belly line): slim
+    torpedo body, pale yellow-white front fading to electric blue behind, the thick BLACK stripe from the snout to the tail
+    that widens backwards (the 'uniform' clients recognise), small pointed snout, big cartoon eye with a visible pupil.
+    Drawn big on purpose (real fish: ~10 cm, up to ~14 cm). Mouth opens with the voice (design_b.TALK)."""
+    wig = 10 * math.sin(t * 9) * s if swim else 0
+    pale, blue, blk = (0.98, 0.95, 0.78), (0.25, 0.55, 0.95), (0.08, 0.08, 0.1)
+    shape(c, smooth([(x - 150 * s, yb - 60 * s), (x - 215 * s, yb - 105 * s + wig), (x - 205 * s, yb - 60 * s), (x - 215 * s, yb - 15 * s + wig)], 3), blue, LW, seed)
+    shape(c, smooth([(x - 90 * s, yb - 95 * s), (x - 20 * s, yb - 122 * s), (x + 60 * s, yb - 108 * s), (x - 60 * s, yb - 98 * s)], 3), blue, 2.2, seed + 1)  # dorsal
+    body = smooth([(x - 160 * s, yb - 60 * s), (x - 90 * s, yb - 100 * s), (x + 40 * s, yb - 110 * s), (x + 130 * s, yb - 80 * s), (x + 165 * s, yb - 58 * s),
+                   (x + 130 * s, yb - 35 * s), (x + 30 * s, yb - 12 * s), (x - 90 * s, yb - 22 * s)], 6)
+    shape(c, body, pale, LW + 0.4, seed + 2)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    shape(c, [(x - 200 * s, yb - 130 * s), (x - 10 * s, yb - 130 * s), (x - 60 * s, yb), (x - 200 * s, yb)], blue, 0.1, seed + 3)
+    shape(c, [(x + 165 * s, yb - 64 * s), (x + 40 * s, yb - 72 * s), (x - 170 * s, yb - 82 * s), (x - 170 * s, yb - 40 * s), (x + 40 * s, yb - 52 * s), (x + 165 * s, yb - 56 * s)], blk, 0.1, seed + 4)
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.4, seed + 2, closed=True)
+    shape(c, smooth([(x + 10 * s, yb - 40 * s), (x - 30 * s, yb - 5 * s + wig * 0.5), (x + 30 * s, yb - 30 * s)], 3), (0.75, 0.85, 1.0), 1.8, seed + 5)  # pectoral
+    k = _tk()
+    if k > 0.05:
+        gap = (6 + 22 * k) * s
+        shape(c, smooth([(x + 168 * s, yb - 60 * s), (x + 135 * s, yb - 56 * s), (x + 140 * s, yb - 56 * s + gap), (x + 165 * s, yb - 58 * s + gap * 0.8)], 3), (0.55, 0.16, 0.2), 2, seed + 6)
+    else:
+        line(c, [(x + 168 * s, yb - 58 * s), (x + 140 * s, yb - 54 * s)], 2.4, seed + 6)
+    lid = {"smug": 0.42, "calm": 0.3, "proud": 0.32, "happy": 0.18}.get(expr, 0.0)
+    shape(c, ell(x + 105 * s, yb - 80 * s, 24 * s, 24 * s, 16), (1, 1, 0.98), 2.2, seed + 7)
+    eye(c, x + 105 * s, yb - 80 * s, 20 * s, (0.5, 0.0) if expr != "scared" else (-0.4, -0.3), lid, 0, bag=False, skin=pale, seed=seed + 8, lw=LW, pupil=0.48)
+    if expr == "scared":
+        C.sweat(c, x + 120 * s, yb - 140 * s, s, 2, seed + 9)
+
+
+def grouper(c, x, yb, s, expr, seed, t=0.0, gape=None):
+    """Garoupa / grouper (qv19; side view facing right, yb = belly line): heavy brown body with pale blotches, big rounded
+    fins, the HUGE lower-jawed mouth that gapes open for the cleaner to swim in (gape 0..1; without it the jaw follows the
+    voice), big cartoon eye with a visible pupil."""
+    col, lt, dk = (0.55, 0.36, 0.22), (0.82, 0.66, 0.46), (0.36, 0.22, 0.13)
+    w = 10 * math.sin(t * 2.5) * s
+    shape(c, smooth([(x - 260 * s, yb - 110 * s), (x - 360 * s, yb - 190 * s + w), (x - 370 * s, yb - 110 * s), (x - 360 * s, yb - 30 * s + w)], 3), dk, LW, seed)
+    shape(c, smooth([(x - 220 * s, yb - 190 * s), (x - 60 * s, yb - 260 * s), (x + 120 * s, yb - 240 * s), (x - 100 * s, yb - 200 * s)], 4), dk, LW, seed + 1)
+    body = smooth([(x - 270 * s, yb - 110 * s), (x - 200 * s, yb - 200 * s), (x + 20 * s, yb - 245 * s), (x + 200 * s, yb - 210 * s), (x + 290 * s, yb - 140 * s),
+                   (x + 290 * s, yb - 80 * s), (x + 180 * s, yb - 15 * s), (x - 60 * s, yb - 5 * s), (x - 230 * s, yb - 50 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 2)
+    rr = random.Random(seed)
+    for j in range(14):
+        shape(c, ell(x - 200 * s + rr.uniform(0, 380) * s, yb - rr.uniform(40, 200) * s, rr.uniform(9, 18) * s, rr.uniform(7, 13) * s, 10), lt, 1.2, seed + 3 + j)
+    shape(c, smooth([(x + 40 * s, yb - 90 * s), (x - 30 * s, yb - 20 * s + w), (x + 70 * s, yb - 60 * s)], 3), dk, LW, seed + 20)  # pectoral
+    k = _tk() if gape is None else max(_tk(), gape)
+    mx, my = x + 290 * s, yb - 110 * s
+    if k > 0.05:
+        gap = (20 + 140 * k) * s
+        shape(c, smooth([(mx + 10 * s, my - 30 * s), (mx - 90 * s, my - 10 * s), (mx - 80 * s, my + gap * 0.5), (mx + 20 * s, my + gap)], 4), (0.45, 0.12, 0.16), LW, seed + 21)
+        shape(c, smooth([(mx - 70 * s, my + gap * 0.35), (mx - 20 * s, my + gap * 0.2), (mx, my + gap * 0.6)], 3), (0.25, 0.06, 0.08), 0.1, seed + 22)  # throat
+        line(c, smooth([(mx + 20 * s, my + gap), (mx - 10 * s, my + gap + 20 * s), (mx - 120 * s, my + gap * 0.5 + 10 * s)], 3, False), LW + 1, seed + 23, dk)  # lower lip
+    else:
+        line(c, smooth([(mx + 12 * s, my - 20 * s), (mx - 40 * s, my + 2 * s), (mx - 100 * s, my - 6 * s)], 3, False), LW + 1, seed + 21)
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.32, "happy": 0.2}.get(expr, 0.1)
+    shape(c, ell(x + 200 * s, yb - 170 * s, 30 * s, 30 * s, 16), (1, 1, 0.98), 2.4, seed + 24)
+    eye(c, x + 200 * s, yb - 170 * s, 26 * s, (0.5, 0.1) if expr != "scared" else (-0.3, -0.4), lid, 0, bag=False, skin=col, seed=seed + 25, lw=LW, pupil=0.45)
+    if expr == "scared":
+        C.sweat(c, x + 250 * s, yb - 260 * s, s, 3, seed + 26)
+
+
+CORAL_RINGS = {"verdadeira": [(0.86, 0.14, 0.12)] * 3 + [(0.08, 0.08, 0.1), (0.97, 0.95, 0.85), (0.08, 0.08, 0.1), (0.97, 0.95, 0.85), (0.08, 0.08, 0.1)],
+               "falsa": [(0.86, 0.14, 0.12)] * 3 + [(0.08, 0.08, 0.1), (0.97, 0.93, 0.7), (0.08, 0.08, 0.1), (0.97, 0.93, 0.7), (0.08, 0.08, 0.1)] + [(0.86, 0.14, 0.12)]}
+
+
+def coral(c, x, yb, s, expr, seed, t=0.0, kind="verdadeira", rise=1.0, flick=0.0, flip_dir=False):
+    """Cobra-coral (qv20, 27/12/2026; side view, head to the right): an S-curve on the ground with the head raised (rise
+    0..1), red / black / white rings around the body. kind "verdadeira" (red + black-white-black triads, like Micrurus) or
+    "falsa" (a look-alike with almost the same rings: on purpose, since you can't tell them apart by colour, Butantan via
+    National Geographic Brasil). Small round head, small black eyes (with a white shine so the pupil reads), short tail.
+    Mouth opens with the voice (design_b.TALK); flick 0..1 = forked tongue out."""
+    w = 44 * s
+    sway = 12 * s * math.sin(t * 2.2 + seed)
+    top = yb - (60 + 170 * rise) * s
+    hx, hy = x + 170 * s + sway, top
+    pts = smooth([(x - 230 * s, yb - 20 * s), (x - 140 * s, yb - 50 * s), (x - 40 * s, yb - 10 * s), (x + 60 * s, yb - 40 * s), (x + 120 * s, yb - 80 * s),
+                  (x + 130 * s, yb - (100 + 80 * rise) * s), (hx - 60 * s, hy + 20 * s)], 6, False)
+    line(c, pts, w + 5, seed, INK)
+    rings = CORAL_RINGS[kind]
+    pts = smooth(pts, 3, False)  # denser path: narrow rings
+    for j in range(len(pts) - 1):
+        col = rings[(j // 2) % len(rings)]
+        line(c, [pts[j], pts[j + 1]], w - 1, seed + 1 + j, col, amp=0.2)
+    k = _tk()
+    gap = 0.4 * k
+    jaw = [(hx - 50 * s, hy + 6 * s), (hx + 20 * s, hy + 12 * s), (hx + 54 * s, hy + 6 * s)]
+    if k:
+        ca, sa = math.cos(gap), math.sin(gap)
+        jaw = [(hx - 50 * s + (px - hx + 50 * s) * ca - (py - hy - 6 * s) * sa, hy + 6 * s + (px - hx + 50 * s) * sa + (py - hy - 6 * s) * ca) for px, py in jaw]
+        shape(c, smooth([(hx - 50 * s, hy + 6 * s), (hx + 52 * s, hy + 6 * s), jaw[2], jaw[1]], 4), (0.6, 0.16, 0.18), 2.4, seed + 50)
+    shape(c, smooth([jaw[0], jaw[1], jaw[2], (jaw[2][0] - 8 * s, jaw[2][1] + 12 * s), (jaw[0][0], jaw[0][1] + 18 * s)], 4), (0.08, 0.08, 0.1), LW, seed + 51)
+    head = smooth([(hx - 56 * s, hy + 10 * s), (hx - 52 * s, hy - 26 * s), (hx - 10 * s, hy - 38 * s), (hx + 36 * s, hy - 30 * s), (hx + 60 * s, hy - 8 * s), (hx + 56 * s, hy + 8 * s)], 5)
+    shape(c, head, (0.08, 0.08, 0.1), LW + 0.4, seed + 52)
+    line(c, [(hx - 46 * s, hy - 20 * s), (hx - 44 * s, hy + 8 * s)], 8 * s, seed + 53, rings[4] if kind == "verdadeira" else rings[4])  # pale collar
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "sneaky": 0.45}.get(expr, 0.05)
+    eye(c, hx + 16 * s, hy - 16 * s, 14 * s, (0.4, 0) if expr != "scared" else (0, -0.5), lid, 0.2 if expr in ("smug", "sneaky") else 0, bag=False, skin=(0.08, 0.08, 0.1), seed=seed + 54, lw=2.6, pupil=0.5)
+    if not k:
+        line(c, smooth([(hx - 20 * s, hy + 6 * s), (hx + 20 * s, hy + 10 * s), (hx + 50 * s, hy + (0 if expr in ("smug", "proud", "calm", "sneaky") else 8) * s)], 3, False), 2.4, seed + 57, (0.9, 0.85, 0.8))
+    if flick > 0:
+        tx = hx + 60 * s + 36 * flick * s
+        line(c, [(hx + 56 * s, hy + 2 * s), (tx, hy + 4 * s)], 4, seed + 58, (0.85, 0.2, 0.25))
+        line(c, [(tx, hy + 4 * s), (tx + 12 * s, hy - 6 * s)], 3, seed + 59, (0.85, 0.2, 0.25))
+        line(c, [(tx, hy + 4 * s), (tx + 12 * s, hy + 14 * s)], 3, seed + 60, (0.85, 0.2, 0.25))
+    if expr == "scared":
+        C.sweat(c, hx + 40 * s, hy - 60 * s, s, 2, seed + 61)
+
+
+def sheet16(out):
+    """qv19-qv20 (27/12/2026): tubarão-raposa, bodião-limpador, garoupa, cobras-corais."""
+    W, H = 2400, 1500
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — tubarão-raposa, bodião-limpador, garoupa (qv19), cobras-corais (qv20)", W / 2, 50, 30, (0.6, 0.14, 0.12))
+    for k, (e, tk) in enumerate((("smug", None), ("calm", 0.9))):
+        B.TALK = tk
+        thresher(c, 900 + k * 1100, 480, 0.6, e, 1 + k)
+        B.TALK = None
+        label(c, f"tubarao-raposa {e} talk={tk}", 700 + k * 1100, 520, 20)
+    items = [(cleaner, "happy", {}, None), (cleaner, "smug", {"t": 0.4}, 0.9), (grouper, "calm", {}, None), (grouper, "happy", {"gape": 1.0}, None),
+             (coral, "sneaky", {"kind": "verdadeira", "flick": 1.0}, None), (coral, "smug", {"kind": "falsa"}, 0.9)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 220 + k * 390, 1100
+        B.TALK = tk
+        fn(c, px, py, 0.8 if fn is not grouper else 0.55, e, 50 + 10 * k, **kw)
+        B.TALK = None
+        label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 150, 15)
+    surf.write_to_png(out)
+
+
 def sheet14(out):
     """qv15-qv16 (25/12/2026): harpia, ema, avestruz, seriema, píton-africana."""
     W, H = 2400, 1600
@@ -2352,4 +2497,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

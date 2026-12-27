@@ -1,0 +1,129 @@
+{
+ "slug": "qv19-peixe-limpador-do-tubarao",
+ "title": "O peixinho de 10 cm que limpa tubarão e atende 2.300 peixes por dia #shorts",
+ "description_pt": "Por que o tubarão não come o peixe-limpador? O Prof. Corujão e o Zeca visitam uma estação de limpeza no recife, onde até tubarão vira paciente.\n\nOs fatos:\n• Tubarões-raposa, que vivem em mar aberto, visitam estações de limpeza num recife das Filipinas, onde bodiões-limpadores tiram parasitas e tecido morto (Oliver et al., PLoS ONE, 2011).\n• Na estação de limpeza, os limpadores beliscam parasitas do corpo e até de dentro da boca de peixes grandes (UT Marine Science Institute).\n• Um bodião-limpador (Labroides dimidiatus) atende em média cerca de 2.300 peixes por dia e come cerca de 1.200 parasitas por dia (Grutter, Marine Ecology Progress Series, 1996). Ele mede uns 10 cm (até cerca de 14 cm).\n• Num teste com espelho e uma marca no corpo, bodiões-limpadores tentaram raspar a marca depois de se ver no espelho (Kohda et al., PLOS Biology, 2019).\n• O Elacatinus figaro é um peixe-limpador que só existe no Brasil, classificado como vulnerável (Marine Biodiversity Records; IUCN via FishBase).\n• No desenho, o peixinho aparece maior que na vida real para dar para ver.\n\nFontes: Oliver, Hussey, Turner e Beckett, \"Oceanic sharks clean at coastal seamount\", PLoS ONE (2011); Grutter, \"Parasite removal rates by the cleaner wrasse Labroides dimidiatus\", MEPS 130 (1996); Kohda et al., PLOS Biology (2019); Max Planck Society (resumo do estudo do espelho); FishBase, Elacatinus figaro; Marine Biodiversity Records, \"New colour morph for Elacatinus figaro, an endemic threatened cleaner\"; UT Marine Science Institute, \"Cleaning Crew on the Reef\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #tubarao #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "format": "curiosidade-um-bicho",
+ "ending": "fato-final-loop",
+ "zeca": "sem-aposta",
+ "curiosidade": "Por que o tubarão não come esse peixinho de 10 centímetros? (resposta só na penúltima fala: ele é o médico do recife e tira ~1.200 parasitas por dia)",
+ "opening": "susto",
+ "note": "Quem Venceria? #19 (30/12/2026 12:02). Formato curiosidade de um bicho só (bodião-limpador); Zeca sem-aposta (chuta errado, depois traz o fato do Brasil); o Corujão se surpreende com o espelho. Abre com susto (o qv18 abriu com fato estranho). Desenhos novos: tubarão-raposa (shark kind), bodião-limpador, garoupa (sheet16). Fila 'insights 26/12: O tubarão tem um dentista na boca?'. Sem onça, sem lanche, sem aposta, sem fala ao público. Mar (prioridade das recomendações).",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula"
+ ],
+ "sources": [
+  "Oliver SP et al. 2011, PLoS ONE: thresher sharks visit cleaning stations (cleaner wrasse) at Monad Shoal, Philippines",
+  "Grutter AS 1996, MEPS 130:61-70: L. dimidiatus inspected 2297 +/- 83 fish per day and ate 1218 +/- 118 parasites per day",
+  "Kohda M et al. 2019, PLOS Biology: cleaner wrasse pass the mark test (Max Planck Society summary)",
+  "FishBase Elacatinus figaro: Brazil, Vulnerable (IUCN 2022); Marine Biodiversity Records: 'an endemic threatened cleaner'",
+  "UT Marine Science Institute: cleaners nibble parasites from bodies and mouths of larger fish, sharks visit cleaning stations"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "thresher": {
+   "voice_id": "yoZ06aMxZJJ28mfd3POQ",
+   "speed": 1.04
+  },
+  "cleaner": {
+   "voice_id": "AZnzlk1XvdvUeBnXmlld",
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "thresher",
+   "tone": "calm, smug",
+   "text": "Consulta marcada. Pode começar, doutor.",
+   "text_pt": "Consulta marcada. Pode começar, doutor."
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers, curious",
+   "text": "Por que o tubarão não COME esse peixinho?",
+   "text_pt": "Por que o tubarão não COME esse peixinho?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, confident",
+   "text": "Fácil! É pequeno demais pra encher a barriga!",
+   "text_pt": "Fácil! É pequeno demais pra encher a barriga!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, amused",
+   "text": "Olha lá: ele limpa até as brânquias do tubarão.",
+   "text_pt": "Olha lá: ele limpa até as brânquias do tubarão."
+  },
+  {
+   "who": "cleaner",
+   "tone": "cheerfully, proud",
+   "text": "E na boca de peixe grande eu entro INTEIRO.",
+   "text_pt": "E na boca de peixe grande eu entro INTEIRO."
+  },
+  {
+   "who": "zip",
+   "tone": "shouts, panicking",
+   "text": "ELE ENTROU! ... E SAIU! Inteirinho!",
+   "text_pt": "ELE ENTROU! ... E SAIU! Inteirinho!"
+  },
+  {
+   "who": "hoot",
+   "tone": "lecturing, impressed",
+   "text": "Um só atende uns dois mil e trezentos peixes por dia.",
+   "text_pt": "Um só atende uns dois mil e trezentos peixes por dia."
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, sarcastic",
+   "text": "Dois mil e trezentos? Isso é fila de banco!",
+   "text_pt": "Dois mil e trezentos? Isso é fila de banco!"
+  },
+  {
+   "who": "hoot",
+   "tone": "gasps, amazed",
+   "text": "E mais: num teste, ele se reconheceu no ESPELHO.",
+   "text_pt": "E mais: num teste, ele se reconheceu no ESPELHO."
+  },
+  {
+   "who": "zip",
+   "tone": "proud, excited",
+   "text": "E o Brasil tem um peixe-limpador que só existe AQUI!",
+   "text_pt": "E o Brasil tem um peixe-limpador que só existe AQUI!"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Por isso ninguém come: ele tira mais de MIL parasitas por dia.",
+   "text_pt": "Por isso ninguém come: ele tira mais de MIL parasitas por dia."
+  },
+  {
+   "who": "thresher",
+   "tone": "smug, cheerfully",
+   "text": "Comer o médico? Nunca. Próximo paciente!",
+   "text_pt": "Comer o médico? Nunca. Próximo paciente!"
+  }
+ ],
+ "module": "cartoon/duels/qv19-peixe-limpador-do-tubarao.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "thresher": "TUBARÃO-RAPOSA",
+  "cleaner": "BODIÃO-LIMPADOR"
+ }
+}

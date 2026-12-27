@@ -1,0 +1,126 @@
+{
+ "slug": "qv20-coral-verdadeira-ou-falsa",
+ "title": "Duas cobras-corais, e as duas juram que são a falsa. Qual é a venenosa? #shorts",
+ "description_pt": "Cobra-coral verdadeira ou falsa: qual é qual? As duas juram que são a inofensiva. O Zeca chuta, o Prof. Corujão explica por que ninguém deve tentar descobrir de perto.\n\nOs fatos:\n• A olho nu não dá para diferenciar com certeza uma coral-verdadeira de uma falsa: as falsas imitam as cores e os anéis da verdadeira (Instituto Butantan, via National Geographic Brasil, 2024).\n• A coral-verdadeira é venenosa; as falsas não são (National Geographic Brasil).\n• Um rapaz de 28 anos foi picado na mão por uma Micrurus corallinus num acampamento, onde acharam que a cobra não era venenosa. Recebeu soro e se recuperou sem complicações (Journal of Venomous Animals and Toxins including Tropical Diseases, 2018).\n• Picadas de coral são menos de 1% dos casos de picada de cobra notificados no Brasil (mesmo artigo).\n• Viu uma coral? Não toque em nenhuma: se afaste e avise as autoridades locais (Instituto Butantan).\n• No desenho, as duas foram feitas quase iguais de propósito. Nunca use a cor para decidir.\n\nFontes: National Geographic Brasil, \"Qual a diferença entre a cobra coral verdadeira e a cobra coral falsa?\" (fev/2024, com orientações do Instituto Butantan); \"True or false coral snake: is it worth the risk? A Micrurus corallinus case report\", J. Venom. Anim. Toxins incl. Trop. Dis. (2018).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #cobracoral #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "format": "qual-e-o-bicho",
+ "ending": "safety-reveal",
+ "zeca": "escolhe-o-publico",
+ "curiosidade": "Uma é coral-verdadeira, a outra é inofensiva: qual é qual? (resposta só na penúltima fala, com a regra 'viu coral, se afasta')",
+ "opening": "provocacao",
+ "note": "Quem Venceria? #20 (30/12/2026 18:02). Formato 'qual é o bicho?'; Zeca escolhe-o-publico (chuta errado e pergunta a quem assiste, dentro da história; última fala ao público: qv16). Abre com provocação entre as duas cobras (qv19 abriu com susto). Desenho novo: cobras-corais verdadeira e falsa quase iguais (sheet16). Fila 'insights 26/12: Cobra-coral verdadeira ou falsa'. Mensagem de segurança do Butantan; nada de ensinar a manusear. Sem onça, sem lanche, sem aposta. Bicho brasileiro.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula"
+ ],
+ "sources": [
+  "National Geographic Brasil 2024 (Instituto Butantan): não é possível diferenciar a olho nu; as falsas imitam cores e listras; se afaste e avise as autoridades",
+  "J Venom Anim Toxins incl Trop Dis 2018, Micrurus corallinus case report: 28-year-old bitten at a recreational camp where people believed the snake was not venomous; antielapidic serum; recovered; Micrurus bites <1% of snakebites notified in Brazil"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "verdadeira": {
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "speed": 1.04
+  },
+  "falsa": {
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "verdadeira",
+   "tone": "whispers, mischievously",
+   "text": "Eu sou a FALSA. Pode pegar.",
+   "text_pt": "Eu sou a FALSA. Pode pegar."
+  },
+  {
+   "who": "falsa",
+   "tone": "offended, shouts",
+   "text": "Mentira! A falsa sou EU!",
+   "text_pt": "Mentira! A falsa sou EU!"
+  },
+  {
+   "who": "hoot",
+   "tone": "serious, curious",
+   "text": "Uma é coral-verdadeira, com veneno. A outra é inofensiva. Qual é qual?",
+   "text_pt": "Uma é coral-verdadeira, com veneno. A outra é inofensiva. Qual é qual?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, playful",
+   "text": "Eu chuto que a perigosa é a da esquerda! E você?",
+   "text_pt": "Eu chuto que a perigosa é a da esquerda! E você?"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, serious",
+   "text": "Pela cor, ninguém tem certeza. A falsa imita os anéis da verdadeira.",
+   "text_pt": "Pela cor, ninguém tem certeza. A falsa imita os anéis da verdadeira."
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, curious",
+   "text": "Então eu olho de pertinho...",
+   "text_pt": "Então eu olho de pertinho..."
+  },
+  {
+   "who": "hoot",
+   "tone": "shouts, alarmed",
+   "text": "NÃO! Num acampamento, um rapaz achou que era falsa. Foi picado.",
+   "text_pt": "NÃO! Num acampamento, um rapaz achou que era falsa. Foi picado."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps, scared",
+   "text": "E ele ficou bem?",
+   "text_pt": "E ele ficou bem?"
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs, relieved",
+   "text": "Ficou, com soro. E coral causa menos de um por cento das picadas.",
+   "text_pt": "Ficou, com soro. E coral causa menos de um por cento das picadas."
+  },
+  {
+   "who": "verdadeira",
+   "tone": "smug, calm",
+   "text": "A gente prefere ficar escondida.",
+   "text_pt": "A gente prefere ficar escondida."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "A verdadeira é a da DIREITA. Mas viu coral? Se afasta.",
+   "text_pt": "A verdadeira é a da DIREITA. Mas viu coral? Se afasta."
+  },
+  {
+   "who": "verdadeira",
+   "tone": "whispers, mischievously",
+   "text": "Eu sou a falsa... pode pegar.",
+   "text_pt": "Eu sou a falsa... pode pegar."
+  }
+ ],
+ "module": "cartoon/duels/qv20-coral-verdadeira-ou-falsa.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "verdadeira": "CORAL DA DIREITA",
+  "falsa": "CORAL DA ESQUERDA"
+ }
+}
