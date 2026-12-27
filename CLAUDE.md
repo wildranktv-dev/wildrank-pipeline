@@ -5,6 +5,15 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **METAS DE MONETIZAÇÃO NO RESUMO (dono, 27/12/2026 17:46, "sim"):** o resumo diário das 20:40 traz, uma vez por semana
+> (no domingo ou na 1ª noite depois da revisão semanal), por canal: inscritos (rumo a 500 e 1.000), views de Shorts nos
+> últimos 90 dias (rumo a 3 milhões, o nível de 500 inscritos, e 10/20 milhões) e horas de vídeo longo em 12 meses (rumo a
+> 3.000 h, o nível de 500 inscritos, e 4.000/8.000 h), com o ritmo e a previsão de cada meta. Meta intermediária = nível de
+> 500 inscritos do YPP (500 inscritos + 3 envios em 90 dias + 3.000 h de longo em 12 meses OU 3 mi de views de Shorts em 90
+> dias; libera clube, Super Thanks/Chat/Stickers e Shopping, sem anúncios). **Aviso no resumo do dia** quando um canal
+> passar de 500 inscritos (Geladeira prevista para ~09–15/01/2027) e quando cumprir o nível de 500 (aí o dono decide se
+> entra no programa: só ele aceita os termos no Studio).
+
 > **REVISOR DE REGRAS 27/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Datas dos longos (pedido do Supervisor de 26/12):** valem só as do bloco de 26/12 18:34: Quem Venceria? toda QUARTA
 > 16:00 (tarefa de segunda; 1º especial no formato novo = quarta 30/12) e Geladeira toda QUINTA 16:00 (tarefa de terça; 1º =
