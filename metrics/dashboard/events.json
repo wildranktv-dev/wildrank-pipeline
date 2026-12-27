@@ -514,5 +514,131 @@
   "date": "2026-12-24",
   "channel": "Geladeira da Vó",
   "change": "Começa o Arco 2 \"Férias na Casa da Vó\" (capítulo 1 em 25/12 18:00); episódios passam a abrir com pares diferentes a cada dia"
+ },
+ {
+  "n": 82,
+  "date": "2026-12-24",
+  "channel": "Quem Venceria?",
+  "change": "1º bicho pré-histórico agendado (Titanoboa vs sucuri, 27/12 18:02), com o tamanho dito como estimativa de fósseis"
+ },
+ {
+  "n": 83,
+  "date": "2026-12-24",
+  "channel": "Quem Venceria?",
+  "change": "Criado o renderizador horizontal dos vídeos longos (1920x1080); o 1º longo parou porque os créditos de voz da ElevenLabs acabaram"
+ },
+ {
+  "n": 84,
+  "date": "2026-12-24",
+  "channel": "Geladeira da Vó",
+  "change": "1º vídeo longo agendado: A Ceia da Vó — o arco completo (11:40, 16:9, cenas novas e final extra), 25/12 16:00"
+ },
+ {
+  "n": 85,
+  "date": "2026-12-24",
+  "channel": "Os dois canais",
+  "change": "Todas as decisões passam a vir no resumo das 20:40 da conversa principal; o dono decide tudo ali"
+ },
+ {
+  "n": 86,
+  "date": "2026-12-24",
+  "channel": "ambos",
+  "change": "Créditos da ElevenLabs esgotados; dono comprou créditos avulsos (+55 mil, total 186 mil até a renovação de 27/12). Vozes do 1º longo do Quem Venceria? refeitas com sucesso."
+ },
+ {
+  "n": 87,
+  "date": "2026-12-25",
+  "channel": "Geladeira da Vó",
+  "change": "1º teste do avulso de netos em disputa às 21:00 (exp: disputa-as-21): a tomada boa da sala, 26/12"
+ },
+ {
+  "n": 88,
+  "date": "2026-12-25",
+  "channel": "Quem Venceria?",
+  "change": "1º teste \"Brasil contra o mundo\" (qv16 Brasil x África, 5 rodadas, placar 2 x 2) agendado para 28/12 18:02; leitura em 30/12"
+ },
+ {
+  "n": 89,
+  "date": "2026-12-25",
+  "channel": "Quem Venceria?",
+  "change": "1º vídeo longo agendado: \"Os 5 animais que fazem a onça-pintada fugir\" (8:04), sábado 26/12 16:00"
+ },
+ {
+  "n": 89,
+  "date": "2026-12-25",
+  "channel": "Geladeira da Vó",
+  "change": "2º vídeo longo agendado (dom 27/12 16:00): Natal na casa da vó, 10 histórias + cenas novas, 10:48"
+ },
+ {
+  "n": 90,
+  "date": "2026-12-25",
+  "channel": "Os dois canais",
+  "change": "Dono: vídeo longo nunca usa trechos dos Shorts; é episódio especial novo com investigação e reviravoltas. Longo da Ceia (coletânea) ficou privado; 'Natal na casa da vó' de 27/12 virou rascunho; especial novo 'A Ceia da Vó' em 27/12 16:00"
+ },
+ {
+  "n": 91,
+  "date": "2026-12-25",
+  "channel": "Geladeira da Vó",
+  "change": "Longo 'A Ceia da Vó — o arco completo' (coletânea de Shorts) excluído de vez com o sim do dono"
+ },
+ {
+  "n": 92,
+  "date": "2026-12-25",
+  "channel": "Geladeira da Vó",
+  "change": "Especial novo A Ceia da Vó (história inédita, 8:38, 16:9, sem trechos de Shorts) agendado para sáb 26/12 19:30"
+ },
+ {
+  "n": 93,
+  "date": "2026-12-25",
+  "channel": "Quem Venceria?",
+  "change": "Dono: canal repetitivo. Zeca deixa de sempre apostar errado e perder o lanche; todo episódio abre com uma curiosidade respondida só no fim; duel_variety_check.py novo"
+ },
+ {
+  "n": 94,
+  "date": "2026-12-25",
+  "channel": "Os dois canais",
+  "change": "Dono seguiu as recomendações: longo do QV de 26/12 virou rascunho (próximo especial 02/01); Insights podem subir teste de miniaturas e vídeo relacionado; sem longo da Geladeira em 27/12"
+ },
+ {
+  "n": 95,
+  "date": "2026-12-26",
+  "channel": "Geladeira da Vó",
+  "change": "Experimento \"dois na disputa\" fechado: objeto disputado no 1º quadro + 1ª fala reclamando a posse viram regra; 203 inscritos"
+ },
+ {
+  "n": 96,
+  "date": "2026-12-26",
+  "channel": "Quem Venceria?",
+  "change": "1ºs episódios nas regras SEM FÓRMULA: qv17 'qual é o bicho?' (jubarte x orca, o Zeca faz o quiz) e qv18 'mito ou verdade' (capivara, o Corujão erra), para 29/12"
+ },
+ {
+  "n": 97,
+  "date": "2026-12-26",
+  "channel": "Os dois canais",
+  "change": "Dono: longos de hoje às 19:00 (QV) e 19:30 (Geladeira); padrão novo em teste de 4 semanas: QV quarta 16:00, Geladeira quinta 16:00"
+ },
+ {
+  "n": 98,
+  "date": "2026-12-26",
+  "channel": "Geladeira da Vó",
+  "change": "Dono: canal no clima de Ano Novo (29/12–01/01): avulsos de virada, especial longo de 31/12 16:00 com história nova da virada, sem repetir os Shorts"
+ },
+ {
+  "n": 99,
+  "date": "2026-12-27",
+  "channel": "Geladeira da Vó",
+  "change": "1º avulso de Ano Novo (ep74, camiseta branca, 28/12 21:00) e 2º teste disputa-as-21; inscritos 217"
+ },
+ {
+  "n": 100,
+  "date": "2026-12-27",
+  "channel": "Quem Venceria?",
+  "change": "Formatos novos SEM FÓRMULA: curiosidade de um bicho só (qv19, bodião-limpador) e \"qual é o bicho?\" com o Zeca perguntando ao público (qv20, coral verdadeira ou falsa), 30/12"
+ },
+ {
+  "n": 101,
+  "date": "2026-12-27",
+  "channel": "Os dois canais",
+  "change": "Revisão semanal: comentários do público e views dos vídeos longos passam a ser lidos automaticamente; playlist própria para os especiais do QV; longos de 26/12 com 9 e 61 views em 15 h"
  }
 ]

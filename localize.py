@@ -243,7 +243,7 @@ def main():
         if not vid:
             continue
         raw_pl = json.loads(Path("playlists.json").read_text())
-        pl = series.get(slug) or (raw_pl.get("_qv") if slug.startswith("qv") else raw_pl.get("_hzp") if slug.startswith("hzp") else raw_pl.get("_hz"))
+        pl = series.get(slug) or (raw_pl.get("_qvl") if slug.startswith("qvl") else raw_pl.get("_qv") if slug.startswith("qv") else raw_pl.get("_hzp") if slug.startswith("hzp") else raw_pl.get("_hz"))
         if pl:
             add_to_playlist(vid, pl)
         # pt-BR title/description of the duels (17/12/2026): only once public, no SRT files (captions are burned in),

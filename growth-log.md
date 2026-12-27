@@ -1,5 +1,21 @@
 # Growth log — every change made by the weekly growth review (newest first)
 
+## 2026-12-27 — weekly review
+- Policy watch: nothing new (7 d / next 90 d); own audit OK on both channels (details in policy-watch.md). Minor finding: QV uploads show
+  audio language pt-PT for their first ~30 h (API) -> owner decision (Studio upload defaults to Português (Brasil)).
+- New read-only automation: `.github/workflows/comments.yml` + `metrics/read_comments.py` (audience comments of both channels, Sundays
+  09:17 BRT, before this review) -> metrics/comments_week.csv. Reason: PÚBLICO NA HISTÓRIA needs the most-liked idea and no cloud session
+  could read comments without the owner's Chrome.
+- New read-only metric: `metrics/long_views.py` as a step of geladeira-views (hourly) -> metrics/long_views.csv. Reason: the Geladeira
+  special was in no table (geladeira_velocity is Shorts-only) and long-form watch hours are the monetization route.
+- Playlists: playlists.json `_qvl` + localize.py rule (qvl* -> "Quem venceria? Especiais longos de animais (onça, tubarão, orca)"),
+  created automatically by localize. Reason: specials in their own searchable playlist, not mixed with the Shorts duels.
+- `exp: duelo-curto` closed in insights.md (views equal, retention up; stays 45–55 s).
+- Studio items NOT done (no Chrome in this session): Geladeira playlist "Férias na casa da vó", home-tab sections with the newest long
+  video on top, related video on Shorts since 26/12 19:00/19:30, 3-thumbnail tests of qvl01 and especial-ceia-da-vo, notification bell,
+  Investigação, viewed-vs-swiped -> listed for the Insights agents (today 16:47 / 17:17, they have the owner's Chrome).
+- Scheduled posts: NO changes (QV until 30/12 18:02, Geladeira until 28/12 21:00, no same-minute pairs, draft 27/12 16:00 untouched).
+
 ## 2026-12-20 — weekly review
 - Policy watch: nothing new in the last 7 days; logged the May 2026 AI-label change (photorealistic only, low risk for 2D) and the Dec 2026 ads-policy trim
   (advertisers only) in policy-watch.md. No CLAUDE.md or task-prompt change needed for policy.

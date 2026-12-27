@@ -1171,3 +1171,28 @@ com bicho em ação, não com a resposta.
   título-mistério com o bicho no começo). Ler em 01/01: views em 24 h x 48 h e "continuaram a ver" (meta ≥ 55%), comparando com qv17/qv18
   (os primeiros SEM FÓRMULA) e com qv09–qv16. Fila: "Formigas vs cobra" fica parada até achar um ângulo sem morte de animal (os registros
   de formiga-de-correição vencendo cobra são de cobras pequenas mortas, Caribbean J. Sci. 2024).
+
+## 2026-12-27 — Revisão semanal (os dois canais)
+- **Quem Venceria? (21–27/12):** 51 inscritos (26 -> 51, +25; ~2,1 por mil views). 12 Shorts em português somam 11.887 views; mediana de 24 h
+  1.044 e quase nada cresce de 24 h para 48 h (+3% a +5%). Melhores 24 h: qv07 leão x gorila 1.243, qv05 orca x tubarão 1.171; piores:
+  qv02 hipopótamo x urso-polar 128 e qv04 leão x tigre 285 (os dois com abertura antiga, 1ª semana). Começo mais rápido: qv12 orca x
+  cachalote 60/h. O Creator Insider confirma o mecanismo (grupo de teste -> só amplia com retenção/interação): o que move o teto é
+  "continuaram a ver" (qv08 38,6% -> qv11 53,6%), não o volume.
+  `exp: duelo-curto` FECHADO: 45–55 s (qv09–qv12) = mediana 24 h ~1.030 x ~1.070 nos de 60 s (qv01–qv08): views iguais, mas tempo por
+  view e "continuaram a ver" subiram (11 s -> 22 s; 38,6% -> 53,6%), junto com outras mudanças (não isola). Fica 45–55 s (regra do dono).
+  `exp: abertura-bicho`: todos desde o qv03 têm; sem grupo de controle, não fecha por números (fica como padrão).
+- **Achado novo (hipótese, não prova):** a API mostra o "idioma do áudio" dos Shorts novos do QV como **pt-PT (Portugal)** nas primeiras
+  ~30 h (qv05, qv10, qv11, qv12 e o longo qvl01), exatamente a janela do grupo de teste. O Brasil é só ~21% das views de 28 dias. Pedir
+  ao dono para trocar o padrão de envio para Português (Brasil) nos dois canais (relatório, "Precisa do dono").
+- **Geladeira (20–26/12):** 217 inscritos (137 -> 217, +80). 17 Shorts com mediana 1.476 em 24 h. Índice de 24 h (14–26/12): títulos
+  "Quando..." 1,44 (8) > avulsos "POV:" 1,12 (11) > capítulos 1,03 (13) > outros títulos 0,87 (5); horários 21:00 1,12, 18:00 1,03, 12:00
+  0,95 (diferença pequena, não muda horário). Melhores: papel de presente (6.931; idx 48 h 4,54), Férias parte 1 (5.372 em 39 h, idx 2,81);
+  piores: tampa do pote (108, privado), Ceia parte 10 (508, privado), esconderijo dos presentes (idx 0,64). Padrão confirmado pelo Insights:
+  1ª fala que COBRA alguém por um objeto.
+- **Vídeos longos (26/12, 15 h no ar):** QV qvl01 9 views; Geladeira especial "A Ceia da Vó" 61 views. Os dois saíram sem "Vídeo
+  relacionado" nos Shorts e sem teste de miniaturas (ficam para os agentes de Insights hoje). Sem impressões/CTR (Studio). Leitura séria
+  só depois da ponte ligada; nova tabela metrics/long_views.csv (de hora em hora) para medir.
+- **Decisão:** nenhuma mudança de estratégia sem o dono. Aplicado: leitura automática de comentários (comments.yml, domingos 09:17) e de
+  views dos longos (long_views.py no geladeira-views); playlist própria dos especiais do QV (_qvl). Para as tarefas dos longos desta
+  semana (QV 30/12, Geladeira 31/12): título com as palavras buscadas no começo ("onça", "Ano Novo na casa da vó") e a 1ª frase da
+  descrição repetindo-as; os Shorts de 30/12 e 31/12 ganham o "Vídeo relacionado" no mesmo dia (Insights).

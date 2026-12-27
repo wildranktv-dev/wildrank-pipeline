@@ -10,6 +10,24 @@ One entry per production run (newest first). Format:
 - Adopt:
 - Avoid:
 
+## 2026-12-27 — os dois canais — revisão semanal (mercado)
+- Shorts parados em ~1.000 views: o Creator Insider (Rene Ritchie com Todd Sherman, chefe de Shorts) explica que todo Short vai primeiro
+  a um "grupo de teste"; só é ampliado com retenção e interação fortes. As views do teste contam mais como impressões do que como alcance
+  (onlinemarketing.de, 31/08/2026). É o retrato do QV (teto 1,0–1,25 mil; Brasil só ~21% das views).
+- Shorts x longos: estudo da AIR com 18 mil canais (mar/2025–mar/2026, correlação, autor vende auditoria) — mudança brusca de formato
+  vai mal em todos os nichos; o que funciona é PONTE: "Vídeo relacionado" preenchido, chamada falada e Short que termina com uma pergunta
+  que o longo responde. Confirma PONTE SHORTS -> LONGO (ainda não feita nos longos de 26/12).
+- Brasil 2026 (blog do YouTube, 03/12/2026): "ficção seriada curta" é tendência emergente; humor de família hiperlocal (@icarlaevelyn)
+  em destaque; interesse crescente por animação independente. Bom para a Geladeira (novela em capítulos com família).
+- Frutas/objetos falantes em microdrama seguem virais (TikTok "Fruit Love Island", CGTN mar/2026, TMTPost), quase sempre feitos em massa
+  com IA fotorrealista — a imprensa já chama de "slop". Adotar: história fechada por capítulo, personagens fixos, desenho 2D próprio.
+  Evitar: volume sem história, visual fotorrealista, enredo de traição/romance (não cabe no público família).
+- Comentários do público (1ª leitura automática, 11 de pessoas): nenhuma ideia de episódio; 1 dúvida ("N entendi?" no ventilador) e uma
+  correção boa no QV (orcas passam de 100 no mesmo grupo em grupos gigantes).
+- Adotar: 1ª fala que abre pergunta/cobrança (já em vigor), Short da semana do longo terminando numa pergunta que o especial responde
+  (só quando o especial for sobre o mesmo bicho/tema, sem contar o especial).
+- Evitar: atribuir o teto a horário ou cadência sem prova.
+
 ## 2026-12-21 — Geladeira da Vó — ep54–56 (22/12)
 - Fontes que abriram: YouTube Culture & Trends, "A evolução das webséries no YouTube: Microdramas" (27/10/2026): microdramas passaram de 6,5 bilhões de views no 1º semestre de
   2026; tempo assistido +50% em um ano; 40% das views chegam mais de 30 dias depois do upload; cenas de ~60 s, conflito nos primeiros 15 s, dinâmica de família, humor do

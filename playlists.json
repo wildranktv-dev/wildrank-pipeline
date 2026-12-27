@@ -1,5 +1,5 @@
 {
- "_doc": "Series playlist of each Wild Rank job (slug -> exact public playlist title). localize.py adds the long video and every published Short of the job to it (creating the playlist if missing). Add the new slug here in every production run. Hoot & Zip episodes (cartoon/duels): slug here wins; otherwise _hz (duels) / _hzp (Real-Life Powers). Quem Venceria? (qv*, português, desde 21/12/2026): _qv.",
+ "_doc": "Series playlist of each Wild Rank job (slug -> exact public playlist title). localize.py adds the long video and every published Short of the job to it (creating the playlist if missing). Add the new slug here in every production run. Hoot & Zip episodes (cartoon/duels): slug here wins; otherwise _hz (duels) / _hzp (Real-Life Powers). Quem Venceria? (qv*, português, desde 21/12/2026): _qv. Vídeos longos (qvl*, desde 27/12/2026): _qvl.",
  "strongest-animals": "Strongest Animals (Pound for Pound)",
  "strongest-bites": "Strongest Bites",
  "animal-superpowers": "Animal Superpowers",
@@ -12,5 +12,6 @@
  "_titles": {
   "Hippo vs Crocodile: Who Would Win? #shorts": "_hz"
  },
- "_qv": "Quem venceria? Duelos de animais (onça, jacaré, tubarão e mais)"
+ "_qv": "Quem venceria? Duelos de animais (onça, jacaré, tubarão e mais)",
+ "_qvl": "Quem venceria? Especiais longos de animais (onça, tubarão, orca)"
 }
