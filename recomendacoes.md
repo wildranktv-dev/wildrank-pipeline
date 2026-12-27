@@ -26,10 +26,10 @@ Especial "A Ceia da Vó" (Metricool, hoje 19:30): ainda não está no Studio às
    ("CADÊ as malas?") ou culpa ("QUEM botou passa?!").** Os 4 episódios de 68–73% abriram assim (ep64 72,9%, ep60 71,1%, ep61 68,4%,
    ep66 68,1%). Os 3 abaixo de 58% não cobram ninguém por um objeto: queixa de tempo (pudim 57,4%), oferta (pavê 48,7%) e a vó errando
    nomes sem objeto (ep65 54,1%, mesmo sendo uma situação muito reconhecível). "CADÊ" e "QUEM" valem tanto quanto "é MEU" e ajudam a
-   variar a frase (nunca a mesma palavra-chave em 2 episódios seguidos). Continua: ≤ 6–9 palavras, objeto nomeado, o rival responde na 2ª fala.
+   variar a frase (nunca a mesma palavra-chave em 2 episódios seguidos). Continua: ≤ 6–9 palavras, objeto nomeado, o rival responde na 2ª fala. **Aplicado em 27/12** (ep72 "QUEM vai ouvir...", ep74 "Essa camiseta BRANCA é MINHA!").
 2. **(NOVO 26/12) Capítulo de arco com urgência na 1ª fala ("a mãe vem buscar HOJE"):** o ep64 é o melhor começo de capítulo da história
    do canal e o único que já trouxe +11 inscritos em 1 dia. Nos próximos capítulos de "Férias na casa da vó", a 1ª fala tem um prazo ou
-   uma ameaça concreta (hoje, agora, antes da vó voltar) além do objeto. Callback do capítulo anterior só depois da 2ª fala.
+   uma ameaça concreta (hoje, agora, antes da vó voltar) além do objeto. Callback do capítulo anterior só depois da 2ª fala. **Aplicado em 27/12** (ep73: "Quando eu VOLTAR, esse prato tá LIMPO!"; callback só na última fala).
 3. **(NOVO 26/12) "Vó Raiz x Vó Moderna" tem demanda comprovada no nicho:** na Investigação de hoje, "Mãe Nutella X Mãe Raiz (Parte 3)"
    (Queli Carolina, 33,5 mil inscritos) fez 551 mil (35x). A série é boa; o problema da parte 1 (48,0%) foi a abertura. Parte 2 (quarta 30/12,
    21:00): segue o item 4 abaixo e o item 1 acima (o neto cobra as duas vós por um objeto na 1ª fala). Só a premissa; nunca a piada nem o
