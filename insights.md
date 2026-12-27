@@ -1158,3 +1158,16 @@ com bicho em ação, não com a resposta.
 - Decisão (28/12): ep72 abre com cobrança ("QUEM vai ouvir esse áudio?!"), ep73 (Férias 4) com ultimato + prazo da vó ("Quando eu
   VOLTAR, esse prato tá LIMPO!"), ep74 com posse gritada ("Essa camiseta BRANCA é MINHA!"; `exp: disputa-as-21`). ep74 é o 1º avulso de
   Ano Novo (roupa branca/amarelo). `exp: posse-gritada` continua aberto (ler ep69–71 com 48 h em 29/12).
+
+## 2026-12-27 — Quem Venceria? (produção)
+- hootzip_velocity (manhã de 27/12): qv12 orca x cachalote **914 em 15 h (60/h)**, o começo mais rápido dos Shorts em português; qv11
+  sucuri x jacaré 1.040 em 21 h (49/h); qv10 tamanduá x onça 948 em 39 h (843 em 24 h); qv09 kodiak 1.074 em 45 h (1.026 em 24 h).
+  O teto continua: de 24 h para 48 h, +3% a +5%. O longo qvl01 (26/12 19:00) tem 7 views em 14 h: longo novo num canal pequeno quase
+  não recebe impressões no 1º dia; ler CTR e impressões no Studio (Insights de hoje).
+- O qv12 junta mar + orca + número concreto no título ("35 orcas contra 9 cachalotes"), como o qv05 (1.171 em 24 h, o 2º melhor 24 h).
+  Hipótese: título com número concreto + mar com a orca puxa o teste de 24 h. Não é prova (1 episódio por vez).
+- **Decisão:** qv19 e qv20 testam dois formatos ainda não usados nas regras SEM FÓRMULA: curiosidade de um bicho só (bodião-limpador,
+  título com número concreto "10 cm" e "2.300 peixes", no mar com tubarão) e "qual é o bicho?" de segurança (coral, bicho brasileiro,
+  título-mistério com o bicho no começo). Ler em 01/01: views em 24 h x 48 h e "continuaram a ver" (meta ≥ 55%), comparando com qv17/qv18
+  (os primeiros SEM FÓRMULA) e com qv09–qv16. Fila: "Formigas vs cobra" fica parada até achar um ângulo sem morte de animal (os registros
+  de formiga-de-correição vencendo cobra são de cobras pequenas mortas, Caribbean J. Sci. 2024).

@@ -85,7 +85,7 @@ FÓRMULA (qv17/qv18, 29/12) vão nessa direção.
    concreto + uma lacuna que só o vídeo fecha. Serve de modelo para o campo `"curiosidade"` (bloco SEM FÓRMULA), sem virar fórmula: no máximo
    1 em 3 títulos com essa estrutura e nunca 2 seguidos (TÍTULOS E FORMATO item 3); o vídeo tem de responder a pergunta (honestidade).
 2. **Nomes buscados nas primeiras palavras do título continuam** (qv09: 6% das views pela pesquisa em 48 h, o maior do canal; o qv08, sem
-   nome de bicho no começo, teve 0%). Dá para juntar com o item 1: o bicho no começo e o mistério depois. [continua de 25/12]
+   nome de bicho no começo, teve 0%). Dá para juntar com o item 1: o bicho no começo e o mistério depois. [continua de 25/12] [aplicado em 27/12: qv20 "Duas cobras-corais, e as duas juram que são a falsa..." (bicho no começo + mistério); qv19 com "tubarão" no título]
 3. **Formato extra: abrir com bicho em ação, nunca com a resposta** — qv08 fechou em 38,6% e +1 inscrito, o mais fraco dos últimos 5.
    Comparar com o qv15 (abre com susto) em 30/12. Se o qv15 também ficar abaixo de 45%, o formato extra vira pergunta ao dono.
 4. **Temas novos da Investigação de hoje (só o tema; a cena e a piada são nossas, com fonte)**, entram em topics-hootzip.md como "insights 26/12":
@@ -95,7 +95,7 @@ FÓRMULA (qv17/qv18, 29/12) vão nessa direção.
    - "O tubarão tem um 'dentista' na boca?" (formato **curiosidade de um bicho só**: peixe-limpador/bodião-limpador e tubarão) — 1,3 mi, 67x.
    - "Quando o mato fica em silêncio, a onça está perto?" (formato **mito ou verdade**, Pantanal) — >100x, 600 mil. Só com fonte; respeitar
      onça no máximo 1 por dia.
-   - Sobe na fila: "Formigas vs cobra" (o vídeo-fonte segue em alta, 1,6 mi, 18x).
+   - Sobe na fila: "Formigas vs cobra" (o vídeo-fonte segue em alta, 1,6 mi, 18x). [aplicado em 27/12: coral = qv20, tubarão/limpador = qv19; formigas x cobra ficou para depois — os registros de formiga-de-correição vencendo cobra são só de cobras pequenas mortas (Caribbean J. Sci. 2024), tema pesado para o público família; repensar o ângulo]
 5. **Final que volta ao começo** (item 1 de 25/12) continua: o qv11 fecha com o jacaré de folga pegando o lanche que a sucuri recusou. [aplicado em 26/12 no qv17/qv18]
 6. Horários 12:02 e 18:02: não mexer (o mapa "Horas a que os seus visitantes estão no YouTube" ainda sem dados). Playlists "Onça-pintada: quem
    vence a onça?" e "Duelos no mar" continuam esperando uma sessão com Chrome que possa editar.
