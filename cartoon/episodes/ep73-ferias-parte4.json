@@ -1,0 +1,192 @@
+{
+ "slug": "ep73-ferias-parte4",
+ "title": "O prato dos netos enche sozinho na casa da vó | Férias na Casa da Vó, parte 4",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 4,
+ "ending": "plano_falha",
+ "scene": "cozinha",
+ "star": "panela",
+ "detalhes": [
+  "prato que enche sozinho",
+  "concha",
+  "trégua",
+  "sobremesa em dobro"
+ ],
+ "primeiro_quadro": "cozinha: a vó de pé apontando para os dois pratos cheios na mesa, o neto e a neta sentados com cara de cheios, a Panela em cima da mesa",
+ "thesis": [
+  "NA CASA DA VÓ,",
+  "PRATO NÃO ESVAZIA:"
+ ],
+ "callback": "parte 3: a vó acordou os netos de madrugada com 'bora COMER'; parte 1: eles ficam até o Dia de Reis",
+ "card": {
+  "text": "AMANHÃ: A GARRAFA"
+ },
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "panela": {
+   "at": "sobre_mesa",
+   "dx": 0.05,
+   "size": 0.5
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.45
+  },
+  "neta": {
+   "at": "r",
+   "dx": 0.55
+  },
+  "vo": {
+   "at": "l"
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "panela": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "cheerfully, sternly",
+   "text": "Quando eu VOLTAR, esse prato tá LIMPO!",
+   "acao": {
+    "tipo": "sair",
+    "para": "esquerda"
+   },
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, desperate",
+   "text": "QUEM encheu meu prato de NOVO?!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whispers, guilty",
+   "text": "O meu também! Eu passei pro seu e ENCHEU de novo!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, offended",
+   "text": "Você passou comida pro MEU prato?!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neta"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whispers, bossy",
+   "text": "Trégua. Ninguém mexe. Só OLHA.",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "panela",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... só mais uma conchinha...",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "neta"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "panela",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, scared",
+   "text": "A PANELA! É ela que enche os pratos!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "panela"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "panela",
+   "tone": "laughs, proud",
+   "text": "Prato vazio na casa da vó NÃO existe.",
+   "shot": {
+    "cam": "close",
+    "on": "panela",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, excited",
+   "text": "Muito bem, Panela! Agora, sobremesa em DOBRO.",
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "react": {
+     "neto": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whining, defeated",
+   "text": "Vó... a gente fica até QUANDO mesmo?",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  }
+ ]
+}

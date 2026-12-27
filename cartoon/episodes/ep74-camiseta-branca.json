@@ -1,0 +1,176 @@
+{
+ "slug": "ep74-camiseta-branca",
+ "title": "Faltam 3 dias pro Ano Novo e só tem UMA camiseta branca na casa da vó",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "quarto",
+ "star": "guarda",
+ "exp": "disputa-as-21",
+ "detalhes": [
+  "camiseta branca",
+  "roupa branca da virada",
+  "lençol de fantasma",
+  "vestido amarelo"
+ ],
+ "primeiro_quadro": "quarto da vó: a neta e o neto puxando a mesma camiseta branca na frente do guarda-roupa aberto",
+ "thesis": [
+  "ANO NOVO",
+  "NA CASA DA VÓ:"
+ ],
+ "callback": "o guarda-roupa do esconderijo dos presentes (ep55); as férias dos netos na casa da vó",
+ "cast": {
+  "guarda": {
+   "at": "c"
+  },
+  "neta": {
+   "at": "l"
+  },
+  "neto": {
+   "at": "r"
+  },
+  "vo": {
+   "at": "front"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "guarda": {
+   "pitch": 1.0,
+   "speed": 1.07
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, angry",
+   "text": "Larga! Essa camiseta BRANCA é MINHA!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "neto"
+   },
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, whining",
+   "text": "A vó mandou ir de branco! Eu só tenho a do TIME!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "guarda",
+   "tone": "nervous",
+   "text": "Calma! Aqui tem lençol branco... e a cortina.",
+   "acao": {
+    "tipo": "abrir",
+    "quem": "guarda"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "guarda",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, offended",
+   "text": "Vou passar a virada de FANTASMA?!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, mischievously",
+   "text": "Ou de cortina. Tem FRANJINHA.",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "Então é MINHA! Eu cheguei primeiro!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "guarda",
+   "tone": "whispers, mischievously",
+   "text": "E a vó nem vai de branco: o vestido AMARELO dela tá aqui.",
+   "shot": {
+    "cam": "close",
+    "on": "guarda",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, shouts",
+   "text": "AMARELO?! Ela que mandou ir de branco!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, mischievously",
+   "text": "Amarelo dá DINHEIRO. E essa camiseta é minha de DORMIR.",
+   "acao": {
+    "tipo": "entrar",
+    "de": "direita"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "react": {
+     "neto": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "crying, dramatically",
+   "text": "Então eu vou de LENÇOL...",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ]
+}

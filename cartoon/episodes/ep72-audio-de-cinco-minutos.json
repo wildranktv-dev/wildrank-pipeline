@@ -1,0 +1,180 @@
+{
+ "slug": "ep72-audio-de-cinco-minutos",
+ "title": "A vó mandou um áudio de 5 minutos no grupo da família e ninguém ouviu",
+ "arc": "avulso",
+ "ending": "inversao_papeis",
+ "scene": "sala",
+ "star": "tia",
+ "exp": "posse-gritada",
+ "detalhes": [
+  "áudio de 5 minutos",
+  "coraçãozinho",
+  "receita do bolo de fubá",
+  "grupo da família"
+ ],
+ "primeiro_quadro": "sala: a Tia no sofá com cara de desespero e a neta no chão, o Celular da vó entre as duas tocando o áudio",
+ "thesis": [
+  "TODA FAMÍLIA",
+  "TEM ESSE ÁUDIO:"
+ ],
+ "callback": "o Celular das flores de bom dia (ep71) e o carregador sumido (ep40); a Tia do pote de feijão (ep69)",
+ "cast": {
+  "tia": {
+   "at": "sofa_l"
+  },
+  "neta": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "floor_c",
+   "size": 0.62
+  },
+  "vo": {
+   "at": "back"
+  }
+ },
+ "characters": {
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "tia",
+   "tone": "shouts, desperate",
+   "text": "QUEM vai ouvir esse áudio de CINCO minutos?!",
+   "shot": {
+    "cam": "wide",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "mischievously",
+   "text": "Ninguém! Manda um coraçãozinho, Tia.",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whispers, nervous",
+   "text": "Coraçãozinho NÃO... vocês vão se arrepender.",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, excited",
+   "text": "Pronto! Mandei três corações.",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "shouts, panicking",
+   "text": "No minuto QUATRO ela pergunta quem quer a receita do BOLO!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "gasps, shouts",
+   "text": "O bolo de FUBÁ? Eu peço há DEZ anos!",
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "move": "push",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Ninguém respondeu... então eu não conto.",
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "react": {
+     "tia": "scared",
+     "neta": "scared"
+    }
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "crying, dramatically",
+   "text": "Mãe, CONTA! Eu ouço INTEIRO!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "tia",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sweetly",
+   "text": "Ouve. Tem a receita... e mais QUATRO áudios.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whispers, sarcastic",
+   "text": "Cinco minutos CADA.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  }
+ ]
+}
