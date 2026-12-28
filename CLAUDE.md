@@ -5,6 +5,26 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **REVISOR DE REGRAS 28/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Idioma, Geladeira (bloco do dono de 27/12 23:45):** trocar o "Idioma do vídeo" para Português (Brasil) é a 3ª ação no Studio
+> aprovada pelo dono para o agente de Insights da Geladeira, junto com o "Testar e comparar" e o "Vídeo relacionado". O prompt dele
+> ainda diz "Nothing else is changed in Studio": vale ESTE arquivo (o prompt só muda com a aprovação do dono no Dell). O especial de
+> Ano Novo (qui 31/12 16:00) recebe, na execução das 16:47 do mesmo dia (ou na 1ª depois), "Idioma do vídeo" E "Idioma do título e
+> da descrição" = Português (Brasil).
+> (2) **Título do JSON = título no YouTube (Quem Venceria?, Shorts e longos):** o `localize.py` acha cada vídeo pelo título EXATO do
+> JSON em cartoon/duels/ e só então põe o idioma pt-BR e a playlist (`_qv`/`_qvl`). Por isso: todo `qvlNN-*.json` tem
+> `"language": "pt"` e `"title"` igual, letra por letra, ao título do post no Metricool; quem troca um título já agendado troca no
+> JSON e no Metricool no mesmo commit/execução (ex.: o qv17/qv18 de 29/12, pedido do Supervisor de 27/12). Mudar só o título no JSON
+> não dispara render (todos os workflows são manuais). Geladeira: título trocado depois de publicado vai para
+> metrics/geladeira_title_aliases.txt (já no prompt da produção).
+> (3) **Meta de 500 inscritos continua valendo depois de 01/02/2027:** o blog do YouTube sobre o YPP de 2027 diz que "as exigências
+> de entrada do Fan Funding e do Shopping não mudam"; só o nível de anúncios sobe (8.000 h ou 20 mi de views de Shorts). As metas do
+> resumo semanal (bloco de 27/12 17:46) não precisam de ajuste.
+> (4) **"Brasil contra o mundo" (qv16, seg 28/12 18:02):** a leitura de 48 h é na quarta 30/12 (Insights do QV, 17:17); virar série
+> semanal só com novo "sim" do dono (decisão de 21/12 17:31), então o agente põe a recomendação em "Para o dono decidir". O título
+> desse episódio conta o placar ("Deu empate"): foi feito antes da regra SEM FÓRMULA e fica como está (Revisor 26/12, item 1);
+> episódios novos não anunciam o resultado no título.
+
 > **IDIOMA PORTUGUÊS (BRASIL) (dono, 27/12/2026 23:45: "pode mudar em ambos os canais para Brasil"):** o Metricool sobe os vídeos
 > SEM idioma (as predefinições de carregamento do Studio não valem para envios pela API) e o YouTube marcava vários como português
 > de Portugal. Feito em 27/12: predefinições de carregamento dos dois canais = Português (Brasil) (vídeo e título); qvl01 e o especial
