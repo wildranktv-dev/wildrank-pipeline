@@ -30,7 +30,8 @@
    "dx": 0.55
   },
   "vo": {
-   "at": "l"
+   "at": "l",
+   "dx": 0.25
   }
  },
  "characters": {
@@ -53,10 +54,7 @@
    "tone": "shouts, desperate",
    "text": "PERU de novo, vó?! Hoje é dia VINTE E NOVE!",
    "shot": {
-    "cam": "two",
-    "on": "tia",
-    "on2": "vo",
-    "move": "push"
+    "cam": "wide"
    },
    "acao": {
     "tipo": "apontar",

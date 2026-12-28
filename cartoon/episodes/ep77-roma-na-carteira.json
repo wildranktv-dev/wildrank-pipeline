@@ -24,7 +24,8 @@
    "at": "sofa_c"
   },
   "neta": {
-   "at": "floor_r"
+   "at": "floor_c",
+   "dx": 0.25
   }
  },
  "characters": {
@@ -47,10 +48,7 @@
    "tone": "shouts, panicked",
    "text": "Cadê minha CARTEIRA? A semente de romã do ano tá lá!",
    "shot": {
-    "cam": "two",
-    "on": "vo",
-    "on2": "neta",
-    "move": "push"
+    "cam": "wide"
    },
    "acao": {
     "tipo": "tremer"

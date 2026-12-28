@@ -973,6 +973,12 @@ def make_sfx(ep, scene, shots):
 def main(ep_path, tl_path, mix, out):
     ep = json.loads(Path(ep_path).read_text())
     tl = json.loads(Path(tl_path).read_text())
+    # 28/12/2026: "looks": {"garrafa": "refri"} draws a voiced character with another approved drawing in this episode
+    # (keeps its voice and a reused timeline; ex.: the Garrafa as the unbranded soda bottle instead of the grape juice)
+    for _who, _look in (ep.get("looks") or {}).items():
+        E.FN[_who] = E.FN[_look]
+        if _look in MOODS:
+            MOODS[_who] = MOODS[_look]
     # an event item never speaks: a stray "who" on an event (old timelines reused with reuse_audio) crashed the captions
     if any(it.get("event") and "who" in it for it in tl):
         for it in tl:
