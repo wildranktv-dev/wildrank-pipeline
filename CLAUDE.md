@@ -5,6 +5,16 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **IDIOMA PORTUGUÊS (BRASIL) (dono, 27/12/2026 23:45: "pode mudar em ambos os canais para Brasil"):** o Metricool sobe os vídeos
+> SEM idioma (as predefinições de carregamento do Studio não valem para envios pela API) e o YouTube marcava vários como português
+> de Portugal. Feito em 27/12: predefinições de carregamento dos dois canais = Português (Brasil) (vídeo e título); qvl01 e o especial
+> "A Ceia da Vó" acertados na página de cada um; os 79 Shorts da Geladeira em edição em massa ("Idioma do vídeo"); os qv01–qv14 pela
+> API. Daqui em diante: **Quem Venceria?** é automático (`localize.py`, a cada 30 min, põe `defaultLanguage`/`defaultAudioLanguage`
+> = pt-BR em todo episódio `"language": "pt"`, uma vez por vídeo); **Geladeira** (sem token de escrita) = o agente de Insights da
+> Geladeira, em TODA execução, no Studio do dono: Conteúdo > Shorts, seleciona os publicados desde a última execução > Editar >
+> "Idioma do vídeo" > Português (Brasil) > Atualizar vídeos; no especial novo também "Idioma do título e da descrição". Vale mesmo
+> que o prompt dele ainda não liste isso no passo 3b (este arquivo vale mais). A revisão semanal mede se a parte do Brasil nas views cresce.
+
 > **METAS DE MONETIZAÇÃO NO RESUMO (dono, 27/12/2026 17:46, "sim"):** o resumo diário das 20:40 traz, uma vez por semana
 > (no domingo ou na 1ª noite depois da revisão semanal), por canal: inscritos (rumo a 500 e 1.000), views de Shorts nos
 > últimos 90 dias (rumo a 3 milhões, o nível de 500 inscritos, e 10/20 milhões) e horas de vídeo longo em 12 meses (rumo a
