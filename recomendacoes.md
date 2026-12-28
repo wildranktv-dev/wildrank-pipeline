@@ -30,10 +30,10 @@ SUMIU!") e liguei o especial como "Vídeo relacionado" do ep68 (26/12 21:00) e d
    ir embora, papel de presente que a vó guarda, passa no arroz, pote de sorvete com feijão) são "coisas de vó" que viraram meme; a
    tomada e o sofá são disputas genéricas. Antes de fechar o roteiro: "alguém que nunca viu o canal reconhece a casa da própria vó nesse
    objeto, sem som?" Se não, trocar o objeto (ex.: a toalha de banho "de visita", o pote de margarina com outra coisa, a garrafa de
-   refrigerante com água na geladeira, o controle embrulhado em plástico, a lata de biscoito com linha de costura).
+   refrigerante com água na geladeira, o controle embrulhado em plástico, a lata de biscoito com linha de costura). [aplicado em 28/12: ep75 peru do Natal, ep76 garrafa de refri com água, ep77 romã na carteira]
 2. **(NOVO 27/12) Capítulo das 18:00 nunca abre com ordem da vó para os dois.** ep67 (vó: "Hora de dormir!") 54,4%, o pior capítulo do Arco
    2; ep64 (neta cobrando "CADÊ nossas malas? ... HOJE!") 74,5%. Ultimato da vó só como 2ª fala; a 1ª é um neto cobrando algo concreto
-   com prazo. Vale já para Férias partes 5–8 (29/12 a 01/01), que também passam pela virada.
+   com prazo. Vale já para Férias partes 5–8 (29/12 a 01/01), que também passam pela virada. [aplicado em 28/12: parte 5 abre com o neto "Ninguém toca até o ANO NOVO!"]
 3. **(NOVO 27/12) Especial de Ano Novo (quinta 31/12 16:00) — os primeiros 15 s decidem tudo.** O especial de Natal perdeu 90% antes de 1
    minuto e recebeu cliques de público infantil. Dentro das regras de 25/12 18:16 e 26/12 18:41: (a) o 1º quadro já é o mistério com gente
    (vó/neto/neta descobrindo o problema da noite), sem cartão de capítulo nem apresentação antes de 0:15; (b) título começa com as palavras

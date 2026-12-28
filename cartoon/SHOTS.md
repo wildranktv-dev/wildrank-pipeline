@@ -11,6 +11,7 @@ Referências aprovadas: `ep23-controle-remoto` (sala) e `ep24-ceia-parte1` (gela
 Campos de sempre (slug, title, arc, part, ending, scene, star, characters, lines com tone), mais:
 - `thesis`: 2 linhas curtas na tela nos primeiros 6 s (a verdade universal / o gancho), ex.
   `["TODO NETO QUE ABRE", "A GELADEIRA FAZ ISSO:"]`.
+- `looks` (28/12/2026, opcional): `{"garrafa": "refri"}` desenha um personagem com outro desenho aprovado só neste episódio (mantém a voz e a timeline; ex.: a Garrafa, que é o suco de uva, como a garrafa de refri sem marca).
 - `scene`: `fridge` (geladeira por dentro), `sala` (sala da vó), `quarto` (quarto da vó, 22/12/2026: lugares `c l r front cama`) ou `cozinha` (cozinha, vista de fora da geladeira).
 - `cast`: onde cada um fica. Lugares:
   - fridge: `top_l top_c top_r` (prateleira de cima), `mid_l mid_c mid_r` (meio), `bot_l bot_c bot_r` (de baixo);
