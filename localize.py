@@ -42,10 +42,12 @@ def main():
     except (OSError, ValueError):
         state = {}
     done, in_pl = set(state.get("done", [])), set(state.get("in_playlist", []))
+    lang_br = set(state.get("lang", []))
 
     def save_state():
         state_path.write_text(json.dumps({"done": sorted(done), "in_playlist": sorted(in_pl),
-                                          "commented": sorted(state.get("commented", []))}))
+                                          "commented": sorted(state.get("commented", [])),
+                                          "lang": sorted(lang_br)}))
 
     def get(path, **params):
         # Intermittent 403/5xx from the API (seen 09-10/12) clear on retry; log Google's reason when they don't.
@@ -248,6 +250,24 @@ def main():
             add_to_playlist(vid, pl)
         # pt-BR title/description of the duels (17/12/2026): only once public, no SRT files (captions are burned in),
         # and the audio language set in Studio ("Inglês") is sent back so this update never clears it.
+        # Idioma "Português (Brasil)" (dono, 27/12/2026: "pode mudar em ambos os canais para Brasil"): o Metricool sobe
+        # sem idioma e o YouTube marcava os qv* como português de Portugal. Uma vez por vídeo (estado "lang").
+        if ep.get("language") == "pt" and vid not in lang_br:
+            try:
+                v = get("videos", part="snippet", id=vid)["items"][0]
+                sn = v["snippet"]
+                if sn.get("defaultLanguage") == "pt-BR" and sn.get("defaultAudioLanguage") == "pt-BR":
+                    lang_br.add(vid)
+                else:
+                    snip = {"title": sn["title"], "description": sn.get("description", ""), "categoryId": sn["categoryId"],
+                            "tags": sn.get("tags", []), "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"}
+                    r = requests.put(f"{API}/videos", params={"part": "snippet"}, headers=H, timeout=60,
+                                     json={"id": vid, "snippet": snip})
+                    print(f"== {slug} idioma pt-BR: {r.status_code} {'' if r.ok else r.text[:200]}")
+                    if r.ok:
+                        lang_br.add(vid)
+            except requests.exceptions.RequestException as e:
+                print(f"   WARN {slug} idioma: {e} (will retry on the next run)")
         if ep.get("title_pt") and ep.get("language") != "pt" and vid not in done:  # duelos em português (qv*): nada de localização en
             try:
                 v = get("videos", part="snippet,localizations,status", id=vid)["items"][0]
