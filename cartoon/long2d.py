@@ -115,10 +115,10 @@ def studio(c, t, seed, chapter, wide=True):
     if not wide:
         pass
     elif chapter and chapter[0] == "?":
-        text(c, chapter[1][:16], 240, 400, fit_size(c, chapter[1][:16], 40, 230), GOLD)
+        text(c, chapter[1], 240, 400, fit_size(c, chapter[1], 40, 230), GOLD)
     elif chapter:
         text(c, f"Nº {chapter[0]}", 240, 375, 54, GOLD)
-        text(c, chapter[1][:16], 240, 430, fit_size(c, chapter[1][:16], 30, 230), (0.9, 0.92, 1.0))
+        text(c, chapter[1], 240, 430, fit_size(c, chapter[1], 30, 230), (0.9, 0.92, 1.0))
     else:
         text(c, "AO VIVO", 240, 400, 44, (0.95, 0.35, 0.3))
     for k, (px, py) in enumerate(() if not wide else ((1640, 420), (1680, 360), (1720, 340), (1760, 360), (1800, 420))):
@@ -266,6 +266,138 @@ def camera_trap(c, x, y, seed, flash=0.0):
 
 
 HABS = {"pantanal": hab_pantanal, "river": hab_river, "tree": hab_tree, "forest": hab_forest, "night": hab_night}
+
+
+# ---------------------------------------------------------------- tournament props (qvl02, 28/12/2026)
+def hab_arena(c, t, seed):
+    """The tournament ground: Pantanal field with a lagoon on the right (for the swimmers) and a banner on two posts."""
+    hab_pantanal(c, t, seed)
+    D.shape(c, D.smooth([(1180, H + 20), (1230, 820), (1380, 745), (1700, 735), (W + 20, 740), (W + 20, H + 20)], 5),
+            (0.33, 0.52, 0.55), 3, seed + 400)
+    for k in range(7):
+        y = 790 + k * 40 + 4 * math.sin(t * 2 + k)
+        D.line(c, [(1340 + (k * 97) % 200, y), (1520 + (k * 97) % 200, y)], 2, seed + 410 + k, (0.8, 0.9, 0.94), 0.2)
+
+
+def banner(c, txt, x0, x1, y, seed, t=0.0):
+    for x in (x0, x1):
+        D.shape(c, [(x - 10, y + 360), (x + 10, y + 360), (x + 8, y - 20), (x - 8, y - 20)], (0.45, 0.33, 0.24), 3, seed + x)
+    sw = 6 * math.sin(t * 1.5)
+    pts = [(x0, y), (x1, y), (x1, y + 90), ((x0 + x1) / 2, y + 100 + sw), (x0, y + 90)]
+    D.shape(c, D.smooth(pts, 3), (0.86, 0.26, 0.22), 4, seed)
+    text(c, txt, (x0 + x1) / 2, y + 66, fit_size(c, txt, 54, x1 - x0 - 60), (1, 0.97, 0.85))
+
+
+def trophy(c, x, y, s, seed, t=0.0, shine=True):
+    """A gold cup on a wooden base; (x, y) = bottom of the base."""
+    g = GOLD; dk = (0.8, 0.6, 0.15)
+    D.shape(c, [(x - 70 * s, y), (x + 70 * s, y), (x + 60 * s, y - 50 * s), (x - 60 * s, y - 50 * s)], (0.45, 0.3, 0.2), 3, seed)
+    D.shape(c, [(x - 20 * s, y - 50 * s), (x + 20 * s, y - 50 * s), (x + 14 * s, y - 110 * s), (x - 14 * s, y - 110 * s)], dk, 3, seed + 1)
+    cup = D.smooth([(x - 95 * s, y - 260 * s), (x + 95 * s, y - 260 * s), (x + 80 * s, y - 170 * s), (x + 30 * s, y - 112 * s),
+                    (x - 30 * s, y - 112 * s), (x - 80 * s, y - 170 * s)], 4)
+    D.shape(c, cup, g, 4, seed + 2)
+    for sd in (-1, 1):
+        D.line(c, D.ell(x + sd * 100 * s, y - 210 * s, 34 * s, 40 * s, 14, -1.6 if sd > 0 else 1.6, 1.6 if sd > 0 else 4.7), 8 * s, seed + 3 + sd, dk)
+    D.shape(c, D.ell(x, y - 258 * s, 95 * s, 16 * s, 20), dk, 3, seed + 6)
+    if shine:
+        a = 0.5 + 0.5 * math.sin(t * 4)
+        for k in range(4):
+            ang = k * math.pi / 2 + 0.4
+            D.line(c, [(x - 40 * s + 30 * s * math.cos(ang), y - 210 * s + 30 * s * math.sin(ang)),
+                       (x - 40 * s + (50 + 20 * a) * s * math.cos(ang), y - 210 * s + (50 + 20 * a) * s * math.sin(ang))], 4, seed + 7 + k, (1, 1, 0.85))
+
+
+WHEEL_COLS = [(0.93, 0.62, 0.25), (0.45, 0.6, 0.35), (0.5, 0.55, 0.8), (0.86, 0.4, 0.35), (0.7, 0.5, 0.75), (0.35, 0.65, 0.7)]
+
+
+def wheel(c, x, y, r, labels, ang, seed):
+    """The prize wheel (roleta) of the provas; ang = rotation in radians; the pointer is on top."""
+    D.shape(c, [(x - 16, y + r + 120), (x + 16, y + r + 120), (x + 10, y), (x - 10, y)], (0.45, 0.33, 0.24), 3, seed)
+    n = len(labels)
+    for k, lab in enumerate(labels):
+        a0 = ang + k * 2 * math.pi / n - math.pi / 2 - math.pi / n
+        a1 = a0 + 2 * math.pi / n
+        c.move_to(x, y); c.arc(x, y, r, a0, a1); c.close_path()
+        c.set_source_rgb(*WHEEL_COLS[k % len(WHEEL_COLS)]); c.fill_preserve()
+        c.set_source_rgb(*INK); c.set_line_width(3); c.stroke()
+        am = (a0 + a1) / 2
+        c.save(); c.translate(x + 0.6 * r * math.cos(am), y + 0.6 * r * math.sin(am)); c.rotate(am + math.pi / 2)
+        text(c, lab, 0, 10, fit_size(c, lab, 30, r * 0.62), INK); c.restore()
+    D.shape(c, D.ell(x, y, 26, 26, 16), GOLD, 3, seed + 1)
+    D.shape(c, [(x - 30, y - r - 40), (x + 30, y - r - 40), (x, y - r + 20)], RED, 3, seed + 2)
+
+
+def envelope_prop(c, x, y, s, seed, opened=0.0, txt=""):
+    """Zeca's sealed envelope; opened 0..1 lifts a card out of it with txt."""
+    if opened > 0 and txt:
+        cy = y - 60 * s - 160 * s * ease(opened)
+        D.shape(c, [(x - 110 * s, cy - 70 * s), (x + 110 * s, cy - 70 * s), (x + 110 * s, cy + 70 * s), (x - 110 * s, cy + 70 * s)], PAPER, 3, seed + 3)
+        for j, ln in enumerate(txt.split("|")):
+            text(c, ln, x, cy - 10 * s + j * 46 * s, fit_size(c, ln, 40 * s, 200 * s), RED)
+    D.shape(c, [(x - 130 * s, y - 85 * s), (x + 130 * s, y - 85 * s), (x + 130 * s, y + 85 * s), (x - 130 * s, y + 85 * s)], (0.96, 0.9, 0.72), 3, seed)
+    flap = [(x - 130 * s, y - 85 * s), (x, y + (10 - 150 * opened) * s), (x + 130 * s, y - 85 * s)]
+    D.line(c, flap, 3, seed + 1)
+    if opened < 0.2:
+        D.shape(c, D.ell(x, y + 5 * s, 24 * s, 24 * s, 14), RED, 2, seed + 2)
+        text(c, "?", x, y + 18 * s, 34 * s, (1, 0.95, 0.85))
+
+
+def bracket(c, pr, seed, u=1.0):
+    """Full tournament chart (chave): pr = {"q": [[a, b, winner|None] x4], "s": [[a, b, w] x2], "f": [a, b, w], "title"}."""
+    panel(c, 120, 70, 1800, 900, seed)
+    text(c, pr.get("title", "A CHAVE DO TORNEIO"), W / 2, 140, 54, RED)
+    def slot(x, y, name, state):
+        col = {"win": (0.98, 0.85, 0.35), "out": (0.78, 0.76, 0.72), None: (0.98, 0.95, 0.85)}[state]
+        D.shape(c, [(x, y), (x + 360, y), (x + 360, y + 62), (x, y + 62)], col, 3, seed + int(x + y))
+        tc = (0.45, 0.42, 0.4) if state == "out" else INK
+        text(c, name, x + 180, y + 44, fit_size(c, name, 32, 330), tc)
+        if state == "out":
+            D.line(c, [(x + 20, y + 31), (x + 340, y + 31)], 3, seed + int(x) + 7, (0.6, 0.2, 0.15))
+    for k, (a, b, w) in enumerate(pr.get("q", [])):
+        y = 200 + k * 175
+        slot(180, y, a, None if not w else ("win" if w == a else "out"))
+        slot(180, y + 72, b, None if not w else ("win" if w == b else "out"))
+    for k, sm in enumerate(pr.get("s", [])):
+        a, b, w = sm
+        y = 285 + k * 350
+        slot(700, y, a, None if not w else ("win" if w == a else "out"))
+        slot(700, y + 72, b, None if not w else ("win" if w == b else "out"))
+    f = pr.get("f")
+    if f:
+        a, b, w = f
+        slot(1220, 460, a, None if not w else ("win" if w == a else "out"))
+        slot(1220, 532, b, None if not w else ("win" if w == b else "out"))
+    text(c, "QUARTAS", 360, 190, 30, (0.4, 0.36, 0.32)); text(c, "SEMIFINAIS", 880, 190, 30, (0.4, 0.36, 0.32))
+    text(c, "FINAL", 1400, 190, 30, (0.4, 0.36, 0.32))
+    trophy(c, 1690, 760, 0.8, seed + 900, 0.0, shine=False)
+
+
+def draw_props(c, sh, t, dt, seed):
+    for p in sh.get("props", []):
+        k = p["p"]
+        if k == "trophy":
+            trophy(c, p["x"], p["y"], p.get("s", 1.0), seed + 800, t)
+        elif k == "banner":
+            banner(c, p["text"], p.get("x0", 500), p.get("x1", 1420), p.get("y", 120), seed + 810, t)
+        elif k == "wheel":
+            a0, a1 = p.get("spin", [0, 0])
+            q = min(1.0, dt / p.get("dur", 2.5))
+            ang = a0 + (a1 - a0) * (1 - (1 - q) ** 3)
+            wheel(c, p["x"], p["y"], p.get("r", 230), p["labels"], ang, seed + 820)
+        elif k == "envelope":
+            op = p.get("open", 0.0)
+            if p.get("open_at") is not None:
+                op = max(0.0, min(1.0, (dt - p["open_at"]) / 0.8))
+            envelope_prop(c, p["x"], p["y"], p.get("s", 1.0), seed + 830, op, p.get("text", ""))
+        elif k == "bracket":
+            bracket(c, p, seed + 840)
+        elif k == "eggs":
+            for j in range(p.get("n", 6)):
+                ex = p["x"] + (j % 5) * 46 * p.get("s", 1.0) - 90 * p.get("s", 1.0); ey = p["y"] - (j // 5) * 30 * p.get("s", 1.0)
+                D.shape(c, D.ell(ex, ey - 26 * p.get("s", 1.0), 22 * p.get("s", 1.0), 28 * p.get("s", 1.0), 14), (0.96, 0.92, 0.6), 2.4, seed + 850 + j)
+
+
+HABS["arena"] = hab_arena
 
 
 # ---------------------------------------------------------------- actors
@@ -485,6 +617,7 @@ class Renderer:
                 c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-cx, -cy)
                 studio(c, t, seed, self.chap.get(id(it)), sh.get("cam", "wide") == "wide")
                 hosts(c, sh, seed); desk(c, seed)
+                draw_props(c, sh, t, dt, seed)
                 onscreen = {"wide": {"hoot", "zip"}, "both": {"hoot", "zip"}, "hoot": {"hoot"}, "zip": {"zip"}}[sh.get("cam", "wide")]
             else:
                 zm = sh.get("zoom")
@@ -506,6 +639,7 @@ class Renderer:
                 for a in sh.get("actors", []):
                     if a.get("front"):
                         draw_actor(c, a, t, dt, seed)
+                draw_props(c, sh, t, dt, seed)
                 for k, b in enumerate(sh.get("boom", [])):
                     boom(c, b[0], b[1], b[2], b[3] if len(b) > 3 else 70, t, k)
                 if sh.get("camtrap") and sh.get("flash"):
@@ -644,6 +778,7 @@ def thumbs(ep_path, out_dir):
             c.set_source_rgba(*th["bg"], 0.35); c.paint()
         for a in th.get("actors", []):
             draw_actor(c, a, 1.0, 5.0, 700)
+        draw_props(c, th, 1.0, 5.0, 700)
         for j, ln in enumerate(th["text"]):
             c.save(); c.translate(th.get("tx", 1400), 290 + j * 190)
             c.select_font_face("Comic Relief", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
