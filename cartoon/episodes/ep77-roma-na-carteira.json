@@ -1,0 +1,157 @@
+{
+ "slug": "ep77-roma-na-carteira",
+ "title": "A vó guardou a semente de romã na carteira. Agora ninguém acha a carteira",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "sala",
+ "star": "almofada",
+ "detalhes": [
+  "semente de romã",
+  "carteira escondida",
+  "almofada costurada"
+ ],
+ "primeiro_quadro": "sala: a vó no sofá revirando a bolsa desesperada, a neta no chão olhando para ela, a Almofada ao lado da vó",
+ "thesis": [
+  "ANO NOVO",
+  "NA CASA DA VÓ:"
+ ],
+ "callback": "Férias parte 2: a Almofada que tentou fugir; o pote de sorvete com feijão e a lata de biscoito (esconderijos da vó)",
+ "cast": {
+  "vo": {
+   "at": "sofa_l"
+  },
+  "almofada": {
+   "at": "sofa_c"
+  },
+  "neta": {
+   "at": "floor_r"
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "almofada": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, panicked",
+   "text": "Cadê minha CARTEIRA? A semente de romã do ano tá lá!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "sighs, sarcastic",
+   "text": "Escondeu tão bem que nem a senhora ACHA.",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whining, dramatically",
+   "text": "Sem romã, o ano começa LISO!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "bossy, curious",
+   "text": "Lata de biscoito? Pote de sorvete?",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "nervous, whining",
+   "text": "Já olhei até no CONGELADOR!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "whispers, nervous",
+   "text": "Psiu... a senhora tá encostada nela.",
+   "shot": {
+    "cam": "close",
+    "on": "almofada",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, excited",
+   "text": "A ALMOFADA falou! Vó, levanta!",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "almofada"
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "almofada"
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "sighs, embarrassed",
+   "text": "Ela me descosturou, guardou a carteira e me costurou DE VOLTA.",
+   "shot": {
+    "cam": "close",
+    "on": "almofada"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "gasps, laughs",
+   "text": "Ah, é MESMO! Lugar mais seguro da casa!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "shouts, offended",
+   "text": "Seguro?! Dois MESES com ela me cutucando!",
+   "shot": {
+    "cam": "close",
+    "on": "almofada",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  }
+ ]
+}

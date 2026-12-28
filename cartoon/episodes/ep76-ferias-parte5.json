@@ -1,0 +1,168 @@
+{
+ "slug": "ep76-ferias-parte5",
+ "title": "Na geladeira da vó, a garrafa de refri tem um segredo | Férias na Casa da Vó, parte 5",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 5,
+ "ending": "loop",
+ "scene": "cozinha",
+ "star": "garrafa",
+ "detalhes": [
+  "garrafa de refri com água",
+  "refri guardado pro Ano Novo",
+  "sem gás"
+ ],
+ "primeiro_quadro": "cozinha: o neto abraçando uma garrafa de refri gelada em cima da mesa, a neta do outro lado com cara de quem sabe de algo",
+ "thesis": [
+  "TODO NETO JÁ CAIU",
+  "NESSA DA VÓ:"
+ ],
+ "callback": "parte 4: a Panela que enche os pratos; parte 1: eles ficam até o Dia de Reis, então vão passar a virada na casa da vó",
+ "card": {
+  "text": "AMANHÃ: VAI CHOVER?"
+ },
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "garrafa": {
+   "at": "sobre_mesa",
+   "dx": 0.05,
+   "size": 0.5
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.45
+  },
+  "neta": {
+   "at": "r",
+   "dx": 0.55
+  },
+  "vo": {
+   "at": "l"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "garrafa": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "Achei REFRI na geladeira! Ninguém toca até o ANO NOVO!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "garrafa"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, mischievously",
+   "text": "Ih... pode abrir agora. Eu deixo.",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "whispers, nervous",
+   "text": "Psiu... eu não sou o que você pensa.",
+   "shot": {
+    "cam": "close",
+    "on": "garrafa",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "curious, sarcastic",
+   "text": "Só um golinho pra conferir...",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "garrafa"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, betrayed",
+   "text": "É ÁGUA?! Cadê o GÁS?! Cadê a COR?!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "garrafa",
+   "tone": "crying, dramatically",
+   "text": "Eu já fui refri... em dois mil e dezenove.",
+   "shot": {
+    "cam": "close",
+    "on": "garrafa"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, bossy",
+   "text": "Na casa da vó, garrafa de refri é ÁGUA. Todo mundo sabe!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, whispers",
+   "text": "E o refri da virada tá bem escondido... na garrafa de ÁGUA.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "react": {
+     "neto": "scared",
+     "neta": "scared"
+    }
+   },
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Achei ÁGUA na geladeira! Ninguém toca até o ANO NOVO!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "ep75-sobra-do-peru",
+ "title": "Cinco dias depois do Natal, o peru da vó ainda aparece em todo almoço",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "cozinha",
+ "star": "peru",
+ "detalhes": [
+  "peru congelado",
+  "sobra da ceia",
+  "sanduíche de madrugada"
+ ],
+ "primeiro_quadro": "cozinha: a Tia apontando indignada para o peru (já pequeno) no prato em cima da mesa, a vó do outro lado sorrindo orgulhosa",
+ "thesis": [
+  "DEPOIS DO NATAL,",
+  "NA CASA DA VÓ:"
+ ],
+ "callback": "Ceia 12: a Tia trouxe outro peru pra ceia; Férias: os netos ficam até o Dia de Reis",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "peru": {
+   "at": "sobre_mesa",
+   "dx": 0.05,
+   "size": 0.42
+  },
+  "tia": {
+   "at": "r",
+   "dx": 0.55
+  },
+  "vo": {
+   "at": "l"
+  }
+ },
+ "characters": {
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "peru": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "tia",
+   "tone": "shouts, desperate",
+   "text": "PERU de novo, vó?! Hoje é dia VINTE E NOVE!",
+   "shot": {
+    "cam": "two",
+    "on": "tia",
+    "on2": "vo",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "peru"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, proud",
+   "text": "Eu congelei, ué! Peru de Natal dura até o Ano Novo.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "crying, dramatically",
+   "text": "Já fui ceia, sanduíche, farofa... hoje sou ARROZ.",
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, mischievously",
+   "text": "Ainda bem que ninguém come de madrugada, né?",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "gasps, offended",
+   "text": "NINGUÉM?! Toda noite alguém vem com PÃO e me leva!",
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "nervous, whispers",
+   "text": "Deve ser o neto, né?",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "shouts, triumphant",
+   "text": "Era VOCÊ, Tia! Com farelo na blusa!",
+   "shot": {
+    "cam": "two",
+    "on": "peru",
+    "on2": "tia"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "tia"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "sighs, guilty",
+   "text": "Tá, confesso! Peru de madrugada é o MELHOR do Natal.",
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "move": "push"
+   }
+  },
+  {
+   "who": "peru",
+   "tone": "laughs, relieved",
+   "text": "Viu, vó? Eu não tô SOBRANDO. Tô fazendo SUCESSO.",
+   "shot": {
+    "cam": "close",
+    "on": "peru",
+    "fx": [
+     "rays"
+    ]
+   }
+  }
+ ]
+}
