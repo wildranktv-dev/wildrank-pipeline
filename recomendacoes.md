@@ -91,11 +91,11 @@ O longo não tem problema de conteúdo (quem abre fica ~87% do vídeo); tem prob
 ### Aplicar já (produção de 28/12 em diante; dentro das regras atuais)
 1. **1ª fala = bicho fazendo algo com som ou movimento, nunca se apresentando** (qv13 56,7% e qv11 52,9% x qv12 41,2%, que abre com o cachalote
    falando do tamanho da cabeça). O fato surpreendente vem na 2ª–4ª fala, já com a pergunta do campo `"curiosidade"` aberta. Vale para todos os
-   formatos (inclusive "Brasil contra o mundo" de 28/12: se já estiver renderizado, não refazer; registrar para o próximo).
+   formatos (inclusive "Brasil contra o mundo" de 28/12: se já estiver renderizado, não refazer; registrar para o próximo). [aplicado em 28/12: qv21 abre com a ariranha gritando "HAH! HAH!", qv22 com a silhueta mastigando "Nhac, nhac"]
 2. **"Nome que corrige um engano"** (título do qv13, "Não é porco, é queixada"): o bicho brasileiro que o público confunde com outro, com o fato
    que desfaz a confusão. No máximo 1 em 4 títulos com essa estrutura e nunca 2 seguidos (TÍTULOS E FORMATO); o vídeo tem de explicar a
    diferença. Temas novos em topics-hootzip.md ("insights 27/12"): "Cobra-de-vidro: a 'cobra' que é um lagarto sem patas" e "Peixe-boi da
-   Amazônia: não é peixe nem boi" (formatos "qual é o bicho?" e curiosidade de um bicho só; fontes científicas na tela).
+   Amazônia: não é peixe nem boi" (formatos "qual é o bicho?" e curiosidade de um bicho só; fontes científicas na tela). [aplicado em 28/12: peixe-boi feito como qv22, em "qual é o bicho?" com silhueta; o título NÃO usa a estrutura de correção para não entregar a resposta; a frase "não é peixe nem boi" vai na revelação]
 3. **Longo de quarta 30/12 (tarefa de segunda 28/12):** a história prende (87% de duração média no qvl01); o que falta é ser mostrado. Título com
    as palavras buscadas nas primeiras palavras e a 1ª frase da descrição repetindo-as (já pedido pela revisão semanal); 3 miniaturas com UM bicho
    grande em ação + até 4 palavras. O agente de Insights põe o qvl02 como "Vídeo relacionado" dos Shorts no mesmo dia.

@@ -7,7 +7,7 @@ a silhueta mastiga uma moita de capim, "Nhac, nhac", com a pergunta grande (qv21
 sobe para respirar ar; o filhote mama uns 2 anos (National Geographic Brasil); o parente vivo mais próximo é o elefante
 (Smithsonian Magazine); come até 8% do peso por dia (National Geographic Brasil; WWF); na seca passa meses quase sem comer,
 vivendo da gordura (FAO, "Manatees"; Best, Biotropica 1983). Sem lanche do Zeca, sem fala ao público (última: qv20).
-Final: o peixe-boi repete o "só mais UMA" (loop). Desenho novo: manatee em design_duel.py (sheet17)."""
+Final: o peixe-boi repete o "só mais UMA" (loop). 28/12: a fala do Zeca depois da revelação foi cortada do áudio pago (duração); o cartão da seca entra na própria revelação. Desenho novo: manatee em design_duel.py (sheet17)."""
 import math
 import sys
 from pathlib import Path
@@ -154,8 +154,7 @@ CFG = {
         {"k": "zipx", "moods": ["neutral", "shout"], "shake": 6},
         {"k": "play", "fn": s_elephant, "card": 2, "card_at": 0.6},
         {"k": "zipx", "moods": ["neutral", "shout"], "shake": 8},
-        {"k": "play", "fn": s_reveal},
-        {"k": "play", "fn": s_fat, "card": 3, "card_at": 0.15},
+        {"k": "play", "fn": s_reveal, "card": 3, "card_at": 0.6},
         {"k": "play", "fn": s_end},
     ],
 }

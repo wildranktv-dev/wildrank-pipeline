@@ -1229,3 +1229,18 @@ com bicho em ação, não com a resposta.
 - **Decisão para 29/12:** os 3 episódios giram em torno de um objeto-meme da casa da vó, reconhecível sem som: o peru do Natal que volta em
   todo almoço (ep75), a garrafa de refri com água na geladeira (ep76, Férias parte 5) e a semente de romã na carteira escondida (ep77).
   Capítulo das 18:00 abre com o neto cobrando com prazo ("Ninguém toca até o ANO NOVO!"), não com ordem da vó (Aplicar já 2).
+
+## 2026-12-28 — Quem Venceria? (produção)
+- hootzip_velocity (09:28 de 28/12): qv13 queixadas **1.123 em 21 h (52,6/h)**, o melhor ritmo dos Shorts em português até aqui (e 56,7% "continuaram
+  a ver" no Studio de ontem); qv12 orca x cachalote fechou ~24 h com 923 e está em 1.014 (39 h); qv11 sucuri x jacaré **parou em 1.044** de 24 h a 45 h
+  (crescimento zero). **Alerta: qv14 Titanoboa x sucuri tem só 32 views em 15 h** (2,1/h), contra 900–1.100 dos outros no mesmo tempo. É o 1º
+  pré-histórico; o feed praticamente não testou o vídeo. Causas possíveis: tema pré-histórico (o público do feed não reage), 1º quadro com a
+  Titanoboa meio transparente (menos "bicho em ação"), ou atraso de distribuição. Não é para tirar do ar (regra: avisar o dono só se ficar abaixo
+  de 1 mil em 24 h repetindo erro conhecido; aqui é um formato novo). Ler de novo em 29/12 (24 h e 48 h) e no Studio (Insights 17:17).
+- **Decisão:** (1) o próximo pré-histórico (Livyatan/Megalodon) fica PARADO até a leitura de 48 h do qv14 e do Studio ("continuaram a ver"); se o
+  qv14 fechar 48 h abaixo de 300 views, vai para "Para o dono decidir" se a fila de pré-históricos continua. (2) qv21 e qv22 (31/12) repetem o que o
+  qv13 tem de diferente: 1ª fala de bicho com SOM e ação ("HAH! HAH!", "Nhac, nhac"), pergunta grande no 1º quadro, bicho brasileiro. (3) qv22
+  testa a SILHUETA no "qual é o bicho?" (o bicho só aparece na revelação), para quem conhece o bicho não sair no 1º segundo. Ler em 02/01: views em
+  24 h x 48 h e "continuaram a ver" de qv21/qv22 contra qv13 e qv19/qv20.
+- Duração: qv21 saiu com **54,2 s** (103 palavras; a voz do jacaré é lenta), dentro da faixa mas no limite. Próximos roteiros com jacaré ou voz
+  lenta: ~95 palavras.

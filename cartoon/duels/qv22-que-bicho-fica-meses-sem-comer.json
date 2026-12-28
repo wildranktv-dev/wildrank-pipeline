@@ -9,7 +9,7 @@
  "zeca": "aposta-perde",
  "curiosidade": "Que bicho come até 8% do peso por dia e depois passa MESES sem comer? (silhueta até a penúltima fala: o peixe-boi-da-amazônia)",
  "opening": "som-em-acao",
- "note": "Quem Venceria? #22 (31/12/2026 18:02). 'Qual é o bicho?' com o bicho em SILHUETA até a revelação; Zeca aposta-perde (aposta em peixe; nenhuma aposta-perde em qv19-qv21). Abre com som em ação ('Nhac, nhac', qv21 abriu com ameaça). Fila 'insights 27/12' (recomendacoes 'Aplicar já' item 2), sem o título de correção para não entregar a resposta. Desenho novo manatee (sheet17). Sem lanche, sem fala ao público.",
+ "note": "Quem Venceria? #22 (31/12/2026 18:02). 'Qual é o bicho?' com o bicho em SILHUETA até a revelação; Zeca aposta-perde (aposta em peixe; nenhuma aposta-perde em qv19-qv21). Abre com som em ação ('Nhac, nhac', qv21 abriu com ameaça). Fila 'insights 27/12' (recomendacoes 'Aplicar já' item 2), sem o título de correção para não entregar a resposta. Desenho novo manatee (sheet17). Sem lanche, sem fala ao público. 28/12: a fala do Zeca 'Perdi. Mas agora entendi o só mais uma' foi CORTADA do áudio já pago (57,7 s -> ~51,6 s; re-render com audio_from=repo:, sem pagar voz).",
  "exp": [
   "abertura-bicho",
   "duelo-curto",
@@ -99,12 +99,6 @@
    "tone": "dramatically",
    "text": "É o peixe-boi-da-amazônia. Não é peixe nem boi. Na seca, ele vive meses da própria gordura.",
    "text_pt": "É o peixe-boi-da-amazônia. Não é peixe nem boi. Na seca, ele vive meses da própria gordura."
-  },
-  {
-   "who": "zip",
-   "tone": "laughs, sighs",
-   "text": "Perdi. Mas agora entendi o 'só mais uma'!",
-   "text_pt": "Perdi. Mas agora entendi o 'só mais uma'!"
   },
   {
    "who": "peixeboi",

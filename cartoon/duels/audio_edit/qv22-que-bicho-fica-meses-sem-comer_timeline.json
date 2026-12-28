@@ -1,0 +1,79 @@
+[
+ {
+  "who": "manatee",
+  "text": "Nhac, nhac... só mais UMA moita de capim!",
+  "start": 0.45,
+  "end": 2.749954648526077,
+  "text_pt": "Nhac, nhac... só mais UMA moita de capim!"
+ },
+ {
+  "who": "hoot",
+  "text": "Esse bicho come até oito por cento do peso, todo dia. E depois fica MESES sem comer. Quem é?",
+  "start": 2.9899546485260773,
+  "end": 10.04204081632653,
+  "text_pt": "Esse bicho come até oito por cento do peso, todo dia. E depois fica MESES sem comer. Quem é?"
+ },
+ {
+  "who": "zip",
+  "text": "Fácil! Vive no rio, é PEIXE. Aposto!",
+  "start": 10.282040816326532,
+  "end": 14.01138321995465,
+  "text_pt": "Fácil! Vive no rio, é PEIXE. Aposto!"
+ },
+ {
+  "who": "hoot",
+  "text": "Pista um: ele sobe pra respirar ar.",
+  "start": 14.25138321995465,
+  "end": 17.279931972789118,
+  "text_pt": "Pista um: ele sobe pra respirar ar."
+ },
+ {
+  "who": "zip",
+  "text": "Ué, peixe que respira ar existe!",
+  "start": 17.519931972789117,
+  "end": 19.58528344671202,
+  "text_pt": "Ué, peixe que respira ar existe!"
+ },
+ {
+  "who": "hoot",
+  "text": "Existe: o pirarucu. Pista dois: o filhote mama uns dois anos.",
+  "start": 19.82528344671202,
+  "end": 26.225532879818598,
+  "text_pt": "Existe: o pirarucu. Pista dois: o filhote mama uns dois anos."
+ },
+ {
+  "who": "zip",
+  "text": "MAMA?! Então é um BOI de rio!",
+  "start": 26.465532879818596,
+  "end": 29.693333333333335,
+  "text_pt": "MAMA?! Então é um BOI de rio!"
+ },
+ {
+  "who": "hoot",
+  "text": "Pista três: o parente vivo mais próximo dele é o ELEFANTE.",
+  "start": 29.933333333333337,
+  "end": 35.833718820861684,
+  "text_pt": "Pista três: o parente vivo mais próximo dele é o ELEFANTE."
+ },
+ {
+  "who": "zip",
+  "text": "Peixe, boi E elefante?!",
+  "start": 36.073718820861686,
+  "end": 38.58172335600908,
+  "text_pt": "Peixe, boi E elefante?!"
+ },
+ {
+  "who": "hoot",
+  "text": "É o peixe-boi-da-amazônia. Não é peixe nem boi. Na seca, ele vive meses da própria gordura.",
+  "start": 38.82172335600908,
+  "end": 45.62038548752835,
+  "text_pt": "É o peixe-boi-da-amazônia. Não é peixe nem boi. Na seca, ele vive meses da própria gordura."
+ },
+ {
+  "who": "peixeboi",
+  "text": "Nhac... só mais UMA.",
+  "start": 45.860385487528355,
+  "end": 48.561496598639465,
+  "text_pt": "Nhac... só mais UMA."
+ }
+]
