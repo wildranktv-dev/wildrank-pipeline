@@ -118,7 +118,9 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
   > horizontal pronto; PARADO nas vozes (créditos da ElevenLabs zerados). Nova tentativa automática em 25/12 10:00.
   > Revisor 23/12/2026: gerar 3 miniaturas `<slug>_thumb_a/b/c.jpg` 1280x720 (CLAUDE.md MINIATURA EM TESTE; a `_thumb_a` vai no
   > Metricool) e, sem Chrome, dizer no relatório que o "Testar e comparar" fica para o agente de Insights do QV no mesmo dia.
-- [ ] **QUARTA 30/12 16:00** (era sáb 02/01; dono 26/12 18:34), feito pela tarefa de segunda 28/12: "Torneio: 8 animais brasileiros, quem vence?" (tema de partida)
+- [x] **QUARTA 30/12 16:00** (era sáb 02/01; dono 26/12 18:34), feito pela tarefa de segunda 28/12: "Torneio: 8 animais brasileiros, quem vence?" (tema de partida)
+  > 28/12/2026: FEITO como qvl02 "Torneio dos bichos brasileiros: 8 bichos, uma roleta de provas e um envelope lacrado" (9:03, Metricool 490014057, uuid 6804417434270516439, qua 30/12 16:00). História: provas sorteadas numa roleta, cada uma compara um número medido; envelope lacrado do Zeca (sabe-o-fato) com a pista "o campeão não tem nenhuma unha"; pista falsa = sucuri; reviravoltas: onça cai nas quartas (tamanho), sucuri cai na semifinal (peso), ema abre 1 x 0 na final; campeão peixe-boi-da-amazônia (Trichechus inunguis = "sem unhas"). Detalhes usados (não repetir em Short da semana): roleta de provas, envelope lacrado, "sem unhas"/inunguis, glândulas nas axilas do peixe-boi, pai ema chocando 13–30 ovos.
+- [ ] **QUARTA 06/01 16:00**, feito pela tarefa de segunda 04/01: tema a escolher (história nova; ideias: expedição noturna do Corujão com armadilha fotográfica, ou "Brasil contra o mundo" longo, se o dono aprovar a série)
   > Revisor 27/12/2026: data trocada pela decisão do dono de 26/12 18:34. Os Shorts de quarta 30/12 continuam às 12:02 e 18:02; nada às 16:00 além do longo.
   > Sáb 02/01 fica SEM longo.
   > Revisor 26/12/2026: o qvl01 acima virou RASCUNHO em 25/12 23:41 (decisão do dono: formato antigo de lista, repetia casos e
