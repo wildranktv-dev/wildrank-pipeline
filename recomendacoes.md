@@ -81,44 +81,53 @@ depois de "Guardar" na página do vídeo): refeito hoje 16:5x e conferido "Em ex
   Moderna" (quarta 21:00), longo semanal (hoje quinta 16:00), ponte Shorts -> longo, miniatura em teste.
 
 
-## Quem Venceria? — leitura do Studio 27/12/2026, 17:30 (8ª leitura, agente de Insights)
-Canal: **53 inscritos** (48 ontem); 28 dias (29/11–26/12) 38,4 mil views, 202,0 h, +49; 48 h 4.251 views. Shorts: feed 93,6%, pesquisa 4,3%;
-"continuaram a ver" 42,0% no canal todo (meta ≥ 55%). **Brasil = 25,6% dos 28 dias** (20,7% ontem); público 70% masculino, 25–44 anos = 54,5%,
-99,8% visitantes novos. Mapa de horários e "canais que o seu público vê": ainda sem dados.
-| Episódio | 1ª fala / título | Views | Continuaram a ver | Horas | Inscritos | Leitura |
+## Quem Venceria? — leitura do Studio 28/12/2026, 17:25 (9ª leitura, agente de Insights)
+Canal: **52 inscritos** (53 ontem; +50 em 28 dias). 28 dias (30/11–27/12): 38,5 mil views, 204,0 h; 48 h 2.863 views. Shorts: "continuaram a ver"
+42,2% no canal todo (puxado pelos antigos); feed 93,4%, pesquisa 4,5%. **Brasil = 28,6%** das views de 28 dias (25,6% ontem); cada Short novo
+tem 86–93% de Brasil. 99,6% visitantes novos; 25–44 anos = 54,7%; 69,5% masculino; telemóvel 57%, TV 24%. Mapa de horários: com dados pela 1ª vez
+(gráfico, não lido em números); "canais que o seu público vê": ainda sem dados.
+| Episódio | 1ª fala | Views | Continuaram a ver | De onde vêm | Inscritos | Leitura |
 |---|---|---|---|---|---|---|
-| qv11 Sucuri vs jacaré | susto (olhos no rio); título-mistério | **1.044 em 48 h** | 52,9% | 6,2 h | +3 | fechado: o mais forte desde o qv07, mas no teto |
-| qv12 Orca vs cachalote | o cachalote fala de si ("Minha cabeça é um TERÇO do meu corpo") | 927 (23 h) | **41,2%** | 3,0 h | +4 | começo rápido no feed, segura pouco |
-| qv13 Onça vs queixadas | som + bando em ação ("TEC-TEC-TEC! Aqui ninguém anda sozinho!"); título que corrige ("Não é porco, é queixada") | **1,0 mil (5 h)** | **56,7%** | 4,8 h | +2 | **1º Short do canal novo acima da meta** |
-| Longo qvl01 (8:05) | — | 9 (22 h) | — | 0,4 h | 0 | **30 impressões** só; CTR 10% (amostra mínima); duração média **7:02 (~87%)** |
-**Leitura:** o teto de ~1,0–1,25 mil em 48 h continua (qv09 1.074, qv10 947, qv11 1.044). O que separa os melhores começos é a 1ª fala: bicho
-FAZENDO algo (som, bando, susto) segura (qv11 52,9%, qv13 56,7%); bicho se descrevendo segura pouco (qv12 41,2%), a mesma lição da Geladeira.
-O longo não tem problema de conteúdo (quem abre fica ~87% do vídeo); tem problema de distribuição (30 impressões em 22 h).
-### Aplicar já (produção de 28/12 em diante; dentro das regras atuais)
-1. **1ª fala = bicho fazendo algo com som ou movimento, nunca se apresentando** (qv13 56,7% e qv11 52,9% x qv12 41,2%, que abre com o cachalote
-   falando do tamanho da cabeça). O fato surpreendente vem na 2ª–4ª fala, já com a pergunta do campo `"curiosidade"` aberta. Vale para todos os
-   formatos (inclusive "Brasil contra o mundo" de 28/12: se já estiver renderizado, não refazer; registrar para o próximo). [aplicado em 28/12: qv21 abre com a ariranha gritando "HAH! HAH!", qv22 com a silhueta mastigando "Nhac, nhac"]
-2. **"Nome que corrige um engano"** (título do qv13, "Não é porco, é queixada"): o bicho brasileiro que o público confunde com outro, com o fato
-   que desfaz a confusão. No máximo 1 em 4 títulos com essa estrutura e nunca 2 seguidos (TÍTULOS E FORMATO); o vídeo tem de explicar a
-   diferença. Temas novos em topics-hootzip.md ("insights 27/12"): "Cobra-de-vidro: a 'cobra' que é um lagarto sem patas" e "Peixe-boi da
-   Amazônia: não é peixe nem boi" (formatos "qual é o bicho?" e curiosidade de um bicho só; fontes científicas na tela). [aplicado em 28/12: peixe-boi feito como qv22, em "qual é o bicho?" com silhueta; o título NÃO usa a estrutura de correção para não entregar a resposta; a frase "não é peixe nem boi" vai na revelação]
-3. **Longo de quarta 30/12 (tarefa de segunda 28/12):** a história prende (87% de duração média no qvl01); o que falta é ser mostrado. Título com
-   as palavras buscadas nas primeiras palavras e a 1ª frase da descrição repetindo-as (já pedido pela revisão semanal); 3 miniaturas com UM bicho
-   grande em ação + até 4 palavras. O agente de Insights põe o qvl02 como "Vídeo relacionado" dos Shorts no mesmo dia.
-4. **Continuam de 26/12:** título-mistério como o do qv11 (máx. 1 em 3, nunca 2 seguidos) [aplicado em 27/12 no qv20]; bicho nas primeiras
-   palavras do título [aplicado em 27/12]; formato extra só abre com bicho em ação (ler o qv15 em 30/12; abaixo de 45% vira pergunta ao dono);
-   final que volta ao começo. Horários 12:02 e 18:02: não mexer (sem mapa de horários).
+| qv12 Orca vs cachalote | o cachalote fala de si | **1.017 em 48 h** | 43,2% | feed 94% | +4 | fechado: no teto, retenção baixa |
+| qv13 Onça vs queixadas | bando em ação | 1.157 (29 h) | **56,6%** | feed 92%, pesquisa 6% | +2 | o melhor Short do canal novo; Brasil 93% |
+| qv14 Titanoboa vs sucuri | bicho em ação | **81 (23 h)** | **56,2%** | **pesquisa 80%, feed só 12%** | 0 | o feed quase não mostrou; quem viu, ficou |
+| qv15 Acampar: harpia, ema ou seriema | formato extra | 379 (5 h) | 54,4% (72% do vídeo) | feed 95% | 0 | começo mais lento que qv13, retenção boa |
+| Longo qvl01 (8:05) | — | 10 (48 h) | — | navegação 80%, canal 20% | 0 | **39 impressões**, CTR 10,3%, duração média 5:38 (69%); teste de miniaturas "Em execução" |
+**Leitura:** a abertura com o bicho em ação já está funcionando: os 3 Shorts mais novos têm 54–57% (meta 55%), contra 41–43% de quem abria
+falando de si (qv12). O que ainda segura o canal é a distribuição: o teto de ~1,0–1,2 mil em 48 h continua. O qv14 é um caso à parte: a
+retenção foi boa (56,2%), mas o feed do Shorts praticamente não o testou (12% das views); 80% vieram da pesquisa. Ou seja, "Titanoboa" tem
+quem procure, mas o feed não o empurrou para o nosso público. A causa não é visível no Studio (sem aviso nem restrição no vídeo).
+### Aplicar já (produção de 29/12 em diante; dentro das regras atuais)
+1. **Manter a 1ª fala com o bicho agindo (som, bando, susto, silhueta)**: 3 episódios seguidos com 54–57% (qv13, qv14, qv15). Nada de bicho se
+   apresentando ou falando do próprio tamanho na 1ª fala. [de 27/12; aplicado em 28/12 nos qv21/qv22]
+2. **"Você sabe diferenciar?"** (nova opção de título/formato, dentro de "mito ou verdade"/"qual é o bicho?"): na Investigação, "Cobra-papagaio:
+   uma é inofensiva e a outra é mortal. Você sabe diferenciar?" está >100x (125 mil, canal de 9,4 mil inscritos). Tema novo em topics-hootzip.md
+   ("insights 28/12"): **coral-verdadeira x falsa-coral** (fato honesto: no Brasil não dá para diferenciar com segurança só pelas cores; a lição
+   é não tocar em nenhuma), com fonte (Instituto Butantan) na tela. Conta como "nome que corrige um engano": no máximo 1 em 4 e nunca 2 seguidos.
+3. **Curiosidade de um bicho só com "por que"**: "Por que o gorila é musculoso sem fazer academia?" (7x) e "E se você tivesse as melhores
+   habilidades do reino animal?" (58x) mostram procura por pergunta de corpo/biologia. Tema novo ("insights 28/12"): "Por que o gorila é forte
+   sem academia?" (dieta de folhas, músculo e genética, com fonte; gorila liberado, conta como bicho estrangeiro).
+4. **Pré-histórico continua parado** até a decisão abaixo (a produção já tinha travado). Se a produção precisar de um tema, usar a fila "insights".
+5. **Longo qvl02 (quarta 30/12 16:00):** o agente de Insights de quarta sobe o "Testar e comparar" (se a tarefa do longo não deixou rodando) e
+   troca o "Vídeo relacionado" dos Shorts publicados depois das 16:00 para o qvl02. O qvl01 segue como relacionado de qv13, qv14 e qv15.
+6. **Continuam de 26–27/12:** título-mistério (máx. 1 em 3); bicho nas primeiras palavras do título; formato extra só abre com bicho em ação
+   (qv15 passou: 54,4%, acima do corte de 45%); final que volta ao começo; horários 12:02 e 18:02 sem mexer.
 #### Continuam valendo (de 22–25/12)
 - Abertura por bicho em ação em todos os episódios; susto em 1 de cada 2, alternado. Prioridade a bicho brasileiro e ao mar com a orca.
 - Gorila liberado (fila "insights 25/12"), dentro de 1 par terrestre estrangeiro em 4. Duelo de 45–55 s (a duração manda).
 - Onça no máximo 1 por dia e nunca em 2 seguidos; nunca onça x pitbull/cachorro. Fala ao público (inclui "escolhe-o-publico") no máximo 1 em 3.
   Fórmula "A vs B: quem venceria?" no máximo 1 em 4.
 ### Previsões registradas
-- Fechadas hoje: qv11 acima de 55% → **errou** (52,9% em 48 h). Nenhum de qv09–qv11 passou de 2 mil em 48 h → **acertou** (qv12 fecha amanhã).
-- Abertas: qv13 fecha 48 h acima de 55% e de 1,25 mil (29/12). qv17 ou qv18 passa de 1,25 mil e de 55% (31/12). O teste de miniaturas do qvl01
-  não terá vencedor com < 1 mil impressões; a previsão de CTR ≥ 4% passa para o qvl02 (30/12; ler 02/01).
+- Fechadas hoje: qv12 fecha 48 h no teto (~1,0 mil) → **acertou** (1.017).
+- Abertas: qv13 fecha 48 h acima de 55% e de 1,25 mil (29/12; hoje 1.157 e 56,6%, deve ficar abaixo de 1,25 mil). qv17 ou qv18 passa de 1,25 mil
+  e de 55% (31/12). qv14 não passa de 300 views em 48 h (29/12). CTR ≥ 4% no qvl02 (ler 02/01). "Brasil contra o mundo" (qv16) fica acima de 50%
+  (ler 30/12).
 ### Para o dono decidir
-- Nada pendente.
+1. **Fila de bichos pré-históricos: pausar?** Evidência: o 1º (qv14 Titanoboa) tem 81 views em 23 h, contra ~1.000 dos outros Shorts; a
+   retenção foi boa (56,2%), mas o feed do Shorts só trouxe 12% das views (80% vieram da pesquisa), sinal de que o feed não mostra esse tema ao
+   nosso público. **Recomendo pausar os pré-históricos por 2 semanas** (até 11/01) e reler o qv14 aos 7 dias; voltar só se ele crescer pela
+   pesquisa. **Se não responder:** a produção continua sem fazer o 2º pré-histórico (já travado até a leitura de 48 h) e a pergunta volta no
+   resumo de amanhã com os números de 48 h.
 ### Aprovados pelo dono (25/12/2026 23:41, "pode seguir com as recomendações")
 - O agente de Insights do QV pode, no Studio, subir o "Testar e comparar" das 3 miniaturas e pôr o longo como "Vídeo relacionado" dos Shorts
   novos no dia em que um longo sair (nada mais muda no Studio). 1º especial no formato novo: ~~sábado 02/01/2027 16:00~~ quarta 30/12/2026 16:00 (dono, 26/12 18:34).

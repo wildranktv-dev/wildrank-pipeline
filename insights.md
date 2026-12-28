@@ -1253,3 +1253,11 @@ com bicho em ação, não com a resposta.
   depois de 06/01.
 - **Lição de processo:** o "Testar e comparar" só começa depois de "Guardar" na página do vídeo; o de 27/12 não tinha sido guardado (refeito e
   conferido "Em execução" em 28/12). Teste de miniaturas sem vencedor ainda; especial de Natal com impressões paradas em 6,3 mil (CTR 1,3%).
+
+## 2026-12-28 17:25 — Quem Venceria?: 9ª leitura do Studio (agente de Insights)
+- Canal 52 inscritos; 28 d 38,5 mil views, 204 h; Brasil 28,6% (25,6% ontem). Shorts 28 d: 42,2% continuaram, feed 93,4%, pesquisa 4,5%.
+- qv12 fechou 48 h: 1.017 / 43,2% (abre com o bicho falando de si). qv13: 1.157 em 29 h / 56,6% / Brasil 93%. qv15 (formato extra): 379 em 5 h / 54,4%.
+- qv14 Titanoboa: 81 views em 23 h, 56,2% continuaram, mas **80% das views vieram da pesquisa e só 12% do feed**: o feed não testou o tema.
+- Longo qvl01: 39 impressões em 48 h, CTR 10,3%, duração média 5:38 (69%); teste de miniaturas "Em execução".
+- **Decisão:** a 1ª fala em ação está provada (3 seguidos com 54–57%); manter. Pré-histórico parado e pausa de 2 semanas vai ao dono.
+  Novos temas da Investigação: "você sabe diferenciar?" (coral-verdadeira x falsa) e "por que o gorila é forte sem academia?".
