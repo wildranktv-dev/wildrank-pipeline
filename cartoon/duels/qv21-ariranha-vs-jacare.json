@@ -1,0 +1,127 @@
+{
+ "slug": "qv21-ariranha-vs-jacare",
+ "title": "Ariranha vs jacaré-do-pantanal: 30 quilos, 22 sons e um grito de alarme #shorts",
+ "description_pt": "Ariranha vs jacaré: quem venceria? Uma ariranha de 30 quilos grita \"HAH!\" para um jacaré-do-pantanal. O Zeca aposta nela antes de todo mundo, e o Prof. Corujão duvida.\n\nOs fatos:\n• A ariranha (Pteronura brasiliensis) pesa até cerca de 34 kg e vive em grupos de 3 a 9 (Mumm e Knörnschild, PLOS ONE, 2014, via Science News).\n• Os adultos têm 22 sons diferentes; o \"hah\" pode ser um aviso de perigo (mesmo estudo).\n• O macho do jacaré-do-pantanal (Caiman yacare) tem o corpo de cerca de 1,3 m, sem contar a cauda (Embrapa Pantanal, 2022).\n• Na seca de 2009, no Pantanal, pesquisadores filmaram ariranhas caçando jacarés JOVENS em poças rasas (Studies on Neotropical Fauna and Environment, 2012).\n• Contra um jacaré adulto grande não há registro desse tipo: o veredito do vídeo vale para o que a ciência filmou.\n\nFontes: Mumm, C. A. S. e Knörnschild, M. \"The Vocal Repertoire of Adult and Neonate Giant Otters\", PLOS ONE (2014); Science News (13/11/2014); Embrapa Pantanal, \"Espécie Caiman yacare\" (2022); \"Giant otters feeding on caiman: evidence for an expanded trophic niche of recovering populations\", Studies on Neotropical Fauna and Environment 47(1) (2012).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #ariranha #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "format": "duelo",
+ "ending": "veredito-com-ressalva",
+ "zeca": "aposta-ganha",
+ "curiosidade": "Uma ariranha de 30 kg contra um jacaré: quem leva a melhor? (resposta só na penúltima fala: em grupo, as ariranhas; filmadas caçando jacarés jovens no Pantanal em 2009)",
+ "opening": "ameaca-som",
+ "note": "Quem Venceria? #21 (31/12/2026 12:02). Duelo; Zeca aposta-ganha (aposta nas ariranhas na 3ª fala e acerta; o Corujão duvida e se surpreende). Abre com ameaça + som (qv20: provocação). Desenhos que já existem (otter do qvl01, caiman). Bicho brasileiro, no rio. Sem onça, sem lanche, sem fala ao público (última: qv20). Nada gráfico: a caçada de 2009 só aparece no cartão.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula"
+ ],
+ "sources": [
+  "Mumm & Knörnschild, PLOS ONE 2014 (via Science News 13/11/2014): adults 22 distinct calls; 'hah' warning; up to 34 kg; groups of 3-9",
+  "Embrapa Pantanal 2022, especie Caiman yacare: asymptotic size ~129 cm (males) Nhecolândia",
+  "Studies on Neotropical Fauna and Environment 47(1):19-23 (2012): giant otters filmed preying on sub-adult yacare caimans, Pantanal, end of 2009 dry season"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "otter": {
+   "voice_id": "jsCqWAovK2LkecY7zXl4",
+   "speed": 1.08
+  },
+  "caiman": {
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "otter",
+   "tone": "shouts, furious",
+   "text": "HAH! HAH! Sai do NOSSO rio!",
+   "text_pt": "HAH! HAH! Sai do NOSSO rio!"
+  },
+  {
+   "who": "hoot",
+   "tone": "serious, curious",
+   "text": "Uma ariranha de trinta quilos gritando com um jacaré. Quem leva a melhor?",
+   "text_pt": "Uma ariranha de trinta quilos gritando com um jacaré. Quem leva a melhor?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, confident",
+   "text": "Aposto nas ariranhas! E não é chute, professor.",
+   "text_pt": "Aposto nas ariranhas! E não é chute, professor."
+  },
+  {
+   "who": "caiman",
+   "tone": "smug, low voice",
+   "text": "Trinta quilos? Eu tenho um metro e trinta de corpo. Fora a CAUDA.",
+   "text_pt": "Trinta quilos? Eu tenho um metro e trinta de corpo. Fora a CAUDA."
+  },
+  {
+   "who": "hoot",
+   "tone": "sighs, worried",
+   "text": "É verdade, Zeca. E olha: ela está sozinha.",
+   "text_pt": "É verdade, Zeca. E olha: ela está sozinha."
+  },
+  {
+   "who": "zip",
+   "tone": "whispers, mischievously",
+   "text": "Sozinha? Escuta esse grito de novo...",
+   "text_pt": "Sozinha? Escuta esse grito de novo..."
+  },
+  {
+   "who": "otter",
+   "tone": "shouts, very loud",
+   "text": "HAH! HAH! HAAAAH!",
+   "text_pt": "HAH! HAH! HAAAAH!"
+  },
+  {
+   "who": "hoot",
+   "tone": "gasps, surprised",
+   "text": "Ariranha adulta tem vinte e dois sons diferentes. Esse é ALARME. Chama a família!",
+   "text_pt": "Ariranha adulta tem vinte e dois sons diferentes. Esse é ALARME. Chama a família!"
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, excited",
+   "text": "Grupos de três a nove! Todo mundo nadando JUNTO!",
+   "text_pt": "Grupos de três a nove! Todo mundo nadando JUNTO!"
+  },
+  {
+   "who": "caiman",
+   "tone": "nervous, stammering",
+   "text": "Ninguém me falou da família...",
+   "text_pt": "Ninguém me falou da família..."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically, impressed",
+   "text": "No Pantanal, em 2009, cientistas filmaram ariranhas caçando jacarés jovens. Ponto pro ZECA!",
+   "text_pt": "No Pantanal, em 2009, cientistas filmaram ariranhas caçando jacarés jovens. Ponto pro ZECA!"
+  },
+  {
+   "who": "otter",
+   "tone": "shouts, triumphant",
+   "text": "HAH! Agora sai VOCÊ, professor!",
+   "text_pt": "HAH! Agora sai VOCÊ, professor!"
+  }
+ ],
+ "module": "cartoon/duels/qv21-ariranha-vs-jacare.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "otter": "ARIRANHA",
+  "caiman": "JACARÉ-DO-PANTANAL"
+ }
+}

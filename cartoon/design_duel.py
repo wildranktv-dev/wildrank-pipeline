@@ -2479,6 +2479,95 @@ def sheet12(out):
     surf.write_to_png(out)
 
 
+def manatee(c, x, yb, s, expr, seed, t=0.0, chew=0.0, plant=False, tilt=0.0):
+    """Peixe-boi-da-amazônia / Amazonian manatee (qv22, 28/12/2026; side view facing right, swimming, (x, yb) = the belly
+    line under the middle of the body): long grey spindle body, the white-pinkish patch on the belly (typical of the
+    Amazonian species), round paddle tail, flippers WITHOUT nails (the only manatee without them, National Geographic
+    Brasil), small eyes, the big bristly upper lip with whiskers and the nostrils on top of the snout (it rises to breathe
+    air). chew 0..1: the lips working on a mouthful (plant=True: a tuft of capim hanging from the mouth). tilt: nose up
+    (to breathe). Mouth opens with the voice (design_b.TALK). expr: calm, happy, smug, proud, scared, sleepy."""
+    col, dk, belly = (0.5, 0.52, 0.55), (0.34, 0.36, 0.4), (0.95, 0.86, 0.84)
+    c.save(); c.translate(x, yb); c.rotate(-tilt); c.translate(-x, -yb)
+    Y = yb + 4 * math.sin(t * 2.2) * s
+    sw = math.sin(t * 2.6)
+    # paddle tail (round, wide) going up and down
+    tx, ty = x - 250 * s, Y - 70 * s + 16 * sw * s
+    tail = smooth([(x - 170 * s, Y - 95 * s), (tx - 20 * s, ty - 60 * s), (tx - 110 * s, ty - 55 * s), (tx - 140 * s, ty),
+                   (tx - 110 * s, ty + 55 * s), (tx - 20 * s, ty + 60 * s), (x - 170 * s, Y - 45 * s)], 6)
+    shape(c, tail, dk, LW, seed + 1)
+    body = smooth([(x - 190 * s, Y - 70 * s), (x - 120 * s, Y - 150 * s), (x + 20 * s, Y - 175 * s), (x + 160 * s, Y - 160 * s),
+                   (x + 235 * s, Y - 125 * s), (x + 250 * s, Y - 60 * s), (x + 200 * s, Y - 5 * s), (x + 40 * s, Y + 2 * s),
+                   (x - 110 * s, Y - 15 * s), (x - 185 * s, Y - 45 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 2)
+    C.soft(c, body, (0.05, 0.05, 0.08), 0.12)
+    shape(c, smooth([(x - 60 * s, Y - 14 * s), (x + 10 * s, Y - 30 * s), (x + 110 * s, Y - 28 * s), (x + 150 * s, Y - 10 * s),
+                     (x + 60 * s, Y - 2 * s)], 5), belly, 1.8, seed + 3)  # the pale belly patch
+    for j in range(7):  # a few wrinkles
+        px = x - 120 * s + j * 40 * s
+        line(c, smooth([(px, Y - 140 * s + 6 * j * s % 20), (px + 8 * s, Y - 120 * s), (px + 4 * s, Y - 100 * s)], 3, False), 1.4, seed + 4 + j, dk)
+    # flipper without nails, paddling
+    fa = 0.5 * math.sin(t * 3.0)
+    fx, fy = x + 140 * s, Y - 40 * s
+    ca, sa = math.cos(0.9 + fa), math.sin(0.9 + fa)
+    fl = [(fx + (u * ca - v * sa) * s, fy + (u * sa + v * ca) * s) for u, v in ((0, -18), (60, -22), (95, -6), (90, 14), (50, 20), (0, 18))]
+    shape(c, smooth(fl, 4), dk, LW, seed + 10)
+    # head and the big upper lip
+    hx, hy = x + 240 * s, Y - 90 * s
+    lip = smooth([(hx - 10 * s, hy - 40 * s), (hx + 50 * s, hy - 48 * s), (hx + 82 * s, hy - 20 * s), (hx + 84 * s, hy + 18 * s),
+                  (hx + 50 * s, hy + 34 * s), (hx, hy + 30 * s)], 5)
+    shape(c, lip, (0.56, 0.57, 0.6), LW, seed + 11)
+    for k in range(9):  # whiskers / bristles on the lip
+        a = -0.6 + k * 0.17
+        bx, by = hx + 55 * s + 22 * s * math.cos(a), hy + 2 * s + 26 * s * math.sin(a)
+        line(c, [(bx, by), (bx + 14 * s * math.cos(a), by + 14 * s * math.sin(a))], 1.6, seed + 12 + k)
+    shape(c, ell(hx + 62 * s, hy - 40 * s, 7 * s, 4 * s, 10), INK, 1.2, seed + 22)  # nostrils on top
+    shape(c, ell(hx + 78 * s, hy - 32 * s, 6 * s, 4 * s, 10), INK, 1.2, seed + 23)
+    k = max(_tk(), 0.6 * chew * (0.5 + 0.5 * math.sin(t * 16)))
+    my = hy + 30 * s
+    if k > 0.05:
+        gap = (4 + 24 * k) * s
+        shape(c, smooth([(hx + 6 * s, my - 4 * s), (hx + 60 * s, my - 6 * s), (hx + 52 * s, my + gap), (hx + 12 * s, my + gap * 0.7)], 3), (0.5, 0.18, 0.2), 2, seed + 24)
+        shape(c, smooth([(hx, my + gap * 0.6), (hx + 50 * s, my + gap * 0.9), (hx + 40 * s, my + gap + 14 * s), (hx + 4 * s, my + gap * 0.8 + 10 * s)], 3), (0.52, 0.53, 0.56), 2, seed + 25)
+    else:
+        line(c, smooth([(hx + 4 * s, my), (hx + 30 * s, my + 6 * s), (hx + 58 * s, my - 2 * s)], 3, False), 2.4, seed + 24)
+    if plant:
+        for j in range(5):
+            gx = hx + 30 * s + j * 6 * s
+            line(c, smooth([(gx, my), (gx + 6 * s, my + 40 * s), (gx - 4 * s + 10 * s * math.sin(t * 3 + j), my + 80 * s)], 3, False), 4, seed + 30 + j, (0.3, 0.6, 0.25))
+    lid = {"calm": 0.4, "smug": 0.5, "proud": 0.35, "happy": 0.3, "sleepy": 0.6}.get(expr, 0.05)
+    eye(c, hx - 10 * s, hy - 26 * s, 12 * s, (0.5, 0.0) if expr != "scared" else (-0.2, -0.3), lid, 0, bag=False, skin=col,
+        seed=seed + 40, lw=LW, pupil=0.5)
+    if expr == "scared":
+        C.sweat(c, hx, hy - 70 * s, s, 2, seed + 41)
+    c.restore(); c.new_path()
+
+
+def sheet17(out):
+    """qv21-qv22 (28/12/2026): ariranha x jacaré (desenhos que já existem) e o peixe-boi-da-amazônia novo."""
+    W, H = 2400, 1300
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — ariranha x jacaré (qv21), peixe-boi-da-amazônia (qv22)", W / 2, 50, 30, (0.6, 0.14, 0.12))
+    items = [(manatee, "calm", {}, None), (manatee, "happy", {"chew": 1.0, "plant": True, "t": 0.1}, None), (manatee, "smug", {}, 0.9),
+             (manatee, "scared", {"tilt": 0.3}, None)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 330 + k * 590, 420
+        B.TALK = tk
+        fn(c, px, py, 0.8, e, 10 + 10 * k, **kw)
+        B.TALK = None
+        label(c, f"peixe-boi {e} {kw} talk={tk}", px, py + 60, 16)
+    items = [(otter, "angry", {"stand": 1.0}, 0.9), (otter, "calm", {"swim": True}, None), (caiman, "smug", {}, 0.9), (caiman, "scared", {"swim": True}, None)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 330 + k * 590, 1050
+        B.TALK = tk
+        fn(c, px, py, 0.7, e, 60 + 10 * k, **kw)
+        B.TALK = None
+        if kw.get("swim"):
+            c.set_source_rgba(0.2, 0.45, 0.6, 0.85); c.rectangle(px - 260, py, 520, 120); c.fill()
+        label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 150, 16)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -2497,4 +2586,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet17 if sys.argv[2:] == ["17"] else sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
