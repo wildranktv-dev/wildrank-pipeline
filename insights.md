@@ -1244,3 +1244,12 @@ com bicho em ação, não com a resposta.
   24 h x 48 h e "continuaram a ver" de qv21/qv22 contra qv13 e qv19/qv20.
 - Duração: qv21 saiu com **54,2 s** (103 palavras; a voz do jacaré é lenta), dentro da faixa mas no limite. Próximos roteiros com jacaré ou voz
   lenta: ~95 palavras.
+
+## 2026-12-28 16:55 — Geladeira: 9ª leitura do Studio (agente de Insights)
+- 289 inscritos (+52 em 1 dia); 48 h 29.107; "continuaram a ver" 28 d 61,9%. Pote de feijão 13,4 mil em 29 h (76,5%), o maior ritmo do canal;
+  "áudio de 5 minutos no grupo da família" 5,1 mil em 4,9 h (75,0%, 81% vista). Capítulos Férias 2 e 3: 58–59%, 1,2–1,9 mil.
+- **Decisão:** o que separa os de cima é a situação-meme de vó (objeto ou celular/grupo da família) reconhecível no 1º segundo, nos avulsos e nos
+  capítulos; "posse gritada" sozinha não decide (tomada 59,5%). Capítulos das 18:00 precisam do mesmo gancho. Pergunta ao dono: 18:00 em avulsos
+  depois de 06/01.
+- **Lição de processo:** o "Testar e comparar" só começa depois de "Guardar" na página do vídeo; o de 27/12 não tinha sido guardado (refeito e
+  conferido "Em execução" em 28/12). Teste de miniaturas sem vencedor ainda; especial de Natal com impressões paradas em 6,3 mil (CTR 1,3%).
