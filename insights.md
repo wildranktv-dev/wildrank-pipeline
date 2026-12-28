@@ -1216,3 +1216,16 @@ com bicho em ação, não com a resposta.
   títulos. O teto de ~1,0–1,25 mil em 48 h continua.
 - Longo qvl01: 30 impressões em 22 h, 9 views, duração média 7:02 de 8:05 (~87%). Quem abre fica; o YouTube quase não mostra. Teste de 3
   miniaturas iniciado 27/12 17:27 (provavelmente sem vencedor com tão poucas impressões); qvl01 ligado como "Vídeo relacionado" do qv13.
+
+## Geladeira da Vó — 2026-12-28 (produção: ep75–77 para 29/12)
+- Números (geladeira_velocity ~04:30; Metricool YTEV01): inscritos 217 -> **257** (+40 em 1 dia, o maior salto até agora; o Studio já mostrava 237 às 16:55).
+- Fechou 48 h: **Férias parte 1 = 5.756 (índice 3,98)**, nomes da família 2.584 (1,56). 24 h: uva-passa 1.318 (0,89), Férias parte 2 1.442 (0,97),
+  tomada 1.296 (0,89). Em andamento: **pote de feijão 7.908 em 12,5 h** (já é o 2º maior do canal, com 90% visto em média no Studio), Férias
+  parte 3 1.167 em 6,5 h, flores de bom dia 965 em 3,5 h.
+- Terço de cima x de baixo (últimos 12): em cima = papel de presente, Férias 1, pote de feijão — os três têm um OBJETO que toda casa reconhece
+  como "coisa de vó" (papel guardado, malas sumidas, pote de sorvete com feijão) no 1º quadro, e gente cobrando com prazo ou posse. Em baixo =
+  pudim antes da meia-noite, Vó Raiz x Moderna 1, pavê/tomada — disputa genérica ou conversa sem objeto-meme. Confirma o "Aplicar já" 1 de 27/12.
+- `exp: posse-gritada` (ep69–71): ainda sem 48 h (lê 29/12), mas ep69 já ganhou; ep71 (flores) começou mais devagar.
+- **Decisão para 29/12:** os 3 episódios giram em torno de um objeto-meme da casa da vó, reconhecível sem som: o peru do Natal que volta em
+  todo almoço (ep75), a garrafa de refri com água na geladeira (ep76, Férias parte 5) e a semente de romã na carteira escondida (ep77).
+  Capítulo das 18:00 abre com o neto cobrando com prazo ("Ninguém toca até o ANO NOVO!"), não com ordem da vó (Aplicar já 2).

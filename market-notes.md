@@ -521,3 +521,10 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 - Adotado: o capítulo diário com "parte N" no título e cartão do próximo capítulo ("AMANHÃ: A GARRAFA"), cada episódio com começo,
   virada e fim. Aproximar os avulsos do Ano Novo (roupa branca, amarelo = dinheiro) só com verdades de família brasileira.
 - Evitar: volume sem história, visual fotorrealista, romance/sensualidade; nunca copiar episódio, personagem ou bordão de outro canal.
+
+## 2026-12-28 (Geladeira, produção)
+- O YouTube Brasil segue empurrando microdramas/webséries (blog do YouTube pt-BR) e já testa microdrama "comprável" com varejo
+  (YouTube x Mercado Livre, 2026); a trend de "objetos que falam revoltados" feitos por IA segue forte e saturada (Band, bnews SP, jan–dez/2026).
+- Adotar: série com capítulo diário e objeto que o público reconhece da própria casa; história com começo, virada e fim em cada Short.
+- Evitar: objeto "revoltado" falando sozinho sem situação humana (é o que a trend em massa faz), qualquer produto/marca no episódio,
+  visual fotorrealista; nunca copiar episódio, personagem ou bordão de outro canal.
