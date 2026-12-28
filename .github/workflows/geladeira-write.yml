@@ -1,0 +1,38 @@
+name: geladeira-write
+
+# Geladeira da Vó: ajustes de escrita pela API (idioma Português (Brasil) nos vídeos novos).
+# Só faz algo depois que os segredos GDV_W_CLIENT_ID, GDV_W_CLIENT_SECRET e GDV_W_REFRESH_TOKEN existirem.
+on:
+  schedule:
+    - cron: "33 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: geladeira-write
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Restore state
+        uses: actions/cache/restore@v4
+        with:
+          path: geladeira_write_state.json
+          key: geladeira-write-${{ github.run_id }}
+          restore-keys: geladeira-write-
+      - name: Idioma Português (Brasil)
+        env:
+          GDV_W_CLIENT_ID: ${{ secrets.GDV_W_CLIENT_ID }}
+          GDV_W_CLIENT_SECRET: ${{ secrets.GDV_W_CLIENT_SECRET }}
+          GDV_W_REFRESH_TOKEN: ${{ secrets.GDV_W_REFRESH_TOKEN }}
+        run: python geladeira_write.py
+      - name: Save state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: geladeira_write_state.json
+          key: geladeira-write-${{ github.run_id }}
