@@ -1,0 +1,116 @@
+{
+ "slug": "qv23-gorila-forte-sem-academia",
+ "title": "Gorila de até 220 kg comendo folha o dia todo: de onde vem tanta força? #shorts",
+ "description_pt": "Por que o gorila é tão forte sem academia? Um gorila macho pode passar de 200 kg e passa o dia comendo folha. O Zeca acha que ele treina escondido, o Prof. Corujão escorrega num detalhe, e a resposta está dentro da barriga.\n\nOs fatos:\n• O gorila-do-ocidente macho adulto pesa em média cerca de 136 kg e pode chegar a cerca de 227 kg; um macho come cerca de 20 kg (45 libras) de comida por dia, quase tudo planta (Zoo Nacional Smithsonian).\n• Folha nova tem bastante proteína: nos meses em que os gorilas-da-montanha comem principalmente folhas, cerca de 30% da energia da dieta vem da proteína (Rothman, Raubenheimer e Chapman, Biology Letters, 2011).\n• A dieta do gorila-do-ocidente tem muita fibra; as bactérias do intestino fermentam essa fibra, e a estimativa é que até cerca de 57% da energia venha desses ácidos graxos da fermentação (Popovich et al., The Journal of Nutrition, 1997).\n\nFontes: Smithsonian's National Zoo, \"Western lowland gorilla\"; Rothman, J. M., Raubenheimer, D. e Chapman, C. A. \"Nutritional geometry: gorillas prioritize non-protein energy while consuming surplus protein\", Biology Letters 7 (2011); Popovich, D. G. et al. \"The western lowland gorilla diet has implications for the health of humans and other hominoids\", The Journal of Nutrition 127 (1997).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #gorila #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "format": "curiosidade-um-bicho",
+ "ending": "resposta-gag-loop",
+ "zeca": "erra-o-corujao",
+ "curiosidade": "Por que o gorila é forte sem academia? (resposta só no fim: folha nova tem proteína e as bactérias da barriga transformam a fibra em energia, a 'fábrica')",
+ "opening": "provocacao-em-acao",
+ "note": "Quem Venceria? #23 (sex 01/01/2027 12:02). Curiosidade de um bicho só (recomendacoes QV Aplicar já item 3, 28/12); Revisor 29/12 item 4: nada de 'qual é o bicho?' nem aposta-perde em 01/01. Zeca erra-o-corujao: o Corujão diz que folha quase não tem proteína e o Zeca corrige com o número. Abre com provocação em ação (o gorila bate no peito; qv22 abriu com som de mastigar). Sem lanche, sem aposta, sem fala ao público. Desenho do gorila de qv07 (design_powers). Final: o gorila repete o 'Academia?' (loop).",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula"
+ ],
+ "sources": [
+  "Smithsonian's National Zoo, Western lowland gorilla: adult males average 300 lb (136 kg), up to 500 lb (227 kg); adult males eat about 45 pounds of food per day",
+  "Rothman, Raubenheimer & Chapman 2011, Biology Letters 7:847-849: when leaves dominate, ~30-31% of energy from protein (mountain gorillas, Bwindi)",
+  "Popovich et al. 1997, J Nutr 127:2000-2005: western lowland gorilla diet, potentially 57.3% of metabolizable energy from SCFA from colonic fermentation of fiber"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "gorilla": {
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "speed": 1.04
+  }
+ },
+ "lines": [
+  {
+   "who": "gorilla",
+   "tone": "smug, chest-thumping",
+   "text": "Academia? Eu NUNCA pisei numa.",
+   "text_pt": "Academia? Eu NUNCA pisei numa."
+  },
+  {
+   "who": "hoot",
+   "tone": "curious, intrigued",
+   "text": "Até duzentos e vinte quilos, comendo FOLHA o dia todo. De onde vem essa força?",
+   "text_pt": "Até duzentos e vinte quilos, comendo FOLHA o dia todo. De onde vem essa força?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, conspiratorial",
+   "text": "Ele treina escondido, professor! Certeza!",
+   "text_pt": "Ele treina escondido, professor! Certeza!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, lecturing",
+   "text": "Não treina. E folha quase não tem proteína, então...",
+   "text_pt": "Não treina. E folha quase não tem proteína, então..."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps, triumphant shouts",
+   "text": "ERROU! Na época das folhas novas, quase um TERÇO da energia dele vem da proteína!",
+   "text_pt": "ERROU! Na época das folhas novas, quase um TERÇO da energia dele vem da proteína!"
+  },
+  {
+   "who": "hoot",
+   "tone": "surprised, stammering",
+   "text": "O Zeca... acertou?! Tá. Mas e o resto da energia?",
+   "text_pt": "O Zeca... acertou?! Tá. Mas e o resto da energia?"
+  },
+  {
+   "who": "gorilla",
+   "tone": "munching, smug",
+   "text": "Uns vinte quilos de mato. Por DIA.",
+   "text_pt": "Uns vinte quilos de mato. Por DIA."
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically, whispers then excited",
+   "text": "O segredo está na barriga: bactérias fermentam a fibra e viram combustível. Pode passar da METADE da energia!",
+   "text_pt": "O segredo está na barriga: bactérias fermentam a fibra e viram combustível. Pode passar da METADE da energia!"
+  },
+  {
+   "who": "zip",
+   "tone": "chewing, whining",
+   "text": "Comi três folhas. Cadê meu músculo?!",
+   "text_pt": "Comi três folhas. Cadê meu músculo?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "laughs, dry",
+   "text": "Zeca, a sua barriga não é fábrica de folha.",
+   "text_pt": "Zeca, a sua barriga não é fábrica de folha."
+  },
+  {
+   "who": "gorilla",
+   "tone": "proud, chest-thumping",
+   "text": "Academia? Eu tenho uma FÁBRICA aqui dentro.",
+   "text_pt": "Academia? Eu tenho uma FÁBRICA aqui dentro."
+  }
+ ],
+ "module": "cartoon/duels/qv23-gorila-forte-sem-academia.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "gorilla": "GORILA"
+ }
+}

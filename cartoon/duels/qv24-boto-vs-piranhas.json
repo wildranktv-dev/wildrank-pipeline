@@ -1,0 +1,122 @@
+{
+ "slug": "qv24-boto-vs-piranhas",
+ "title": "O boto-cor-de-rosa nadou direto pro cardume de piranhas #shorts",
+ "description_pt": "Boto-cor-de-rosa vs piranhas: quem venceria no rio? E por que a piranha anda sempre em bando? O Zeca tem certeza de que é para atacar junto. O Prof. Corujão mostra o que os cientistas mediram na Amazônia.\n\nOs fatos:\n• A piranha-preta (Serrasalmus rhombeus) morde com uma força de mais de 30 vezes o próprio peso (Grubich et al., Scientific Reports, 2012).\n• O boto-cor-de-rosa (Inia geoffrensis) chega a cerca de 2,4 m e 200 kg; as vértebras do pescoço não são fundidas, e ele dobra a cabeça até cerca de 90° para caçar entre as árvores da floresta alagada (National Geographic).\n• O boto come pelo menos 43 espécies de peixe, e as piranhas estão entre as famílias preferidas (Animal Diversity Web, Universidade de Michigan).\n• Em testes com piranhas-vermelhas na Amazônia brasileira, quanto menor o grupo, mais acelerada a respiração (sinal de estresse); depois de um ataque simulado, as de grupos maiores se acalmavam mais rápido. Os autores concluem que o bando serve principalmente de proteção contra predadores (Queiroz e Magurran, Biology Letters, 2005).\n\nFontes: Grubich, J. R. et al. \"Mega-Bites: Extreme jaw forces of living and extinct piranhas\", Scientific Reports 2 (2012); National Geographic, \"Amazon river dolphin (boto)\"; Animal Diversity Web, \"Inia geoffrensis\"; Queiroz, H. e Magurran, A. E. \"Safety in numbers? Shoaling behaviour of the Amazonian red-bellied piranha\", Biology Letters 1 (2005).\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #piranha #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "format": "duelo",
+ "ending": "reviravolta-presa-loop",
+ "zeca": "sem-aposta",
+ "curiosidade": "Por que a piranha anda sempre em bando? (resposta só no fim: o bando é escudo contra predadores como o boto, não equipe de ataque)",
+ "opening": "susto",
+ "note": "Quem Venceria? #24 (sex 01/01/2027 18:02). Duelo de dois bichos brasileiros de rio (qv23 foi curiosidade). Zeca sem-aposta: chuta 'pra atacar junto' e descobre o contrário (Revisor 29/12 item 4). Abre com susto: o cardume vira bola quando o bico do boto aparece (qv23 abriu com provocação). Nada gráfico: ninguém é comido na tela; a mordida é numa semente dura. Desenhos novos: piranha (vermelha/preta) e boto em design_duel.py (sheet18). Sem lanche, sem aposta, sem fala ao público.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula"
+ ],
+ "sources": [
+  "Grubich et al. 2012 Scientific Reports 2:1009: black piranha bite force more than 30 times its body weight (ScienceDaily)",
+  "National Geographic, Amazon river dolphin: up to 8 ft, up to 450 lb; unfused neck vertebrae, bends up to 90 degrees",
+  "Animal Diversity Web, Inia geoffrensis: at least 43 fish species in 19 families; prefer Sciaenidae, Cichlidae, Characidae, Serrasalmidae (piranhas)",
+  "Queiroz & Magurran 2005 Biology Letters 1:155-157: opercular rate higher in smaller shoals, faster recovery in larger shoals after simulated attack; shoaling for predator defence (St Andrews news)"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "piranha": {
+   "voice_id": "AZnzlk1XvdvUeBnXmlld",
+   "speed": 1.1
+  },
+  "boto": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "speed": 1.04
+  }
+ },
+ "lines": [
+  {
+   "who": "piranha",
+   "tone": "panicked, shouts",
+   "text": "BOTO! Todo mundo JUNTO, AGORA!",
+   "text_pt": "BOTO! Todo mundo JUNTO, AGORA!"
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers, curious",
+   "text": "Piranha tem dente de sobra. Então por que ela anda sempre em BANDO?",
+   "text_pt": "Piranha tem dente de sobra. Então por que ela anda sempre em BANDO?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, confident",
+   "text": "Pra atacar junto, ué!",
+   "text_pt": "Pra atacar junto, ué!"
+  },
+  {
+   "who": "hoot",
+   "tone": "serious, impressed",
+   "text": "Dente forte elas têm: a piranha-preta morde com mais de trinta vezes o próprio peso.",
+   "text_pt": "Dente forte elas têm: a piranha-preta morde com mais de trinta vezes o próprio peso."
+  },
+  {
+   "who": "boto",
+   "tone": "smooth, mischievously",
+   "text": "E eu dobro o pescoço. Nenhuma raiz esconde vocês.",
+   "text_pt": "E eu dobro o pescoço. Nenhuma raiz esconde vocês."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous, hesitant",
+   "text": "Peraí... ele tá nadando NA direção delas?",
+   "text_pt": "Peraí... ele tá nadando NA direção delas?"
+  },
+  {
+   "who": "hoot",
+   "tone": "dramatically",
+   "text": "Está. O boto come dezenas de espécies de peixe, e piranha está entre as preferidas.",
+   "text_pt": "Está. O boto come dezenas de espécies de peixe, e piranha está entre as preferidas."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps, shouts",
+   "text": "Então quem tá com MEDO aqui são ELAS?!",
+   "text_pt": "Então quem tá com MEDO aqui são ELAS?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, revealing",
+   "text": "Cientistas mediram: quanto menor o grupo, mais acelerada a respiração da piranha. O bando é escudo.",
+   "text_pt": "Cientistas mediram: quanto menor o grupo, mais acelerada a respiração da piranha. O bando é escudo."
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, amazed",
+   "text": "A fera do rio... anda de mãozinha dada!",
+   "text_pt": "A fera do rio... anda de mãozinha dada!"
+  },
+  {
+   "who": "piranha",
+   "tone": "panicked, shouts",
+   "text": "BOTO! Todo mundo MAIS junto!",
+   "text_pt": "BOTO! Todo mundo MAIS junto!"
+  }
+ ],
+ "module": "cartoon/duels/qv24-boto-vs-piranhas.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "piranha": "PIRANHA",
+  "boto": "BOTO"
+ }
+}

@@ -2568,6 +2568,140 @@ def sheet17(out):
     surf.write_to_png(out)
 
 
+def piranha(c, x, yb, s, expr, seed, t=0.0, swim=True, kind="vermelha"):
+    """Piranha (qv24, 29/12/2026; side view facing right, yb = belly line). kind "vermelha" = piranha-vermelha /
+    red-bellied piranha (Pygocentrus nattereri: silver-grey back with glitter dots, ORANGE-RED belly and throat);
+    "preta" = piranha-preta (Serrasalmus rhombeus: dark grey body, red eye). Tall disc body, blunt head, the heavy
+    under-bite with the row of triangular teeth (always visible, a little), big cartoon eye with a visible pupil.
+    Mouth opens with the voice (design_b.TALK). Drawn big on purpose (real fish ~20-30 cm). expr: calm, angry, smug,
+    scared, nervous."""
+    wig = 12 * math.sin(t * 10 + seed) * s if swim else 0
+    if kind == "preta":
+        col, belly, fin, eyec = (0.3, 0.31, 0.34), (0.42, 0.42, 0.45), (0.2, 0.2, 0.22), (0.85, 0.12, 0.1)
+    else:
+        col, belly, fin, eyec = (0.66, 0.68, 0.72), (0.93, 0.36, 0.16), (0.42, 0.44, 0.5), (1, 1, 0.98)
+    # tail (forked) and fins
+    shape(c, smooth([(x - 120 * s, yb - 80 * s), (x - 200 * s, yb - 150 * s + wig), (x - 175 * s, yb - 80 * s), (x - 200 * s, yb - 10 * s + wig), (x - 120 * s, yb - 70 * s)], 3), fin, LW, seed)
+    shape(c, smooth([(x - 60 * s, yb - 150 * s), (x - 20 * s, yb - 200 * s), (x + 20 * s, yb - 160 * s)], 3), fin, 2.2, seed + 1)  # dorsal
+    shape(c, smooth([(x - 70 * s, yb - 18 * s), (x - 40 * s, yb + 22 * s), (x + 10 * s, yb - 8 * s)], 3), belly if kind != "preta" else fin, 2.2, seed + 2)  # anal fin
+    body = smooth([(x - 130 * s, yb - 80 * s), (x - 60 * s, yb - 155 * s), (x + 40 * s, yb - 170 * s), (x + 120 * s, yb - 135 * s), (x + 160 * s, yb - 85 * s),
+                   (x + 150 * s, yb - 40 * s), (x + 80 * s, yb - 5 * s), (x - 20 * s, yb), (x - 110 * s, yb - 40 * s)], 6)
+    shape(c, body, col, LW + 0.5, seed + 3)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    shape(c, smooth([(x + 170 * s, yb - 70 * s), (x + 60 * s, yb - 60 * s), (x - 80 * s, yb - 50 * s), (x - 140 * s, yb - 30 * s), (x - 60 * s, yb + 10 * s), (x + 170 * s, yb + 10 * s)], 4), belly, 0.1, seed + 4)
+    rr = random.Random(seed)
+    for j in range(18):  # glitter dots
+        c.set_source_rgba(1, 1, 1, 0.5); c.arc(x - 90 * s + rr.uniform(0, 200) * s, yb - rr.uniform(80, 160) * s, 3.5 * s, 0, 7); c.fill()
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.5, seed + 3, closed=True)
+    shape(c, smooth([(x + 40 * s, yb - 70 * s), (x - 10 * s, yb - 40 * s + wig * 0.4), (x + 50 * s, yb - 50 * s)], 3), fin, 1.8, seed + 5)  # pectoral
+    # jaws: lower jaw juts out, teeth always peek; the voice opens the gap
+    k = _tk()
+    if expr in ("angry", "shout"):
+        k = max(k, 0.35)
+    mx, my = x + 155 * s, yb - 62 * s
+    gap = (4 + 46 * k) * s
+    if k > 0.05:
+        shape(c, smooth([(mx + 6 * s, my - 10 * s), (mx - 50 * s, my - 4 * s), (mx - 46 * s, my + gap), (mx + 12 * s, my + gap + 4 * s)], 3), (0.45, 0.1, 0.12), 2, seed + 6)
+    for j in range(5):  # upper teeth
+        tx = mx - 44 * s + j * 11 * s
+        shape(c, [(tx, my - 6 * s), (tx + 10 * s, my - 6 * s), (tx + 5 * s, my + 6 * s)], (1, 1, 0.97), 1.0, seed + 7 + j)
+    for j in range(5):  # lower teeth on the jutting jaw
+        tx = mx - 40 * s + j * 12 * s
+        shape(c, [(tx, my + gap + 2 * s), (tx + 11 * s, my + gap + 2 * s), (tx + 5.5 * s, my + gap - 11 * s)], (1, 1, 0.97), 1.0, seed + 12 + j)
+    line(c, smooth([(mx + 14 * s, my + gap + 4 * s), (mx - 20 * s, my + gap + 14 * s), (mx - 60 * s, my + gap * 0.6 + 8 * s)], 3, False), LW, seed + 17)
+    lid = {"smug": 0.4, "calm": 0.3, "angry": 0.25}.get(expr, 0.0)
+    shape(c, ell(x + 105 * s, yb - 115 * s, 24 * s, 24 * s, 16), eyec, 2.2, seed + 18)
+    eye(c, x + 105 * s, yb - 115 * s, 20 * s, (0.5, 0.0) if expr not in ("scared", "nervous") else (-0.4, -0.3), lid, 0.25 if expr == "angry" else 0, bag=False, skin=col, seed=seed + 19, lw=LW, pupil=0.5)
+    if expr == "angry":
+        line(c, [(x + 80 * s, yb - 150 * s), (x + 130 * s, yb - 135 * s)], LW + 1, seed + 20)
+    if expr in ("scared", "nervous"):
+        C.sweat(c, x + 130 * s, yb - 175 * s, s, 2, seed + 21)
+
+
+def boto(c, x, yb, s, expr, seed, t=0.0, bend=0.0, gape=None):
+    """Boto-cor-de-rosa / Amazon river dolphin (Inia geoffrensis; qv24, 29/12/2026; side view facing right, yb = belly line):
+    chunky PINK body (pinker on the belly), a low ridge instead of a tall dorsal fin, broad paddle flippers, the round
+    melon on the forehead and the LONG thin beak with bristles, small cartoon eye with a visible pupil. bend 0..1: the head
+    turns down at the neck (unfused neck vertebrae let it bend up to ~90 degrees, National Geographic). The beak opens
+    with the voice (design_b.TALK) or gape. expr: calm, smug, happy, proud, scared."""
+    pink, lt, dk = (0.93, 0.62, 0.68), (0.99, 0.8, 0.82), (0.72, 0.45, 0.52)
+    w = 12 * math.sin(t * 3) * s
+    # flukes
+    shape(c, smooth([(x - 250 * s, yb - 90 * s), (x - 350 * s, yb - 160 * s + w), (x - 370 * s, yb - 130 * s + w), (x - 320 * s, yb - 88 * s),
+                     (x - 370 * s, yb - 40 * s - w), (x - 350 * s, yb - 15 * s - w)], 3), dk, LW, seed)
+    body = smooth([(x - 260 * s, yb - 90 * s), (x - 150 * s, yb - 150 * s), (x, yb - 175 * s), (x + 120 * s, yb - 165 * s), (x + 175 * s, yb - 130 * s),
+                   (x + 170 * s, yb - 50 * s), (x + 60 * s, yb - 5 * s), (x - 120 * s, yb - 15 * s), (x - 240 * s, yb - 60 * s)], 6)
+    shape(c, body, pink, LW + 0.6, seed + 1)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    shape(c, smooth([(x + 180 * s, yb - 70 * s), (x, yb - 55 * s), (x - 200 * s, yb - 40 * s), (x - 200 * s, yb + 10 * s), (x + 180 * s, yb + 10 * s)], 4), lt, 0.1, seed + 2)
+    for j in range(5):  # scars (the pink comes partly from scar tissue)
+        px = x - 120 * s + j * 55 * s
+        line(c, [(px, yb - 140 * s + j % 2 * 20 * s), (px + 30 * s, yb - 120 * s + j % 2 * 20 * s)], 1.6, seed + 3 + j, dk)
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.6, seed + 1, closed=True)
+    shape(c, smooth([(x - 80 * s, yb - 165 * s), (x - 20 * s, yb - 190 * s), (x + 30 * s, yb - 172 * s)], 3), dk, 2.2, seed + 9)  # low ridge, no tall fin
+    shape(c, smooth([(x + 40 * s, yb - 60 * s), (x + 10 * s, yb + 30 * s + w * 0.5), (x - 50 * s, yb + 40 * s), (x - 10 * s, yb - 40 * s)], 4), dk, LW, seed + 10)  # big flipper
+    # head: neck pivot at (x+150, yb-110); bend rotates melon + beak down
+    px, py = x + 150 * s, yb - 105 * s
+    c.save(); c.translate(px, py); c.rotate(bend * 1.0); c.translate(-px, -py)
+    head = smooth([(x + 120 * s, yb - 160 * s), (x + 200 * s, yb - 190 * s), (x + 260 * s, yb - 160 * s), (x + 275 * s, yb - 110 * s), (x + 240 * s, yb - 70 * s), (x + 150 * s, yb - 55 * s)], 5)
+    shape(c, head, pink, LW + 0.4, seed + 11)
+    shape(c, ell(x + 140 * s, yb - 108 * s, 42 * s, 50 * s, 16), pink, 0.01, seed + 8)  # hide the neck seam (one body)
+    k = _tk() if gape is None else max(_tk(), gape)
+    bx, by = x + 265 * s, yb - 100 * s
+    L = 170 * s
+    gap = (4 + 40 * k) * s
+    upper = smooth([(bx - 10 * s, by - 24 * s), (bx + L * 0.5, by - 17 * s), (bx + L, by - 8 * s), (bx + L + 6 * s, by + 2 * s), (bx + L * 0.5, by + 3 * s), (bx - 10 * s, by + 6 * s)], 4)
+    lower = [(px2, py2 + gap) for px2, py2 in smooth([(bx - 10 * s, by + 4 * s), (bx + L * 0.5, by + 4 * s), (bx + L - 8 * s, by + 8 * s), (bx + L * 0.5, by + 18 * s), (bx - 10 * s, by + 22 * s)], 4)]
+    if k > 0.05:
+        shape(c, [(bx - 6 * s, by + 4 * s), (bx + L * 0.9, by + 2 * s), (bx + L * 0.9, by + 6 * s + gap), (bx - 6 * s, by + 10 * s + gap)], (0.5, 0.15, 0.2), 1.5, seed + 12)
+    shape(c, lower, pink, LW, seed + 20)
+    shape(c, upper, pink, LW, seed + 21)
+    if k > 0.05:  # small conical teeth under the upper beak
+        for j in range(7):
+            tx = bx + 20 * s + j * 20 * s
+            shape(c, [(tx, by + 3 * s), (tx + 8 * s, by + 3 * s), (tx + 4 * s, by + 14 * s)], (1, 1, 0.97), 0.8, seed + 13 + j)
+    for j in range(6):  # bristles on the beak
+        tx = bx + 40 * s + j * 25 * s
+        line(c, [(tx, by - 14 * s), (tx + 3 * s, by - 24 * s)], 1.3, seed + 22 + j)
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "happy": 0.25}.get(expr, 0.05)
+    shape(c, ell(x + 225 * s, yb - 125 * s, 17 * s, 17 * s, 14), (1, 1, 0.98), 2.0, seed + 30)
+    eye(c, x + 225 * s, yb - 125 * s, 14 * s, (0.5, 0.1) if expr != "scared" else (-0.3, -0.3), lid, -0.2 if expr == "smug" else 0, bag=False, skin=pink, seed=seed + 31, lw=LW, pupil=0.5)
+    c.restore(); c.new_path()
+    if expr == "scared":
+        C.sweat(c, x + 230 * s, yb - 220 * s, s, 2, seed + 40)
+
+
+def sheet18(out):
+    """qv23-qv24 (29/12/2026): gorila (desenho que já existe), piranhas e boto-cor-de-rosa novos."""
+    W, H = 2400, 1300
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — gorila (qv23), piranhas e boto-cor-de-rosa (qv24)", W / 2, 50, 30, (0.6, 0.14, 0.12))
+    items = [(piranha, "calm", {}, None), (piranha, "angry", {}, 0.9), (piranha, "scared", {"kind": "preta"}, None), (piranha, "nervous", {"kind": "preta"}, 0.9)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 330 + k * 590, 380
+        B.TALK = tk
+        fn(c, px, py, 1.1, e, 10 + 10 * k, **kw)
+        B.TALK = None
+        label(c, f"piranha {e} {kw} talk={tk}", px, py + 60, 16)
+    items = [(boto, "calm", {}, None), (boto, "smug", {}, 0.9), (boto, "happy", {"bend": 0.8}, None), (gorilla, "smug", {"t": 0.1}, 0.9)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 300 + k * 590, 1050
+        B.TALK = tk
+        fn(c, px, py, 0.7 if fn is boto else 0.55, e, 60 + 10 * k, **kw)
+        B.TALK = None
+        label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 150, 16)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -2586,4 +2720,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet17 if sys.argv[2:] == ["17"] else sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet18 if sys.argv[2:] == ["18"] else sheet17 if sys.argv[2:] == ["17"] else sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
