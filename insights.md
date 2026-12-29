@@ -1295,3 +1295,12 @@ com bicho em ação, não com a resposta.
 - Especial de Natal: 148 views, CTR 1,3%, impressões paradas; teste de miniaturas "Em execução", sem vencedor. Na Investigação, os longos animados
   que estouram no nicho usam título "POV:/Quando..."; vai ao dono para o especial de 07/01.
 - "Vídeo relacionado": o seletor do Studio não acha o especial (2º dia seguido, "Sem resultados").
+
+## 2026-12-29 17:20 — Quem Venceria?: 10ª leitura do Studio (agente de Insights)
+- Canal 56 inscritos (+4), Brasil 30,1% das views de 28 dias. qv13 fechou 48 h com 1.166 e 56,6%; qv14 (Titanoboa) com 93 e 81% da pesquisa (pausa
+  aprovada pelo dono até 11/01). qv16 "Brasil contra o mundo" = 58,9% "continuaram a ver", o recorde do canal novo, 928 em 23 h, com 18% de Portugal.
+  qv15 parou em 475 (29 h). qv17 ("qual é o bicho?" com cartão de pergunta no 1º quadro) 48,4% em 5 h, mas 71% vista em média.
+- **Decisão:** a retenção do 1º segundo está resolvida (4 seguidos em 52–59%); o teto de ~1,2 mil é distribuição. Testar título curto (≤ 55 caracteres,
+  1 bicho + 1 número, `exp: titulo-curto`) nos 2 próximos roteiros, seguindo o que estoura na Investigação (cachalote 2 km, foca 5 tubarões, "dentista do
+  tubarão"). "qual é o bicho?" abre com o bicho agindo, não com cartão de texto. 1º dia dos temas "Em alta" do QV: audição (Réveillon), píton x sucuri,
+  tartaruga magnética.

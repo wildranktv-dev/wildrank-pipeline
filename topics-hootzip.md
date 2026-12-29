@@ -1,5 +1,14 @@
 ## Em alta (temas do dia, regra do dono de 29/12/2026; o Insights do canal escreve, a produção usa 1 por dia; tema com mais de 3 dias sai)
-- (vazio: o 1º preenchimento é do Insights do QV de 29/12 17:17)
+- **29/12 — Réveillon e fogos (assunto do dia no Brasil, 31/12):** "Qual bicho tem o ouvido mais fino do mundo?" — a mariposa-da-cera ouve até
+  ~300 kHz; a gente ouve até ~20 kHz (Moir et al., Biology Letters 2013); cão até ~45 kHz (Heffner, Behavioral Neuroscience 1983). Formato curiosidade
+  de um bicho só ou "qual é o bicho?" (silhueta). Só audição: nada de bicho sofrendo com fogos na tela. Fonte do tema: data do calendário.
+- **29/12 — "píton" em alta (Google Trends Brasil, 7 dias, categoria Animais, notícia de G1; píton de 4 m capturada em área residencial na véspera de
+  Natal):** "Píton-reticulada x sucuri-verde: a mais comprida contra a mais pesada" — a reticulada é a cobra mais longa (Smithsonian's National Zoo),
+  a sucuri-verde a mais pesada (Smithsonian's National Zoo); números só como faixa com fonte. Duelo de comparação (nunca se encontram: Ásia x
+  América do Sul). Não citar a notícia nem a captura; só o tema. Desenho novo (reticulada; a píton-africana do qv16 não serve).
+- **29/12 — "tempestade geomagnética" em alta (Google Trends Brasil 24 h, 20 mil+):** "A tartaruga que tem um GPS de ímã na cabeça" — a
+  tartaruga-cabeçuda aprende a "assinatura magnética" de lugares e volta para a praia onde nasceu (Goforth et al., Nature 2025); desova no litoral
+  do Brasil (Projeto Tamar). Fato honesto: a tempestade não "desliga" a tartaruga; dizer só o que o estudo mostra. Usar até 01/01.
 
 # Hoot & Zip — matchup queue (one per day, top first)
 
@@ -105,6 +114,16 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] qv22 Que bicho fica meses sem comer ("Come o dia todo e depois passa meses sem comer. Que bicho da Amazônia é esse?") — 31/12 18:02 (formato "qual é o bicho?" com o bicho em SILHUETA até a revelação; Zeca: aposta-perde, aposta em peixe; curiosidade: quem come até 8% do peso por dia e passa meses sem comer?; abre: som em ação, a silhueta mastiga "Nhac, nhac"; pistas: respira ar (o pirarucu também), filhote mama ~2 anos (NatGeo Brasil), parente do elefante (Smithsonian); revelação: peixe-boi-da-amazônia, meses quase sem comer na seca (FAO; Best, Biotropica 1983); final: loop "só mais UMA"; desenho novo: peixe-boi (sheet17); fila insights 27/12, sem título de correção para não entregar a resposta; sem lanche, sem fala ao público; exp: sem-formula)
 - [x] qv23 Gorila sem academia ("Gorila de até 220 kg comendo folha o dia todo: de onde vem tanta força?") — sex 01/01/2027 12:02 (formato curiosidade de um bicho só; Zeca: erra-o-corujao, o Corujão diz que folha quase não tem proteína e o Zeca corrige; curiosidade: por que o gorila é forte sem academia?, resposta no fim = a "fábrica" na barriga; abre: provocação em ação, o gorila bate no peito "BUM!" com a pergunta grande; fatos: até ~227 kg e ~20 kg de comida por dia (Zoo Smithsonian), ~30% da energia em proteína na época das folhas (Rothman et al. 2011), até ~57% da energia da fibra fermentada, estimativa (Popovich et al. 1997); final: o gorila repete o "Academia?" + placa FÁBRICA; desenho de qv07; sem lanche, sem aposta, sem fala ao público; exp: sem-formula)
 - [x] qv24 Boto vs piranhas ("O boto-cor-de-rosa nadou direto pro cardume de piranhas") — sex 01/01/2027 18:02 (formato duelo; Zeca: sem-aposta, chuta "pra atacar junto" e descobre o contrário; curiosidade: por que a piranha anda sempre em bando?, resposta na penúltima fala = o bando é escudo; abre: susto, o cardume vira bola quando o bico do boto aparece; fatos: piranha-preta morde com +30x o peso (Grubich et al. 2012), boto até ~2,4 m/~200 kg e pescoço que dobra 90° (National Geographic), 43+ espécies de peixe com piranhas entre as preferidas (Animal Diversity Web), grupo menor = respiração mais rápida (Queiroz e Magurran 2005); nada gráfico, a mordida é numa semente; final: reviravolta (a fera é a presa) + loop "MAIS junto"; desenhos novos: piranha e boto (sheet18); sem lanche, sem fala ao público; exp: sem-formula)
+## Insights 29/12 (Investigação do Studio; só a premissa, nunca a piada)
+- [ ] Por que a coruja leva cobra viva para o ninho? — insights 29/12 ("PORQUE corujas jogam cobras nos filhotes?" 16x). O próprio Corujão é o assunto:
+  a corujinha-do-mato (Megascops asio) leva cobras-cegas vivas ao ninho, elas comem as larvas e os filhotes crescem mais (Gehlbach e Baldridge,
+  Oecologia 1987). O Zeca pega o Corujão sem saber da própria família ("erra-o-corujao"). Nada gráfico
+- [ ] O peixe brasileiro do tamanho de um carro — o mero — insights 29/12 ("Peixe mero de 2,4 metros surpreende mergulhadores em Pernambuco" 73x, 2,2 mi;
+  outro vídeo 56x). Mero (Epinephelus itajara): até ~2,5 m e ~400 kg; pesca proibida no Brasil desde 2002 (moratória do Ibama/ICMBio). Bicho brasileiro,
+  mar; formato curiosidade ou duelo de comparação com o tubarão. Não usar o vídeo da notícia
+- [ ] Um bicho, um número absurdo, título curto: "O cachalote mergulha 2 km atrás da lula-gigante" (2,3 mi) e "Essa foca comeu 5 tubarões em 2 horas" (3,1 mi),
+  os dois do mesmo canal de 89 mil inscritos, mostram o formato que estoura: 1 bicho + 1 número no título de 6–9 palavras. Para nós: só com fato nosso
+  e fonte (ex.: o tempo de mergulho do cachalote, ~1 h a ~1–2 km, NOAA). Sem cena de caça gráfica
 ## Formato extra "Quem você escolheria?" (dono 21/12/2026: aprovado; 1 em cada 4 episódios)
 - [ ] Quantas pessoas para vencer um gorila no cabo de guerra? — insights 25/12 (o qv07 leão x gorila fechou 48 h com 53,6% e +10 inscritos, o melhor do canal novo; "Um gorila não tanka cem homens" em alta). Só força medida com fonte, sem número inventado; abrir com o gorila em ação na cara do Zeca
 - [x] Guarda-costas do Pantanal: onça, sucuri ou jacaré? — qv08, 24/12 18:00 (1º "Quem você escolheria?"; tamanduá-bandeira fica para quando tiver desenho)

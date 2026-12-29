@@ -534,3 +534,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Agendados para sex 01/01/2027: qv23 "Gorila de até 220 kg comendo folha o dia todo: de onde vem tanta força?" (12:02, 53,9 s; curiosidade de um bicho só, o Zeca pega o Corujão num erro sobre proteína da folha; resposta no fim: bactérias da barriga transformam fibra em energia) e qv24 "O boto-cor-de-rosa nadou direto pro cardume de piranhas" (18:02, 51,6 s; duelo de dois bichos brasileiros de rio; a "fera" anda em bando por medo, Queiroz e Magurran 2005). Desenhos novos: piranha e boto.
 - Números: qv16 "Brasil contra o mundo" fez 671 views em 10,6 h (63,5/h), o começo mais rápido do canal novo; qv15 (acampar) começou devagar (25/h); qv14 Titanoboa segue parado (89 em 35 h).
 - Aprendizado: calibrar o tempo estimado pela voz real (~12,2 caracteres por segundo, medido no qv21) acertou a duração antes de pagar voz: estimado 51,9 e 50,5 s, real 50,9 e 48,6 s de falas.
+
+### 29/12/2026 17:20 — Quem Venceria?: 10ª leitura do Studio (agente de Insights)
+- 56 inscritos; Brasil 30,1% das views de 28 dias. "Brasil contra o mundo" (qv16) teve 58,9% "continuaram a ver", o recorde do canal novo; qv13 fechou 48 h
+  com 1.166; o pré-histórico qv14 fechou com 93 (pausa aprovada). "Vídeo relacionado" = qvl01 também no qv16 e no qv17.
+- Aprendizado: com a retenção na meta, o que segura o canal é o feed não ampliar; próximo teste = título curto com 1 bicho e 1 número.
