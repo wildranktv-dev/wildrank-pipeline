@@ -32,7 +32,7 @@ def main():
         if it["comment_id"] in done:
             it["status"] = "done"
             continue
-        txt = it["text"].strip()
+        txt = re.sub(r"\s*[—–]\s*|\s+-\s+", " ", it["text"]).strip()  # dono 29/12: nunca travessão nem traço
         if not (1 <= len(txt) <= 500) or re.search(r"https?://|www\.", txt):
             it["status"] = "blocked"
             print("bloqueado (tamanho ou link):", it["comment_id"])
@@ -50,6 +50,24 @@ def main():
             it["status"] = "error"
             it["error"] = f"{r.status_code} {r.text[:200]}"
             print("erro:", it["comment_id"], r.status_code, r.text[:200])
+    # Corrige respostas nossas já publicadas com travessão/traço (dono, 29/12 20:09).
+    for cid in sorted(done):
+        try:
+            rs = requests.get(f"{API}/comments", params={"part": "snippet", "parentId": cid, "maxResults": 100, "textFormat": "plainText"},
+                              headers=H, timeout=30).json().get("items", [])
+        except Exception as e:
+            print("leitura falhou:", cid, e)
+            continue
+        for rep in rs:
+            sn = rep["snippet"]
+            if sn.get("authorChannelId", {}).get("value") != QV:
+                continue
+            old = sn.get("textOriginal") or sn.get("textDisplay", "")
+            new = re.sub(r"\s*[—–]\s*|\s+-\s+", " ", old).strip()
+            if new != old:
+                u = requests.put(f"{API}/comments", params={"part": "snippet"}, headers=H, timeout=30,
+                                 json={"id": rep["id"], "snippet": {"textOriginal": new}})
+                print("corrigido (sem traço):" if u.status_code == 200 else "erro ao corrigir:", rep["id"], u.status_code)
     QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=1))
     DONE.write_text(json.dumps(sorted(done), indent=1))
     print(f"{sent} respostas publicadas pelo Quem Venceria?")
