@@ -5,6 +5,16 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **KIARA, A "KIKI" (dono, 29/12/2026 13:51–16:34):** personagem nova e RECORRENTE da Geladeira (não só das férias), criada a
+> pedido do dono. Ele deu exemplos de jeito só como contexto e cobrou (15:02): "não quero que copie, quero que crie o personagem";
+> a 1ª estreia (ep82, com as frases dele) virou RASCUNHO no Metricool e a personalidade foi refeita e aprovada (15:55): vive como se
+> a vida fosse um vídeo, é a única pessoa da casa que conversa com os objetos (acha que é filtro), inteligência torta, planos absurdos
+> de ficar rica, filosofia das três da manhã, leal à vó (detalhes em cartoon/STORY_BIBLE.md "O universo"). Estreia: ep82b, sáb
+> 02/01/2027 12:00. 16:34: "pode usar a personagem nova nas histórias quando for necessário" — vale para avulsos, arcos e especiais,
+> no máximo 1 Short com ela a cada 2–3 dias; NUNCA usar as frases de exemplo do dono (porcentagem, "se fosse 50%", minhoca,
+> perguntas de geografia que ele citou). Regra geral que fica: quando o dono descreve um personagem com exemplos, os exemplos são
+> contexto; a personalidade e as falas são criadas por nós.
+
 > **TEMAS EM ALTA TODO DIA (dono, 29/12/2026 12:05: "pode seguir com todas as recomendações", depois de perguntar se as regras
 > analisam o YouTube todos os dias para ver os temas mais vistos):** até 29/12 as regras liam todo dia só o que o NOSSO público busca
 > (Investigação do Studio, termos de busca, aba Ideias) e só no domingo os canais parecidos; nenhum agente olhava o que está em alta no

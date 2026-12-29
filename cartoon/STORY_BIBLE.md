@@ -36,7 +36,8 @@ outros núcleos, cada um com seu elenco (personagens fixos, voz fixa, mesmo tra�
   jeito diferente; solta filosofia das três da manhã sobre coisas bobas que deixa os objetos em crise existencial; leal e carinhosa
   com a vó, defende os objetos quando ninguém defende. **Tom:** o riso é com ela, nunca "burra" nem humilhada. **Regra do dono
   (29/12 15:02):** a personalidade é NOSSA; nunca usar as frases de exemplo que o dono deu ao pedir a personagem (porcentagem,
-  "se fosse 50%", minhoca, perguntas de geografia que ele citou). No máximo 1 episódio com ela a cada 2–3 dias.
+  "se fosse 50%", minhoca, perguntas de geografia que ele citou). No máximo 1 episódio com ela a cada 2–3 dias. **Dono, 29/12 16:34:** "pode usar a personagem nova nas
+  histórias quando for necessário": entra em qualquer história (avulsos, arcos, especiais longos) quando servir à trama.
 - Núcleos se cruzam: a fruta da fruteira vai parar na geladeira, o neto mexe em tudo, a vó decide o destino de todos.
 
 ## Como nasce uma boa história (aprendido com a referência, 11/12/2026)

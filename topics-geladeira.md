@@ -1,14 +1,14 @@
 ## Em alta (temas do dia, regra do dono de 29/12/2026; o Insights do canal escreve, a produção usa 1 por dia; tema com mais de 3 dias sai)
 - 29/12 (dono): onda de calor até 01/01 (Climatempo) -> FEITO no ep81 (vó gripada no calorão culpa o ventilador, 31/12 12:00).
 
-## Kiara, a "Kiki" — EM REVISÃO: NÃO USAR até o dono aprovar a personalidade nova (29/12 15:02: "não copie o que falei, crie a personalidade"); ep82 virou RASCUNHO no Metricool (uuid 3642997786902612919) (personagem recorrente desde 29/12/2026; no máximo 1 episódio a cada 2–3 dias; bíblia: STORY_BIBLE.md "O universo")
-- [x] Estreia: a senha do Wi-Fi da vó vira pergunta de escola (ep82-kiki-senha-do-wifi; **02/01/2027 12:00**, Metricool id 492484550; detalhes: senha do wifi, porcentagem, capital da austrália, minhoca)
-- [ ] Kiki quer ser influencer de geladeira: grava "review" de cada pote, e o Pote de sorvete com feijão destrói a carreira dela no primeiro vídeo
-- [ ] Kiki "ajuda" a vó no troco da feira (conta errada a favor da feirante); o Neto de 8 anos faz a conta de cabeça
-- [ ] Kiki x Vó Moderna: as duas brigam pela mesma tomada para carregar o celular; a Vó Raiz resolve com um benjamim de 1998
-- [ ] Kiki erra o mapa na lição do primo ("Bahia é um país?") e o Globo da estante perde a paciência
-- [ ] "Trabalho dos sonhos": a Kiki descobre que testadora de sorvete existe e a vó oferece o cargo de lavadora de louça
-- [ ] Pergunta maluca da Kiki ("se o feijão pudesse falar, ele ia preferir arroz ou macarrão?") vira a briga da geladeira inteira
+## Kiara, a "Kiki" (personagem recorrente; personalidade aprovada pelo dono em 29/12 15:55; "pode usar a personagem nova nas histórias quando for necessário", 29/12 16:34; bíblia: STORY_BIBLE.md "O universo"; no máximo 1 episódio com ela a cada 2–3 dias; NUNCA usar as frases de exemplo do dono)
+- [x] Estreia: "A Comida Fala", a Kiki entrevista a comida da vó (ep82b-kiki-entrevista-geladeira; **02/01/2027 12:00**; detalhes: entrevista, canal da kiki, contar os ovos, filtro). A 1ª versão (ep82, copiava as frases do dono) ficou como RASCUNHO no Metricool.
+- [ ] O negócio da semana: "aluguel do Wi-Fi da vó" para a rua inteira; a internet cai bem na hora da novela da vó
+- [ ] A Kiki "ensina" a vó a fazer dancinha para o vídeo, e quem viraliza é a vó (a Kiki fica com ciúme e orgulho ao mesmo tempo)
+- [ ] Filosofia das três da manhã da Kiki ("quem lembra do pote vazio?") deixa a geladeira inteira em crise existencial
+- [ ] A Kiki pede opinião ao Ventilador para o "look do dia"; ele só responde vuuuu e ela entende tudo errado
+- [ ] Kiki x Vó Moderna: as duas disputam quem tem mais seguidores no grupo da família; o Celular da vó (1%) decide
+- [ ] Palavra inventada da Kiki ("ventilador de comida" = micro-ondas) vira a guerra de nomes da cozinha
 
 # Geladeira da Vó — fila de episódios (POV, 30–45 s, humor limpo para a família)
 Elenco fixo: Pote de Sorvete (é feijão), Ovo (medroso), Refri (agitado), Limão (ranzinza), Pudim (diva), Tomate,
