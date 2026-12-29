@@ -1,0 +1,35 @@
+name: reply-comments
+
+# Respostas do Quem Venceria? aos comentários (comments/replies.json), escritas pela tarefa "Comentários — responder nos dois canais".
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reply-comments
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Reply
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: cd metrics && python reply_comments.py
+      - name: Commit
+        run: |
+          git config user.name "daathos-diogenes"
+          git config user.email "diogenes.lopes@daathos.com.br"
+          git add comments/
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Comment replies [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

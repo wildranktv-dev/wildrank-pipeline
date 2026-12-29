@@ -15,7 +15,7 @@ from geladeira_views import API, get, token, ts
 
 CHANNELS = {"quemvenceria": "UCE6icOTx09L4cguDtRUgyTg", "geladeiradavo": "UC0yBf_m6h0EnOBoijVSM2Lg"}
 OUT = Path(__file__).parent / "comments_week.csv"
-COLS = ["read_utc", "channel", "video_id", "video_title", "comment_published_utc", "author", "likes", "replies", "text"]
+COLS = ["read_utc", "channel", "video_id", "video_title", "comment_published_utc", "author", "likes", "replies", "text", "comment_id", "channel_replied"]
 
 
 def main():
@@ -30,7 +30,7 @@ def main():
             if (now - ts(pub)).total_seconds() > 14 * 86400:
                 continue
             try:
-                th = get(H, f"{API}/commentThreads", part="snippet", videoId=vid, maxResults=100, order="relevance", textFormat="plainText")
+                th = get(H, f"{API}/commentThreads", part="snippet,replies", videoId=vid, maxResults=100, order="relevance", textFormat="plainText")
             except Exception as e:  # vídeo privado ou comentários desativados
                 print(f"skip {vid}: {str(e)[:120]}")
                 continue
@@ -39,7 +39,8 @@ def main():
                 if c.get("authorChannelId", {}).get("value") == ch:
                     continue
                 rows.append([now.strftime("%Y-%m-%dT%H:%M:%SZ"), name, vid, title, c["publishedAt"], c.get("authorDisplayName", ""),
-                             c.get("likeCount", 0), t["snippet"].get("totalReplyCount", 0), c.get("textDisplay", "").replace("\n", " ")])
+                             c.get("likeCount", 0), t["snippet"].get("totalReplyCount", 0), c.get("textDisplay", "").replace("\n", " "), t["id"],
+                             int(any(r["snippet"].get("authorChannelId", {}).get("value") == ch for r in t.get("replies", {}).get("comments", [])))])
     rows.sort(key=lambda r: (r[1], -int(r[6])))
     with OUT.open("w", newline="") as f:
         w = csv.writer(f)
