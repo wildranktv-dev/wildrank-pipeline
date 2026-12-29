@@ -33,7 +33,7 @@
   },
   "neto": {
    "at": "front",
-   "dx": -0.2
+   "dx": -0.6
   },
   "neta": {
    "at": "front",
@@ -183,7 +183,7 @@
    "tone": "gasps, laughs",
    "text": "Aaai, MOLHOU!",
    "shot": {
-    "cam": "close",
+    "cam": "medium",
     "on": "vo",
     "fx": [
      "shake"

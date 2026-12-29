@@ -30,8 +30,8 @@
    "dx": 0.25
   },
   "neto": {
-   "at": "front",
-   "dx": 0.45
+   "at": "r",
+   "dx": 0.55
   }
  },
  "characters": {
