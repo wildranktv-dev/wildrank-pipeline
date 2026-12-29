@@ -1,0 +1,212 @@
+{
+ "slug": "ep80-vo-raiz-moderna-2",
+ "title": "Sete ondas sem praia e uma cadeira pra subir na vida | Vó Raiz x Vó Moderna, parte 2",
+ "arc": "vo-raiz-x-moderna",
+ "part": 2,
+ "ending": "final_feliz",
+ "scene": "cozinha",
+ "star": "vo",
+ "detalhes": [
+  "pular sete ondas",
+  "subir na cadeira à meia-noite",
+  "ondas no celular",
+  "copo de água"
+ ],
+ "primeiro_quadro": "cozinha: o neto na frente das duas vós cobrando a simpatia da virada; a Vó Raiz de um lado, a Vó Moderna com o celular do outro",
+ "thesis": [
+  "VÓ RAIZ x VÓ MODERNA",
+  "PARTE 2: A VIRADA"
+ ],
+ "callback": "parte 1: o peru de aplicativo x o peru temperado desde sexta, e a Vó Raiz que pediu pra Moderna ensinar a mandar foto",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "vo": {
+   "at": "l"
+  },
+  "vomoderna": {
+   "at": "r",
+   "dx": -0.4,
+   "dz": -1.6,
+   "size": 0.72
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.2
+  },
+  "neta": {
+   "at": "front",
+   "dx": 0.55
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "vomoderna": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "Vó, cadê o MAR? Como eu pulo sete ondas AQUI?!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "vo",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, dramatically",
+   "text": "Meia-noite, pé direito, SOBE na cadeira!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "vomoderna",
+   "tone": "laughs, mischievously",
+   "text": "E as sete ondas eu baixei no celular. Em HD!",
+   "shot": {
+    "cam": "close",
+    "on": "vomoderna",
+    "move": "push",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, offended",
+   "text": "Onda de celular não MOLHA, Moderna!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "vomoderna",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vomoderna"
+   }
+  },
+  {
+   "who": "vomoderna",
+   "tone": "sarcastic",
+   "text": "E cadeira não sobe de ELEVADOR, Raiz.",
+   "shot": {
+    "cam": "close",
+    "on": "vomoderna"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "curious, excited",
+   "text": "E se a gente fizer as DUAS?",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, nervous",
+   "text": "...Moderna, bota as ondinhas. Ninguém tá vendo.",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "vomoderna"
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vomoderna"
+   }
+  },
+  {
+   "who": "vomoderna",
+   "tone": "laughs, excited",
+   "text": "Onda UM... onda DOIS... pula, Raiz!",
+   "shot": {
+    "cam": "two",
+    "on": "vomoderna",
+    "on2": "vo",
+    "fx": [
+     "phone"
+    ]
+   },
+   "acao": {
+    "tipo": "pular",
+    "quem": "vo"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, mischievously",
+   "text": "Pra ficar de verdade... um copinho de ÁGUA!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "entrar",
+    "de": "direita"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "gasps, laughs",
+   "text": "Aaai, MOLHOU!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ],
+    "mood": "happy"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, shouts",
+   "text": "Onda RAIZ, vó!",
+   "shot": {
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  }
+ ]
+}

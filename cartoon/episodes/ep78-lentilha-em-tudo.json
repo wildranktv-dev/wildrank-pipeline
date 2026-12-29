@@ -1,0 +1,187 @@
+{
+ "slug": "ep78-lentilha-em-tudo",
+ "title": "Na virada a vó põe lentilha em tudo. O Feijão ficou com ciúme",
+ "arc": "avulso",
+ "ending": "inversao_papeis",
+ "scene": "cozinha",
+ "star": "feijao",
+ "detalhes": [
+  "lentilha em tudo",
+  "lentilha dá dinheiro",
+  "feijão com ciúme"
+ ],
+ "primeiro_quadro": "cozinha: o neto apontando pra mesa cheia de pratos com lentilha, a vó do outro lado servindo, o Feijão em cima da mesa emburrado",
+ "thesis": [
+  "ANO NOVO",
+  "NA CASA DA VÓ:"
+ ],
+ "callback": "Férias: os netos ficam até o Dia de Reis, então passam a virada na casa da vó; parte 4: o prato que enche sozinho",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "feijao": {
+   "at": "sobre_mesa",
+   "dx": 0.05,
+   "size": 0.45
+  },
+  "vo": {
+   "at": "l",
+   "dx": 0.25
+  },
+  "neto": {
+   "at": "front",
+   "dx": 0.45
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "feijao": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, betrayed",
+   "text": "Vó! Lentilha no ARROZ, na farofa... e no PUDIM?!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "vo",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully, bossy",
+   "text": "Na virada, lentilha dá DINHEIRO!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "sarcastic",
+   "text": "Vou ficar RICO de tanto comer?",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "feijao",
+   "tone": "crying, dramatically",
+   "text": "Trinta anos nessa panela... e ela me TROCA.",
+   "shot": {
+    "cam": "close",
+    "on": "feijao",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, laughs",
+   "text": "O FEIJÃO tá com ciúme!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "feijao"
+   }
+  },
+  {
+   "who": "feijao",
+   "tone": "shouts, offended",
+   "text": "Lentilha é feijão que fez INTERCÂMBIO!",
+   "shot": {
+    "cam": "close",
+    "on": "feijao",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sweetly",
+   "text": "Ô, feijãozinho, você é o do ano TODO.",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "feijao"
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "feijao"
+   }
+  },
+  {
+   "who": "feijao",
+   "tone": "whispers, mischievously",
+   "text": "Então me mistura no prato dele.",
+   "shot": {
+    "cam": "close",
+    "on": "feijao",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Vó, tem feijão DISFARÇADO no meu prato!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "gasps, excited",
+   "text": "Feijão COM lentilha? Dinheiro em DOBRO!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "feijao",
+   "tone": "laughs, excited",
+   "text": "Agora a trocada é ELA!",
+   "shot": {
+    "cam": "close",
+    "on": "feijao",
+    "fx": [
+     "confetti"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  }
+ ]
+}

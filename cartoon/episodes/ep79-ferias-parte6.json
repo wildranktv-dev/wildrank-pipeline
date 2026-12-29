@@ -1,0 +1,190 @@
+{
+ "slug": "ep79-ferias-parte6",
+ "title": "O joelho da vó diz que vai chover. O celular diz que não | Férias na Casa da Vó, parte 6",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 6,
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "celular",
+ "detalhes": [
+  "joelho da vó prevê chuva",
+  "previsão do tempo no celular",
+  "aposta da sobremesa"
+ ],
+ "primeiro_quadro": "sala: a neta no chão apontando para a vó no sofá, que segura o joelho com cara de certeza; o Celular no chão entre os dois",
+ "thesis": [
+  "TODA VÓ TEM",
+  "ESSE JOELHO:"
+ ],
+ "callback": "parte 5: o neto perdeu o refri (era água), agora quer ganhar alguma coisa; parte 2: o sofá da vó",
+ "card": {
+  "text": "AMANHÃ: A VIRADA!"
+ },
+ "cast": {
+  "vo": {
+   "at": "sofa_c"
+  },
+  "neta": {
+   "at": "floor_l"
+  },
+  "celular": {
+   "at": "floor_c",
+   "size": 0.62
+  },
+  "neto": {
+   "at": "floor_r"
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, excited",
+   "text": "A vó jura que chove ANTES do almoço! O JOELHO doeu!",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "dramatically",
+   "text": "Esse joelho NUNCA errou. Tira a roupa do varal!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "laughs, sarcastic",
+   "text": "Zero por cento de chuva. Sol o dia INTEIRO.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push",
+    "mood": "excited"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "Aposto no CELULAR! Vale a SOBREMESA!",
+   "shot": {
+    "cam": "medium",
+    "on": "neto"
+   },
+   "acao": {
+    "tipo": "entrar",
+    "de": "direita"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "bossy",
+   "text": "Eu sou do time do JOELHO!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "nervous, whispers",
+   "text": "Atualizando... um por cento de bateria...",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "mood": "nervous"
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, panicked",
+   "text": "NÃO desliga! Você é minha TESTEMUNHA!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "celular"
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "celular"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "sad, whispers",
+   "text": "Previsão... chu...",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "mood": "dead"
+   },
+   "acao": {
+    "tipo": "cair"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, laughs",
+   "text": "Ele ia falar CHUVA!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, sweetly",
+   "text": "O joelho doeu porque o neto SENTOU nele cedo.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, nervous",
+   "text": "...Perdi pro meu próprio TRASEIRO?",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  }
+ ]
+}
