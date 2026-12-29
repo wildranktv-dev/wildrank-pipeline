@@ -156,5 +156,19 @@
     "on": "kiara"
    }
   }
- ]
+ ],
+ "characters": {
+  "kiara": {
+   "speed": 1.08
+  },
+  "vo": {
+   "speed": 1.05
+  },
+  "pote": {
+   "speed": 1.05
+  },
+  "ovo": {
+   "speed": 1.08
+  }
+ }
 }
