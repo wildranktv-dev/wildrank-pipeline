@@ -44,12 +44,13 @@
   "desc": "dorme no sofá 'só descansando o olho', ronca na novela",
   "group": "Família",
   "img": "img/04.webp",
-  "voice": "",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
-  "approved": ""
+  "voice": "Bongpal - Cheerful, Clear and",
+  "audio": "voz/vovo.mp3",
+  "line": "Gripe no calor? Foi o sorvete de madrugada.",
+  "ep": "ep81-vo-gripada-ventilador",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-31T12:00:00-03:00"
  },
  {
   "n": 5,

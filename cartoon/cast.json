@@ -278,11 +278,7 @@
   "vovo": {
     "tone": "sarcastic",
     "speed_min": 1.02,
-    "recast": {
-      "gender": "male",
-      "age": "old",
-      "search": "Funny"
-    },
-    "note": "estreia do Vô no ep81 (29/12/2026, pedido do dono); voz escolhida pelo voices.py; gravar o voice_name aqui depois do 1º render"
+    "note": "estreia no ep81 (31/12/2026 12:00, pedido do dono de 29/12); voz escolhida pelo voices.py",
+    "voice_name": "BR Bongpal - Cheerful, Clear and "
   }
 }

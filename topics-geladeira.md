@@ -187,6 +187,8 @@ Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
 
 ### Semana do Réveillon (dono 26/12/2026: 28/12 a 01/01 o canal entra no clima de Ano Novo; avulsos 12:00 e 21:00, título variado; verdades de toda família brasileira, piadas e personagens nossos)
 > Dono, 26/12/2026 18:41: "o vídeo longo e os Shorts do canal da vó precisam entrar no clima de ano novo [...] lembrando que um
+- [x] **PEDIDO DO DONO 29/12:** Quando a vó fica gripada no calorão e a culpa é do ventilador (ep81-vo-gripada-ventilador; **31/12 12:00**, Metricool id 492248431; sala; estreia da voz do Vô; vó gripada no último dia do ano culpa o vento encanado do Ventilador, o vô espirra e a culpa volta pro Ventilador, que denuncia o beijo de boa noite; final: inversao_papeis — o Ventilador espirra e não tem em quem pôr a culpa; detalhes: gripe no calorão, vento encanado, ventilador culpado, beijo de boa noite; 52,6 s, acima dos 45 s porque as vozes saíram mais lentas — não refeito para não pagar voz duas vezes). As produções de 30 e 31/12 não usam esses detalhes; o 31/12 12:00 já está ocupado.
+
 > nunca copia o outro". De 29/12 a 01/01 TODO avulso (12:00 e 21:00) é de virada/Ano Novo, cada um com um detalhe só dele
 > (campo "detalhes": lentilha, uvas, romã, branco, promessas, fogos... nunca o mesmo em 2 episódios e nunca o detalhe
 > que o especial de 31/12 usa; "relógio / hora certa" é RESERVADO ao especial, Revisor 27/12); os capítulos das 18:00 (Férias, partes 5–8) já passam pela virada; a "Vó Raiz x Vó Moderna"
