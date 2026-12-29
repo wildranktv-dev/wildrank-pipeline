@@ -1,6 +1,6 @@
 {
  "slug": "ep78-lentilha-em-tudo",
- "title": "Na virada a vó põe lentilha em tudo. O Feijão ficou com ciúme",
+ "title": "Lentilha no arroz, na farofa e até no pudim: a virada na casa da vó",
  "arc": "avulso",
  "ending": "inversao_papeis",
  "scene": "cozinha",
@@ -54,10 +54,7 @@
    "tone": "shouts, betrayed",
    "text": "Vó! Lentilha no ARROZ, na farofa... e no PUDIM?!",
    "shot": {
-    "cam": "two",
-    "on": "neto",
-    "on2": "vo",
-    "move": "push"
+    "cam": "wide"
    },
    "acao": {
     "tipo": "apontar",
@@ -97,9 +94,9 @@
    "tone": "gasps, laughs",
    "text": "O FEIJÃO tá com ciúme!",
    "shot": {
-    "cam": "two",
+    "cam": "close",
     "on": "neto",
-    "on2": "feijao"
+    "move": "push"
    }
   },
   {

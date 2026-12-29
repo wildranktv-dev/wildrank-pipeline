@@ -267,5 +267,12 @@
   "speed_min": 1.06,
   "note": "23/12/2026: o Presente (papel reaproveitado desde 2015), 1º render ep60-papel-de-presente",
   "voice_name": "BR Grampa Werthers - Old & Cranky"
+ },
+ "feijao": {
+  "tone": "dramatically",
+  "speed_min": 1.06,
+  "voice_id": "7lu3ze7orhWaNeSPowWx",
+  "voice_name": "padrão do canal",
+  "note": "29/12/2026: 1ª fala do Feijão (ep78-lentilha-em-tudo); voz padrão do canal fixada para não mudar nos próximos"
  }
 }
