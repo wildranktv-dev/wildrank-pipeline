@@ -828,5 +828,19 @@
   "onair": true,
   "approved": "",
   "from": "2026-12-24T12:00:00-03:00"
+ },
+ {
+  "n": 63,
+  "name": "Kiara (Kiki)",
+  "desc": "16 anos, filha da Tia: vive na casa da vó pelo Wi-Fi, erra conta, quer ser influencer e pergunta coisa sem pé nem cabeça",
+  "group": "Família",
+  "img": "img/63.webp",
+  "voice": "Miranda - Sweet, Bubbly and Fe",
+  "audio": "voz/kiara.mp3",
+  "line": "Vinte?! Se fosse CINQUENTA eu sabia!",
+  "ep": "ep82-kiki-senha-do-wifi",
+  "onair": true,
+  "approved": "",
+  "from": "2027-01-02T12:00:00-03:00"
  }
 ]

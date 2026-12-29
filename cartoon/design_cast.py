@@ -709,9 +709,9 @@ def cast_list():
         # 22/12/2026: série semanal "Vó Raiz x Vó Moderna" (a Vó Raiz é a nossa Vó; a Vó Moderna é a outra avó dos netos)
         ("Vó Moderna", "a outra avó: tudo pelo aplicativo, foto de tudo pro grupo da família", Hm(**VO_MODERNA, mood="sly")),
         # 23/12/2026: o papel de presente que a vó reaproveita há nove Natais
+        ("Presente", "embrulhado no papel que a vó reaproveita desde 2015; já rodou a família inteira", lambda c, x, yb, s, seed: presente(c, x, yb, s, seed)),
         # 29/12/2026: Kiara (Kiki), a prima avoada do Wi-Fi
         ("Kiara", "a Kiki, 16 anos, filha da Tia: vive na casa da vó pelo Wi-Fi, erra conta, quer ser influencer e pergunta coisa sem pé nem cabeça", Hm(**KIARA, mood="happy")),
-        ("Presente", "embrulhado no papel que a vó reaproveita desde 2015; já rodou a família inteira", lambda c, x, yb, s, seed: presente(c, x, yb, s, seed)),
     ]
     return L
 

@@ -284,11 +284,7 @@
   "kiara": {
     "tone": "cheerfully",
     "speed_min": 1.06,
-    "recast": {
-      "gender": "female",
-      "age": "young",
-      "search": "Bubbly"
-    },
-    "note": "Kiara (Kiki), estreia 29/12/2026 (pedido do dono): adolescente avoada e animada; voz escolhida pelo voices.py no 1º render; gravar voice_name depois"
+    "note": "Kiara (Kiki), estreia no ep82 (02/01/2027 12:00, pedido do dono de 29/12)",
+    "voice_name": "BR Miranda - Sweet, Bubbly and Fe"
   }
 }
