@@ -13,8 +13,8 @@
  ],
  "primeiro_quadro": "sala da vó: a Kiki entra com o celular na mão pedindo a senha; a vó na poltrona, braços cruzados",
  "thesis": [
-  "A SENHA DO WI-FI DA VÓ",
-  "AGORA É PERGUNTA DE ESCOLA"
+  "SENHA DO WI-FI DA VÓ:",
+  "SÓ COM PROVA DE ESCOLA"
  ],
  "callback": "estreia da Kiara (Kiki), a prima do Wi-Fi; o Celular (sempre com 1% de bateria) é o mesmo dos netos",
  "cast": {
@@ -133,9 +133,8 @@
    "tone": "laughs, sarcastic",
    "text": "Viu? Quem estuda tem Wi-Fi.",
    "shot": {
-    "cam": "two",
-    "on": "vo",
-    "on2": "kiara"
+    "cam": "close",
+    "on": "vo"
    }
   },
   {
