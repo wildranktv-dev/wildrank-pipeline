@@ -24,6 +24,13 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > cumpre a regra). Para não virar a nova fórmula, a produção de hoje escolhe para 01/01 formatos que NÃO sejam "qual é o bicho?"
 > (ex.: duelo no mar com a orca, "Quem você escolheria?", recorde de um bicho só). E o qv22 é "aposta-perde": nos 3 seguintes, nenhum.
 
+> **DECISÃO DO DONO 29/12/2026 11:20 ("pode seguir com as recomendações", resumo de 28/12):** (1) **Quem Venceria?: fila de bichos
+> pré-históricos PAUSADA até 11/01/2027** (o qv14 Titanoboa fez 76 views em 26 h contra ~1.000 dos outros; 80% vieram da pesquisa e só 12%
+> do feed). Nenhum pré-histórico novo até lá; o Insights do QV relê o qv14 aos 7 dias (03/01) e, se crescer pela pesquisa, propõe a volta.
+> O limite de 1 em 7 do bloco de 23/12 volta a valer só depois de 11/01 e com novo "sim". (2) **Geladeira: "Férias na casa da vó" segue até
+> 06/01**; o uso das 18:00 depois disso (avulsos "coisa de vó" com callback até "A Geladeira Nova") volta ao dono com os números de 06/01.
+> (3) Prompt do Insights da Geladeira atualizado (troca de idioma no passo 3b), re-assinado pelo Dell em 29/12.
+
 > **REVISOR DE REGRAS 28/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Idioma, Geladeira (bloco do dono de 27/12 23:45):** trocar o "Idioma do vídeo" para Português (Brasil) é a 3ª ação no Studio
 > aprovada pelo dono para o agente de Insights da Geladeira, junto com o "Testar e comparar" e o "Vídeo relacionado". O prompt dele

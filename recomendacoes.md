@@ -63,13 +63,9 @@ depois de "Guardar" na página do vídeo): refeito hoje 16:5x e conferido "Em ex
   (03/01; risco alto: as impressões pararam). Novas: "áudio de 5 minutos" fecha 48 h acima de 10 mil e de 70% (30/12); Férias parte 5 (garrafa de
   refri, 29/12 18:00) passa de 65% (31/12); Geladeira passa de 500 inscritos até 06/01.
 ### Para o dono decidir
-1. **Depois de "Férias na casa da vó" (fim em 06/01), o horário das 18:00 vira avulso "coisa de vó" até fevereiro, em vez de começar outro arco
-   logo?** Evidência: nos últimos 4 dias, os capítulos das 18:00 tiveram 58–59% (partes 2 e 3) e 1,2–1,9 mil views, enquanto os avulsos com
-   meme de vó tiveram 72–76,5% e 1,4–13,4 mil; a exceção foi a parte 1 (malas, 75%), que também é meme. 99% do público é novo: quase ninguém
-   chega por "parte N". Recomendação: manter o arco até 06/01 como está e, de 07/01 até "A Geladeira Nova" (fev/2027), usar as 18:00 para
-   avulsos com callback (personagens lembram o que aconteceu), decidindo de novo com os números de 06/01. Sem resposta: o arco termina em
-   06/01 e as 18:00 seguem a fila normal de topics-geladeira.md (nenhum arco novo começa sem o "sim" do dono).
+(vazio)
 ### Aprovados pelo dono
+- 29/12 11:20 ("pode seguir com as recomendações", resumo de 28/12): "Férias na casa da vó" segue até 06/01 como está; o que fazer com as 18:00 depois de 06/01 (avulsos "coisa de vó" com callback até "A Geladeira Nova") é decidido de novo com os números de 06/01 (o resumo traz a pergunta). Prompt do Insights da Geladeira atualizado com a troca de idioma no passo 3b (re-assinado pelo Dell em 29/12).
 - 27/12 23:45: idioma Português (Brasil) nos dois canais; o agente de Insights da Geladeira põe "Idioma do vídeo" = Português (Brasil) nos Shorts
   publicados desde a última execução (28/12: ggEsQf01HA0 e zftb6SJ46XE já estavam certos; yd6xAL8sqPM acertado).
 - 26/12 18:34: longo da Geladeira toda QUINTA 16:00 (tarefa de terça); 1º = quinta 31/12, especial de Ano Novo. 26/12 18:41: clima de Ano Novo
@@ -123,11 +119,9 @@ quem procure, mas o feed não o empurrou para o nosso público. A causa não é 
   e de 55% (31/12). qv14 não passa de 300 views em 48 h (29/12). CTR ≥ 4% no qvl02 (ler 02/01). "Brasil contra o mundo" (qv16) fica acima de 50%
   (ler 30/12).
 ### Para o dono decidir
-1. **Fila de bichos pré-históricos: pausar?** Evidência: o 1º (qv14 Titanoboa) tem 81 views em 23 h, contra ~1.000 dos outros Shorts; a
-   retenção foi boa (56,2%), mas o feed do Shorts só trouxe 12% das views (80% vieram da pesquisa), sinal de que o feed não mostra esse tema ao
-   nosso público. **Recomendo pausar os pré-históricos por 2 semanas** (até 11/01) e reler o qv14 aos 7 dias; voltar só se ele crescer pela
-   pesquisa. **Se não responder:** a produção continua sem fazer o 2º pré-histórico (já travado até a leitura de 48 h) e a pergunta volta no
-   resumo de amanhã com os números de 48 h.
+(vazio)
+### Aprovados pelo dono (29/12/2026 11:20, "pode seguir com as recomendações")
+- Fila de bichos pré-históricos PAUSADA até 11/01/2027 (nenhum pré-histórico novo). O agente de Insights relê o qv14 (Titanoboa) aos 7 dias (03/01): se crescer pela pesquisa, propõe a volta no "Para o dono decidir".
 ### Aprovados pelo dono (25/12/2026 23:41, "pode seguir com as recomendações")
 - O agente de Insights do QV pode, no Studio, subir o "Testar e comparar" das 3 miniaturas e pôr o longo como "Vídeo relacionado" dos Shorts
   novos no dia em que um longo sair (nada mais muda no Studio). 1º especial no formato novo: ~~sábado 02/01/2027 16:00~~ quarta 30/12/2026 16:00 (dono, 26/12 18:34).
