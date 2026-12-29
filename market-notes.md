@@ -528,3 +528,10 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 - Adotar: série com capítulo diário e objeto que o público reconhece da própria casa; história com começo, virada e fim em cada Short.
 - Evitar: objeto "revoltado" falando sozinho sem situação humana (é o que a trend em massa faz), qualquer produto/marca no episódio,
   visual fotorrealista; nunca copiar episódio, personagem ou bordão de outro canal.
+
+## 2026-12-29 — Geladeira da Vó (produção)
+- Busca rápida (animação/humor de família no fim de ano, Brasil): o que circula são momentos reais de avós (idosa dançando com personagens de
+  Natal, reencontros de família) e listas de "curtas engraçados de IA sobre o dia a dia", genéricos e em massa. Nada novo sobre microdrama
+  desde 28/12.
+- Adotar: a "simpatia de vó" de Ano Novo como situação humana reconhecível (lentilha, sete ondas, subir na cadeira, joelho que prevê chuva),
+  sempre com a família em cena. Evitar: piada genérica de "caos do dia a dia" sem a vó, qualquer marca, copiar quadro de outro canal.

@@ -1230,6 +1230,21 @@ com bicho em ação, não com a resposta.
   todo almoço (ep75), a garrafa de refri com água na geladeira (ep76, Férias parte 5) e a semente de romã na carteira escondida (ep77).
   Capítulo das 18:00 abre com o neto cobrando com prazo ("Ninguém toca até o ANO NOVO!"), não com ordem da vó (Aplicar já 2).
 
+## Geladeira da Vó — 2026-12-29 (produção: ep78–80 para 30/12)
+- Números (geladeira_velocity ~04:45; Metricool YTEV01): inscritos 257 -> **302** (+45 em 1 dia). Pote de feijão 14.086 em 40,6 h (índice 24 h
+  7,93); áudio de 5 minutos 6.376 em 16,5 h (o 2º melhor começo do canal); flores de bom dia 1.645 em 31,6 h (1,09); Férias 3 1.289 em 34,6 h
+  (0,77); Férias 4 1.561 em 10,6 h; camiseta branca 1.223 em 7,6 h. Analytics (atraso de 2–3 dias): pudim 81,8% visto, tomada 74,5%.
+- **`exp: posse-gritada` FECHADO (ep68–71):** tomada 0,80 em 48 h, pote de feijão 7,93 em 24 h, ronco (Férias 3) 0,77, flores 1,09. Abrir
+  com alguém gritando a posse não explica nada sozinho: o único estouro tem o objeto-meme (pote de sorvete com feijão). Vale o que o Insights
+  disse: decide a situação "coisa de vó" reconhecível no 1º segundo. `exp: disputa-as-21` (ep74) ainda sem 24 h.
+- Terço de cima x de baixo (últimos 12): em cima = pote de feijão, áudio de 5 minutos no grupo, Férias 1 (malas): meme de vó (objeto ou
+  celular/grupo da família). Em baixo = Férias 3 (ronco), pavê, uva-passa: situação comum a qualquer casa, sem a "assinatura" de vó.
+- **Decisão para 30/12:** (1) 12:00 = lentilha em tudo na virada "pra dar dinheiro" (simpatia que toda vó faz) com o Feijão com ciúme;
+  (2) 18:00 = Férias 6 com o meme "o joelho da vó prevê chuva" x a previsão do CELULAR (celular, como o áudio e as flores, em vez da TV:
+  premissa TV/novela em pausa), dito pela neta na 1ª fala com prazo ("ANTES do almoço"); (3) 21:00 = Vó Raiz x Vó Moderna 2 com as
+  simpatias de virada (sete ondas sem praia no celular x subir na cadeira), o neto cobrando as duas vós na 1ª fala e a situação antes do
+  nome da série no título. Nenhum usa relógio/hora certa (reservado ao especial) nem os detalhes dos Shorts de 28–29/12.
+
 ## 2026-12-28 — Quem Venceria? (produção)
 - hootzip_velocity (09:28 de 28/12): qv13 queixadas **1.123 em 21 h (52,6/h)**, o melhor ritmo dos Shorts em português até aqui (e 56,7% "continuaram
   a ver" no Studio de ontem); qv12 orca x cachalote fechou ~24 h com 923 e está em 1.014 (39 h); qv11 sucuri x jacaré **parou em 1.044** de 24 h a 45 h
