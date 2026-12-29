@@ -1,0 +1,2138 @@
+{
+ "slug": "especial-virada-da-vo",
+ "title": "Ano Novo na casa da vó: ninguém sabe que horas são",
+ "arc": "especial",
+ "part": 2,
+ "ending": "final_feliz",
+ "scene": "sala",
+ "star": "vo",
+ "clock": "??:??",
+ "tail": 7.0,
+ "detalhes": [
+  "relógio de pêndulo parado",
+  "hora certa",
+  "pilha do relógio",
+  "controle remoto com pilha",
+  "celular adiantado",
+  "relógio desenhado de caneta",
+  "pudim mole",
+  "contagem regressiva da vó",
+  "esmalte rosa"
+ ],
+ "end_card": [
+  "CONTINUA NOS SHORTS",
+  "Férias na casa da vó"
+ ],
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "tia": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "ovo": {
+   "pitch": 1.1,
+   "speed": 1.1
+  },
+  "pote": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "limao": {
+   "pitch": 0.97,
+   "speed": 1.05
+  },
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "almofada": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "controle": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "pilha": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "thumbs": [
+  {
+   "line": {
+    "who": "vo",
+    "tone": "gasps, shouts",
+    "text": "x",
+    "shot": {
+     "scene": "sala",
+     "cam": [
+      0.87,
+      1.55,
+      520,
+      3.4
+     ]
+    },
+    "set": {
+     "relogio": "22:15",
+     "relogio_anda": false
+    },
+    "stage": {
+     "vo": [
+      0.65,
+      4.8
+     ]
+    }
+   },
+   "talk": 0.85,
+   "text": [
+    "QUE HORAS",
+    "SÃO?!"
+   ],
+   "tx": 1490,
+   "ty": 230,
+   "tw": 760
+  },
+  {
+   "line": {
+    "who": "neta",
+    "tone": "gasps, shouts",
+    "text": "x",
+    "shot": {
+     "scene": "sala",
+     "cam": [
+      0.87,
+      1.1,
+      520,
+      3.4
+     ]
+    },
+    "set": {
+     "relogio": "22:15",
+     "relogio_anda": false
+    },
+    "stage": {
+     "neta": [
+      0.65,
+      4.8
+     ]
+    }
+   },
+   "talk": 0.85,
+   "text": [
+    "QUE HORAS",
+    "SÃO?!"
+   ],
+   "tx": 1490,
+   "ty": 230,
+   "tw": 760
+  },
+  {
+   "line": {
+    "who": "vo",
+    "tone": "gasps, shouts",
+    "text": "x",
+    "shot": {
+     "scene": "sala",
+     "cam": [
+      0.87,
+      1.55,
+      520,
+      3.4
+     ]
+    },
+    "set": {
+     "relogio": "22:15",
+     "relogio_anda": false
+    },
+    "stage": {
+     "vo": [
+      0.65,
+      4.8
+     ]
+    }
+   },
+   "talk": 0.85,
+   "text": [
+    "O RELÓGIO",
+    "PAROU!"
+   ],
+   "tx": 1490,
+   "ty": 230,
+   "tw": 760
+  }
+ ],
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Ainda são DEZ E QUINZE! Dá tempo de mais um jogo antes da virada!",
+   "shot": {
+    "scene": "sala",
+    "cam": [
+     -0.9,
+     1.35,
+     470,
+     1.4
+    ]
+   },
+   "clock": "??:??",
+   "set": {
+    "relogio": "22:15",
+    "relogio_anda": false
+   },
+   "stage": {
+    "neto": [
+     -0.9,
+     5.0
+    ],
+    "neta": [
+     0.5,
+     4.7
+    ],
+    "celular": [
+     1.15,
+     0.45,
+     6.05
+    ],
+    "almofada": [
+     -0.55,
+     0.45,
+     6.05
+    ],
+    "controle": [
+     -0.55,
+     0.45,
+     6.37
+    ]
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": [
+     -2.0,
+     1.9,
+     8.45
+    ]
+   },
+   "mood": {
+    "neta": "scared"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, bossy",
+   "text": "Dez e quinze?! O celular da vó diz onze e TRINTA E SETE!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "celular"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "celular"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "cheerfully, excited",
+   "text": "Onze e trinta e sete! Hora certinha, do jeito que a vó gosta!",
+   "shot": {
+    "cam": "close",
+    "on": "celular"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "shouts, curious",
+   "text": "Gente, que horas são AFINAL? A virada é daqui a pouco ou daqui a muito?!",
+   "acao": {
+    "tipo": "entrar",
+    "quem": "tia",
+    "de": "direita"
+   },
+   "stage": {
+    "tia": [
+     2.3,
+     5.3
+    ]
+   },
+   "shot": {
+    "cam": "wide"
+   },
+   "mood": {
+    "neto": "scared"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "nervous, laughs",
+   "text": "Ah... deve ser o celular que tá doido. Relógio de pêndulo não erra. Desde mil novecentos e setenta e quatro!",
+   "acao": {
+    "tipo": "entrar",
+    "quem": "vo",
+    "de": "direita"
+   },
+   "stage": {
+    "vo": [
+     1.5,
+     5.6
+    ]
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "vo"
+   }
+  },
+  {
+   "event": "beat",
+   "dur": 1.8,
+   "shot": {
+    "cam": [
+     -2.0,
+     1.95,
+     540,
+     6.3
+    ],
+    "move": "push"
+   },
+   "sfx": "sting"
+  },
+  {
+   "who": "neta",
+   "tone": "whispers, suspicious",
+   "text": "Vó... o pêndulo tá PARADO.",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": [
+     -2.0,
+     1.9,
+     8.45
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "gasps, nervous",
+   "text": "Parado?! ...Quer dizer... que coisa, né? Relógio velho é assim mesmo.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "mood": {
+    "neta": "sarcastic"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "screams, panicking",
+   "text": "Se ninguém sabe a hora... e se o ANO NOVO passar e a gente NEM VER?!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "scene": "fridge",
+    "cam": "wide"
+   },
+   "stage": {
+    "pudim": [
+     0.45,
+     1.0,
+     3.35
+    ],
+    "ovo": [
+     -0.95,
+     1.0,
+     3.35
+    ],
+    "pote": [
+     1.65,
+     1.0,
+     3.35
+    ],
+    "limao": [
+     -0.3,
+     0.0,
+     3.35
+    ]
+   },
+   "mood": {
+    "pote": "scared",
+    "limao": "scared",
+    "pudim": "scared"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.4,
+   "num": null,
+   "title": "A VIRADA DA VÓ",
+   "yt": "",
+   "clock": "??:??",
+   "actors": [
+    [
+     "vo",
+     330,
+     1120,
+     0.85,
+     "nervous"
+    ],
+    [
+     "neta",
+     1600,
+     1080,
+     0.95,
+     "sneaky"
+    ]
+   ],
+   "kicker": "ESPECIAL DE ANO NOVO",
+   "sub": "ninguém sabe que horas são"
+  },
+  {
+   "event": "chapter",
+   "dur": 3.4,
+   "num": 1,
+   "title": "Que horas são nessa casa?",
+   "yt": "Que horas são nessa casa?",
+   "clock": "??:??",
+   "actors": [
+    [
+     "neto",
+     330,
+     1080,
+     0.95,
+     "shout"
+    ],
+    [
+     "celular",
+     1600,
+     1000,
+     0.95,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "who": "tia",
+   "tone": "laughs, sarcastic",
+   "text": "Fácil! É só ligar pra alguém e perguntar a hora.",
+   "shot": {
+    "scene": "sala",
+    "cam": "wide"
+   },
+   "stage": {
+    "neto": [
+     -0.9,
+     5.0
+    ],
+    "neta": [
+     0.5,
+     4.7
+    ],
+    "tia": [
+     2.3,
+     5.3
+    ],
+    "vo": [
+     1.5,
+     5.6
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "sighs, sad",
+   "text": "O meu celular tá com zero por cento desde o Natal.",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "nervous, laughs",
+   "text": "E o meu ficou no carro. E a chave do carro ficou no casaco... que ficou no carro.",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, nervous",
+   "text": "Então vale o relógio de pêndulo! Dez e quinze. Dá tempo de comer pudim, contar história, ver álbum de foto...",
+   "shot": {
+    "cam": "medium",
+    "on": "vo"
+   },
+   "mood": {
+    "neta": "sarcastic"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "bossy, determined",
+   "text": "Ninguém come pudim antes de descobrir a hora certa. Maninho: a gente vai investigar.",
+   "move": {
+    "neta": [
+     -0.2,
+     4.6
+    ]
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "excited, laughs",
+   "text": "EU sou o investigador! Você é a... assistente.",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "offended, shouts",
+   "text": "Eu sou a CIENTISTA. Cientista não é assistente de NINGUÉM.",
+   "shot": {
+    "cam": "xclose",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "offended, shouts",
+   "text": "Investigar o quê? Eu tô CERTO! Eu sou um celular!",
+   "shot": {
+    "cam": "close",
+    "on": "celular"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "sarcastic, laughs",
+   "text": "Celular de vó, né... Esse aí ainda guarda flor de bom dia de dois mil e dezenove.",
+   "shot": {
+    "cam": "two",
+    "on": "tia",
+    "on2": "celular"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "crying, dramatically",
+   "text": "São QUARENTA E TRÊS flores! E cada uma tem um significado!",
+   "shot": {
+    "cam": "xclose",
+    "on": "celular"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "curious, bossy",
+   "text": "Fato número um: o relógio parou às dez e quinze. Quem tava aqui na sala às dez e quinze?",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": [
+     -2.0,
+     1.9,
+     8.45
+    ]
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "nervous, laughs",
+   "text": "Ninguém! Eu tava na cozinha... guardando o pudim. Quer dizer, olhando o pudim. Quer dizer... NINGUÉM.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "mood": {
+    "tia": "sarcastic"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, excited",
+   "text": "Ela falou ninguém três vezes. Isso é pista?",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whispers, sly",
+   "text": "Isso é vó.",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "whispers, serious",
+   "text": "Psiu... daqui de dentro a gente escuta a casa inteira. Às dez e quinze, o relógio fez tic... e não fez TAC.",
+   "shot": {
+    "scene": "fridge",
+    "cam": "wide"
+   },
+   "stage": {
+    "pudim": [
+     0.45,
+     1.0,
+     3.35
+    ],
+    "ovo": [
+     -0.95,
+     1.0,
+     3.35
+    ],
+    "pote": [
+     1.65,
+     1.0,
+     3.35
+    ],
+    "limao": [
+     -0.3,
+     0.0,
+     3.35
+    ]
+   },
+   "mood": {
+    "ovo": "scared"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, nervous",
+   "text": "Não fez TAC?! Isso é pior que o escuro!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "ovo"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "whispers, suspicious",
+   "text": "E depois... um chinelo arrastando. Da sala pra cozinha. Shhhk, shhhk.",
+   "shot": {
+    "cam": "close",
+    "on": "pote"
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "sarcastic, grumbles",
+   "text": "Pote, nessa casa TODO mundo arrasta chinelo. Até eu, e eu nem tenho pé.",
+   "shot": {
+    "cam": "close",
+    "on": "limao"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "crying, dramatically",
+   "text": "Eu só sei de uma coisa: eu tô MOLE. A Tia me botou aqui às dez e eu preciso de DUAS horas!",
+   "shot": {
+    "cam": "close",
+    "on": "pudim"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, excited",
+   "text": "Então quem quer a virada mais TARDE... é a dona do pudim mole!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "pudim"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "ovo",
+    "on2": "pudim"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "shouts, offended",
+   "text": "Ou quem quer COMER pudim firme! Pensa, Ovo!",
+   "shot": {
+    "cam": "xclose",
+    "on": "pudim"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.4,
+   "num": 2,
+   "title": "Os suspeitos",
+   "yt": "Os suspeitos",
+   "clock": "??:??",
+   "actors": [
+    [
+     "tia",
+     330,
+     1080,
+     0.9,
+     "nervous"
+    ],
+    [
+     "pudim",
+     1600,
+     1000,
+     0.95,
+     "sad"
+    ]
+   ]
+  },
+  {
+   "who": "neta",
+   "tone": "bossy, sarcastic",
+   "text": "Suspeito número um: você, maninho. Você queria mais tempo pra jogar.",
+   "shot": {
+    "scene": "mesa",
+    "cam": "wide"
+   },
+   "set": {
+    "trilha": false
+   },
+   "stage": {
+    "neta": [
+     0.5,
+     5.3
+    ],
+    "neto": [
+     1.6,
+     5.2
+    ],
+    "vo": [
+     -0.3,
+     7.75
+    ],
+    "tia": [
+     -1.5,
+     7.75
+    ]
+   },
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "nervous, whining",
+   "text": "Eu?! Eu nem preciso daquele relógio! Eu tenho o meu, olha aqui no pulso!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, sarcastic",
+   "text": "Seu relógio é DESENHADO de caneta! E marca dez e meia desde TERÇA!",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "sighs, proud",
+   "text": "É que ele é econômico. Não gasta pilha.",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "sarcastic",
+   "text": "Anotado: relógio de caneta. Inocente... e ridículo.",
+   "shot": {
+    "cam": "medium",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, excited",
+   "text": "Suspeita número dois: a TIA! O pudim dela tá mole e precisa de mais tempo!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "tia"
+   },
+   "move": {
+    "neto": [
+     0.9,
+     5.3
+    ]
+   },
+   "shot": {
+    "cam": "wide",
+    "move": "pan"
+   },
+   "mood": {
+    "tia": "scared"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "gasps, offended",
+   "text": "Calúnia! Eu cheguei às dez e VINTE! Quando eu cheguei, esse relógio já tava parado!",
+   "move": {
+    "tia": [
+     -1.5,
+     5.9
+    ]
+   },
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, sarcastic",
+   "text": "Isso é verdade. Ela chegou atrasada. Como sempre.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "laughs, proud",
+   "text": "Atrasada não, mãe. Eu chego no horário da Tia.",
+   "shot": {
+    "cam": "two",
+    "on": "tia",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "curious, suspicious",
+   "text": "Então por que a senhora abriu a geladeira quatro vezes nos últimos dez minutos?",
+   "move": {
+    "neta": [
+     -0.5,
+     5.4
+    ]
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "tia"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "nervous, whispers",
+   "text": "Pra ver se o pudim já tava firme... É ciência!",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, offended",
+   "text": "Cientista aqui sou EU!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, curious",
+   "text": "Neta... se ninguém aqui mexeu no relógio... quem foi?",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "determined, bossy",
+   "text": "O Pote ouviu um chinelo arrastando pra cozinha. Vamos voltar pro começo. Pra SALA!",
+   "shot": {
+    "cam": "medium",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "nervous, shouts",
+   "text": "Na sala?! Na sala não tem nada! Quer dizer... tem o sofá, a almofada... nada demais!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "mood": {
+    "neta": "sarcastic",
+    "neto": "sarcastic"
+   }
+  },
+  {
+   "event": "beat",
+   "dur": 1.5,
+   "acao": [
+    {
+     "tipo": "sair",
+     "quem": "neta",
+     "para": "esquerda",
+     "correndo": true
+    },
+    {
+     "tipo": "sair",
+     "quem": "neto",
+     "para": "esquerda",
+     "correndo": true
+    },
+    {
+     "tipo": "sair",
+     "quem": "vo",
+     "para": "esquerda"
+    },
+    {
+     "tipo": "sair",
+     "quem": "tia",
+     "para": "esquerda"
+    }
+   ],
+   "shot": {
+    "cam": "wide",
+    "move": "still"
+   },
+   "sfx": "run"
+  },
+  {
+   "event": "chapter",
+   "dur": 3.4,
+   "num": 3,
+   "title": "O controle animado",
+   "yt": "O controle animado",
+   "clock": "??:??",
+   "actors": [
+    [
+     "controle",
+     330,
+     1000,
+     0.95,
+     "smug"
+    ],
+    [
+     "almofada",
+     1600,
+     1000,
+     0.95,
+     "gasp"
+    ]
+   ]
+  },
+  {
+   "event": "beat",
+   "dur": 2.2,
+   "shot": {
+    "scene": "sala",
+    "cam": "wide"
+   },
+   "stage": {
+    "neta": [
+     -1.3,
+     4.8
+    ],
+    "neto": [
+     -2.2,
+     5.0
+    ],
+    "vo": [
+     2.0,
+     5.4
+    ],
+    "tia": [
+     2.8,
+     5.6
+    ]
+   },
+   "acao": [
+    {
+     "tipo": "entrar",
+     "quem": "neta",
+     "de": "direita"
+    },
+    {
+     "tipo": "entrar",
+     "quem": "neto",
+     "de": "direita"
+    },
+    {
+     "tipo": "entrar",
+     "quem": "vo",
+     "de": "direita"
+    },
+    {
+     "tipo": "entrar",
+     "quem": "tia",
+     "de": "direita"
+    },
+    {
+     "tipo": "tremer",
+     "quem": "almofada"
+    }
+   ],
+   "mood": {
+    "almofada": "gasp"
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "grumbles, offended",
+   "text": "Até que enfim alguém chegou! Tem um negócio aqui atrás de mim pulando desde as DEZ E QUINZE!",
+   "acao": {
+    "tipo": "tremer"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "almofada"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, excited",
+   "text": "Dez e quinze?! Aparece, quem tá aí atrás!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "almofada"
+   },
+   "move": {
+    "neta": [
+     -1.1,
+     5.0
+    ]
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "almofada"
+   }
+  },
+  {
+   "event": "beat",
+   "dur": 1.5,
+   "shot": {
+    "cam": "two",
+    "on": "controle",
+    "on2": "almofada"
+   },
+   "stage": {
+    "controle": [
+     -0.05,
+     0.45,
+     6.05
+    ]
+   },
+   "acao": {
+    "tipo": "pular",
+    "quem": "controle"
+   },
+   "sfx": "sting"
+  },
+  {
+   "who": "controle",
+   "tone": "laughs, excited",
+   "text": "Liga, desliga, liga, desliga! Uhuuul! Pilha nova, nenê!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "controle"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, shouts",
+   "text": "O controle da vó FUNCIONA?! Ele tava morto desde o Natal!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "curious, bossy",
+   "text": "Controle... de onde veio essa pilha?",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "controle"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "nervous, laughs",
+   "text": "Eu não pergunto. Eu só agradeço!",
+   "shot": {
+    "cam": "close",
+    "on": "controle"
+   }
+  },
+  {
+   "event": "beat",
+   "dur": 1.4,
+   "shot": {
+    "cam": "two",
+    "on": "pilha",
+    "on2": "controle"
+   },
+   "stage": {
+    "pilha": [
+     0.45,
+     0.45,
+     5.95
+    ]
+   },
+   "acao": {
+    "tipo": "pular",
+    "quem": "pilha"
+   },
+   "mood": {
+    "pilha": "panic"
+   }
+  },
+  {
+   "who": "pilha",
+   "tone": "crying, dramatically",
+   "text": "Eu vou contar TUDO! Eu morava no relógio de pêndulo desde março! Tic, tac, tic, tac... feliz da vida!",
+   "shot": {
+    "cam": "close",
+    "on": "pilha"
+   }
+  },
+  {
+   "who": "pilha",
+   "tone": "nervous, whispers",
+   "text": "Às dez e quinze, uma mão me tirou de lá... e me enfiou nesse controle barulhento!",
+   "shot": {
+    "cam": "medium",
+    "on": "pilha"
+   },
+   "mood": {
+    "controle": "smug"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "offended, laughs",
+   "text": "Barulhento não. ANIMADO.",
+   "shot": {
+    "cam": "close",
+    "on": "controle"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, excited",
+   "text": "Que mão? De quem era a mão?",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "pilha",
+   "tone": "whispers, suspicious",
+   "text": "Uma mão com esmalte cor-de-rosa... e um anel bem antigo, de ouro.",
+   "shot": {
+    "cam": "xclose",
+    "on": "pilha"
+   },
+   "sfx": "sting",
+   "mood": {
+    "tia": "scared",
+    "neta": "scared"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "gasps, curious",
+   "text": "Esmalte cor-de-rosa?! Mas o único esmalte rosa dessa casa é o que escreve nome no fundo dos potes...",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps",
+   "text": "...da VÓ.",
+   "shot": {
+    "cam": "xclose",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "nervous, laughs",
+   "text": "Gente! Quanta gente nesse mundo usa esmalte rosa, né?",
+   "acao": {
+    "tipo": "esconder",
+    "quem": "vo",
+    "atras": "tia"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "tia"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "sarcastic",
+   "text": "Nessa casa? Só a senhora, mãe.",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "screams, shocked",
+   "text": "A VÓ parou o relógio?!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "event": "beat",
+   "dur": 1.2,
+   "shot": {
+    "cam": "medium",
+    "on": "vo"
+   },
+   "acao": {
+    "tipo": "aparecer",
+    "quem": "vo"
+   },
+   "mood": {
+    "vo": "sad"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, sad",
+   "text": "...Tá bom. Fui eu.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "sfx": "sad",
+   "mood": {
+    "neto": "sad",
+    "neta": "sad"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.4,
+   "num": 4,
+   "title": "Por que, vó?",
+   "yt": "Por que, vó?",
+   "clock": "??:??",
+   "actors": [
+    [
+     "vo",
+     330,
+     1120,
+     0.85,
+     "sad"
+    ],
+    [
+     "neto",
+     1600,
+     1080,
+     0.95,
+     "sad"
+    ]
+   ]
+  },
+  {
+   "who": "neta",
+   "tone": "sad, curious",
+   "text": "Mas por quê, vó? A senhora AMA a virada.",
+   "shot": {
+    "scene": "sala",
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo"
+   },
+   "move": {
+    "neta": [
+     0.9,
+     4.9
+    ]
+   },
+   "stage": {
+    "neta": [
+     -1.2,
+     4.8
+    ],
+    "neto": [
+     -2.1,
+     5.0
+    ],
+    "vo": [
+     1.9,
+     5.2
+    ],
+    "tia": [
+     2.8,
+     5.6
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "crying, sweetly",
+   "text": "Porque quando o ano acaba... as férias acabam logo depois. E vocês vão embora.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, sweetly",
+   "text": "Esse foi o ano mais barulhento dessa casa. Colchão na sala, briga pela tomada, mala que não fechava...",
+   "shot": {
+    "cam": "medium",
+    "on": "vo"
+   },
+   "mood": {
+    "neto": "happy",
+    "neta": "happy"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, crying",
+   "text": "Aí eu pensei: se o relógio parar... o ano fica mais um pouquinho.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "mood": {
+    "tia": "sad"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, moved",
+   "text": "Vó... ninguém nunca parou o tempo por mim.",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "sweetly",
+   "text": "Vó, o ano acaba. Mas a gente não acaba. A gente vai... e volta.",
+   "acao": {
+    "tipo": "segurar_mao",
+    "com": "vo"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "excited, laughs",
+   "text": "E volta com MAIS bagunça! A senhora vai ver!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "laughs, moved",
+   "text": "E eu fico, mãe. Com os seus potes.",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   },
+   "mood": {
+    "vo": "happy"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "crying, laughs",
+   "text": "Ô, minha filha... devolve UM, pelo menos.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "crying, dramatically",
+   "text": "Para, gente, que eu sou de espuma e tô ENCHARCADA de emoção!",
+   "shot": {
+    "cam": "close",
+    "on": "almofada"
+   }
+  },
+  {
+   "event": "beat",
+   "dur": 1.4,
+   "shot": {
+    "cam": "close",
+    "on": "celular"
+   },
+   "acao": {
+    "tipo": "pular",
+    "quem": "celular"
+   },
+   "sfx": "meianoite",
+   "stage": {
+    "celular": [
+     1.15,
+     0.45,
+     6.05
+    ]
+   },
+   "mood": {
+    "celular": "excited"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "shouts, excited",
+   "text": "PLIM PLIM! FELIZ ANO NOVOOO! Meia-noite em PONTO!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "xclose",
+    "on": "celular",
+    "fx": [
+     "shake"
+    ]
+   },
+   "mood": {
+    "vo": "scared",
+    "neto": "scared",
+    "neta": "scared",
+    "tia": "scared"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "screams, crying",
+   "text": "PERDEMOS A VIRADA?!",
+   "shot": {
+    "cam": "wide",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "cair"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "crying, dramatically",
+   "text": "Eu fiz a minha família perder a virada... por causa de um relógio...",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "acao": {
+    "tipo": "soltar",
+    "quem": "neta"
+   },
+   "sfx": "sad"
+  },
+  {
+   "event": "chapter",
+   "dur": 3.4,
+   "num": 5,
+   "title": "Quinze minutos",
+   "yt": "Quinze minutos",
+   "clock": "??:??",
+   "actors": [
+    [
+     "celular",
+     330,
+     1000,
+     0.95,
+     "nervous"
+    ],
+    [
+     "neta",
+     1600,
+     1080,
+     0.95,
+     "shout"
+    ]
+   ]
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Celular! Você tem CERTEZA que é meia-noite?!",
+   "shot": {
+    "scene": "sala",
+    "cam": "two",
+    "on": "neta",
+    "on2": "celular"
+   },
+   "move": {
+    "neta": [
+     0.6,
+     5.0
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "nervous, whispers",
+   "text": "Bom... certeza, certeza... A vó me adiantou quinze minutos. Pra nunca perder o ônibus da feira.",
+   "shot": {
+    "cam": "close",
+    "on": "celular"
+   },
+   "mood": {
+    "vo": "scared"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "gasps, shouts",
+   "text": "QUINZE minutos?! Então são...",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "excited, shouts",
+   "text": "Meia-noite menos quinze: ONZE E QUARENTA E CINCO! A gente ainda tem QUINZE MINUTOS!",
+   "shot": {
+    "cam": "xclose",
+    "on": "neta"
+   },
+   "clock": "23:45",
+   "sfx": "sting"
+  },
+  {
+   "who": "vo",
+   "tone": "gasps, laughs",
+   "text": "Eu esqueci que eu tinha adiantado! Ai, essa minha cabeça!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "mood": {
+    "neto": "happy"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, shouts",
+   "text": "A senhora PAROU um relógio e ADIANTOU o outro! Vó, a senhora é um CAOS!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sweetly",
+   "text": "Eu sou uma vó, meu filho.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "bossy, excited",
+   "text": "Plano! A pilha volta pro relógio, a gente acerta o ponteiro e todo mundo aqui na frente antes da meia-noite!",
+   "shot": {
+    "cam": "medium",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "crying, shouts",
+   "text": "E EU?! Vou começar o ano SEM PILHA?!",
+   "shot": {
+    "cam": "close",
+    "on": "controle"
+   }
+  },
+  {
+   "who": "pilha",
+   "tone": "sighs, sweetly",
+   "text": "Calma, controle. Tem pilha nova na gaveta da cozinha. Eu vou pra casa.",
+   "shot": {
+    "cam": "two",
+    "on": "pilha",
+    "on2": "controle"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "excited, shouts",
+   "text": "Deixa comigo! Operação PÊNDULO!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "pilha"
+   },
+   "shot": {
+    "cam": "medium",
+    "on": "neto"
+   },
+   "clock": "23:47"
+  },
+  {
+   "event": "beat",
+   "dur": 2.0,
+   "shot": {
+    "cam": "wide",
+    "move": "pan"
+   },
+   "move": {
+    "neto": [
+     -1.7,
+     7.6
+    ],
+    "pilha": [
+     -2.0,
+     1.25,
+     8.35
+    ]
+   },
+   "leave": [
+    "controle"
+   ],
+   "sfx": "run",
+   "clock": "23:48"
+  },
+  {
+   "who": "pilha",
+   "tone": "excited, laughs",
+   "text": "Tic... TAC! Voltei pra casa! Que saudade do meu pêndulo!",
+   "shot": {
+    "cam": [
+     -2.0,
+     1.95,
+     540,
+     6.3
+    ],
+    "move": "still"
+   },
+   "set": {
+    "relogio": "23:48",
+    "relogio_anda": true
+   },
+   "sfx": "tick"
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, determined",
+   "text": "Onze e quarenta e oito. Agora sim: a hora certa da minha casa.",
+   "move": {
+    "vo": [
+     -0.9,
+     6.3
+    ]
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto"
+   },
+   "clock": "23:48"
+  },
+  {
+   "who": "pudim",
+   "tone": "gasps, excited",
+   "text": "Gente! Eu tô... FIRME! Pela primeira vez na vida, eu cheguei na HORA!",
+   "shot": {
+    "scene": "fridge",
+    "cam": "wide"
+   },
+   "stage": {
+    "pudim": [
+     0.45,
+     1.0,
+     3.35
+    ],
+    "ovo": [
+     -0.95,
+     1.0,
+     3.35
+    ],
+    "pote": [
+     1.65,
+     1.0,
+     3.35
+    ],
+    "limao": [
+     -0.3,
+     0.0,
+     3.35
+    ]
+   },
+   "clock": "23:53",
+   "acao": {
+    "tipo": "pular"
+   },
+   "mood": {
+    "ovo": "happy"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "excited, panicking",
+   "text": "Faltam sete minutos! Ninguém fecha essa porta! Eu quero VER!",
+   "shot": {
+    "cam": "close",
+    "on": "ovo"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "grumbles, sarcastic",
+   "text": "Eu não vou chorar na virada. Eu sou um limão de respeito.",
+   "shot": {
+    "cam": "close",
+    "on": "limao"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "laughs, sarcastic",
+   "text": "Você diz isso todo ano, Limão. E todo ano termina espremido.",
+   "shot": {
+    "cam": "close",
+    "on": "pote"
+   }
+  },
+  {
+   "event": "chapter",
+   "dur": 3.4,
+   "num": 6,
+   "title": "A contagem",
+   "yt": "A contagem da vó",
+   "clock": "23:59",
+   "actors": [
+    [
+     "vo",
+     330,
+     1120,
+     0.85,
+     "happy"
+    ],
+    [
+     "pilha",
+     1600,
+     1000,
+     0.95,
+     "heroic"
+    ]
+   ]
+  },
+  {
+   "event": "beat",
+   "dur": 2.2,
+   "shot": {
+    "scene": "sala",
+    "cam": "wide",
+    "fx": [
+     "warm"
+    ]
+   },
+   "set": {
+    "relogio": "23:59",
+    "relogio_anda": true
+   },
+   "stage": {
+    "vo": [
+     -1.2,
+     6.6
+    ],
+    "neta": [
+     -0.2,
+     5.6
+    ],
+    "neto": [
+     0.7,
+     5.4
+    ],
+    "tia": [
+     1.6,
+     5.7
+    ],
+    "celular": [
+     1.15,
+     0.45,
+     6.05
+    ],
+    "almofada": [
+     -0.55,
+     0.45,
+     6.05
+    ]
+   },
+   "leave": [
+    "pilha"
+   ],
+   "clock": "23:59",
+   "sfx": "tick"
+  },
+  {
+   "who": "neto",
+   "tone": "excited, sweetly",
+   "text": "Vó, a senhora conta! O relógio é seu!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, laughs",
+   "text": "Eu? ...Tá bom. Mas todo mundo junto. Dez... nove... oito...",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "mood": {
+    "neta": "excited",
+    "neto": "excited",
+    "tia": "excited"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "excited, shouts",
+   "text": "Sete... seis... CINCO!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "excited, shouts",
+   "text": "Quatro... TRÊS!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "excited, shouts",
+   "text": "DOIS... UM!",
+   "shot": {
+    "cam": "close",
+    "on": "tia"
+   }
+  },
+  {
+   "event": "beat",
+   "dur": 3.6,
+   "shot": {
+    "cam": "wide",
+    "fx": [
+     "confetti",
+     "warm"
+    ]
+   },
+   "sfx": "meianoite",
+   "clock": "00:00",
+   "set": {
+    "relogio": "00:00",
+    "relogio_anda": true
+   },
+   "mood": {
+    "vo": "happy",
+    "tia": "happy",
+    "neto": "happy",
+    "neta": "happy",
+    "celular": "happy",
+    "almofada": "happy"
+   },
+   "acao": [
+    {
+     "tipo": "pular",
+     "quem": "neto"
+    },
+    {
+     "tipo": "pular",
+     "quem": "neta"
+    },
+    {
+     "tipo": "pular",
+     "quem": "tia"
+    }
+   ]
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sweetly",
+   "text": "FELIZ ANO NOVO, minha família!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "FELIZ ANO NOOOVO!",
+   "acao": {
+    "tipo": "pular"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "fx": [
+     "confetti"
+    ]
+   },
+   "mood": {
+    "neta": "happy"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, sweetly",
+   "text": "Feliz Ano Novo, vó! E feliz ano velho também, que foi bom demais.",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "tia",
+   "tone": "laughs",
+   "text": "Feliz Ano Novo, mãe! E esse relógio nunca mais para.",
+   "shot": {
+    "cam": "close",
+    "on": "tia",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "cheerfully, laughs",
+   "text": "Feliz Ano Novo! ...Agora é de verdade, gente. Juro.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "crying, laughs",
+   "text": "Feliz Ano Novo! Alguém me torce, que eu tô molhada de tanto chorar!",
+   "shot": {
+    "cam": "close",
+    "on": "almofada"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "laughs, excited",
+   "text": "Feliz Ano Novo! A gente VIU! A gente viu a virada!",
+   "shot": {
+    "scene": "fridge",
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ]
+   },
+   "stage": {
+    "pudim": [
+     0.45,
+     1.0,
+     3.35
+    ],
+    "ovo": [
+     -0.95,
+     1.0,
+     3.35
+    ],
+    "pote": [
+     1.65,
+     1.0,
+     3.35
+    ],
+    "limao": [
+     -0.3,
+     0.0,
+     3.35
+    ]
+   },
+   "mood": {
+    "pote": "happy",
+    "limao": "happy",
+    "pudim": "happy"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "limao",
+   "tone": "crying, sarcastic",
+   "text": "Feliz Ano Novo... Tá. Tô chorando. Mas é suco, não é lágrima.",
+   "shot": {
+    "cam": "close",
+    "on": "limao"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "dramatically, proud",
+   "text": "Feliz Ano Novo, família! Que venha mais um ano de pote com o nome da vó no fundo!",
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "fx": [
+     "confetti"
+    ]
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "laughs, proud",
+   "text": "Feliz Ano Novo! E pra constar: eu cheguei FIRME na virada.",
+   "shot": {
+    "cam": "close",
+    "on": "pudim"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Vó... a senhora vai adiantar o celular de novo?",
+   "shot": {
+    "scene": "sala",
+    "cam": "two",
+    "on": "neto",
+    "on2": "vo"
+   },
+   "mood": {
+    "vo": "sneaky"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mischievously",
+   "text": "Só uns cinco minutinhos.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "whispers, curious",
+   "text": "Ei, você aí... percebeu que a vó tava estranha desde o comecinho? Volta lá pra ver!",
+   "shot": {
+    "scene": "fridge",
+    "cam": "xclose",
+    "on": "ovo"
+   },
+   "mood": {
+    "pote": "happy"
+   }
+  }
+ ]
+}

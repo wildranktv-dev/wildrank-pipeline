@@ -26,6 +26,7 @@ FN = {"controle": D.controle, "almofada": D.almofada, "pilha": D.pilha, "neto": 
 NAMES = {"controle": "CONTROLE", "almofada": "ALMOFADA", "pilha": "PILHA", "neto": "NETO", "vo": "VÓ",
          "ovo": "OVO", "pote": "POTE", "limao": "LIMÃO", "tomate": "TOMATE", "garrafa": "GARRAFA", "lata": "LATA"}
 WALL = 8.5
+CLOCK = None  # {"time": "HH:MM", "run": bool} — set by especial16 for the sala clock; None = the Shorts' clock
 
 
 # ---------------------------------------------------------------- living room in depth
@@ -50,7 +51,25 @@ def draw_room(c, cam, t, seed, tv_on=0.0):
     D.shape(c, D.smooth([(cx_ - 0.25 * sc, cy_), (cx_, cy_ - 0.2 * sc), (cx_ + 0.25 * sc, cy_), (cx_ + 0.22 * sc, cy_ + 1.4 * sc), (cx_ - 0.22 * sc, cy_ + 1.4 * sc)], 4), (0.5, 0.33, 0.22), 3, seed + 80)
     D.shape(c, D.ell(cx_, cy_ + 0.25 * sc, 0.16 * sc, 0.16 * sc, 20), (0.96, 0.93, 0.85), 2.5, seed + 81)
     a = 0.35 * math.sin(t * math.pi)
-    D.line(c, [(cx_, cy_ + 0.25 * sc), (cx_ + 0.1 * sc, cy_ + 0.2 * sc)], 2, seed + 82)
+    if CLOCK:  # the long specials set the time on the vó's clock (and may stop it: no pilha = the pendulum hangs still)
+        if not CLOCK.get("run", True):
+            a = 0.0
+        try:
+            hh, mm = (int(q) for q in str(CLOCK.get("time", "10:10")).split(":"))
+        except ValueError:
+            hh, mm = 10, 10
+        am, ah = mm / 60 * 2 * math.pi, ((hh % 12) + mm / 60) / 12 * 2 * math.pi
+        ox, oy = cx_, cy_ + 0.25 * sc
+        for k in range(12):
+            q = k / 12 * 2 * math.pi
+            D.line(c, [(ox + 0.12 * sc * math.sin(q), oy - 0.12 * sc * math.cos(q)), (ox + 0.145 * sc * math.sin(q), oy - 0.145 * sc * math.cos(q))], 1.6, seed + 90 + k)
+        D.line(c, [(ox, oy), (ox + 0.08 * sc * math.sin(ah), oy - 0.08 * sc * math.cos(ah))], 3.2, seed + 82)
+        D.line(c, [(ox, oy), (ox + 0.125 * sc * math.sin(am), oy - 0.125 * sc * math.cos(am))], 2.2, seed + 85)
+        if CLOCK.get("run", True):
+            asec = (t % 60) / 60 * 2 * math.pi
+            D.line(c, [(ox, oy), (ox + 0.13 * sc * math.sin(asec), oy - 0.13 * sc * math.cos(asec))], 1.0, seed + 86, (0.75, 0.15, 0.12))
+    else:
+        D.line(c, [(cx_, cy_ + 0.25 * sc), (cx_ + 0.1 * sc, cy_ + 0.2 * sc)], 2, seed + 82)
     D.line(c, [(cx_, cy_ + 0.5 * sc), (cx_ + 0.55 * sc * math.sin(a), cy_ + 0.5 * sc + 0.55 * sc * math.cos(a))], 2.5, seed + 83)
     D.shape(c, D.ell(cx_ + 0.6 * sc * math.sin(a), cy_ + 0.5 * sc + 0.6 * sc * math.cos(a), 0.08 * sc, 0.08 * sc, 14), (0.85, 0.7, 0.35), 2, seed + 84)
     # wooden floor (planks along Z) in perspective

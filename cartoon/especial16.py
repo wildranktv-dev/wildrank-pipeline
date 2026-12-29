@@ -274,7 +274,9 @@ def draw_set(c, cam, t, seed, sc, flags):
         night_window(c, cam, t, seed, flags.get("fogos", 0.0))
         garland(c, cam, t, seed + 300, ST.WALL_Z - 0.05, 3.9, -3.6, 4.6)
     elif sc == "sala":
+        E.CLOCK = {"time": flags["relogio"], "run": bool(flags.get("relogio_anda", True))} if flags.get("relogio") else None
         E.draw_room(c, cam, t, seed)
+        E.CLOCK = None
         garland(c, cam, t, seed + 300, E.WALL - 0.05, 3.0, -4.6, 4.6, 0.2)
     elif sc == "quarto":
         R.draw_quarto(c, cam, t, seed)
@@ -767,6 +769,10 @@ def clock_badge(c, clk, t):
     """Countdown badge (top left): a little wall clock + the time of the story."""
     c.set_source_rgba(0.16, 0.12, 0.12, 0.82); c.rectangle(30, 28, 250, 76); c.fill()
     D.shape(c, D.ell(72, 66, 26, 26, 20), (0.98, 0.95, 0.85), 2.5, 77)
+    if "?" in clk:  # nobody knows the time (Ano Novo special): a question mark instead of hands
+        text(c, "?", 72, 80, 34, INK)
+        text(c, clk, 180, 82, 44, GOLD)
+        return
     try:
         hh, mm = (int(q) for q in clk.split(":"))
     except ValueError:
@@ -774,7 +780,7 @@ def clock_badge(c, clk, t):
     am, ah = mm / 60 * 2 * math.pi, ((hh % 12) + mm / 60) / 12 * 2 * math.pi
     D.line(c, [(72, 66), (72 + 18 * math.sin(am), 66 - 18 * math.cos(am))], 2.5, 78)
     D.line(c, [(72, 66), (72 + 11 * math.sin(ah), 66 - 11 * math.cos(ah))], 3.5, 79)
-    text(c, clk, 180, 82, 44, GOLD if clk < "23:55" else (1, 0.45, 0.4))
+    text(c, clk, 180, 82, 44, GOLD if (clk < "23:55" and clk >= "01:00") else (1, 0.45, 0.4))
 
 
 def caption(c, cur, t, onscreen):
@@ -1016,7 +1022,7 @@ def thumbs(ep_path, out_dir):
         global CUR
         surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(surf)
         s = Rr.shots[0]
-        CUR = (None, 0.0)
+        CUR = (line.get("who"), float(th.get("talk", 0.0)))  # "talk": open the speaker's mouth (a thumbnail mid-shout)
         c.set_source_rgb(*PAPER); c.paint()
         Rr.scene(c, s, 2.0, 1.0, 2.0, 0, 700, 0.0)
         c.identity_matrix()
