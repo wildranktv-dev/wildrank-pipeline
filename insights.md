@@ -1276,3 +1276,12 @@ com bicho em ação, não com a resposta.
 - Longo qvl01: 39 impressões em 48 h, CTR 10,3%, duração média 5:38 (69%); teste de miniaturas "Em execução".
 - **Decisão:** a 1ª fala em ação está provada (3 seguidos com 54–57%); manter. Pré-histórico parado e pausa de 2 semanas vai ao dono.
   Novos temas da Investigação: "você sabe diferenciar?" (coral-verdadeira x falsa) e "por que o gorila é forte sem academia?".
+
+## 2026-12-29 — Quem Venceria? (produção: qv23/qv24 para 01/01)
+- Planilha horária (07:41 UTC): qv16 "Brasil x África" **671 views em 10,6 h = 63,5/h**, o começo mais rápido do canal novo (qv13 era 52,6/h);
+  qv15 (acampar) 421 em 16,6 h = 25/h, começo lento; qv13 fechou 24 h com 1.135; qv14 Titanoboa 89 em 34,6 h (morto no feed).
+- **Decisão:** 01/01 sem "qual é o bicho?" nem aposta-perde (Revisor 29/12): qv23 = curiosidade de um bicho só com "por que" (gorila sem academia,
+  Aplicar já item 3) e o Zeca pegando o Corujão num erro; qv24 = duelo de dois bichos brasileiros de rio (boto x piranhas), Zeca sem aposta, pergunta
+  "por que a piranha anda em bando?" com resposta inesperada no fim. Os dois abrem com o bicho em ação e a pergunta grande no 1º quadro.
+- O começo forte do "Brasil contra o mundo" vai para a leitura de 48 h do Insights (30/12); virar série só com o "sim" do dono.
+- Leitura em 03/01: 24 h / 48 h e "continuaram a ver" de qv23 e qv24, comparados com qv13, qv16 e qv21/qv22.

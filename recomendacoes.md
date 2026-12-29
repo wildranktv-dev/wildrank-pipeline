@@ -106,7 +106,7 @@ quem procure, mas o feed não o empurrou para o nosso público. A causa não é 
    é não tocar em nenhuma), com fonte (Instituto Butantan) na tela. Conta como "nome que corrige um engano": no máximo 1 em 4 e nunca 2 seguidos.
 3. **Curiosidade de um bicho só com "por que"**: "Por que o gorila é musculoso sem fazer academia?" (7x) e "E se você tivesse as melhores
    habilidades do reino animal?" (58x) mostram procura por pergunta de corpo/biologia. Tema novo ("insights 28/12"): "Por que o gorila é forte
-   sem academia?" (dieta de folhas, músculo e genética, com fonte; gorila liberado, conta como bicho estrangeiro).
+   sem academia?" (dieta de folhas, músculo e genética, com fonte; gorila liberado, conta como bicho estrangeiro). [aplicado em 29/12 no qv23, 01/01 12:02]
 4. **Pré-histórico continua parado** até a decisão abaixo (a produção já tinha travado). Se a produção precisar de um tema, usar a fila "insights".
 5. **Longo qvl02 (quarta 30/12 16:00):** o agente de Insights de quarta sobe o "Testar e comparar" (se a tarefa do longo não deixou rodando) e
    troca o "Vídeo relacionado" dos Shorts publicados depois das 16:00 para o qvl02. O qvl01 segue como relacionado de qv13, qv14 e qv15.

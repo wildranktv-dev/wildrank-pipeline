@@ -528,3 +528,8 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Números: qv13 queixadas 1.123 views em 21 h (o melhor ritmo do canal); qv11 parou em 1.044; o 1º pré-histórico (qv14 Titanoboa) tem só 32 views em 15 h.
 - Aprendizado: o qv22 saiu com 57,7 s. Em vez de pagar voz de novo, a fala do Zeca depois da revelação foi cortada do áudio já pago e o vídeo re-renderizado (audio_from=repo:). Com voz lenta (jacaré, peixe-boi), ~95 palavras bastam; 108 passam de 55 s.
 
+
+### 2026-12-29 — Quem Venceria?, o gorila sem academia e a piranha medrosa
+- Agendados para sex 01/01/2027: qv23 "Gorila de até 220 kg comendo folha o dia todo: de onde vem tanta força?" (12:02, 53,9 s; curiosidade de um bicho só, o Zeca pega o Corujão num erro sobre proteína da folha; resposta no fim: bactérias da barriga transformam fibra em energia) e qv24 "O boto-cor-de-rosa nadou direto pro cardume de piranhas" (18:02, 51,6 s; duelo de dois bichos brasileiros de rio; a "fera" anda em bando por medo, Queiroz e Magurran 2005). Desenhos novos: piranha e boto.
+- Números: qv16 "Brasil contra o mundo" fez 671 views em 10,6 h (63,5/h), o começo mais rápido do canal novo; qv15 (acampar) começou devagar (25/h); qv14 Titanoboa segue parado (89 em 35 h).
+- Aprendizado: calibrar o tempo estimado pela voz real (~12,2 caracteres por segundo, medido no qv21) acertou a duração antes de pagar voz: estimado 51,9 e 50,5 s, real 50,9 e 48,6 s de falas.
