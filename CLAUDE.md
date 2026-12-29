@@ -5,6 +5,25 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **REVISOR DE REGRAS 29/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **`localize` atrasado = Short sem pt-BR e sem playlist (agendador do GitHub irregular desde 28/12: só 3 execuções `schedule`
+> em ~30 h):** enquanto isso durar, o Caça-falhas (15:23, cobre o das 12:02), o Insights do QV (17:17; na quarta, antes do passo 3b,
+> cobre o longo das 16:00) e o Supervisor (19:41, cobre o das 18:02) conferem o último run do `localize`
+> (`gh api "repos/wildranktv-dev/wildrank-pipeline/actions/workflows/localize.yml/runs?per_page=5"`); se não houve run DEPOIS do
+> último post publicado do QV, disparam `gh api -X POST repos/wildranktv-dev/wildrank-pipeline/actions/workflows/localize.yml/dispatches
+> -f ref=main` e confirmam no log "idioma pt-BR: 200" e a playlist. É seguro (o localize age uma vez por vídeo). Igual para o
+> `geladeira-views` antes de ler as planilhas. Se seguir assim até 30/12, o Supervisor descreve ao dono uma alternativa em "Precisa do dono".
+> (2) **Aviso dos 500 inscritos (bloco do dono de 27/12 17:46):** a data "~09–15/01" era só estimativa; a leitura do Insights de 28/12
+> (289 inscritos, +35–50/dia) prevê a Geladeira em **~03–06/01/2027**. O aviso sai no resumo do dia em que passar, seja quando for.
+> (3) **Especial de Ano Novo da Geladeira (tarefa de hoje, ter 29/12 10:13):** qui 31/12 16:00 está livre nas duas marcas (conferido
+> 03:13); valem o bloco "GELADEIRA NO CLIMA DE ANO NOVO", o Revisor 27/12 item 2 (nenhuma premissa dos Shorts da semana; "relógio /
+> hora certa" é a ideia de partida dele; escrever os `"detalhes"` usados em topics-geladeira.md "Vídeo longo semanal" no mesmo commit)
+> e o título/descrição com "ano novo", "réveillon" ou "virada". O prompt da tarefa ainda não cita o Ano Novo (o Revisor não pôde
+> mudar prompts nesta execução): vale ESTE arquivo, que o prompt manda ler inteiro.
+> (4) **Formatos do QV "de verdade" (bloco SEM FÓRMULA, item 4):** qv17, qv20 e qv22 são "qual é o bicho?" (3 de 6, nunca 2 seguidos:
+> cumpre a regra). Para não virar a nova fórmula, a produção de hoje escolhe para 01/01 formatos que NÃO sejam "qual é o bicho?"
+> (ex.: duelo no mar com a orca, "Quem você escolheria?", recorde de um bicho só). E o qv22 é "aposta-perde": nos 3 seguintes, nenhum.
+
 > **REVISOR DE REGRAS 28/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Idioma, Geladeira (bloco do dono de 27/12 23:45):** trocar o "Idioma do vídeo" para Português (Brasil) é a 3ª ação no Studio
 > aprovada pelo dono para o agente de Insights da Geladeira, junto com o "Testar e comparar" e o "Vídeo relacionado". O prompt dele
