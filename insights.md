@@ -1285,3 +1285,13 @@ com bicho em ação, não com a resposta.
   "por que a piranha anda em bando?" com resposta inesperada no fim. Os dois abrem com o bicho em ação e a pergunta grande no 1º quadro.
 - O começo forte do "Brasil contra o mundo" vai para a leitura de 48 h do Insights (30/12); virar série só com o "sim" do dono.
 - Leitura em 03/01: 24 h / 48 h e "continuaram a ver" de qv23 e qv24, comparados com qv13, qv16 e qv21/qv22.
+
+## 2026-12-29 17:00 — Geladeira: 10ª leitura do Studio (agente de Insights)
+- 317 inscritos (+28 até as 17:00); 28 d 174,5 mil views, 1,0 mil h, +295; 48 h 30.408. Pote de feijão fechou 48 h com 14,2 mil e 76,7%; áudio de
+  5 minutos 6,9 mil em 29 h (75,5%); peru que volta todo almoço 3,8 mil em 4,7 h (71,2%, 77% vista). Férias parte 4 (prato) 50,3%, a pior da semana.
+- **Decisão:** o padrão se confirma pelo 3º dia: avulso com meme de vó (objeto, sobra da ceia, celular) = 71–77%; capítulo que abre com algo só do
+  arco = 50–59%. Partes 7 e 8 abrem com meme da virada. Temas "Em alta" (1º dia): Mega da Virada (bilhete do bolão escondido, sem número nem
+  prêmio), pavê que some (sobra da ceia), tempestade geomagnética (vó tira tudo da tomada; para 02–03/01).
+- Especial de Natal: 148 views, CTR 1,3%, impressões paradas; teste de miniaturas "Em execução", sem vencedor. Na Investigação, os longos animados
+  que estouram no nicho usam título "POV:/Quando..."; vai ao dono para o especial de 07/01.
+- "Vídeo relacionado": o seletor do Studio não acha o especial (2º dia seguido, "Sem resultados").
