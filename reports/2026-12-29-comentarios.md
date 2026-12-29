@@ -1,3 +1,4 @@
+# Comentários — 29/12/2026
 
 ## Execução 20:10 (horário de Brasília)
 
