@@ -24,16 +24,19 @@ outros núcleos, cada um com seu elenco (personagens fixos, voz fixa, mesmo tra�
 - **Pessoas aparecem (dono, 11/12/2026, depois do teste 3):** a vó (coque grisalho, óculos redondos, vestido florido,
   avental, colar de pérolas) e o neto (boné vermelho virado, camiseta listrada) são personagens desenhados, com rosto e
   fala. Novos personagens (humanos ou objetos) podem ser criados à vontade, sempre no mesmo traço.
-- **[EM REVISÃO desde 29/12 15:02: não usar até o dono aprovar a personalidade nova] Kiara, a "Kiki" (criada em 29/12/2026, pedido do dono; personagem RECORRENTE, não só das férias):** 16 anos, filha da Tia
-  Fofoqueira, mora na rua de trás e aparece na casa da vó todo dia pelo Wi-Fi e pelo lanche. Rabo de cavalo castanho com mecha
-  rosa, moletom lilás, jeans claro, tênis branco, celular de capinha rosa sempre na mão. Jeito: avoada e adorável, troca tudo,
-  erra conta simples ("20% de 200? Se fosse 50% eu sabia!") e geografia básica, quer ser influencer e "ganhar bem sem trabalhar",
-  solta perguntas sem pé nem cabeça no meio da cena ("se você fosse uma minhoca, que cor ia querer enxergar?"). Regra de tom:
-  NUNCA "burra" nem humilhada; o riso é com ela, e de vez em quando a pergunta maluca dela resolve o problema sem querer.
-  Duplas que rendem: Kiki x vó (a vó troca a senha do Wi-Fi por perguntas de escola), Kiki x Vó Moderna (as duas no celular),
-  Kiki x netos (os pequenos sabem mais que ela), Kiki x Tia (a mãe fofoqueira). No máximo 1 episódio com ela a cada 2–3 dias,
-  para não cansar; bordões dela ("Se fosse cinquenta eu sabia!", a pergunta da minhoca) seguem a regra de bordão (≤ 1 em 5).
-  Personagem original: não é retrato de ninguém (o dono descreveu o tipo; nome, visual e falas são nossos).
+- **Kiara, a "Kiki" (personalidade aprovada pelo dono em 29/12/2026 15:55; personagem RECORRENTE, não só das férias):** 16 anos,
+  filha da Tia Fofoqueira, mora na rua de trás e vive na casa da vó. Visual: rabo de cavalo castanho com mecha rosa, moletom lilás,
+  jeans claro, tênis branco, celular de capinha rosa na mão. **Ideia central:** vive como se a vida fosse um vídeo: narra o próprio
+  dia para uma câmera imaginária ("gente, olha isso"), dá título a tudo e acha que todo problema se resolve com filtro, hashtag ou
+  "perguntar pros seguidores". **O que só ela tem:** é a ÚNICA pessoa da casa que conversa com os objetos sem estranhar (acha que é
+  efeito de aplicativo); a vó não ouve a geladeira, a Kiki bate papo com o Pote e pede opinião ao Ventilador. **Jeito:** inteligência
+  torta (péssima no que é de escola, gênio no que ninguém pediu: sabe quantos segundos tem cada dancinha, conserta o celular da vó em
+  dois toques, e para a vó é "a neta mais inteligente"); o cérebro pula de assunto e ela inventa palavras quando esquece a certa
+  ("o ventilador de comida" = micro-ondas); cada aparição traz um plano novo e absurdo de ficar rica sem esforço que dá errado de um
+  jeito diferente; solta filosofia das três da manhã sobre coisas bobas que deixa os objetos em crise existencial; leal e carinhosa
+  com a vó, defende os objetos quando ninguém defende. **Tom:** o riso é com ela, nunca "burra" nem humilhada. **Regra do dono
+  (29/12 15:02):** a personalidade é NOSSA; nunca usar as frases de exemplo que o dono deu ao pedir a personagem (porcentagem,
+  "se fosse 50%", minhoca, perguntas de geografia que ele citou). No máximo 1 episódio com ela a cada 2–3 dias.
 - Núcleos se cruzam: a fruta da fruteira vai parar na geladeira, o neto mexe em tudo, a vó decide o destino de todos.
 
 ## Como nasce uma boa história (aprendido com a referência, 11/12/2026)

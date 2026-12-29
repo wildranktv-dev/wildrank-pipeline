@@ -1,0 +1,160 @@
+{
+ "slug": "ep82b-kiki-entrevista-geladeira",
+ "title": "A prima entrevistou a comida da vó. E a comida abriu o jogo",
+ "arc": "avulso",
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "kiara",
+ "detalhes": [
+  "entrevista",
+  "canal da kiki",
+  "contar os ovos",
+  "filtro"
+ ],
+ "primeiro_quadro": "cozinha da vó: a Kiki com o celular em pé gravando a mesa; a vó entrando pela direita",
+ "thesis": [
+  "A PRIMA ENTREVISTOU",
+  "A COMIDA DA VÓ"
+ ],
+ "callback": "estreia da Kiara (Kiki), a única pessoa da casa que conversa com os objetos; o Pote de sorvete que é feijão",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "pote": {
+   "at": "sobre_mesa",
+   "dx": -0.25,
+   "size": 0.44
+  },
+  "ovo": {
+   "at": "sobre_mesa",
+   "dx": 0.42,
+   "dz": -0.05,
+   "size": 0.38
+  },
+  "kiara": {
+   "at": "l",
+   "dx": -0.35
+  },
+  "vo": {
+   "at": "r",
+   "dx": 0.55
+  }
+ },
+ "lines": [
+  {
+   "who": "kiara",
+   "tone": "excited, cheerfully",
+   "text": "Gente, estreia do meu canal: A Comida Fala!",
+   "shot": {
+    "cam": "wide"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sarcastic",
+   "text": "Grava, mas não mexe no meu pote azul!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "acao": {
+    "tipo": "sair"
+   }
+  },
+  {
+   "who": "kiara",
+   "tone": "whispers, mischievously",
+   "text": "Primeira entrevistada: a Pote de Sorvete!",
+   "shot": {
+    "cam": "close",
+    "on": "kiara"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "sighs, sarcastic",
+   "text": "Sorvete? Querida, eu sou FEIJÃO.",
+   "shot": {
+    "cam": "close",
+    "on": "pote",
+    "move": "push"
+   }
+  },
+  {
+   "who": "kiara",
+   "tone": "gasps, excited",
+   "text": "Mentira no rótulo! Isso dá CONTEÚDO!",
+   "shot": {
+    "cam": "close",
+    "on": "kiara"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "panicking, shouts",
+   "text": "Me entrevista! A vó conta a gente TODO dia!",
+   "shot": {
+    "cam": "close",
+    "on": "ovo",
+    "fx": [
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "kiara",
+   "tone": "curious, dreamy",
+   "text": "Pausa... se a vó conta vocês, quem conta a vó?",
+   "shot": {
+    "cam": "close",
+    "on": "kiara",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, trembling",
+   "text": "Ninguém. NINGUÉM conta a vó!",
+   "shot": {
+    "cam": "close",
+    "on": "ovo"
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "crying, dramatically",
+   "text": "Para! Eu sou um pote SENSÍVEL!",
+   "shot": {
+    "cam": "close",
+    "on": "pote"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, confused",
+   "text": "KIARA! Falando com a comida de novo?",
+   "shot": {
+    "cam": "wide"
+   },
+   "acao": {
+    "tipo": "entrar"
+   }
+  },
+  {
+   "who": "kiara",
+   "tone": "cheerfully, sighs",
+   "text": "Corta, gente. A vó não tem o filtro.",
+   "shot": {
+    "cam": "close",
+    "on": "kiara"
+   }
+  }
+ ]
+}
