@@ -1,278 +1,288 @@
 {
- "tomate": {
-  "voice_name": "BR Lax - Funny, Sarcastic and Smo",
-  "tone": "excited",
-  "speed_min": 1.08
- },
- "limao": {
-  "voice_name": "BR Limao - Sergio teste 4",
-  "tone": "sarcastic",
-  "speed_min": 1.05,
-  "old_voice_name": "BR Sergio - Friendly and Encourag",
-  "shared_voice_id": "RGbeQtiShYRDVCrd9b9w",
-  "approved": "13/12/2026: voz 4 do teste (velho ranzinza engraçado)",
-  "public_owner_id": "a199ae0144fe0cc9d5af91ad3d20996fcddf5ff2e3088cff74e1b537a742bee9"
- },
- "pote": {
-  "voice_name": "BR Pote - Zel teste 4",
-  "tone": "mischievously",
-  "speed_min": 1.05,
-  "shared_voice_id": "O4zHchxaTYyyLhoM3tNt",
-  "old_voice_name": "BR Zel - Anime Character",
-  "approved": "13/12/2026: voz 4 do teste do Pote (Zel). 14/12: forçada a voz exata do teste (a do episódio saía diferente)",
-  "public_owner_id": "5680f027a1815f1edeb98488e2bbbe535404caf6ea07c2a2f6b6b9bf97392160",
-  "delivery": "como no teste: cochicho travesso que explode em grito/risada"
- },
- "ovo": {
-  "voice_name": "BR Borges - Slow, Calm and Confid",
-  "tone": "excited",
-  "speed_min": 1.1
- },
- "vo": {
-  "voice_name": "BR Edna - Warm, Motherly and Calm",
-  "tone": "cheerfully",
-  "speed_min": 1.0,
-  "shared_voice_id": "FrCDCQwye0euHmliGxP9"
- },
- "garrafa": {
-  "voice_name": "BR Will - Deep, Smooth and Affect",
-  "tone": "excited",
-  "speed_min": 1.1
- },
- "pudim": {
-  "voice_name": "BR Amandoca - Fun, Breathy and Vi",
-  "tone": "dramatically",
-  "speed_min": 1.05
- },
- "sorvete": {
-  "voice_name": "BR Ester - Natural & engaging",
-  "tone": "curious",
-  "speed_min": 1.05
- },
- "manteiga": {
-  "voice_name": "BR Raquel - Expressive and Energe",
-  "tone": "excited",
-  "speed_min": 1.08
- },
- "melancia": {
-  "tone": "cheerfully",
-  "speed_min": 1.05,
-  "old_voice_name": "BR Fernanda - Formal, Polite and ",
-  "recast": {
-   "gender": "female",
-   "age": "middle_aged",
-   "search": "Cheerful"
-  }
- },
- "caipiras": {
-  "voice_name": "BR Roberta - Smooth and Confident",
-  "tone": "cheerfully",
-  "speed_min": 1.08
- },
- "panela": {
-  "tone": "excited",
-  "speed_min": 1.08,
-  "old_voice_name": "BR Fernanda - Formal and Neutral",
-  "recast": {
-   "gender": "female",
-   "age": "middle_aged",
-   "search": "Energetic"
-  }
- },
- "margarina": {
-  "tone": "excited",
-  "speed_min": 1.08,
-  "old_voice_name": "BR Scheila - Serious and Direct",
-  "voice_name": "BR Carla - Playful, Spirited and "
- },
- "pao": {
-  "tone": "excited",
-  "speed_min": 1.08,
-  "retired_voice": "BR Diego - Confident Announcer",
-  "note": "voz nova escolhida no 1º render (ep50-pao-de-ontem, 19/12/2026)",
-  "voice_name": "BR Alan Weslley"
- },
- "banana": {
-  "tone": "dramatically",
-  "speed_min": 1.08,
-  "voice_name": "BR Evelin Perdomo - Smooth and Ex"
- },
- "maca": {
-  "tone": "sarcastic",
-  "speed_min": 1.06,
-  "retired_voice": "BR Larissa - Vibrant and Playful",
-  "recast": {
-   "gender": "female",
-   "search": "Funny"
+  "tomate": {
+    "voice_name": "BR Lax - Funny, Sarcastic and Smo",
+    "tone": "excited",
+    "speed_min": 1.08
   },
-  "note": "nunca publicado; a voz passou para a Tia em 15/12/2026; ganha voz nova na próxima aparição"
- },
- "abacaxi": {
-  "tone": "curious",
-  "speed_min": 1.02,
-  "old_voice_name": "BR Sergio - Friendly and Encourag",
-  "recast": {
-   "gender": "male",
-   "search": "Funny"
+  "limao": {
+    "voice_name": "BR Limao - Sergio teste 4",
+    "tone": "sarcastic",
+    "speed_min": 1.05,
+    "old_voice_name": "BR Sergio - Friendly and Encourag",
+    "shared_voice_id": "RGbeQtiShYRDVCrd9b9w",
+    "approved": "13/12/2026: voz 4 do teste (velho ranzinza engraçado)",
+    "public_owner_id": "a199ae0144fe0cc9d5af91ad3d20996fcddf5ff2e3088cff74e1b537a742bee9"
   },
-  "note": "voz passou para o Limão em 13/12/2026; o Abacaxi ganha voz nova na próxima aparição"
- },
- "controle": {
-  "tone": "mischievously",
-  "speed_min": 1.05,
-  "voice_name": "BR Joe - Confident Idiot"
- },
- "almofada": {
-  "tone": "whispers",
-  "speed_min": 1.04,
-  "voice_name": "BR Gabby - Calming, Smooth and So"
- },
- "pilha": {
-  "tone": "excited",
-  "speed_min": 1.08,
-  "voice_name": "BR Weverton - Youthful, Energetic"
- },
- "neto": {
-  "tone": "whining",
-  "speed_min": 1.06,
-  "voice_name": "BR Neto - Zozo teste 3B",
-  "old_voice_name": "BR Zozo",
-  "shared_voice_id": "4dlXQwYXFHlCAUmQAu9j",
-  "pitch_rb": 1.19,
-  "treble": 5,
-  "approved": "13/12/2026: voz 3B do teste das crianças (Zozo, mais aguda). 14/12: forçada a voz exata do teste",
-  "public_owner_id": "cafe304c4de57306f4e3fdbca4b97afb21be387b77b5d6f8bfc9760db3289934",
-  "delivery": "como no teste: choramingo estridente, grita VÓÓÓ"
- },
- "lata": {
-  "voice_name": "BR Bia - Versatile & Expressive",
-  "tone": "dramatically",
-  "speed_min": 1.06
- },
- "neta": {
-  "voice_name": "BR Neta - Keren teste 6C",
-  "shared_voice_id": "33B4UnXyTNbgLmdEDh5P",
-  "pitch_rb": 1.26,
-  "treble": 6,
-  "tone": "mischievously",
-  "speed_min": 1.05,
-  "approved": "13/12/2026: voz 6C do teste (Keren, bem aguda e chata)",
-  "old_voice_name": "BR Keren - Sweet, Vibrant and Rhy",
-  "public_owner_id": "c5b0c3c8dfdca43f9969078cb5a4f26cbf45794aefe2a7fb929d94dc05aee26d"
- },
- "peru": {
-  "tone": "cheerfully",
-  "speed_min": 1.05,
-  "voice_name": "BR Diego - Confident Announcer"
- },
- "tv": {
-  "tone": "dramatically",
-  "speed_min": 1.05,
-  "voice_name": "BR Sara - Didactic & Reliable"
- },
- "termica": {
-  "tone": "nervous",
-  "speed_min": 1.08,
-  "voice_name": "BR Roberta - Casual, Engaging and"
- },
- "tia": {
-  "tone": "laughs",
-  "speed_min": 1.1,
-  "voice_name": "BR Larissa - Vibrant and Playful"
- },
- "celular": {
-  "tone": "dramatically",
-  "speed_min": 1.06,
-  "voice_name": "BR Bunty - Funny Best Friend"
- },
- "leite": {
-  "tone": "nervous",
-  "speed_min": 1.06,
-  "voice_name": "BR Livia - Warm, Expressive and C"
- },
- "passa": {
-  "voice_name": "BR Lucinda - Earthy and Wise",
-  "tone": "mischievously",
-  "speed_min": 1.07
- },
- "bolo": {
-  "voice_name": "BR Davi - Deep timbre, Natural sp",
-  "tone": "dramatically",
-  "speed_min": 1.07
- },
- "arroz": {
-  "voice_name": "BR Sergio - Deep, Resonant and Cl",
-  "tone": "dramatically",
-  "speed_min": 1.07
- },
- "sacola": {
-  "voice_name": "BR Bianca - Raspy and Animated",
-  "tone": "cheerfully",
-  "speed_min": 1.07
- },
- "chique": {
-  "voice_name": "BR Zara - Elegant and Smooth",
-  "tone": "dramatically",
-  "speed_min": 1.07
- },
- "pave": {
-  "voice_name": "BR Victor Power - Wise, Dramatic ",
-  "tone": "dramatically",
-  "speed_min": 1.07
- },
- "ventilador": {
-  "voice_name": "BR Dantas - Deep, Warm & Slightly",
-  "tone": "dramatically",
-  "speed_min": 1.07
- },
- "panetone": {
-  "voice_name": "BR Rafael - Expressive and Theatr",
-  "tone": "dramatically",
-  "speed_min": 1.07
- },
- "liquidificador": {
-  "voice_name": "BR Julio - Shorts & Energetic",
-  "tone": "excited",
-  "speed_min": 1.08
- },
- "pisca": {
-  "voice_name": "BR Mark - Cartoonish, Funny and C",
-  "tone": "dramatically",
-  "speed_min": 1.07
- },
- "tampa": {
-  "voice_name": "BR Curt - Midwestern Storyteller",
-  "tone": "excited",
-  "speed_min": 1.07
- },
- "guarda": {
-  "voice_name": "BR Georg - Funny and Emotional",
-  "tone": "nervous",
-  "speed_min": 1.07
- },
- "peru2": {
-  "tone": "sarcastic",
-  "speed_min": 1.06,
-  "voice_name": "BR Deep Lax - Funny, Playful and ",
-  "note": "22/12/2026: o Peru da Tia (um frangão vestido de peru), 1º render ep57-ceia-parte12"
- },
- "vomoderna": {
-  "tone": "mischievously",
-  "speed_min": 1.08,
-  "voice_name": "BR Jane - Professional Audiobook",
-  "note": "22/12/2026: Vó Moderna (série Vó Raiz x Vó Moderna), 1º render ep59-vo-raiz-moderna-1"
- },
- "presente": {
-  "tone": "dramatically",
-  "speed_min": 1.06,
-  "note": "23/12/2026: o Presente (papel reaproveitado desde 2015), 1º render ep60-papel-de-presente",
-  "voice_name": "BR Grampa Werthers - Old & Cranky"
- },
- "feijao": {
-  "tone": "dramatically",
-  "speed_min": 1.06,
-  "voice_id": "7lu3ze7orhWaNeSPowWx",
-  "voice_name": "padrão do canal",
-  "note": "29/12/2026: 1ª fala do Feijão (ep78-lentilha-em-tudo); voz padrão do canal fixada para não mudar nos próximos"
- }
+  "pote": {
+    "voice_name": "BR Pote - Zel teste 4",
+    "tone": "mischievously",
+    "speed_min": 1.05,
+    "shared_voice_id": "O4zHchxaTYyyLhoM3tNt",
+    "old_voice_name": "BR Zel - Anime Character",
+    "approved": "13/12/2026: voz 4 do teste do Pote (Zel). 14/12: forçada a voz exata do teste (a do episódio saía diferente)",
+    "public_owner_id": "5680f027a1815f1edeb98488e2bbbe535404caf6ea07c2a2f6b6b9bf97392160",
+    "delivery": "como no teste: cochicho travesso que explode em grito/risada"
+  },
+  "ovo": {
+    "voice_name": "BR Borges - Slow, Calm and Confid",
+    "tone": "excited",
+    "speed_min": 1.1
+  },
+  "vo": {
+    "voice_name": "BR Edna - Warm, Motherly and Calm",
+    "tone": "cheerfully",
+    "speed_min": 1.0,
+    "shared_voice_id": "FrCDCQwye0euHmliGxP9"
+  },
+  "garrafa": {
+    "voice_name": "BR Will - Deep, Smooth and Affect",
+    "tone": "excited",
+    "speed_min": 1.1
+  },
+  "pudim": {
+    "voice_name": "BR Amandoca - Fun, Breathy and Vi",
+    "tone": "dramatically",
+    "speed_min": 1.05
+  },
+  "sorvete": {
+    "voice_name": "BR Ester - Natural & engaging",
+    "tone": "curious",
+    "speed_min": 1.05
+  },
+  "manteiga": {
+    "voice_name": "BR Raquel - Expressive and Energe",
+    "tone": "excited",
+    "speed_min": 1.08
+  },
+  "melancia": {
+    "tone": "cheerfully",
+    "speed_min": 1.05,
+    "old_voice_name": "BR Fernanda - Formal, Polite and ",
+    "recast": {
+      "gender": "female",
+      "age": "middle_aged",
+      "search": "Cheerful"
+    }
+  },
+  "caipiras": {
+    "voice_name": "BR Roberta - Smooth and Confident",
+    "tone": "cheerfully",
+    "speed_min": 1.08
+  },
+  "panela": {
+    "tone": "excited",
+    "speed_min": 1.08,
+    "old_voice_name": "BR Fernanda - Formal and Neutral",
+    "recast": {
+      "gender": "female",
+      "age": "middle_aged",
+      "search": "Energetic"
+    }
+  },
+  "margarina": {
+    "tone": "excited",
+    "speed_min": 1.08,
+    "old_voice_name": "BR Scheila - Serious and Direct",
+    "voice_name": "BR Carla - Playful, Spirited and "
+  },
+  "pao": {
+    "tone": "excited",
+    "speed_min": 1.08,
+    "retired_voice": "BR Diego - Confident Announcer",
+    "note": "voz nova escolhida no 1º render (ep50-pao-de-ontem, 19/12/2026)",
+    "voice_name": "BR Alan Weslley"
+  },
+  "banana": {
+    "tone": "dramatically",
+    "speed_min": 1.08,
+    "voice_name": "BR Evelin Perdomo - Smooth and Ex"
+  },
+  "maca": {
+    "tone": "sarcastic",
+    "speed_min": 1.06,
+    "retired_voice": "BR Larissa - Vibrant and Playful",
+    "recast": {
+      "gender": "female",
+      "search": "Funny"
+    },
+    "note": "nunca publicado; a voz passou para a Tia em 15/12/2026; ganha voz nova na próxima aparição"
+  },
+  "abacaxi": {
+    "tone": "curious",
+    "speed_min": 1.02,
+    "old_voice_name": "BR Sergio - Friendly and Encourag",
+    "recast": {
+      "gender": "male",
+      "search": "Funny"
+    },
+    "note": "voz passou para o Limão em 13/12/2026; o Abacaxi ganha voz nova na próxima aparição"
+  },
+  "controle": {
+    "tone": "mischievously",
+    "speed_min": 1.05,
+    "voice_name": "BR Joe - Confident Idiot"
+  },
+  "almofada": {
+    "tone": "whispers",
+    "speed_min": 1.04,
+    "voice_name": "BR Gabby - Calming, Smooth and So"
+  },
+  "pilha": {
+    "tone": "excited",
+    "speed_min": 1.08,
+    "voice_name": "BR Weverton - Youthful, Energetic"
+  },
+  "neto": {
+    "tone": "whining",
+    "speed_min": 1.06,
+    "voice_name": "BR Neto - Zozo teste 3B",
+    "old_voice_name": "BR Zozo",
+    "shared_voice_id": "4dlXQwYXFHlCAUmQAu9j",
+    "pitch_rb": 1.19,
+    "treble": 5,
+    "approved": "13/12/2026: voz 3B do teste das crianças (Zozo, mais aguda). 14/12: forçada a voz exata do teste",
+    "public_owner_id": "cafe304c4de57306f4e3fdbca4b97afb21be387b77b5d6f8bfc9760db3289934",
+    "delivery": "como no teste: choramingo estridente, grita VÓÓÓ"
+  },
+  "lata": {
+    "voice_name": "BR Bia - Versatile & Expressive",
+    "tone": "dramatically",
+    "speed_min": 1.06
+  },
+  "neta": {
+    "voice_name": "BR Neta - Keren teste 6C",
+    "shared_voice_id": "33B4UnXyTNbgLmdEDh5P",
+    "pitch_rb": 1.26,
+    "treble": 6,
+    "tone": "mischievously",
+    "speed_min": 1.05,
+    "approved": "13/12/2026: voz 6C do teste (Keren, bem aguda e chata)",
+    "old_voice_name": "BR Keren - Sweet, Vibrant and Rhy",
+    "public_owner_id": "c5b0c3c8dfdca43f9969078cb5a4f26cbf45794aefe2a7fb929d94dc05aee26d"
+  },
+  "peru": {
+    "tone": "cheerfully",
+    "speed_min": 1.05,
+    "voice_name": "BR Diego - Confident Announcer"
+  },
+  "tv": {
+    "tone": "dramatically",
+    "speed_min": 1.05,
+    "voice_name": "BR Sara - Didactic & Reliable"
+  },
+  "termica": {
+    "tone": "nervous",
+    "speed_min": 1.08,
+    "voice_name": "BR Roberta - Casual, Engaging and"
+  },
+  "tia": {
+    "tone": "laughs",
+    "speed_min": 1.1,
+    "voice_name": "BR Larissa - Vibrant and Playful"
+  },
+  "celular": {
+    "tone": "dramatically",
+    "speed_min": 1.06,
+    "voice_name": "BR Bunty - Funny Best Friend"
+  },
+  "leite": {
+    "tone": "nervous",
+    "speed_min": 1.06,
+    "voice_name": "BR Livia - Warm, Expressive and C"
+  },
+  "passa": {
+    "voice_name": "BR Lucinda - Earthy and Wise",
+    "tone": "mischievously",
+    "speed_min": 1.07
+  },
+  "bolo": {
+    "voice_name": "BR Davi - Deep timbre, Natural sp",
+    "tone": "dramatically",
+    "speed_min": 1.07
+  },
+  "arroz": {
+    "voice_name": "BR Sergio - Deep, Resonant and Cl",
+    "tone": "dramatically",
+    "speed_min": 1.07
+  },
+  "sacola": {
+    "voice_name": "BR Bianca - Raspy and Animated",
+    "tone": "cheerfully",
+    "speed_min": 1.07
+  },
+  "chique": {
+    "voice_name": "BR Zara - Elegant and Smooth",
+    "tone": "dramatically",
+    "speed_min": 1.07
+  },
+  "pave": {
+    "voice_name": "BR Victor Power - Wise, Dramatic ",
+    "tone": "dramatically",
+    "speed_min": 1.07
+  },
+  "ventilador": {
+    "voice_name": "BR Dantas - Deep, Warm & Slightly",
+    "tone": "dramatically",
+    "speed_min": 1.07
+  },
+  "panetone": {
+    "voice_name": "BR Rafael - Expressive and Theatr",
+    "tone": "dramatically",
+    "speed_min": 1.07
+  },
+  "liquidificador": {
+    "voice_name": "BR Julio - Shorts & Energetic",
+    "tone": "excited",
+    "speed_min": 1.08
+  },
+  "pisca": {
+    "voice_name": "BR Mark - Cartoonish, Funny and C",
+    "tone": "dramatically",
+    "speed_min": 1.07
+  },
+  "tampa": {
+    "voice_name": "BR Curt - Midwestern Storyteller",
+    "tone": "excited",
+    "speed_min": 1.07
+  },
+  "guarda": {
+    "voice_name": "BR Georg - Funny and Emotional",
+    "tone": "nervous",
+    "speed_min": 1.07
+  },
+  "peru2": {
+    "tone": "sarcastic",
+    "speed_min": 1.06,
+    "voice_name": "BR Deep Lax - Funny, Playful and ",
+    "note": "22/12/2026: o Peru da Tia (um frangão vestido de peru), 1º render ep57-ceia-parte12"
+  },
+  "vomoderna": {
+    "tone": "mischievously",
+    "speed_min": 1.08,
+    "voice_name": "BR Jane - Professional Audiobook",
+    "note": "22/12/2026: Vó Moderna (série Vó Raiz x Vó Moderna), 1º render ep59-vo-raiz-moderna-1"
+  },
+  "presente": {
+    "tone": "dramatically",
+    "speed_min": 1.06,
+    "note": "23/12/2026: o Presente (papel reaproveitado desde 2015), 1º render ep60-papel-de-presente",
+    "voice_name": "BR Grampa Werthers - Old & Cranky"
+  },
+  "feijao": {
+    "tone": "dramatically",
+    "speed_min": 1.06,
+    "voice_id": "7lu3ze7orhWaNeSPowWx",
+    "voice_name": "padrão do canal",
+    "note": "29/12/2026: 1ª fala do Feijão (ep78-lentilha-em-tudo); voz padrão do canal fixada para não mudar nos próximos"
+  },
+  "vovo": {
+    "tone": "sarcastic",
+    "speed_min": 1.02,
+    "recast": {
+      "gender": "male",
+      "age": "old",
+      "search": "Funny"
+    },
+    "note": "estreia do Vô no ep81 (29/12/2026, pedido do dono); voz escolhida pelo voices.py; gravar o voice_name aqui depois do 1º render"
+  }
 }

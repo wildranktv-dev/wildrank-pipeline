@@ -1,0 +1,179 @@
+{
+ "slug": "ep81-vo-gripada-ventilador",
+ "title": "Quando a vó fica gripada no calorão e a culpa é do ventilador",
+ "arc": "avulso",
+ "ending": "inversao_papeis",
+ "scene": "sala",
+ "star": "ventilador",
+ "detalhes": [
+  "gripe no calorão",
+  "vento encanado",
+  "ventilador culpado",
+  "beijo de boa noite"
+ ],
+ "primeiro_quadro": "sala no calorão: a vó no sofá enrolada num cobertor espirrando, o vô ao lado de regata se abanando, o Ventilador no chão entre os dois",
+ "thesis": [
+  "FIM DE ANO,",
+  "CALORÃO E A VÓ GRIPADA"
+ ],
+ "callback": "ep46: o Ventilador da sala (o travado desde a ceia do ano passado); estreia do Vô",
+ "pedido_do_dono": "29/12/2026: vó gripada culpa o ventilador, passa pro vô e ainda é culpa do ventilador; usar o calor de agora (onda de calor até 01/01/2027)",
+ "cast": {
+  "vo": {
+   "at": "sofa_l"
+  },
+  "vovo": {
+   "at": "sofa_r"
+  },
+  "ventilador": {
+   "at": "floor_c",
+   "size": 0.68,
+   "dz": -0.5
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "vovo": {
+   "pitch": 1.0,
+   "speed": 1.04
+  },
+  "ventilador": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "sneezes, whining",
+   "text": "ATCHIM! Gripada no fim do ano... com esse CALORÃO!",
+   "shot": {
+    "cam": "wide"
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "vovo",
+   "tone": "sarcastic, laughs",
+   "text": "Gripe no calor? Foi o sorvete de madrugada.",
+   "shot": {
+    "cam": "close",
+    "on": "vovo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "coughs, offended",
+   "text": "Foi o VENTILADOR! Vento encanado a noite INTEIRA!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "ventilador"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "gasps, offended",
+   "text": "EU? A senhora me ligou no TRÊS!",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sniffles, bossy",
+   "text": "Calado! Tá de castigo. DESLIGADO!",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "crying, dramatically",
+   "text": "Desligado nesse calor?! CRUELDADE!",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador"
+   }
+  },
+  {
+   "who": "vovo",
+   "tone": "sneezes, surprised",
+   "text": "ATCHIIIM! Ih... agora fui EU!",
+   "shot": {
+    "cam": "close",
+    "on": "vovo",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, triumphant",
+   "text": "Tá vendo? O ventilador passou pra VOCÊ!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "vovo"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "ventilador"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "shouts, offended",
+   "text": "Quem passou foi o BEIJO de boa noite!",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "vovo",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... a culpa é do ventilador. Combinado?",
+   "shot": {
+    "cam": "two",
+    "on": "vovo",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "sneezes, crying",
+   "text": "ATCHIM! E agora... quem eu vou CULPAR?",
+   "shot": {
+    "cam": "wide",
+    "fx": [
+     "whoosh"
+    ]
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  }
+ ]
+}
