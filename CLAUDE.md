@@ -5,6 +5,21 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **TEMAS EM ALTA TODO DIA (dono, 29/12/2026 12:05: "pode seguir com todas as recomendações", depois de perguntar se as regras
+> analisam o YouTube todos os dias para ver os temas mais vistos):** até 29/12 as regras liam todo dia só o que o NOSSO público busca
+> (Investigação do Studio, termos de busca, aba Ideias) e só no domingo os canais parecidos; nenhum agente olhava o que está em alta no
+> Brasil em geral (o tema da onda de calor entrou porque o dono pediu: ep81). Regra nova, os dois canais: (1) **os agentes de Insights**
+> (16:47 Geladeira, 17:17 QV), em toda execução, leem também o que está em alta: Studio > Investigação ("Valores atípicos no meu nicho"
+> e busca do tema da semana), Google Trends Brasil das últimas 24 h e 7 dias (trends.google.com.br, no Chrome do dono; sem Chrome,
+> busca na web) e o assunto do dia no Brasil (clima, feriado, data comemorativa, evento que todo mundo comenta); o YouTube não tem
+> mais a página "Em alta" geral (trocada pelos gráficos de categoria), então valem a Investigação e o Trends; (2) escolhem **2–3 temas
+> do dia que caibam nas regras da casa** (família, humor limpo, sem marcas, sem pessoas reais, sem tragédia nem política, sem
+> copiar episódio de outro canal: só a premissa) e escrevem na seção **"Em alta"** do topics do canal (topics-geladeira.md /
+> topics-hootzip.md) com a data, a fonte e a ideia de premissa nossa (QV: um bicho/fato ligado ao assunto, com fonte); tema velho
+> (mais de 3 dias) sai da seção; (3) **a produção de cada canal usa pelo menos 1 tema "Em alta" por dia** quando houver um que
+> combine com o canal, sem furar as outras regras (Ano Novo, arco das 18:00, "detalhes" sem repetir, honestidade); se nenhum servir,
+> diz no relatório por quê; (4) a revisão semanal mede: os episódios "Em alta" contra a mediana do canal em 48 h.
+
 > **REVISOR DE REGRAS 29/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **`localize` atrasado = Short sem pt-BR e sem playlist (agendador do GitHub irregular desde 28/12: só 3 execuções `schedule`
 > em ~30 h):** enquanto isso durar, o Caça-falhas (15:23, cobre o das 12:02), o Insights do QV (17:17; na quarta, antes do passo 3b,

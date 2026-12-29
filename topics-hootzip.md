@@ -1,3 +1,6 @@
+## Em alta (temas do dia, regra do dono de 29/12/2026; o Insights do canal escreve, a produção usa 1 por dia; tema com mais de 3 dias sai)
+- (vazio: o 1º preenchimento é do Insights do QV de 29/12 17:17)
+
 # Hoot & Zip — matchup queue (one per day, top first)
 
 Order set on 13/12/2026 from YouTube Studio > Investigação (search "who would win animal"): matchups with proven

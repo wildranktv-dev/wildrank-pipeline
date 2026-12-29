@@ -1,3 +1,6 @@
+## Em alta (temas do dia, regra do dono de 29/12/2026; o Insights do canal escreve, a produção usa 1 por dia; tema com mais de 3 dias sai)
+- 29/12 (dono): onda de calor até 01/01 (Climatempo) -> FEITO no ep81 (vó gripada no calorão culpa o ventilador, 31/12 12:00).
+
 # Geladeira da Vó — fila de episódios (POV, 30–45 s, humor limpo para a família)
 Elenco fixo: Pote de Sorvete (é feijão), Ovo (medroso), Refri (agitado), Limão (ranzinza), Pudim (diva), Tomate,
 Manteiga; a Vó só aparece pela voz. Bordão: "Eu sou feijão!".
