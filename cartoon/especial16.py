@@ -981,8 +981,8 @@ def sfx_track(ep, tl, total):
     return np.clip(out, -1, 1)
 
 
-def chapter_marks(tl):
-    marks = [(0.0, "O peru sumiu")]
+def chapter_marks(tl, first="Começo"):
+    marks = [(0.0, first)]  # the episode's "first_chapter" (was hardcoded to the Ceia's "O peru sumiu")
     for it in tl:
         if it.get("event") == "chapter" and it.get("num"):
             marks.append((max(0.0, it["start"] - 0.12), it.get("yt", it["title"])))
@@ -1004,7 +1004,7 @@ def assemble(ep_path, tl_path, mix, parts_dir, out):
                     "-filter_complex", "[1:a]apad=pad_dur=8[v];[v][2:a]amix=inputs=2:duration=longest:normalize=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.2f}",
                     "-movflags", "+faststart", str(out)], check=True)
-    Path(out).with_name(ep["slug"] + "_chapters.txt").write_text(chapter_marks(tl) + "\n")
+    Path(out).with_name(ep["slug"] + "_chapters.txt").write_text(chapter_marks(tl, ep.get("first_chapter", "Começo")) + "\n")
     print("assembled", out, f"{total:.1f}s", len(parts), "parts")
 
 

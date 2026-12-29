@@ -279,6 +279,7 @@ ep = {
     "scene": "sala",
     "star": "vo",
     "clock": Q,
+    "first_chapter": "O relógio parou",
     "tail": 7.0,
     "detalhes": ["relógio de pêndulo parado", "hora certa", "pilha do relógio", "controle remoto com pilha", "celular adiantado",
                  "relógio desenhado de caneta", "pudim mole", "contagem regressiva da vó", "esmalte rosa"],

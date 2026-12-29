@@ -269,6 +269,7 @@ ep = {
     "scene": "mesa",
     "star": "peru",
     "clock": "23:00",
+    "first_chapter": "O peru sumiu",
     "tail": 7.0,
     "detalhes": ["peru sumido", "toalha bordada", "trilha de molho", "guarda-roupa", "meia-noite"],
     "end_card": ["CONTINUA NOS SHORTS", "Férias na casa da vó"],
