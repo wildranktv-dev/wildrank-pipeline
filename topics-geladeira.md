@@ -1,7 +1,7 @@
 ## Em alta (temas do dia, regra do dono de 29/12/2026; o Insights do canal escreve, a produção usa 1 por dia; tema com mais de 3 dias sai)
 - 29/12 (dono): onda de calor até 01/01 (Climatempo) -> FEITO no ep81 (vó gripada no calorão culpa o ventilador, 31/12 12:00).
 
-## Kiara, a "Kiki" (personagem recorrente desde 29/12/2026; no máximo 1 episódio a cada 2–3 dias; bíblia: STORY_BIBLE.md "O universo")
+## Kiara, a "Kiki" — EM REVISÃO: NÃO USAR até o dono aprovar a personalidade nova (29/12 15:02: "não copie o que falei, crie a personalidade"); ep82 virou RASCUNHO no Metricool (uuid 3642997786902612919) (personagem recorrente desde 29/12/2026; no máximo 1 episódio a cada 2–3 dias; bíblia: STORY_BIBLE.md "O universo")
 - [x] Estreia: a senha do Wi-Fi da vó vira pergunta de escola (ep82-kiki-senha-do-wifi; **02/01/2027 12:00**, Metricool id 492484550; detalhes: senha do wifi, porcentagem, capital da austrália, minhoca)
 - [ ] Kiki quer ser influencer de geladeira: grava "review" de cada pote, e o Pote de sorvete com feijão destrói a carreira dela no primeiro vídeo
 - [ ] Kiki "ajuda" a vó no troco da feira (conta errada a favor da feirante); o Neto de 8 anos faz a conta de cabeça

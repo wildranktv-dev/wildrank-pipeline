@@ -24,7 +24,7 @@ outros núcleos, cada um com seu elenco (personagens fixos, voz fixa, mesmo tra�
 - **Pessoas aparecem (dono, 11/12/2026, depois do teste 3):** a vó (coque grisalho, óculos redondos, vestido florido,
   avental, colar de pérolas) e o neto (boné vermelho virado, camiseta listrada) são personagens desenhados, com rosto e
   fala. Novos personagens (humanos ou objetos) podem ser criados à vontade, sempre no mesmo traço.
-- **Kiara, a "Kiki" (criada em 29/12/2026, pedido do dono; personagem RECORRENTE, não só das férias):** 16 anos, filha da Tia
+- **[EM REVISÃO desde 29/12 15:02: não usar até o dono aprovar a personalidade nova] Kiara, a "Kiki" (criada em 29/12/2026, pedido do dono; personagem RECORRENTE, não só das férias):** 16 anos, filha da Tia
   Fofoqueira, mora na rua de trás e aparece na casa da vó todo dia pelo Wi-Fi e pelo lanche. Rabo de cavalo castanho com mecha
   rosa, moletom lilás, jeans claro, tênis branco, celular de capinha rosa sempre na mão. Jeito: avoada e adorável, troca tudo,
   erra conta simples ("20% de 200? Se fosse 50% eu sabia!") e geografia básica, quer ser influencer e "ganhar bem sem trabalhar",
