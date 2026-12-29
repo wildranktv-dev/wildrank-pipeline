@@ -86,6 +86,7 @@
    "shot": {
     "cam": "close",
     "on": "ventilador",
+    "zoom": 0.45,
     "move": "push"
    }
   },
@@ -104,7 +105,8 @@
    "text": "Desligado nesse calor?! CRUELDADE!",
    "shot": {
     "cam": "close",
-    "on": "ventilador"
+    "on": "ventilador",
+    "zoom": 0.45
    }
   },
   {
@@ -143,6 +145,7 @@
    "shot": {
     "cam": "close",
     "on": "ventilador",
+    "zoom": 0.45,
     "fx": [
      "shake"
     ]
@@ -156,9 +159,8 @@
    "tone": "whispers, mischievously",
    "text": "Psiu... a culpa é do ventilador. Combinado?",
    "shot": {
-    "cam": "two",
-    "on": "vovo",
-    "on2": "vo"
+    "cam": "close",
+    "on": "vovo"
    }
   },
   {
@@ -166,9 +168,11 @@
    "tone": "sneezes, crying",
    "text": "ATCHIM! E agora... quem eu vou CULPAR?",
    "shot": {
-    "cam": "wide",
+    "cam": "close",
+    "on": "ventilador",
+    "zoom": 0.45,
     "fx": [
-     "whoosh"
+     "shake"
     ]
    },
    "acao": {
