@@ -518,6 +518,11 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 - Números: inscritos 217 -> 257 em um dia (Metricool); o pote de feijão fez 7,9 mil views em 12,5 h; Férias parte 1 fechou 48 h com 5,8 mil (índice 3,98).
 - Aprendizado: os 3 melhores dos últimos 12 têm um objeto-meme da casa da vó no 1º quadro (papel de presente guardado, malas sumidas, pote de sorvete com feijão); disputa genérica fica na média. Na QA, a Garrafa do elenco era o suco de uva ("UVA") e não combinava com o refri: o render2d ganhou o campo "looks" para desenhar um personagem com outro desenho aprovado (refri sem marca) sem pagar voz de novo.
 
+### 2026-12-29 — Geladeira da Vó, as simpatias da virada
+- Agendados para 30/12: ep78 "Lentilha no arroz, na farofa e até no pudim: a virada na casa da vó" (12:00; neto x vó; o Feijão com ciúme da lentilha ganha voz pela 1ª vez), ep79 Férias parte 6 "O joelho da vó diz que vai chover. O celular diz que não" (18:00; neta x vó; o celular morre com 1% e o joelho doeu porque o neto sentou nele) e ep80 Vó Raiz x Vó Moderna parte 2 "Virada sem praia: sete ondas no celular e uma cadeira" (21:00).
+- Números: inscritos 257 -> 302 em um dia (Metricool); pote de feijão 14,1 mil em 41 h; áudio de 5 minutos 6,4 mil em 16,5 h.
+- Aprendizado: abrir gritando a posse não explica sozinho (tomada 0,80, ronco 0,77); o que separa os de cima é a situação-meme de vó. Na QA, plano "a dois" com aproximação na 1ª fala esconde o objeto da mesa atrás do neto; plano geral resolve (re-render sem pagar voz).
+
 ### 2026-12-28 — Quem Venceria?, um duelo em que o Zeca acerta e um bicho em silhueta
 - Agendados para 31/12: qv21 "Ariranha vs jacaré-do-pantanal: 30 quilos, 22 sons e um grito de alarme" (12:02, 54,2 s; duelo, o Zeca aposta nas ariranhas e ACERTA, o Corujão é quem se surpreende; abre com a ariranha gritando "HAH! HAH!") e qv22 "Come o dia todo e depois passa meses sem comer. Que bicho da Amazônia é esse?" (18:02, ~51,6 s; "qual é o bicho?" com o bicho em silhueta até a revelação: o peixe-boi-da-amazônia). Desenho novo: peixe-boi. Título do qv18 (29/12) trocado no JSON e no Metricool para não repetir a estrutura do qv17.
 - Números: qv13 queixadas 1.123 views em 21 h (o melhor ritmo do canal); qv11 parou em 1.044; o 1º pré-histórico (qv14 Titanoboa) tem só 32 views em 15 h.

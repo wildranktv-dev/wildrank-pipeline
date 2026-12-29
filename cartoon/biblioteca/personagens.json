@@ -520,12 +520,13 @@
   "desc": "o grão que vive gritando 'Eu sou feijão!'",
   "group": "Cozinha",
   "img": "img/40.webp",
-  "voice": "",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
-  "approved": ""
+  "voice": "padrão do canal (voz de série da conta)",
+  "audio": "voz/feijao.mp3",
+  "line": "Trinta anos nessa panela... e ela me TROCA.",
+  "ep": "ep78-lentilha-em-tudo",
+  "onair": true,
+  "approved": "",
+  "from": "2026-12-30T12:00:00-03:00"
  },
  {
   "n": 41,

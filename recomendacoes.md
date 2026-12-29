@@ -30,11 +30,11 @@ depois de "Guardar" na página do vídeo): refeito hoje 16:5x e conferido "Em ex
    (75,0%, 81% vista em média, 5,1 mil em 4,9 h) e "flores de bom dia" (72,3%) são o mesmo tipo de meme do pote de feijão: algo que TODA
    família brasileira reconhece da vó, sem precisar de som. Junto com o item 1 de 27/12, o teste antes de fechar o roteiro é: "quem nunca viu
    o canal reconhece a própria vó nisso no 1º segundo?". Para os avulsos de Ano Novo (fila "Semana do Réveillon"), escolher primeiro as
-   premissas que são meme de vó no réveillon (sem repetir o relógio, reservado ao especial).
+   premissas que são meme de vó no réveillon (sem repetir o relógio, reservado ao especial). [aplicado em 29/12: ep78–80]
 2. **(NOVO 28/12) Capítulo das 18:00 precisa do mesmo gancho de meme que os avulsos.** Férias parte 1 (malas sumidas no dia de ir embora) fez
    75%; as partes 2 (sofá) e 3 (ronco de madrugada) ficaram em 58–59% e ~1,2–1,9 mil, metade dos avulsos do mesmo dia. Partes 5–8: a
    situação do capítulo é uma "coisa de vó" reconhecível (ex.: a garrafa de refri com água já é, aplicado na parte 5), dita pelo neto na
-   1ª fala com prazo, e o "Férias na Casa da Vó, parte N" fica só no fim do título.
+   1ª fala com prazo, e o "Férias na Casa da Vó, parte N" fica só no fim do título. [aplicado em 29/12: parte 6]
 3. **(NOVO 28/12) Especial de Ano Novo (qui 31/12 16:00), lição do Natal:** o especial de Natal parou em 6,3 mil impressões com CTR 1,3% e
    0:42 de duração média. Além do item 3 de 27/12 (mistério com gente antes de 0:15; título "Ano Novo na casa da vó: ..."; miniatura com
    rosto de pessoa; descrição "humor de família"): (a) o 1º frame é a vó/neto diante do problema da noite, nunca um cenário vazio; (b) o
@@ -43,8 +43,8 @@ depois de "Guardar" na página do vídeo): refeito hoje 16:5x e conferido "Em ex
 4. **Continua (27/12): objeto da 1ª fala = "coisa de vó" visível no 1º quadro.** [aplicado em 28/12: ep75–77]
 5. **Continua (27/12): capítulo das 18:00 não abre com ordem da vó.** [aplicado em 28/12: parte 5]
 6. **Continua (26/12): "Vó Raiz x Vó Moderna" parte 2 (qua 30/12 21:00)**: os netos cobram as duas vós por um objeto de Ano Novo na 1ª fala;
-   título com a situação antes do nome da série.
-7. **Continua: título com frase gritada entre aspas no máximo 1 de 3; `"detalhes"` em todo JSON; título não conta o final.**
+   título com a situação antes do nome da série. [aplicado em 29/12: ep80]
+7. **Continua: título com frase gritada entre aspas no máximo 1 de 3; `"detalhes"` em todo JSON; título não conta o final.** [aplicado em 29/12: ep78–80]
 8. **Continua: playlist "Férias na casa da vó"** e ep60 na "Coisas que só acontecem na casa da vó": pendentes (precisa de sessão com Chrome
    que mexa em playlist). O especial "A Ceia da Vó" também não está em nenhuma playlist.
 9. **"Vídeo relacionado" dos Shorts de 27/12 18:00 em diante: PENDENTE.** Hoje o seletor "Escolha um vídeo específico" do Studio abriu vazio
