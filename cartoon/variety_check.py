@@ -112,7 +112,7 @@ def check(new_path):
     # owner, 22/12/2026 ("corrija a ideia nos próximos para não termos vídeos assim com baixa visualização"): the two
     # episodes under 1k (ep51, ep53) opened with an object talking about itself, without people, and depended on other
     # episodes; every hit (ventilador, sacola, pisca-pisca) had people disputing something in the first 2 lines.
-    HUMANS = {"vo", "neto", "neta", "tia", "vomoderna", "tio", "mae", "pai", "vizinha"}
+    HUMANS = {"vo", "neto", "neta", "tia", "vomoderna", "kiara", "vovo", "tio", "mae", "pai", "vizinha"}
     if sp:
         whos = [l["who"] for l in sp]
         # numbers 22/12: person in the first 2 lines = median 2,296 views at 48 h (9 eps) vs 1,402 without (32 eps).

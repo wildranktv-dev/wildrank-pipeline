@@ -280,5 +280,15 @@
     "speed_min": 1.02,
     "note": "estreia no ep81 (31/12/2026 12:00, pedido do dono de 29/12); voz escolhida pelo voices.py",
     "voice_name": "BR Bongpal - Cheerful, Clear and "
+  },
+  "kiara": {
+    "tone": "cheerfully",
+    "speed_min": 1.06,
+    "recast": {
+      "gender": "female",
+      "age": "young",
+      "search": "Bubbly"
+    },
+    "note": "Kiara (Kiki), estreia 29/12/2026 (pedido do dono): adolescente avoada e animada; voz escolhida pelo voices.py no 1º render; gravar voice_name depois"
   }
 }

@@ -343,6 +343,27 @@ NETA = dict(age="kid", hair="pigtails", hair_col=(0.18, 0.12, 0.1), top_col=(0.9
             skin=(0.8, 0.6, 0.45))
 
 
+# 29/12/2026 (pedido do dono): Kiara, a "Kiki" — filha da Tia Fofoqueira, 16 anos, mora na rua de trás e vive na casa da vó
+# por causa do Wi-Fi e do lanche. Avoada e adorável: erra conta e geografia, quer ganhar bem sem trabalhar, sonha ser
+# influencer e solta perguntas sem pé nem cabeça. Personagem original (não é retrato de ninguém). Visual: rabo de cavalo
+# castanho com mecha rosa, moletom cropped lilás, calça jeans clara, tênis branco grandão, celular de capinha rosa na mão.
+KIARA = dict(age="adult", hair="ponytail", bow=(0.98, 0.45, 0.68), hair_col=(0.32, 0.2, 0.14), top_col=(0.78, 0.66, 0.92), bottom="pants",
+             bottom_col=(0.62, 0.74, 0.88), shoe=(0.99, 0.99, 0.99), wide=0.92, skin=(0.86, 0.66, 0.5))
+
+
+def _kiara_extra(c, x, yb, s, hx, hy, hr, seed):
+    """The pink hair streak and the pink-case phone she never puts down."""
+    shape(c, smooth([(hx - hr * 0.55, hy - hr * 0.95), (hx - hr * 0.3, hy - hr * 1.02), (hx - hr * 0.62, hy - hr * 0.2), (hx - hr * 0.82, hy - hr * 0.35)], 4),
+          (0.98, 0.45, 0.68), 2.2, seed + 72)
+    px, py, pw, ph = x + 104 * s, yb - 232 * s, 30 * s, 52 * s
+    shape(c, [(px - pw, py - ph), (px + pw, py - ph), (px + pw, py + ph), (px - pw, py + ph)], (0.97, 0.52, 0.72), 2.6, seed + 74)
+    shape(c, [(px - pw * 0.74, py - ph * 0.8), (px + pw * 0.74, py - ph * 0.8), (px + pw * 0.74, py + ph * 0.7), (px - pw * 0.74, py + ph * 0.7)], (0.62, 0.88, 0.98), 1.6, seed + 75)
+    c.set_source_rgba(1, 1, 1, 0.95); c.move_to(px - 9 * s, py - 6 * s); c.line_to(px + 11 * s, py + 4 * s); c.line_to(px - 9 * s, py + 14 * s); c.close_path(); c.fill()
+
+
+KIARA["extra"] = _kiara_extra
+
+
 def neta(c, x, yb, s, expr, seed):
     """The neta as a production character (moods: neutral, sly, happy, sad, bored, gossip, shout)."""
     human(c, x, yb, s * 0.85, dict(NETA, mood=expr), seed)
@@ -688,6 +709,8 @@ def cast_list():
         # 22/12/2026: série semanal "Vó Raiz x Vó Moderna" (a Vó Raiz é a nossa Vó; a Vó Moderna é a outra avó dos netos)
         ("Vó Moderna", "a outra avó: tudo pelo aplicativo, foto de tudo pro grupo da família", Hm(**VO_MODERNA, mood="sly")),
         # 23/12/2026: o papel de presente que a vó reaproveita há nove Natais
+        # 29/12/2026: Kiara (Kiki), a prima avoada do Wi-Fi
+        ("Kiara", "a Kiki, 16 anos, filha da Tia: vive na casa da vó pelo Wi-Fi, erra conta, quer ser influencer e pergunta coisa sem pé nem cabeça", Hm(**KIARA, mood="happy")),
         ("Presente", "embrulhado no papel que a vó reaproveita desde 2015; já rodou a família inteira", lambda c, x, yb, s, seed: presente(c, x, yb, s, seed)),
     ]
     return L
@@ -700,8 +723,8 @@ ACTORS = {"pudim": "Pudim", "manteiga": "Manteiga", "margarina": "Pote de Margar
           "abacaxi": "Abacaxi", "laranja": "Laranja", "passa": "Uva-passa", "panela": "Panela de Pressão", "chaleira": "Chaleira",
           "termica": "Garrafa Térmica", "liquidificador": "Liquidificador", "pao": "Pão de Ontem", "cebola": "Cebola", "arroz": "Arroz",
           "feijao": "Feijão", "pave": "Pavê", "ventilador": "Ventilador", "panetone": "Panetone", "tia": "Tia Fofoqueira", "vizinha": "Vizinha", "vovo": "Vô", "mae": "Mãe", "pai": "Pai",
-          "vomoderna": "Vó Moderna"}
-ACTOR_HUMANS = {"tia", "vizinha", "vovo", "mae", "pai", "vomoderna"}
+          "vomoderna": "Vó Moderna", "kiara": "Kiara"}
+ACTOR_HUMANS = {"tia", "vizinha", "vovo", "mae", "pai", "vomoderna", "kiara"}
 OBJ_MOODS = dict(neutral="sarcastic", happy="happy", excited="excited", sad="sad", scared="scared", shout="shout", sneaky="sarcastic",
                  sarcastic="sarcastic", nervous="nervous", dramatic="dramatic", love="happy", dead="sad")
 HUMAN_MOODS = dict(neutral="sly", happy="happy", excited="happy", sad="sad", scared="shout", shout="shout", sneaky="gossip",

@@ -24,6 +24,16 @@ outros núcleos, cada um com seu elenco (personagens fixos, voz fixa, mesmo tra�
 - **Pessoas aparecem (dono, 11/12/2026, depois do teste 3):** a vó (coque grisalho, óculos redondos, vestido florido,
   avental, colar de pérolas) e o neto (boné vermelho virado, camiseta listrada) são personagens desenhados, com rosto e
   fala. Novos personagens (humanos ou objetos) podem ser criados à vontade, sempre no mesmo traço.
+- **Kiara, a "Kiki" (criada em 29/12/2026, pedido do dono; personagem RECORRENTE, não só das férias):** 16 anos, filha da Tia
+  Fofoqueira, mora na rua de trás e aparece na casa da vó todo dia pelo Wi-Fi e pelo lanche. Rabo de cavalo castanho com mecha
+  rosa, moletom lilás, jeans claro, tênis branco, celular de capinha rosa sempre na mão. Jeito: avoada e adorável, troca tudo,
+  erra conta simples ("20% de 200? Se fosse 50% eu sabia!") e geografia básica, quer ser influencer e "ganhar bem sem trabalhar",
+  solta perguntas sem pé nem cabeça no meio da cena ("se você fosse uma minhoca, que cor ia querer enxergar?"). Regra de tom:
+  NUNCA "burra" nem humilhada; o riso é com ela, e de vez em quando a pergunta maluca dela resolve o problema sem querer.
+  Duplas que rendem: Kiki x vó (a vó troca a senha do Wi-Fi por perguntas de escola), Kiki x Vó Moderna (as duas no celular),
+  Kiki x netos (os pequenos sabem mais que ela), Kiki x Tia (a mãe fofoqueira). No máximo 1 episódio com ela a cada 2–3 dias,
+  para não cansar; bordões dela ("Se fosse cinquenta eu sabia!", a pergunta da minhoca) seguem a regra de bordão (≤ 1 em 5).
+  Personagem original: não é retrato de ninguém (o dono descreveu o tipo; nome, visual e falas são nossos).
 - Núcleos se cruzam: a fruta da fruteira vai parar na geladeira, o neto mexe em tudo, a vó decide o destino de todos.
 
 ## Como nasce uma boa história (aprendido com a referência, 11/12/2026)

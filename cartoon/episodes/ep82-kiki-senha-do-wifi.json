@@ -1,0 +1,152 @@
+{
+ "slug": "ep82-kiki-senha-do-wifi",
+ "title": "A prima só queria a senha do Wi-Fi. A vó cobrou uma prova de matemática",
+ "arc": "avulso",
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "kiara",
+ "detalhes": [
+  "senha do wifi",
+  "porcentagem",
+  "capital da austrália",
+  "minhoca"
+ ],
+ "primeiro_quadro": "sala da vó: a Kiki entra com o celular na mão pedindo a senha; a vó na poltrona, braços cruzados",
+ "thesis": [
+  "A SENHA DO WI-FI DA VÓ",
+  "AGORA É PERGUNTA DE ESCOLA"
+ ],
+ "callback": "estreia da Kiara (Kiki), a prima do Wi-Fi; o Celular (sempre com 1% de bateria) é o mesmo dos netos",
+ "cast": {
+  "kiara": {
+   "at": "floor_l"
+  },
+  "vo": {
+   "at": "sofa_r"
+  },
+  "celular": {
+   "at": "floor_c",
+   "size": 0.6,
+   "dz": -0.4
+  }
+ },
+ "characters": {
+  "kiara": {
+   "speed": 1.08
+  },
+  "vo": {
+   "speed": 1.05
+  },
+  "celular": {
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "kiara",
+   "tone": "whining, excited",
+   "text": "VÓÓ! Qual a senha do Wi-Fi?",
+   "shot": {
+    "cam": "wide"
+   },
+   "acao": {
+    "tipo": "entrar"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "mischievously",
+   "text": "É a conta: vinte por cento de duzentos.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "kiara",
+   "tone": "gasps, offended",
+   "text": "Vinte?! Se fosse CINQUENTA eu sabia!",
+   "shot": {
+    "cam": "close",
+    "on": "kiara",
+    "move": "push"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "whispers, panicking",
+   "text": "Psiu! QUARENTA! Tô com UM por cento!",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "zoom": 0.6
+   }
+  },
+  {
+   "who": "kiara",
+   "tone": "laughs, cheerfully",
+   "text": "Quarenta! Vó, que senha FRACA.",
+   "shot": {
+    "cam": "close",
+    "on": "kiara"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sarcastic",
+   "text": "Era. Agora é a capital da Austrália.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "kiara",
+   "tone": "confident",
+   "text": "Fácil! É... Austrália!",
+   "shot": {
+    "cam": "close",
+    "on": "kiara"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "crying, dramatically",
+   "text": "É Canberra... e agora eu tô com ZERO.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "zoom": 0.6,
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, sarcastic",
+   "text": "Viu? Quem estuda tem Wi-Fi.",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "kiara"
+   }
+  },
+  {
+   "who": "kiara",
+   "tone": "curious, dreamy",
+   "text": "Vó... se você fosse minhoca, que cor ia querer enxergar?",
+   "shot": {
+    "cam": "close",
+    "on": "kiara",
+    "move": "push"
+   }
+  }
+ ]
+}
