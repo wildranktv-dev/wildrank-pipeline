@@ -34,7 +34,7 @@
   },
   "kiara": {
    "at": "l",
-   "dx": -0.35
+   "dx": 0.1
   },
   "vo": {
    "at": "r",
@@ -141,10 +141,11 @@
    "tone": "shouts, confused",
    "text": "KIARA! Falando com a comida de novo?",
    "shot": {
-    "cam": "wide"
-   },
-   "acao": {
-    "tipo": "entrar"
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "shake"
+    ]
    }
   },
   {
