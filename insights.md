@@ -1318,3 +1318,13 @@ com bicho em ação, não com a resposta.
   1 bicho + 1 número, `exp: titulo-curto`) nos 2 próximos roteiros, seguindo o que estoura na Investigação (cachalote 2 km, foca 5 tubarões, "dentista do
   tubarão"). "qual é o bicho?" abre com o bicho agindo, não com cartão de texto. 1º dia dos temas "Em alta" do QV: audição (Réveillon), píton x sucuri,
   tartaruga magnética.
+
+## 2026-12-30 — Quem Venceria? (produção: qv25/qv26 para sáb 02/01)
+- Números (hootzip_velocity.csv, 06:53): qv16 "Brasil contra o mundo" fechou 24 h com 913 (978 aos 36,8 h): começo recorde, mas parou no mesmo teto de
+  ~1 mil. qv15 (Quem você escolheria?) 424 em 24 h, o mais fraco dos novos sem ser pré-histórico. qv17 ("qual é o bicho?") 569 aos 18,8 h (30/h, o melhor
+  ritmo de hoje). qv18 (mito ou verdade, capivara) 237 aos 12,8 h, mas saiu às 18:02 e passou a noite: não julgar antes de 48 h. Fraco (< 100 em 48 h):
+  só o qv14 (92), pré-histórico, já pausado.
+- Nenhum episódio do canal novo cresceu de verdade entre 24 h e 48 h (o melhor: qv03, 536 -> 1.118). O teste ainda é de distribuição, não de retenção.
+- **Decisão:** aplicar o `exp: titulo-curto` nos dois de 02/01 (qv25 47 caracteres, qv26 46, bicho nas primeiras palavras e um número real) e o 1º tema
+  "Em alta" (píton). O qv25 é "mito ou verdade", o mesmo formato do qv18: se o qv18 fechar 48 h abaixo de 600, o próximo "mito ou verdade" só depois da
+  leitura do qv25 (04/01). Comparar qv25/qv26 em 48 h com a mediana de qv15–qv24.

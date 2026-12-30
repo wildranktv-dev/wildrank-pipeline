@@ -100,14 +100,14 @@ dentro da boca" 1,3 mi, a mesma premissa do nosso qv19 de amanhã). Os nossos t�
 ### Aplicar já (produção de 30/12 em diante; dentro das regras atuais)
 1. **(NOVO 29/12) Teste "título curto": nos 2 próximos roteiros novos, título de até 55 caracteres antes do " #shorts", com o bicho nas 3 primeiras
    palavras e UM número real do episódio** (ex. de forma, não de texto: "<bicho> + <número que surpreende>"). Nada de duas frases nem de "Mito ou
-   verdade?" no fim. Continua valendo TÍTULOS E FORMATO (estrutura diferente do anterior; honestidade). Marcar `exp: titulo-curto` em topics-hootzip.md;
+   verdade?" no fim. Continua valendo TÍTULOS E FORMATO (estrutura diferente do anterior; honestidade). Marcar `exp: titulo-curto` em topics-hootzip.md [aplicado em 30/12: qv25 "A sucuri chega a 227 kg e não é a mais comprida" (47 caracteres) e qv26 "Mero: o peixe de até 360 kg que faz BUM no mar" (46); leitura de 48 h em 04/01];
    o Insights compara views em 48 h com a mediana de qv15–qv24. Título já agendado NÃO muda (o localize acha o vídeo pelo título exato).
 2. **(NOVO 29/12) Usar 1 tema "Em alta" por dia** (topics-hootzip.md "## Em alta", escrito hoje pela 1ª vez): fogos/Réveillon → "o ouvido mais fino do
    mundo" (mariposa-da-cera); "píton" em alta → píton-reticulada x sucuri-verde (comprimento x peso); tempestade geomagnética → tartaruga-cabeçuda e o
    mapa magnético (Nature 2025). A produção de 30/12 faz os Shorts de sáb 02/01: o mais natural é o da píton ou o da tartaruga (o Réveillon já passou em 02/01;
-   o da audição serve sem falar de fogos). Se não usar nenhum, dizer no relatório por quê.
+   o da audição serve sem falar de fogos). Se não usar nenhum, dizer no relatório por quê. [aplicado em 30/12: qv25, píton x sucuri como "mito ou verdade"]
 3. **(NOVO 29/12) Fila "Insights 29/12" em topics-hootzip.md:** "Por que a coruja leva cobra viva para o ninho?" (o próprio Corujão como assunto; 16x na
-   Investigação) e "O mero, o peixe brasileiro do tamanho de um carro" (73x e 56x). Os dois são bicho de um só e cabem no "curiosidade de um bicho só".
+   Investigação) e "O mero, o peixe brasileiro do tamanho de um carro" (73x e 56x). Os dois são bicho de um só e cabem no "curiosidade de um bicho só". [mero aplicado em 30/12: qv26; a coruja fica para a próxima]
 4. **(NOVO 29/12) "qual é o bicho?" com pergunta escrita na abertura ficou abaixo da meta no 1º segundo (qv17: 48,4%, contra 56–59% dos 3 anteriores),
    apesar de 71% vista em média.** Nos próximos "qual é o bicho?", a 1ª imagem é o bicho FAZENDO algo estranho (som, movimento) e a pergunta vem na 2ª
    fala, não um cartão de texto grande no 1º quadro. Ler de novo com 48 h (31/12); se o qv20 e o qv22 (também "qual é o bicho?") ficarem abaixo de 50%,
