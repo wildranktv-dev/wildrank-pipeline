@@ -1,0 +1,178 @@
+{
+ "slug": "ep84-doze-uvas",
+ "title": "As 12 uvas da virada viraram uma briga pelos meses do ano",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "cozinha",
+ "star": "passa",
+ "detalhes": [
+  "12 uvas",
+  "uma uva pra cada mês",
+  "aniversário da vó em setembro",
+  "uva do mês treze"
+ ],
+ "primeiro_quadro": "cozinha: o neto e a neta debruçados na mesa, um de cada lado, disputando o pratinho da virada; a Uva-passa em cima da mesa",
+ "thesis": [
+  "12 UVAS,",
+  "12 MESES"
+ ],
+ "callback": "ep66: a Uva-passa do tribunal do arroz volta; Férias parte 7: a virada da casa da vó",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "passa": {
+   "at": "sobre_mesa",
+   "dx": 0.2,
+   "size": 0.44
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.45
+  },
+  "neta": {
+   "at": "r",
+   "dx": 0.55
+  },
+  "vo": {
+   "at": "l"
+  }
+ },
+ "characters": {
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "passa": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "Doze uvas, doze meses: DEZEMBRO é meu!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "neta",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "mesa"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "bossy, offended",
+   "text": "Então julho é MEU! Férias na casa da vó!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "mischievously",
+   "text": "O resto é MEU. Pra você sobrou SETEMBRO.",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whining",
+   "text": "Setembro não tem NADA!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, mischievously",
+   "text": "Setembro é aniversário da vó. Tem BOLO.",
+   "shot": {
+    "cam": "medium",
+    "on": "vo"
+   },
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, panicked",
+   "text": "TROCO! Te dou TODAS as minhas por setembro!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "laughs, excited",
+   "text": "Fechado! Fiquei com ONZE meses!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "sarcastic",
+   "text": "E eu? Sou uva também. Só que mais experiente.",
+   "shot": {
+    "cam": "close",
+    "on": "passa",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "crying, dramatically",
+   "text": "Troquei o ano INTEIRO por um bolo...",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "passa",
+   "tone": "laughs, cheerfully",
+   "text": "Relaxa. Eu sou a uva do mês TREZE.",
+   "shot": {
+    "cam": "two",
+    "on": "passa",
+    "on2": "neto"
+   }
+  }
+ ]
+}

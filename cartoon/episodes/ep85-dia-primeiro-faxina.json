@@ -1,0 +1,177 @@
+{
+ "slug": "ep85-dia-primeiro-faxina",
+ "title": "Quando é dia 1º e a vó acorda todo mundo: o que faz hoje, faz o ano todo",
+ "arc": "avulso",
+ "ending": "inversao_papeis",
+ "scene": "sala",
+ "star": "neto",
+ "coisa_de_vo": true,
+ "detalhes": [
+  "o que faz no dia 1º faz o ano todo",
+  "faxina do dia 1º",
+  "netos varrendo"
+ ],
+ "primeiro_quadro": "sala de manhã: a vó em pé apontando para o neto deitado no sofá abraçado na Almofada",
+ "thesis": [
+  "DIA 1º NA",
+  "CASA DA VÓ"
+ ],
+ "callback": "Férias parte 7: a família dormiu antes da virada; ep67: a Almofada do sofá da vó",
+ "cast": {
+  "neto": {
+   "at": "sofa_c"
+  },
+  "almofada": {
+   "at": "sofa_l"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "neta": {
+   "at": "floor_l"
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "almofada": {
+   "pitch": 1.0,
+   "speed": 1.06
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, cheerfully",
+   "text": "LEVANTA! O que faz dia primeiro, faz o ano TODO!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, sleepy",
+   "text": "Então vou DORMIR o ano inteiro...",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "almofada",
+   "tone": "whispers, mischievously",
+   "text": "Fica aqui. Um ano de cochilo, nós dois.",
+   "shot": {
+    "cam": "close",
+    "on": "almofada"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "dramatically",
+   "text": "Nada disso! Casa limpa, ano limpo! Bora varrer!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "curious, mischievously",
+   "text": "Vó... se o que faz hoje faz o ano todo...",
+   "shot": {
+    "cam": "medium",
+    "on": "neta"
+   },
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, excited",
+   "text": "...a senhora vai TRABALHAR o ano inteiro, vó!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "gasps, worried",
+   "text": "O ano... INTEIRO? Ai, minhas costas!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "sweetly, bossy",
+   "text": "Senta, vó. Hoje quem varre é a gente.",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo"
+   },
+   "acao": [
+    {
+     "tipo": "ir_ate",
+     "alvo": "vo"
+    },
+    {
+     "tipo": "ir_ate",
+     "quem": "vo",
+     "alvo": "sofa_r"
+    }
+   ]
+  },
+  {
+   "who": "almofada",
+   "tone": "laughs, excited",
+   "text": "Vó no sofá! Esse ano começou BEM.",
+   "shot": {
+    "cam": "close",
+    "on": "almofada"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, panicked",
+   "text": "Peraí... a gente vai VARRER o ano todo?!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ]
+}

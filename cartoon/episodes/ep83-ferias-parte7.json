@@ -1,0 +1,175 @@
+{
+ "slug": "ep83-ferias-parte7",
+ "title": "Na virada, a vó jura que só tá descansando o olho | Férias na Casa da Vó, parte 7",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 7,
+ "ending": "loop",
+ "scene": "sala",
+ "star": "ovo",
+ "detalhes": [
+  "descansando o olho",
+  "todo mundo dorme antes da meia-noite",
+  "a rua gritando feliz ano novo"
+ ],
+ "primeiro_quadro": "sala à noite: a neta em pé apontando para a vó cochilando sentada no sofá, o neto bocejando no outro canto do sofá",
+ "thesis": [
+  "NINGUÉM DORME",
+  "ANTES DA VIRADA"
+ ],
+ "callback": "parte 3: o sono da vó no sofá; parte 6: o cartão 'AMANHÃ: A VIRADA!'; o Ovo medroso do escuro (bíblia)",
+ "card": {
+  "text": "AMANHÃ: SILÊNCIO!"
+ },
+ "cast": {
+  "vo": {
+   "at": "sofa_c"
+  },
+  "neto": {
+   "at": "sofa_r"
+  },
+  "neta": {
+   "at": "floor_l"
+  },
+  "ovo": {
+   "at": "fridge:mid_c"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "ovo": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "VÓ! Ninguém DORME antes da virada!",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sleepy, offended",
+   "text": "Dormindo nada. Tô só descansando o olho.",
+   "shot": {
+    "cam": "close",
+    "on": "vo"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "yawns, whispers",
+   "text": "Eu também... só descansando... o olhooo...",
+   "shot": {
+    "cam": "medium",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "whispers, nervous",
+   "text": "Gente? Não me deixa sozinha... eu... tô...",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   },
+   "acao": {
+    "tipo": "apagar"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "whispers, nervous",
+   "text": "Psiu... a sala ficou quieta DEMAIS.",
+   "shot": {
+    "cam": "close",
+    "on": "ovo",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "gasps, panicking",
+   "text": "A rua tá gritando FELIZ ANO NOVO! ACORDA, GENTE!",
+   "shot": {
+    "cam": "close",
+    "on": "ovo",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, panicked",
+   "text": "A gente DORMIU! Perdemos a VIRADA!",
+   "shot": {
+    "cam": "wide",
+    "react": {
+     "neto": "scared",
+     "vo": "neutral"
+    }
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "crying, dramatically",
+   "text": "Eu ia ficar acordado pela PRIMEIRA vez!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "move": "push"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, sweetly",
+   "text": "Eu não dormi. Tava descansando o olho.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "ovo",
+   "tone": "whispers, proudly",
+   "text": "Ninguém dorme antes da virada... só EU obedeci.",
+   "shot": {
+    "cam": "close",
+    "on": "ovo",
+    "move": "push"
+   }
+  }
+ ]
+}
