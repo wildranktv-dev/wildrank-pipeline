@@ -54,3 +54,9 @@
 **Observação:** esta execução rodou na nuvem sem acesso ao computador do dono (sem Chrome); como não havia nada da Geladeira para publicar, não fez falta.
 
 **Precisa do dono:** nada.
+
+## Execução 23:38 (disparo manual com o pedido de correção dos travessões)
+
+O pedido (editar as 16 respostas da Geladeira com "— Vó 💛", "— o Limão" etc.) **já tinha sido feito na execução das 22:12** (edição no Studio, assinaturas trocadas por "Beijo da Vó 💛" / "Assinado: o X", nada apagado). Conferido agora no comments_week.csv do comments.yml de 23:36: as 18 respostas da Geladeira e as 2 do QV estão sem "—", "–" ou " - ". A resposta ao @MariaThaemy-z9q fica fora da janela de 7 dias do CSV; em comments/replies.json ela está registrada como editada ("Assinado: o Pote", sem traço). Esta execução não tinha Chrome (nuvem) para olhar no Studio, mas não havia nada a editar. Comentários novos: 0 nos dois canais.
+
+**Precisa do dono:** nada.
