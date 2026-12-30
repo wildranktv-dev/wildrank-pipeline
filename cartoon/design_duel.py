@@ -1074,16 +1074,16 @@ def _rope(c, pts, w, col, bel, spot, seed, belly=(0.0, 0.28), spots=True):
             shape(c, ell(px, py - w * 0.1, w * 0.22, w * 0.16, 10), spot, 1.2, seed + 3 + j)
 
 
-def anaconda(c, x, yb, s, expr, seed, t=0.0, swim=False, rise=1.0, wrap=None, flick=0.0, pal=None):
+def anaconda(c, x, yb, s, expr, seed, t=0.0, swim=False, rise=1.0, wrap=None, flick=0.0, pal=None, long=1.0, thick=1.0):
     """Green anaconda (hz11, 19/12/2026; side view, head to the right): olive green with black oval spots, yellow belly,
     eyes and nostrils on TOP of the head (Smithsonian). Coiled on the ground with the head raised (rise 0..1); swim: humps
     along the waterline yb (cover the lower half with front_water); wrap=(bx, by, bw, bh): coils hugging a box the caller
     drew (Zip's lunch box); flick 0..1: forked tongue out. Jaw opens with the voice (design_b.TALK)."""
     col, bel, spot = pal or ((0.4, 0.5, 0.22), (0.93, 0.84, 0.4), (0.1, 0.11, 0.06))
-    w = 60 * s
+    w = 60 * s * thick  # thick/long (qv25, 30/12/2026): stretched body for the measuring tape (swim mode only for long)
     sway = 14 * s * math.sin(t * 2.0)
     if swim:
-        pts = [(x + (-330 + 30 * j) * s, yb + 22 * s * math.sin(j * 0.75 - t * 4)) for j in range(19)]
+        pts = [(x + (210 - 540 * long + 30 * long * j) * s, yb + 22 * s * math.sin(j * 0.75 - t * 4)) for j in range(19)]
         _rope(c, smooth(pts, 4, False), w, col, bel, spot, seed)
         hx, hy = x + 260 * s, yb - 30 * s
         neck = smooth([pts[-2], pts[-1], (hx - 70 * s, hy + 10 * s)], 4, False)
@@ -2118,6 +2118,14 @@ def python_af(c, x, yb, s, expr, seed, **kw):
     return anaconda(c, x, yb, s, expr, seed, pal=((0.72, 0.6, 0.4), (0.95, 0.9, 0.76), (0.36, 0.24, 0.14)), **kw)
 
 
+def reticulada(c, x, yb, s, expr, seed, **kw):
+    """Píton-reticulada (qv25, 30/12/2026): the boid body of anaconda() in golden yellow with black spots, slimmer
+    (thick 0.8 by default), so it never reads as the olive sucuri nor the tan píton-africana. Python reticulatus: the
+    longest snake, regularly over 6.25 m (Natural History Museum, London)."""
+    kw.setdefault("thick", 0.8)
+    return anaconda(c, x, yb, s, expr, seed, pal=((0.88, 0.7, 0.26), (0.98, 0.93, 0.74), (0.12, 0.1, 0.07)), **kw)
+
+
 # ---------- qv17-qv18 (26/12/2026): jubarte (humpback), foca-de-weddell, capivara ----------
 def humpback(c, x, yb, s, expr, seed, t=0.0, flipper=0.0):
     """Baleia-jubarte / humpback whale (qv17, 26/12/2026; side view facing right, yb = belly line): dark slate back, the
@@ -2324,12 +2332,17 @@ def cleaner(c, x, yb, s, expr, seed, t=0.0, swim=True):
         C.sweat(c, x + 120 * s, yb - 140 * s, s, 2, seed + 9)
 
 
-def grouper(c, x, yb, s, expr, seed, t=0.0, gape=None):
+def grouper(c, x, yb, s, expr, seed, t=0.0, gape=None, pal=None, boom=0.0):
     """Garoupa / grouper (qv19; side view facing right, yb = belly line): heavy brown body with pale blotches, big rounded
     fins, the HUGE lower-jawed mouth that gapes open for the cleaner to swim in (gape 0..1; without it the jaw follows the
     voice), big cartoon eye with a visible pupil."""
-    col, lt, dk = (0.55, 0.36, 0.22), (0.82, 0.66, 0.46), (0.36, 0.22, 0.13)
+    col, lt, dk = pal or ((0.55, 0.36, 0.22), (0.82, 0.66, 0.46), (0.36, 0.22, 0.13))
     w = 10 * math.sin(t * 2.5) * s
+    if boom > 0:  # qv26: the swim bladder "drum" -- sound rings spreading from the belly (0..1 = ring phase)
+        for j in range(3):
+            q = (boom + j / 3) % 1
+            c.new_path(); c.set_source_rgba(0.98, 0.95, 0.85, 0.75 * (1 - q)); c.set_line_width(8 * s + 2)
+            c.arc(x, yb - 110 * s, (160 + 520 * q) * s, 0, 7); c.stroke()
     shape(c, smooth([(x - 260 * s, yb - 110 * s), (x - 360 * s, yb - 190 * s + w), (x - 370 * s, yb - 110 * s), (x - 360 * s, yb - 30 * s + w)], 3), dk, LW, seed)
     shape(c, smooth([(x - 220 * s, yb - 190 * s), (x - 60 * s, yb - 260 * s), (x + 120 * s, yb - 240 * s), (x - 100 * s, yb - 200 * s)], 4), dk, LW, seed + 1)
     body = smooth([(x - 270 * s, yb - 110 * s), (x - 200 * s, yb - 200 * s), (x + 20 * s, yb - 245 * s), (x + 200 * s, yb - 210 * s), (x + 290 * s, yb - 140 * s),
@@ -2353,6 +2366,12 @@ def grouper(c, x, yb, s, expr, seed, t=0.0, gape=None):
     eye(c, x + 200 * s, yb - 170 * s, 26 * s, (0.5, 0.1) if expr != "scared" else (-0.3, -0.4), lid, 0, bag=False, skin=col, seed=seed + 25, lw=LW, pupil=0.45)
     if expr == "scared":
         C.sweat(c, x + 250 * s, yb - 260 * s, s, 3, seed + 26)
+
+
+def mero(c, x, yb, s, expr, seed, **kw):
+    """Mero / Atlantic goliath grouper (qv26, 30/12/2026): the grouper rig in olive-yellow with dark blotchy bars (Epinephelus
+    itajara: up to ~2.5 m and ~363 kg, Florida Museum). boom 0..1 draws the swim-bladder sound rings."""
+    return grouper(c, x, yb, s, expr, seed, pal=((0.56, 0.5, 0.3), (0.74, 0.68, 0.44), (0.3, 0.27, 0.16)), **kw)
 
 
 CORAL_RINGS = {"verdadeira": [(0.86, 0.14, 0.12)] * 3 + [(0.08, 0.08, 0.1), (0.97, 0.95, 0.85), (0.08, 0.08, 0.1), (0.97, 0.95, 0.85), (0.08, 0.08, 0.1)],

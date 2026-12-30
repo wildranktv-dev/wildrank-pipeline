@@ -1,0 +1,123 @@
+{
+ "slug": "qv26-mero-peixe-que-faz-bum",
+ "title": "Mero: o peixe de até 360 kg que faz BUM no mar #shorts",
+ "description_pt": "Mero: o peixe de até ~360 kg que faz BUM debaixo d'água. Como um peixe faz esse barulho, e para quê? O Zeca já sabe a resposta e faz o Prof. Corujão esperar até o fim.\n\nOs fatos:\n• O mero (Epinephelus itajara) chega a cerca de 2,5 m e 363 kg e engole a presa inteira, sobretudo crustáceos como lagostas e caranguejos (Florida Museum of Natural History).\n• O \"bum\" é feito com a bexiga natatória e os músculos em volta; é um som grave, com pico de frequência por volta de 60 hertz (Florida Atlantic University).\n• O som serve de aviso quando o mero se sente ameaçado e viaja longe debaixo d'água (Florida Museum of Natural History).\n• Vive mais de 30 anos e aparece em quase todo o litoral do Brasil (NOAA Fisheries).\n\nFontes: Florida Museum of Natural History, \"Goliath grouper\" (perfil da espécie); Florida Atlantic University, \"Boom! Detecting gregarious goliath groupers using their sounds\"; NOAA Fisheries, \"Atlantic goliath grouper\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #mero #shorts",
+ "language": "pt",
+ "arc": "duels",
+ "format": "curiosidade-um-bicho",
+ "ending": "som-explicado-loop",
+ "zeca": "sabe-o-fato",
+ "curiosidade": "Como um peixe faz BUM debaixo d'água, e pra quê? (resposta só no fim: ele aperta a bexiga natatória com os músculos, um tambor, e o som é um aviso)",
+ "opening": "som-ameaca",
+ "note": "Quem Venceria? #26 (sáb 02/01/2027 18:02). Fila 'Insights 29/12' (o mero, 73x e 56x na Investigação); bicho do litoral brasileiro, mar. Formato curiosidade de um bicho só (qv25 foi mito ou verdade). Zeca sabe-o-fato e segura a resposta (qv25 aposta-ganha). Abre com som e ameaça: o mero solta o BUM na porta da toca e os anéis de som passam pela tela (qv25 abriu com provocação). Gag nova: o Zeca segura a resposta e o Corujão fica impaciente. Final: o som explicado + loop 'sai da minha toca'. exp: titulo-curto (46 caracteres antes do #shorts). Sem onça, sem lanche, sem fala ao público, sem pré-histórico.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula",
+  "titulo-curto"
+ ],
+ "sources": [
+  "Florida Museum of Natural History, Goliath grouper: up to 2.5 m and 363 kg; feeds largely on crustaceans (spiny lobsters, shrimps, crabs), prey engulfed and swallowed whole; rumbling sound by contracting the swim bladder, used as a warning when threatened, travels great distances",
+  "Florida Atlantic University news, Boom! Detecting gregarious goliath groupers using their sounds: booms made with the swim bladder and surrounding muscles, peak frequency 60 Hz",
+  "NOAA Fisheries, Atlantic goliath grouper: up to 8 ft and 800 lb, lives more than 30 years, most of the Brazilian coast"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "mero": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "speed": 1.02
+  }
+ },
+ "lines": [
+  {
+   "who": "mero",
+   "tone": "deep, threatening",
+   "text": "BUUUM! Sai da frente da minha toca.",
+   "text_pt": "BUUUM! Sai da frente da minha toca."
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers, curious",
+   "text": "Um peixe que faz BUM? Como ele faz esse barulho... e pra quê?",
+   "text_pt": "Um peixe que faz BUM? Como ele faz esse barulho... e pra quê?"
+  },
+  {
+   "who": "zip",
+   "tone": "mischievously, proud",
+   "text": "Eu sei! Mas primeiro, olha o TAMANHO dele.",
+   "text_pt": "Eu sei! Mas primeiro, olha o TAMANHO dele."
+  },
+  {
+   "who": "hoot",
+   "tone": "impressed, slowly",
+   "text": "É o mero: chega a dois metros e meio e uns trezentos e sessenta quilos.",
+   "text_pt": "É o mero: chega a dois metros e meio e uns trezentos e sessenta quilos."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "E não mastiga nada. Abre a boca e... PUF!",
+   "text_pt": "E não mastiga nada. Abre a boca e... PUF!"
+  },
+  {
+   "who": "mero",
+   "tone": "smug, deep",
+   "text": "Lagosta, caranguejo... engulo inteiro.",
+   "text_pt": "Lagosta, caranguejo... engulo inteiro."
+  },
+  {
+   "who": "hoot",
+   "tone": "amazed",
+   "text": "E vive mais de trinta anos, em quase todo o litoral do Brasil.",
+   "text_pt": "E vive mais de trinta anos, em quase todo o litoral do Brasil."
+  },
+  {
+   "who": "hoot",
+   "tone": "impatient, curious",
+   "text": "Tá, Zeca, mas e o BUM?",
+   "text_pt": "Tá, Zeca, mas e o BUM?"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, whispers",
+   "text": "Ele aperta a bexiga natatória com os músculos. Vira um TAMBOR!",
+   "text_pt": "Ele aperta a bexiga natatória com os músculos. Vira um TAMBOR!"
+  },
+  {
+   "who": "hoot",
+   "tone": "gasps, amazed",
+   "text": "Um som grave, de uns sessenta hertz, que viaja longe debaixo d'água.",
+   "text_pt": "Um som grave, de uns sessenta hertz, que viaja longe debaixo d'água."
+  },
+  {
+   "who": "zip",
+   "tone": "serious, mischievously",
+   "text": "E é um aviso: você chegou perto DEMAIS.",
+   "text_pt": "E é um aviso: você chegou perto DEMAIS."
+  },
+  {
+   "who": "mero",
+   "tone": "deep, smug",
+   "text": "BUUUM! Eu avisei: sai da minha toca.",
+   "text_pt": "BUUUM! Eu avisei: sai da minha toca."
+  }
+ ],
+ "module": "cartoon/duels/qv26-mero-peixe-que-faz-bum.py",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "mero": "MERO"
+ }
+}
