@@ -5,6 +5,29 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **REVISOR DE REGRAS 30/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Geladeira, quais horários a produção enche:** valem os "próximos horários livres EM ORDEM" (seção da Geladeira, passo 6), mesmo
+> que o prompt diga "3 episódios para o 1º dia com horário livre". Hoje (qua 30/12, 04:37) são **qui 31/12 18:00 (Férias parte 7), qui
+> 31/12 21:00 (Réveillon) e sex 01/01 12:00 (Ano Novo, "dia 1º")**; 01/01 18:00 (Férias parte 8) e 21:00 ficam para a produção de 31/12.
+> O especial de 31/12 16:00 não conta como horário de Short. Nunca deixar o 31/12 21:00 vazio para "fechar o dia".
+> (2) **Ano Novo, Shorts x especial (Revisor 27/12 item 2):** o especial já saiu do forno e usa "contagem regressiva feita pela vó",
+> relógio, hora certa, pilha, celular adiantado, pudim mole e esmalte rosa (lista em topics-geladeira.md "Vídeo longo semanal").
+> Os Shorts de 31/12 e 01/01 não usam nenhum desses; a ideia "12 uvas" e a "quem abraça a vó primeiro" trocam a "contagem na tela"
+> por outra coisa (ex.: as uvas que não acabam, a fila do abraço), para "um nunca copia o outro".
+> (3) **"Coisa de vó" por dia (decisão do dono 29/12 20:44, item 2), onde entra:** 12:00 OU 21:00. Na quarta o 21:00 é da "Vó Raiz x Vó
+> Moderna", então a "coisa de vó" vai às 12:00; em sáb 02/01 o 12:00 já tem a estreia da Kiki (ep82b), então a "coisa de vó" vai às
+> 21:00. Os exemplos do dono (pote de sorvete com feijão, áudio de 5 minutos, sobra que volta) são o TIPO de situação: essas premissas
+> já viraram episódio (ep69, ep72, ep75) e não voltam como premissa igual (conteúdo repetitivo); a fila fica em topics-geladeira.md
+> "Coisa de vó (1 por dia)", que a produção escreve com ideias novas. A fila "Semana do Réveillon" é sazonal: o que não sair até 01/01
+> não é usado depois.
+> (4) **Quem Venceria?, pré-históricos PAUSADOS até 11/01/2027 (decisão do dono 29/12 11:20):** o prompt da produção do QV ainda diz
+> "no máximo 1 em 7" e o Caça-falhas cita isso como exemplo: vale a PAUSA (este arquivo vale mais). A fila "Pré-históricos" de
+> topics-hootzip.md ficou marcada PAUSADA (Megalodon x orca e Livyatan ficam para depois de 11/01 e de um novo "sim").
+> (5) **Agendador do GitHub, 3º dia irregular (Revisor 29/12 item 1):** de 29/12 03:00 a 30/12 03:00 o `localize` agendado rodou 3 vezes
+> (em vez de ~48) e o `geladeira-views` 3 (em vez de ~24). Os crons já estão em minutos "fora da hora cheia" (:17/:47 e :41). Segue a
+> regra de conferir e disparar à mão; hoje (quarta) o Insights do QV confere depois do longo qvl02 (16:00) e o Supervisor descreve ao
+> dono a alternativa em "Precisa do dono" (prazo do item 1 de 29/12).
+
 > **DECISÃO DO DONO 29/12/2026 20:44 ("pode seguir", resumo das 20:40):** (1) **Especial da Geladeira de qui 07/01/2027 com título no formato
 > "Quando a vó ..." / "POV: ..."** (o especial de Natal ficou em CTR 1,3%; os longos animados do nicho e os nossos Shorts "Quando..." vão melhor);
 > história continua nova e o título só promete o que o vídeo entrega; o Insights compara o CTR com os especiais anteriores em 24 h e 7 dias.

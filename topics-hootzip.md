@@ -131,6 +131,7 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] Escolha 3 aves brasileiras pra te defender (harpia, ema, seriema...) — feito como qv15, 28/12 12:02 ("qual você levava pro acampamento") — insights 24/12 ("Escolha 10 AVES pra te Defender", 372 mil em 5 dias; "Escolha 10 Animais", 8,3 mi, 13x). Só fatos com fonte (garra da harpia, chute da ema); sem veredito inventado
 - [ ] Por que a onça quase nunca ataca gente? (humano x onça, com dados de ataques registrados e fonte) — insights 24/12 ("Por que a onça-pintada não ataca o ser humano?" 20x, 497 mil). Num dia sem outra onça
 ## Pré-históricos (dono 23/12/2026: aprovado; no máximo 1 em cada 7 episódios; dizer que está extinto e que os números são estimativas de fósseis, com fonte)
+> **PAUSADA até 11/01/2027 (dono, 29/12/2026 11:20):** nenhum pré-histórico novo até lá; depois de 11/01 só com novo "sim" do dono (o Insights relê o qv14 em 03/01). Revisor 30/12.
 - [x] Titanoboa vs sucuri de hoje — qv14, 27/12 18:02 — insights 22/12 (Titanoboa na Amazônia 1,4 mi). Titanoboa: Colômbia, ~60 milhões de anos, ~13 m estimados (Head et al., Nature 2009); final "eles nunca se encontram" + comparação de tamanho
 - [ ] Livyatan vs cachalote de hoje — insights (Livyatan 1,5 mi, 24x). Fósseis do Peru, ~9–10 milhões de anos (Lambert et al., Nature 2010)
 - [ ] Megalodon vs orca — insights 23/12 (Megalodon 1,3 mi, 15x). Tamanho só como faixa de estimativa; nunca afirmar que ainda existe
