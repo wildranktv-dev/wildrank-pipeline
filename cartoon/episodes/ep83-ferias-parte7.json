@@ -105,7 +105,8 @@
    "shot": {
     "cam": "close",
     "on": "ovo",
-    "move": "push"
+    "move": "push",
+    "scene": "fridge"
    },
    "acao": {
     "tipo": "tremer"
@@ -120,7 +121,8 @@
     "on": "ovo",
     "fx": [
      "shake"
-    ]
+    ],
+    "scene": "fridge"
    },
    "acao": {
     "tipo": "pular"
@@ -168,7 +170,8 @@
    "shot": {
     "cam": "close",
     "on": "ovo",
-    "move": "push"
+    "move": "push",
+    "scene": "fridge"
    }
   }
  ]

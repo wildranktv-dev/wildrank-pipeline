@@ -28,11 +28,11 @@
   },
   "neto": {
    "at": "front",
-   "dx": -0.45
+   "dx": -0.35
   },
   "neta": {
-   "at": "r",
-   "dx": 0.55
+   "at": "front",
+   "dx": 0.75
   },
   "vo": {
    "at": "l"
@@ -66,10 +66,6 @@
     "on": "neto",
     "on2": "neta",
     "move": "push"
-   },
-   "acao": {
-    "tipo": "ir_ate",
-    "alvo": "mesa"
    }
   },
   {
@@ -169,9 +165,12 @@
    "tone": "laughs, cheerfully",
    "text": "Relaxa. Eu sou a uva do mês TREZE.",
    "shot": {
-    "cam": "two",
+    "cam": "close",
     "on": "passa",
-    "on2": "neto"
+    "move": "push",
+    "react": {
+     "neto": "sad"
+    }
    }
   }
  ]
