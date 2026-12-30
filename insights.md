@@ -1337,3 +1337,13 @@ com bicho em ação, não com a resposta.
 - **Decisão:** simpatia de Ano Novo (ritual de uma noite) rende menos que a "coisa de vó" do ano inteiro: a "coisa de vó" do dia volta a ser hábito de vó
   que todo neto reconhece (01/01 21:00: a vó culpa a cor da roupa da virada; 02–03/01: a trovoada). Capítulos das 18:00 seguem o "meme primeiro" (parte 5
   confirmou). Previsão nova: lentilha fecha 48 h abaixo de 3 mil.
+
+## 2026-12-30 17:25 — Quem Venceria?: 11ª leitura do Studio (agente de Insights)
+- Números: 63 inscritos (+7); Brasil 32,1% das views de 28 dias (30,1%). qv16 Brasil x África fecha 48 h: 982 views, **59,0%** continuaram (recorde),
+  Brasil 70%. qv15 fecha 48 h: 546 / 56,6%. qv17 802 aos 29 h / 50,4%. qv18 280 aos 23 h / 46,3%. qv19 904 em 5,3 h (~170/h, o começo mais rápido do
+  canal) / 47,0%, e só 7 views na última hora. Longo qvl02: 4 views em 1 h 11; teste A/B das 3 miniaturas iniciado.
+- Aprendizado: o teto de ~1 mil não depende da retenção (47% e 59% param no mesmo lugar) nem da velocidade do 1º lote. Público 99,6% novo, 0% habitual,
+  curtidas ~1–1,5% das views. No nicho, o que estoura promete UMA resposta escondida ("O único animal que faz a onça fugir (não é o maior)", 2 mi, 75x).
+- **Decisão:** 1 roteiro de amanhã com pergunta/título de "resposta única escondida" (fila "Insights 30/12"); duração 45–48 s nos 2 próximos; temas
+  "Em alta" novos (onça-parda e seus 40 nomes; tubarão que foge da tempestade); nenhuma coral nova por 7 dias (o qv20 de hoje já pega o "cobra-coral"
+  em alta no Trends). Ao dono: "Brasil contra o mundo" como teste semanal de 3 segundas (recomendado).

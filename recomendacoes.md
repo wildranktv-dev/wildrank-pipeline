@@ -76,56 +76,58 @@ Teste de miniaturas ainda sem vencedora.
   Moderna" (quarta 21:00), longo semanal (hoje quinta 16:00), ponte Shorts -> longo, miniatura em teste.
 
 
-## Quem Venceria? — leitura do Studio 29/12/2026, 17:20 (10ª leitura, agente de Insights)
-Canal: **56 inscritos** (52 ontem). 28 dias (01–28/12): 39,6 mil views, 204,6 h, +51 inscritos; 48 h 2.181 views; público mensal 15,1 mil. Shorts:
-"continuaram a ver" 42,6% no canal todo (puxado pelos antigos); feed 93,5%, pesquisa 4,6%. **Brasil = 30,1%** das views de 28 dias (28,6% ontem);
-99,7% visitantes novos; 25–44 anos = 55%; 69% masculino; telemóvel 58,5%, TV 26%. "Canais que o seu público vê": ainda sem dados.
-| Episódio | Formato / Zeca | Idade | Views | Continuaram a ver | De onde vêm | Inscritos | Leitura |
+## Quem Venceria? — leitura do Studio 30/12/2026, 17:25 (11ª leitura, agente de Insights)
+Canal: **63 inscritos** (56 ontem). 28 dias (02–29/12): 40,6 mil views, 209,4 h, +56 inscritos; 48 h 3.233 views; público mensal 15,4 mil.
+**Brasil = 32,1%** das views de 28 dias (30,1% ontem); 99,6% visitantes novos e 0% habituais; os inscritos fazem só 7,5% das horas.
+| Episódio | Formato / Zeca | Idade | Views | Continuaram a ver | Brasil | Inscritos | Leitura |
 |---|---|---|---|---|---|---|---|
-| qv13 Onça vs queixadas | duelo | **48 h fechado** | **1.166** | 56,6% | feed 91% | +2 | no teto de ~1,2 mil |
-| qv14 Titanoboa vs sucuri | pré-histórico | **48 h fechado** | **93** | 52,4% | **pesquisa 81%**, feed 10% | 0 | o feed não testou; pausa aprovada |
-| qv15 Acampar: harpia, ema ou seriema | "Quem você escolheria?" | 29 h | 475 | 56,6% | feed 95% | 0 | parou cedo (~15/h) |
-| qv16 Brasil x África | "Brasil contra o mundo" | 23 h | 928 | **58,9%** (recorde) | feed 97% | +1 | melhor começo; Brasil 64%, **Portugal 18%**; já parado (0 na última hora) |
-| qv17 Quem faz a orca largar a foca? | "qual é o bicho?" / sabe-o-fato | 5 h | 413 (77 na última hora) | 48,4% (71% vista em média) | feed 95% | +2 | abaixo da meta no 1º segundo; quem fica, vê quase tudo |
-| Longo qvl01 (8:05) | — | 3 dias | 10 | — | navegação 80% | 0 | 41 impressões, CTR 9,8%, 5:38 de média; teste A/B "em execução", sem vencedora |
-**Leitura:** 4 Shorts seguidos acima ou perto da meta de 55% (qv13, qv15, qv16; qv14 52%): a abertura com bicho em ação resolveu o 1º segundo. O teto,
-porém, continua: nenhum Short do canal novo passou de ~1,3 mil (leão x gorila), e os novos param no 1º dia (qv16: 928 em 23 h e 0 na última hora).
-Retenção boa sozinha não está fazendo o feed ampliar. Na Investigação, o que estoura no nosso nicho em português são títulos CURTOS com 1 bicho e 1
-número absurdo ("O cachalote mergulha 2 KM atrás de lula-gigante" 2,3 mi; "Essa foca COMEU 5 tubarões em 2 horas" 3,1 mi; "O tubarão tem um DENTISTA
-dentro da boca" 1,3 mi, a mesma premissa do nosso qv19 de amanhã). Os nossos títulos têm 60–85 caracteres e duas ideias.
-### Aplicar já (produção de 30/12 em diante; dentro das regras atuais)
-1. **(NOVO 29/12) Teste "título curto": nos 2 próximos roteiros novos, título de até 55 caracteres antes do " #shorts", com o bicho nas 3 primeiras
-   palavras e UM número real do episódio** (ex. de forma, não de texto: "<bicho> + <número que surpreende>"). Nada de duas frases nem de "Mito ou
-   verdade?" no fim. Continua valendo TÍTULOS E FORMATO (estrutura diferente do anterior; honestidade). Marcar `exp: titulo-curto` em topics-hootzip.md [aplicado em 30/12: qv25 "A sucuri chega a 227 kg e não é a mais comprida" (47 caracteres) e qv26 "Mero: o peixe de até 360 kg que faz BUM no mar" (46); leitura de 48 h em 04/01];
-   o Insights compara views em 48 h com a mediana de qv15–qv24. Título já agendado NÃO muda (o localize acha o vídeo pelo título exato).
-2. **(NOVO 29/12) Usar 1 tema "Em alta" por dia** (topics-hootzip.md "## Em alta", escrito hoje pela 1ª vez): fogos/Réveillon → "o ouvido mais fino do
-   mundo" (mariposa-da-cera); "píton" em alta → píton-reticulada x sucuri-verde (comprimento x peso); tempestade geomagnética → tartaruga-cabeçuda e o
-   mapa magnético (Nature 2025). A produção de 30/12 faz os Shorts de sáb 02/01: o mais natural é o da píton ou o da tartaruga (o Réveillon já passou em 02/01;
-   o da audição serve sem falar de fogos). Se não usar nenhum, dizer no relatório por quê. [aplicado em 30/12: qv25, píton x sucuri como "mito ou verdade"]
-3. **(NOVO 29/12) Fila "Insights 29/12" em topics-hootzip.md:** "Por que a coruja leva cobra viva para o ninho?" (o próprio Corujão como assunto; 16x na
-   Investigação) e "O mero, o peixe brasileiro do tamanho de um carro" (73x e 56x). Os dois são bicho de um só e cabem no "curiosidade de um bicho só". [mero aplicado em 30/12: qv26; a coruja fica para a próxima]
-4. **(NOVO 29/12) "qual é o bicho?" com pergunta escrita na abertura ficou abaixo da meta no 1º segundo (qv17: 48,4%, contra 56–59% dos 3 anteriores),
-   apesar de 71% vista em média.** Nos próximos "qual é o bicho?", a 1ª imagem é o bicho FAZENDO algo estranho (som, movimento) e a pergunta vem na 2ª
-   fala, não um cartão de texto grande no 1º quadro. Ler de novo com 48 h (31/12); se o qv20 e o qv22 (também "qual é o bicho?") ficarem abaixo de 50%,
-   este formato cai para 1 em 6.
-5. **Continua (27–28/12): 1ª fala com o bicho agindo** [aplicado em 28–29/12: qv21–qv24]. **"Você sabe diferenciar?"** [aplicado em 28/12: qv20]. **"Por
-   que" de um bicho só** [aplicado em 29/12: qv23]. **Pré-histórico parado até 11/01** (decisão do dono).
-6. **Longo qvl02 (quarta 30/12 16:00):** o Insights de quarta (a) confere o `localize` depois das 16:00 (Revisor 29/12 item 1), (b) sobe o "Testar e
-   comparar" se a tarefa do longo não deixou rodando e (c) troca o "Vídeo relacionado" dos Shorts publicados depois das 16:00 para o qvl02. Hoje o
-   qvl01 ficou como relacionado também no qv16 e no qv17 (antes: qv13–qv15).
+| qv15 Acampar: harpia, ema ou seriema | "Quem você escolheria?" | **48 h fechado** | **546** | 56,6% | — | 0 | fraco, apesar da retenção |
+| qv16 Brasil x África | "Brasil contra o mundo" | **48 h fechado** | **982** | **59,0%** (recorde) | **70%** | +2 | melhor retenção e o mais brasileiro; volume na média |
+| qv17 Quem faz a orca largar a foca? | "qual é o bicho?" / sabe-o-fato | 29 h | 802 | 50,4% (48,4% ontem) | 88% | +3 | parou perto de 800 |
+| qv18 Capivara 5 min sem respirar | mito ou verdade | 23 h | 280 | 46,3% | 67% | +2 | fraco; o "mito ou verdade" espera o qv25 (regra da produção) |
+| qv19 Peixinho que limpa tubarão | curiosidade de um bicho só | 5,3 h | **904** (7 na última hora) | 47,0% | — | +3 | começo mais rápido do canal (~170/h) e parou no mesmo teto |
+| Longo qvl02 Torneio (9:03) | especial novo | 1 h 11 | 4 | — | — | — | teste A/B das 3 miniaturas iniciado hoje |
+**Leitura:** o teto de ~1 mil continua, e agora com retenção baixa e alta: o qv19 (47%) fez 900 em 5 h e parou; o qv16 (59%) fez 982 em 48 h e
+parou. A velocidade do 1º lote e o "continuaram a ver" não estão decidindo a 2ª onda. O que os 5 últimos têm em comum: público 99,6% novo, quase ninguém
+volta, curtidas em ~1–1,5% das views. Na Investigação, os que estouram no nicho em português prometem UMA resposta escondida ("O Único Animal Que Faz a
+ONÇA Fugir (Não É o Maior)", 2 mi, 75x num canal de 10 mil; "Os únicos 3 animais que fazem as orcas fugirem", 265 mil) e "você sabe diferenciar?"
+("Cobra-papagaio: uma é inofensiva e a outra é mortal", >100x). No Trends, "cobra-coral" está em alta agora: o qv20 de hoje 18:02 pega a onda.
+### Aplicar já (produção de 31/12 em diante; dentro das regras atuais)
+1. **(NOVO 30/12) Título e pergunta de "resposta única escondida":** em 1 dos 2 roteiros de amanhã, a pergunta de curiosidade e o título prometem UMA
+   resposta que só aparece no fim, com um "e não é o que você pensa" honesto quando for verdade (ex. de forma: "o único bicho que faz <X> mudar de
+   caminho"). Fila "Insights 30/12" em topics-hootzip.md. Só com fato e fonte; nunca repetir premissa do qv13 (queixadas) nem do qv17 (orca).
+   Continua o `exp: titulo-curto` (não precisa ser curto este; o teste de título curto é lido em 04/01 com qv25/qv26).
+2. **(NOVO 30/12) Duração no começo da faixa: 45–48 s nos 2 próximos roteiros** (a regra é 45–55 s; os últimos ficaram em 52–55 s, exceto qv19/qv20
+   com 47–48 s). Objetivo: subir a % vista e o replay do loop. Cortar fala de reação, nunca o fato com fonte. Se sair 44 ou 49 s, não refazer voz.
+3. **(NOVO 30/12) 1 tema "Em alta" por dia** (topics-hootzip.md "## Em alta"): novos de hoje = onça-parda e os mais de 40 nomes (Guinness) e o tubarão
+   que foge da tempestade (Journal of Fish Biology 2003); a coral já sai hoje no qv20, então **nenhuma coral nova por 7 dias**. Os de 29/12 (audição,
+   tartaruga magnética) ainda valem até 01/01.
+4. **(NOVO 30/12) Pedido ao público que dá curtida sem isca:** na fala final dos episódios SEM fala ao público, nada muda; nos que têm (máx. 1 em 3), a
+   pergunta é uma escolha com motivo ligada ao fato do episódio, como manda o bloco SEM FÓRMULA item 5. Nada de "curte se...".
+5. **Continua (29/12):** `exp: titulo-curto` [aplicado em 30/12: qv25/qv26]; fila "Insights 29/12" [mero aplicado em 30/12; a coruja que leva cobra
+   ao ninho segue na fila]; "qual é o bicho?" abre com o bicho agindo, pergunta só na 2ª fala (qv17 subiu de 48,4% para 50,4%, ainda abaixo de 55%:
+   ler qv20/qv22 em 48 h; se os dois ficarem abaixo de 50%, o formato cai para 1 em 6). "Mito ou verdade" espera a leitura do qv25 (04/01), porque o
+   qv18 vai fechar 48 h abaixo de 600.
+6. **Longo qvl02:** feito hoje o teste A/B (passo 3b). O "Vídeo relacionado" = qvl02 entra no qv20 (hoje 18:02) e nos próximos Shorts: fica para o
+   Insights de 31/12 (o qv20 ainda não estava no ar às 17:25). Os Shorts publicados ANTES das 16:00 continuam com o qvl01.
 7. **Continuam de 26–27/12:** título-mistério (máx. 1 em 3); bicho nas primeiras palavras do título; final que volta ao começo; horários 12:02 e 18:02 sem mexer.
 #### Continuam valendo (de 22–25/12)
 - Abertura por bicho em ação em todos os episódios; susto em 1 de cada 2, alternado. Prioridade a bicho brasileiro e ao mar com a orca.
 - Gorila liberado, dentro de 1 par terrestre estrangeiro em 4. Duelo de 45–55 s (a duração manda).
 - Onça no máximo 1 por dia e nunca em 2 seguidos; nunca onça x pitbull/cachorro. Fala ao público (inclui "escolhe-o-publico") no máximo 1 em 3.
-  Fórmula "A vs B: quem venceria?" no máximo 1 em 4.
+  Fórmula "A vs B: quem venceria?" no máximo 1 em 4. Pré-histórico parado até 11/01 (decisão do dono).
 ### Previsões registradas
-- Fechadas hoje: qv14 não passa de 300 em 48 h → **acertou** (93). qv13 fecha 48 h acima de 55% e de 1,25 mil → **errou no volume** (1.166; 56,6% ok).
-- Abertas: "Brasil contra o mundo" (qv16) fica acima de 50% (ler 30/12; hoje 58,9%). qv17 ou qv18 passa de 1,25 mil e de 55% (31/12; qv17 em risco no 1º segundo).
-  CTR ≥ 4% no qvl02 (02/01). Novas: o 1º `exp: titulo-curto` passa da mediana de qv15–qv24 em 48 h (ler na data + 2); Brasil passa de 35% das views de 28
-  dias até 05/01.
+- Fechadas hoje: "Brasil contra o mundo" (qv16) fica acima de 50% → **acertou** (59,0% com 48 h).
+- A caminho de errar: qv17 ou qv18 passa de 1,25 mil e de 55% (31/12): qv17 802 / 50,4%, qv18 280 / 46,3%.
+- Abertas: CTR ≥ 4% no qvl02 (02/01); o 1º `exp: titulo-curto` (qv25/qv26) passa da mediana de qv15–qv24 em 48 h (04/01); Brasil passa de 35% até 05/01.
+  Novas: o qv20 (coral, em alta no Trends) tem a maior parte de "Pesquisa do YouTube" dos Shorts do canal novo fora o qv14 (ler 01/01); o qvl02 passa
+  de 50 views em 48 h (01/01).
 ### Para o dono decidir
-(vazio; a pergunta "Brasil contra o mundo vira série semanal?" vem amanhã, 30/12, com as 48 h do qv16, como decidido em 21/12)
+1. **(30/12) "Brasil contra o mundo" vira série semanal?** Evidência: o qv16 fechou 48 h com 982 views (perto da mediana de ~1 mil dos duelos), mas com
+   a MELHOR retenção do canal (59,0% continuaram a ver) e o público MAIS brasileiro (70% das views do Brasil, contra 32% no canal). **Recomendo: sim, como
+   teste de 3 semanas, toda segunda às 18:02 (04, 11 e 18/01), dentro dos 2 Shorts por dia**, com outro continente a cada vez e o título sem contar o
+   placar (regra SEM FÓRMULA); a revisão semanal lê cada um em 48 h e para o teste se 2 ficarem abaixo de 800 views. Se você não responder, nada fixo:
+   o formato continua só como um dos formatos que se alternam, sem dia certo.
 ### Aprovados pelo dono (29/12/2026 11:20, "pode seguir com as recomendações")
 - Fila de bichos pré-históricos PAUSADA até 11/01/2027 (nenhum pré-histórico novo). O agente de Insights relê o qv14 (Titanoboa) aos 7 dias (03/01): se crescer pela pesquisa, propõe a volta no "Para o dono decidir".
 ### Aprovados pelo dono (25/12/2026 23:41, "pode seguir com as recomendações")

@@ -1,4 +1,16 @@
 ## Em alta (temas do dia, regra do dono de 29/12/2026; o Insights do canal escreve, a produção usa 1 por dia; tema com mais de 3 dias sai)
+- **30/12 — "cobra-coral" em alta AGORA (Google Trends Brasil, 7 dias, categoria Animais: 10 mil+, +1.000%, "ativa", alto interesse em Santa Catarina):**
+  o nosso qv20 (coral verdadeira x falsa, "qual é a venenosa?") sai hoje 18:02 e já cobre o tema. **Não fazer outra coral nos próximos 7 dias**
+  (repetição). Aproveitar de outro jeito: ler o qv20 em 48 h (01/01) e ver se a parte de "Pesquisa do YouTube" sobe; se subir, o próximo "você sabe
+  diferenciar?" é outro par brasileiro parecido (ex.: jararaca x cobra-cipó, com fonte do Instituto Butantan), sempre com a mensagem "viu, se afasta".
+- **30/12 — "onça-parda" em alta (Google Trends Brasil, 7 dias, categoria Animais, 1 mil+, notícia do G1):** "O bicho com mais nomes do mundo mora no
+  Brasil" — a onça-parda (suçuarana, puma, leão-baio...) tem o recorde de animal com mais nomes em inglês, mais de 40 (Guinness World Records) e salta
+  até ~4,5 m de altura (National Wildlife Federation). Formato curiosidade de um bicho só ou "qual é o bicho?" (o Zeca lista os nomes, o Corujão acha que
+  são bichos diferentes: "erra-o-corujao"). Não citar a notícia; nada de ataque. Não é a onça-pintada (a regra "onça 1 por dia" vale para as duas).
+- **30/12 — "alerta extremo de tempestade" em alta (Google Trends Brasil 24 h, 20 mil+, Defesa Civil):** "O tubarão que foge da tempestade antes dela
+  chegar" — tubarões-galha-preta jovens saíram do berçário horas antes de uma tempestade tropical, sentindo a queda de pressão da água (Heupel, Simpfendorfer
+  e Hueter, Journal of Fish Biology 2003). Formato "qual é o bicho?" (quem percebe a tempestade primeiro?) ou mito ou verdade. Sem citar o alerta nem
+  estragos; só o fato do bicho. **Conferir a fonte antes de pagar voz.**
 - **29/12 — Réveillon e fogos (assunto do dia no Brasil, 31/12):** "Qual bicho tem o ouvido mais fino do mundo?" — a mariposa-da-cera ouve até
   ~300 kHz; a gente ouve até ~20 kHz (Moir et al., Biology Letters 2013); cão até ~45 kHz (Heffner, Behavioral Neuroscience 1983). Formato curiosidade
   de um bicho só ou "qual é o bicho?" (silhueta). Só audição: nada de bicho sofrendo com fogos na tela. Fonte do tema: data do calendário.
@@ -116,6 +128,14 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
 - [x] qv24 Boto vs piranhas ("O boto-cor-de-rosa nadou direto pro cardume de piranhas") — sex 01/01/2027 18:02 (formato duelo; Zeca: sem-aposta, chuta "pra atacar junto" e descobre o contrário; curiosidade: por que a piranha anda sempre em bando?, resposta na penúltima fala = o bando é escudo; abre: susto, o cardume vira bola quando o bico do boto aparece; fatos: piranha-preta morde com +30x o peso (Grubich et al. 2012), boto até ~2,4 m/~200 kg e pescoço que dobra 90° (National Geographic), 43+ espécies de peixe com piranhas entre as preferidas (Animal Diversity Web), grupo menor = respiração mais rápida (Queiroz e Magurran 2005); nada gráfico, a mordida é numa semente; final: reviravolta (a fera é a presa) + loop "MAIS junto"; desenhos novos: piranha e boto (sheet18); sem lanche, sem fala ao público; exp: sem-formula)
 - [x] qv25 Sucuri não é a mais comprida ("A sucuri chega a 227 kg e não é a mais comprida") — sáb 02/01/2027 12:02 (Metricool 494065927; formato "mito ou verdade"; Zeca: aposta-ganha, aposta em "meio mito, meio verdade" e acerta, o Corujão se surpreende; curiosidade: a sucuri é a maior cobra do mundo?, resposta no fim = mais pesada sim, mais comprida não; abre: provocação em ação, a píton-reticulada se estica na fita métrica com a pergunta grande; fatos: 227 kg (sucuri mais pesada registrada) e reticulada acima de 6,25 m com frequência (Natural History Museum), olhos/narinas no alto (Smithsonian), Ásia x América do Sul; gag nova: a balança pede socorro; final: veredito dividido + loop invertido "encosta na BALANÇA"; tema "Em alta" de 29/12 (píton); desenho novo: píton-reticulada (dourada) em design_duel.py; 53,7 s; sem onça, sem lanche, sem fala ao público; exp: sem-formula, titulo-curto, em-alta)
 - [x] qv26 Mero, o peixe que faz BUM ("Mero: o peixe de até 360 kg que faz BUM no mar") — sáb 02/01/2027 18:02 (Metricool 494066313; formato curiosidade de um bicho só; Zeca: sabe-o-fato, segura a resposta e o Corujão fica impaciente; curiosidade: como um peixe faz BUM e pra quê?, resposta no fim = bexiga natatória apertada pelos músculos, um aviso; abre: som + ameaça na porta da toca, anéis de som atravessam a tela; fatos: ~2,5 m e ~363 kg, engole crustáceos inteiros, som de aviso que viaja longe (Florida Museum), pico ~60 Hz (Florida Atlantic University), 30+ anos e quase todo o litoral do Brasil (NOAA); nada gráfico; final: som explicado + loop "sai da minha toca"; desenho novo: mero (garoupa recolorida, anéis de som); 52,8 s; sem onça, sem lanche, sem fala ao público; exp: sem-formula, titulo-curto)
+## Insights 30/12 (Investigação do Studio, "Valores atípicos no meu nicho"; só a premissa, nunca a piada nem o título)
+- [ ] "O único bicho que faz <predador> mudar de caminho (e não é o maior)" — insights 30/12: "O Único Animal Que Faz a ONÇA Fugir (Não É o Maior)",
+  2 mi de views, 75x num canal de 10 mil inscritos; "OS ÚNICOS 3 ANIMAIS QUE FAZEM AS ORCAS FUGIREM", 265 mil, 29x. É a nossa pergunta de curiosidade
+  em forma de título: UMA resposta, escondida até o fim. Para nós, com fato nosso e fonte, sem repetir o qv13 (queixadas) nem o qv17 (orca):
+  ex. "o bicho pequeno que faz o jacaré desviar" ou "o peixe que tubarão evita". Achar o fato antes de escrever; se não houver fonte boa, não fazer.
+- [ ] Ler o qv20 (coral, "você sabe diferenciar?") em 48 h: na Investigação, "Cobra-papagaio: uma é inofensiva e a outra é mortal. Você sabe
+  diferenciar?" passou de 100x (125 mil num canal de 9,6 mil). Se o qv20 for bem, o "você sabe diferenciar?" vira 1 em 5 com pares brasileiros.
+
 ## Insights 29/12 (Investigação do Studio; só a premissa, nunca a piada)
 - [ ] Por que a coruja leva cobra viva para o ninho? — insights 29/12 ("PORQUE corujas jogam cobras nos filhotes?" 16x). O próprio Corujão é o assunto:
   a corujinha-do-mato (Megascops asio) leva cobras-cegas vivas ao ninho, elas comem as larvas e os filhotes crescem mais (Gehlbach e Baldridge,
