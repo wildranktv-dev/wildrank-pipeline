@@ -105,12 +105,9 @@
    "tone": "sweetly, mischievously",
    "text": "Setembro é aniversário da vó. Tem BOLO.",
    "shot": {
-    "cam": "medium",
-    "on": "vo"
-   },
-   "acao": {
-    "tipo": "entrar",
-    "de": "esquerda"
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
    }
   },
   {
