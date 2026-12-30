@@ -1328,3 +1328,12 @@ com bicho em ação, não com a resposta.
 - **Decisão:** aplicar o `exp: titulo-curto` nos dois de 02/01 (qv25 47 caracteres, qv26 46, bicho nas primeiras palavras e um número real) e o 1º tema
   "Em alta" (píton). O qv25 é "mito ou verdade", o mesmo formato do qv18: se o qv18 fechar 48 h abaixo de 600, o próximo "mito ou verdade" só depois da
   leitura do qv25 (04/01). Comparar qv25/qv26 em 48 h com a mediana de qv15–qv24.
+
+## 2026-12-30 — Geladeira da Vó (Insights, 11ª leitura do Studio, 17:00)
+- Números: 332 inscritos (+15 em 24 h, metade do ritmo); 48 h do canal 19.982 (30.408 ontem). Férias parte 5 (garrafa de refri escondida pro Ano Novo)
+  5,3 mil em 23 h e **75,4%**, o melhor capítulo desde a parte 1 e ainda subindo. Peru 5,26 mil em 29 h / 72% (3,8 mil já nas primeiras 4,7 h, depois quase
+  parou). Lentilha (simpatia, 12:00) 1,08 mil em 5 h / 67,3%. Romã (simpatia, saiu 15:00 por erro de cota) 717 em 2 h / **56,2%**. Especial de Natal: 152
+  views, CTR 1,4%, impressões paradas em 6,4 mil.
+- **Decisão:** simpatia de Ano Novo (ritual de uma noite) rende menos que a "coisa de vó" do ano inteiro: a "coisa de vó" do dia volta a ser hábito de vó
+  que todo neto reconhece (01/01 21:00: a vó culpa a cor da roupa da virada; 02–03/01: a trovoada). Capítulos das 18:00 seguem o "meme primeiro" (parte 5
+  confirmou). Previsão nova: lentilha fecha 48 h abaixo de 3 mil.
