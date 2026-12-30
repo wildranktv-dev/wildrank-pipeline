@@ -5,6 +5,15 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **DECISÃO DO DONO 29/12/2026 20:44 ("pode seguir", resumo das 20:40):** (1) **Especial da Geladeira de qui 07/01/2027 com título no formato
+> "Quando a vó ..." / "POV: ..."** (o especial de Natal ficou em CTR 1,3%; os longos animados do nicho e os nossos Shorts "Quando..." vão melhor);
+> história continua nova e o título só promete o que o vídeo entrega; o Insights compara o CTR com os especiais anteriores em 24 h e 7 dias.
+> (2) **Geladeira: 1 "coisa de vó" forte por dia** (situação que toda família reconhece: pote de sorvete com feijão, áudio de 5 minutos, sobra
+> que volta todo almoço) no horário das 12:00 ou das 21:00, com prioridade sobre os outros avulsos; sem mexer no arco das 18:00, na série de
+> quarta 21:00, no Ano Novo (29/12 a 01/01 a "coisa de vó" é de virada) nem na regra de "detalhes" sem repetir; o Insights mede contra a mediana em 48 h.
+> (3) **Prompt da tarefa "Geladeira — vídeo longo semanal"** ganha "o CLAUDE.md vale mais que este prompt", a leitura das regras da semana
+> em topics-geladeira.md "Vídeo longo semanal" e o formato de título do item 1 (se a troca do prompt não tiver entrado, vale ESTE bloco).
+
 > **RESPOSTAS AOS COMENTÁRIOS, AUTOMÁTICAS (dono, 29/12/2026 19:58: "interagir com as pessoas que comentaram [...] em ambos os canais,
 > respondendo com o próprio canal [...] realize perguntas, peça sugestão de novos vídeos" e "Não precisa me mostrar, quero que seja algo
 > automático"):** a tarefa "Comentários — responder nos dois canais" (2x por dia, no Chrome do dono) responde TODO comentário real do

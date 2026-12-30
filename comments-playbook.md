@@ -49,6 +49,12 @@ Quem faz: a tarefa "Comentários — responder nos dois canais" (2x por dia). Es
 - Qualquer resposta NOSSA já publicada com travessão ou traço: a próxima execução corrige (QV: `reply_comments.py` edita pela API;
   Geladeira: no Studio, menu ⋮ da resposta > Editar).
 
+## CORREÇÃO PENDENTE (prioridade da próxima execução com Chrome)
+comments/edits.json lista as respostas da Geladeira publicadas em 29/12 com travessão (status "edit-pending"). No Studio da Geladeira >
+Comentários > aba "Respondidos"/todos, ache cada uma (autor + vídeo), menu ⋮ da NOSSA resposta > Editar, troque o texto por "new", salve,
+confira e marque "done". Nunca apague a resposta. Quando todas estiverem "done", rode o comments.yml e confirme que a coluna
+channel_reply_text não tem "—", "–" nem " - ".
+
 ## Registro
 - comments/replies.json: fila das respostas ({channel, comment_id, video_id, author, comment, text, status}). QV sai pela API
   (workflow reply-comments); Geladeira, no Studio do dono (Conteúdo > Comentários, com o canal Geladeira selecionado), marcando "done".

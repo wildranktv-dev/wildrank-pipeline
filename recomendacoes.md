@@ -60,12 +60,11 @@ nada de copiar.
   500 inscritos até 06/01. Novas: peru de hoje passa de 8 mil e fica acima de 68% em 48 h (31/12); especial de Ano Novo CTR ≥ 2% nas primeiras
   48 h (02/01).
 ### Para o dono decidir
-1. **Próximo especial (quinta 07/01/2027): título no formato que o nicho busca ("POV: ..." / "Quando você/a vó ...") em vez de "Nome: frase".**
-   Evidência: o especial de Natal ("A Ceia da Vó: o peru sumiu...") ficou em CTR 1,3% e parou em 6,4 mil impressões; na Investigação, os longos
-   animados que estouram no nicho usam "POV:/Quando..." sobre uma situação de casa (um deles 332 mil views, >100x o canal). Os nossos Shorts com
-   "Quando..." também foram dos maiores (ventilador 17,9 mil, sacola 10,6 mil). Recomendação: **sim**, testar no especial de 07/01 (sem mudar
-   a história nova nem as regras de honestidade) e comparar o CTR com os dois especiais anteriores. Sem resposta: o próximo especial segue o
-   formato atual ("Nome do episódio: frase") e o agente volta a perguntar com o CTR do especial de Ano Novo (02/01).
+(vazio)
+### Aprovados pelo dono (29/12/2026 20:44, "pode seguir")
+- Especial de 07/01 com título "Quando a vó ..." / "POV: ..." (teste de CTR contra os especiais anteriores).
+- 1 "coisa de vó" forte por dia às 12:00 ou 21:00, com prioridade sobre os outros avulsos (arco, quarta e Ano Novo intactos).
+- Prompt do longo semanal: CLAUDE.md vale mais, regras da semana em topics-geladeira.md, formato de título acima.
 ### Aprovados pelo dono
 - 29/12 16:34: Kiki liberada nas histórias (máx. 1 Short a cada 2–3 dias; nunca as frases de exemplo do dono). 29/12 12:05: temas "Em alta"
   todo dia (este agente escreve 2–3 em topics-geladeira.md; a produção usa 1 por dia).
