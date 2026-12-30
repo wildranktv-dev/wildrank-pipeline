@@ -535,3 +535,7 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
   desde 28/12.
 - Adotar: a "simpatia de vó" de Ano Novo como situação humana reconhecível (lentilha, sete ondas, subir na cadeira, joelho que prevê chuva),
   sempre com a família em cena. Evitar: piada genérica de "caos do dia a dia" sem a vó, qualquer marca, copiar quadro de outro canal.
+
+## 2026-12-30 (Geladeira, produção)
+- Busca rápida (animação curta de vó e réveillon, Brasil): de novo só momentos reais de avós e listas genéricas de vídeos de IA de fim de ano; nada novo de microdrama ou objeto falante desde 28/12.
+- Adotar: verdades da virada que toda família vive (a vó que "só tá descansando o olho" antes da meia-noite, as 12 uvas, "o que faz no dia 1º faz o ano todo"), com gente no 1º quadro. Evitar: contagem regressiva (é do nosso especial), fogos com bicho, qualquer marca, copiar quadro de outro canal.

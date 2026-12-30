@@ -29,10 +29,10 @@ nada de copiar.
    ficou em 50,3%, a pior da semana; a parte 1 (malas sumidas) fez 75%. As partes com 59% ou menos abrem com uma situação que só existe no arco
    (ordem da vó, ronco, prato); as de 75% abrem com algo que toda família reconhece. Para 7 e 8: a 1ª fala é a "coisa de vó" da virada que
    qualquer neto reconhece, dita com prazo, e o arco só aparece no fim do título. Se o capítulo já está pronto, deixar como está (não pagar voz
-   duas vezes) e aplicar no próximo.
+   duas vezes) e aplicar no próximo. [aplicado em 30/12: ep83 Férias 7 abre com o meme "tô só descansando o olho" e o prazo da virada; arco só no fim do título]
 2. **(NOVO 29/12) Sobra da ceia e celular/grupo da família seguem fortes:** peru de hoje 71,2% e 3,8 mil em 4,7 h; áudio 75,5%. Para os avulsos
    de 31/12–01/01, preferir a premissa "Em alta" do pavê (sobra da ceia, sem repetir o peru) ou a do bilhete do bolão (topics-geladeira.md
-   "Em alta"), uma por dia (regra TEMAS EM ALTA).
+   "Em alta"), uma por dia (regra TEMAS EM ALTA). [30/12: o 31/12 já tem um tema Em alta (ep81, onda de calor, pedido do dono). Para 01/01 nenhum coube: o pavê repetiria o ep63 (último pedaço de pavê, 25/12) e a sobra que volta (ep75); o bilhete do bolão repete a estrutura do ep77 (a vó esconde e esquece) e no dia 1º puxaria para resultado de loteria; a tempestade do sol é para 02–03/01. Ficam para a produção de 31/12 (01/01 21:00 e 02/01).]
 3. **(NOVO 29/12) Especial de Ano Novo, 1ª hora no ar:** o agente de Insights de 31/12 sobe o teste das 3 miniaturas, põe o idioma pt-BR (vídeo e
    título/descrição) e confere "Em execução". O especial de Natal mostrou que as impressões param em ~2 dias com CTR 1,3%: se o de Ano Novo
    ficar abaixo de 2% de CTR nas primeiras 24 h, o agente anota para o dono (título "POV:/Quando..." no próximo especial, ver item 5 de "Para o dono").

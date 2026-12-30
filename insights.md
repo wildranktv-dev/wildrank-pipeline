@@ -1245,6 +1245,20 @@ com bicho em ação, não com a resposta.
   simpatias de virada (sete ondas sem praia no celular x subir na cadeira), o neto cobrando as duas vós na 1ª fala e a situação antes do
   nome da série no título. Nenhum usa relógio/hora certa (reservado ao especial) nem os detalhes dos Shorts de 28–29/12.
 
+## Geladeira da Vó — 2026-12-30 (produção: ep83–85 para 31/12 18:00/21:00 e 01/01 12:00)
+- Números (geladeira_velocity ~04:40; Metricool YTEV01): inscritos 302 -> **327** (+25). Peru que volta (12:00 de 29/12) 4.862 em 16,5 h;
+  Férias 5 (garrafa) 3.566 em 10,7 h, o melhor começo de capítulo desde a parte 1; áudio de 5 minutos 7.075 em 40,6 h (índice 24 h 4,75);
+  Férias 4 1.912 (1,21); camiseta branca 1.265 em 31,6 h (0,76). **O 21:00 de 29/12 (romã) NÃO saiu:** ERROR no Metricool ("Video Uploads
+  per day", cota do projeto do Metricool no YouTube). Reagendado hoje 30/12 15:00.
+- **`exp: disputa-as-21` FECHADO (ep74 camiseta):** 0,76 em 24 h, abaixo dos avulsos das 12:00 (4,75–8,71) e igual às 21:00 anteriores
+  (tomada 0,89, flores 1,09). Dois netos disputando um objeto às 21:00 não muda o horário; o que muda é a "coisa de vó" (vale o 29/12).
+- Terço de cima x de baixo: em cima = pote de feijão, áudio de 5 minutos, peru que volta (todos 12:00, meme de vó); em baixo = camiseta, ronco,
+  uva-passa. Capítulo forte quando a 1ª fala é uma verdade de casa (Férias 5: a garrafa de refri com água; Férias 1: as malas).
+- **Decisão:** (1) Férias 7 abre com o meme "Tô só descansando o olho" (a vó que cochila no sofá antes da meia-noite) com o prazo da virada,
+  arco só no fim do título; (2) 21:00 = 12 uvas, divididas pelos meses do ano (sem contagem, reservada ao especial); (3) 01/01 12:00 = a
+  "coisa de vó" do dia: "o que faz no dia 1º faz o ano todo" (a faxina que a vó impõe), no horário que mais rende. Em alta: o 31/12 já tem
+  a onda de calor (ep81); para 01/01 nenhum coube (pavê repete ep63, bolão repete a estrutura do ep77). Próxima leitura: Férias 5 e romã em 48 h.
+
 ## 2026-12-28 — Quem Venceria? (produção)
 - hootzip_velocity (09:28 de 28/12): qv13 queixadas **1.123 em 21 h (52,6/h)**, o melhor ritmo dos Shorts em português até aqui (e 56,7% "continuaram
   a ver" no Studio de ontem); qv12 orca x cachalote fechou ~24 h com 923 e está em 1.014 (39 h); qv11 sucuri x jacaré **parou em 1.044** de 24 h a 45 h
