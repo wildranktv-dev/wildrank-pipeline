@@ -40,3 +40,17 @@
 **Observações técnicas:** (1) a lista de comentários do Studio é virtualizada e não carrega os vídeos mais antigos rolando; o filtro "Pesquisar" (busca por descrição) achou os de vídeos antigos. (2) A página studio.youtube.com/video/<id>/comments abriu com o canal Quem Venceria? ativo (avatar errado): não mexi em nada lá; usar sempre /channel/UC0yBf_m6h0EnOBoijVSM2Lg/comments/inbox.
 
 **Precisa do dono:** nada.
+
+## Execução 23:36 (horário de Brasília, tarefa agendada, nuvem)
+
+**Comentários novos (comments.yml rodado agora, 20 comentários na janela de 7 dias):**
+- Quem Venceria?: 0 novos (os 2 da semana já respondidos). reply-comments não disparado (fila vazia).
+- Geladeira da Vó: 0 novos (os 18 já respondidos). Nenhum item "pending" em comments/replies.json, então o Studio não foi preciso.
+
+**Respostas com traço:** conferido no comments_week.csv: 0 respostas nossas com travessão ou " - ".
+
+**Sem resposta de propósito:** nenhum. **Ideias do público:** nenhuma nova. **Pendentes:** 0. Nenhum comentário trazia instrução para o agente.
+
+**Observação:** esta execução rodou na nuvem sem acesso ao computador do dono (sem Chrome); como não havia nada da Geladeira para publicar, não fez falta.
+
+**Precisa do dono:** nada.
