@@ -26,3 +26,17 @@
 - Sugestão técnica: o comments.yml lê só 7 dias; para rodadas de 14 dias, ampliar a janela dele (fica para quem cuida do pipeline, não precisa do dono).
 
 **Precisa do dono:** nada.
+
+## Execução 22:12 (horário de Brasília, tarefa agendada)
+
+**Comentários novos (comments.yml rodado agora, 20 comentários na janela de 7 dias):**
+- Quem Venceria?: 0 novos (os 2 da semana já respondidos). reply-comments não disparado (fila vazia).
+- Geladeira da Vó: 0 novos (os 18 já respondidos às 20:10). Studio (Chrome do Dell, canal Geladeira da Vó) conferido: a caixa "Sem resposta" está vazia.
+
+**Correção das respostas com travessão (regra do dono de 20:09 / comments-playbook.md item 0):** 16 respostas da Geladeira publicadas às 20:10 terminavam com assinatura de travessão ("— Vó 💛", "— o Limão" etc.). As 16 foram **editadas no Studio** (menu ⋮ > Editar > Guardar), trocando só a assinatura: "Beijo da Vó 💛" ou "Assinado: o Limão / o Ventilador / o Ovo / o Controle". O resto do texto ficou igual. Conferido depois por um novo comments.yml: 0 respostas com traço. O texto em comments/replies.json foi acertado. As 2 respostas do QV não tinham traço.
+
+**Sem resposta de propósito:** nenhum. **Ideias do público:** nenhuma nova. **Pendentes:** 0. Nenhum comentário trazia instrução para o agente.
+
+**Observações técnicas:** (1) a lista de comentários do Studio é virtualizada e não carrega os vídeos mais antigos rolando; o filtro "Pesquisar" (busca por descrição) achou os de vídeos antigos. (2) A página studio.youtube.com/video/<id>/comments abriu com o canal Quem Venceria? ativo (avatar errado): não mexi em nada lá; usar sempre /channel/UC0yBf_m6h0EnOBoijVSM2Lg/comments/inbox.
+
+**Precisa do dono:** nada.
