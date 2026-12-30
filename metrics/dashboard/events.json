@@ -640,5 +640,143 @@
   "date": "2026-12-27",
   "channel": "Os dois canais",
   "change": "Revisão semanal: comentários do público e views dos vídeos longos passam a ser lidos automaticamente; playlist própria para os especiais do QV; longos de 26/12 com 9 e 61 views em 15 h"
+ },
+ {
+  "n": 102,
+  "date": "2026-12-27",
+  "channel": "Geladeira da Vó",
+  "change": "Especial \"A Ceia da Vó\": teste de 3 miniaturas no Studio e \"Vídeo relacionado\" nos Shorts de 26/12 21:00 e 27/12 12:00 (ponte Shorts -> longo)"
+ },
+ {
+  "n": 103,
+  "date": "2026-12-27",
+  "channel": "Os dois canais",
+  "change": "Dono: sim para corrigir os prompts da produção da Geladeira e da revisão semanal (mensagem só em falha crítica, título ≤100 com #shorts, 30–45 s, nenhum trecho de Short em longo, longos qua/qui)"
+ },
+ {
+  "n": 104,
+  "date": "2026-12-27",
+  "channel": "Quem Venceria?",
+  "change": "Longo qvl01: teste de 3 miniaturas no Studio e \"Vídeo relacionado\" no qv13 (ponte Shorts -> longo); qv13 queixadas é o 1º Short do canal novo acima de 55% \"continuaram a ver\" (56,7%)"
+ },
+ {
+  "n": 105,
+  "date": "2026-12-27",
+  "channel": "Os dois canais",
+  "change": "Dono: sim para acompanhar toda semana no resumo inscritos, views de Shorts em 90 dias (rumo a 3 mi) e horas de longo (rumo a 3.000 h), o nível de 500 inscritos do YPP, e avisar quando a Geladeira passar de 500 inscritos"
+ },
+ {
+  "n": 106,
+  "date": "2026-12-27",
+  "channel": "Os dois canais",
+  "change": "Dono: sim para Português (Brasil). Predefinições de carregamento dos dois canais, qvl01, especial A Ceia da Vó e 79 Shorts da Geladeira acertados no Studio; qv01–qv14 pela API; localize.py faz os próximos qv sozinho e o Insights da Geladeira faz os novos Shorts a cada execução"
+ },
+ {
+  "n": 107,
+  "date": "2026-12-28",
+  "channel": "Quem Venceria?",
+  "change": "qv21 ariranha x jacaré (duelo, Zeca acerta a aposta) e qv22 peixe-boi em silhueta (\"qual é o bicho?\") agendados para 31/12; título do qv18 trocado para não repetir a estrutura do qv17; alerta: 1º pré-histórico (qv14 Titanoboa) com 32 views em 15 h"
+ },
+ {
+  "n": 108,
+  "date": "2026-12-28",
+  "channel": "Quem Venceria?",
+  "change": "1º especial longo no formato novo (qvl02 Torneio dos bichos brasileiros, 9:03, história nova com envelope lacrado e reviravoltas) agendado para qua 30/12 16:00"
+ },
+ {
+  "n": 109,
+  "date": "2026-12-28",
+  "channel": "Geladeira da Vó",
+  "change": "Studio: 289 inscritos; \"Esse pote tem meu NOME!\" passa de 13 mil views em 29 h (76,5%), o maior ritmo do canal; teste de 3 miniaturas do especial \"A Ceia da Vó\" de fato iniciado (o de 27/12 não tinha sido guardado)"
+ },
+ {
+  "n": 110,
+  "date": "2026-12-28",
+  "channel": "Quem Venceria?",
+  "change": "Studio: 52 inscritos, Brasil 28,6%; 3 Shorts seguidos com 54–57% continuaram a ver (abertura com bicho em ação); Titanoboa (qv14) quase sem feed (80% pesquisa) e pausa dos pré-históricos vai ao dono; vídeo relacionado = longo no qv14 e qv15"
+ },
+ {
+  "n": 111,
+  "date": "2026-12-29",
+  "channel": "Geladeira da Vó",
+  "change": "302 inscritos (+45 em 1 dia); exp posse-gritada fechado: o grito sozinho não explica, o que decide é a situação-meme de vó; Feijão ganha voz (ep78, lentilha na virada)"
+ },
+ {
+  "n": 112,
+  "date": "2026-12-29",
+  "channel": "Quem Venceria?",
+  "change": "qv23 (gorila sem academia, curiosidade com o Zeca corrigindo o Corujão) e qv24 (boto x piranhas, duelo brasileiro de rio) agendados para 01/01; desenhos novos de piranha e boto; \"Brasil contra o mundo\" (qv16) com o começo mais rápido do canal (63,5 views/h)"
+ },
+ {
+  "n": 113,
+  "date": "2026-12-29",
+  "channel": "Geladeira da Vó",
+  "change": "Especial de Ano Novo \"Ano Novo na casa da vó: o relógio parou e ninguém sabe a hora da virada\" (10:15, história nova, 3 reviravoltas) agendado para qui 31/12 16:00; 1º longo no dia novo (quinta)"
+ },
+ {
+  "n": 114,
+  "date": "2026-12-29",
+  "channel": "Os dois canais",
+  "change": "Dono: pode seguir com as recomendações. QV pausa os pré-históricos até 11/01; Geladeira mantém Férias até 06/01 e decide as 18:00 depois; prompt do Insights da Geladeira com a troca de idioma"
+ },
+ {
+  "n": 115,
+  "date": "2026-12-29",
+  "channel": "Geladeira da Vó",
+  "change": "Pedido do dono: episódio da vó gripada no calorão que culpa o ventilador (ep81, 31/12 12:00); estreia da voz do Vô"
+ },
+ {
+  "n": 116,
+  "date": "2026-12-29",
+  "channel": "Os dois canais",
+  "change": "Dono: sim para temas em alta todo dia (Insights lê Investigação + Google Trends Brasil + assunto do dia; produção usa 1 tema em alta por dia)"
+ },
+ {
+  "n": 117,
+  "date": "2026-12-29",
+  "channel": "Geladeira da Vó",
+  "change": "Pedido do dono: personagem nova Kiara (Kiki), a prima avoada do Wi-Fi, recorrente; estreia no ep82 (02/01 12:00)"
+ },
+ {
+  "n": 118,
+  "date": "2026-12-29",
+  "channel": "Geladeira da Vó",
+  "change": "Dono aprova a Kiki refeita (personalidade própria) e libera a personagem nas histórias; estreia ep82b em 02/01 12:00 (ep82 em rascunho)"
+ },
+ {
+  "n": 119,
+  "date": "2026-12-29",
+  "channel": "Geladeira da Vó",
+  "change": "Insights 29/12: 317 inscritos; temas \"Em alta\" do dia escritos pela 1ª vez pelo agente (Mega da Virada, pavê que some, tempestade geomagnética)"
+ },
+ {
+  "n": 120,
+  "date": "2026-12-29",
+  "channel": "Quem Venceria?",
+  "change": "Insights 29/12: 56 inscritos, Brasil 30,1%; qv16 Brasil x África com 58,9% \"continuaram a ver\" (recorde do canal novo); 1ºs temas \"Em alta\" do QV (fogos x audição, píton, tempestade geomagnética)"
+ },
+ {
+  "n": 121,
+  "date": "2026-12-29",
+  "channel": "Os dois canais",
+  "change": "Dono pede respostas automáticas aos comentários do público, pelo próprio canal (tarefa 2x/dia + comments-playbook.md)"
+ },
+ {
+  "n": 122,
+  "date": "2026-12-29",
+  "channel": "Geladeira da Vó",
+  "change": "Dono aprova: título \"Quando a vó/POV\" no especial de 07/01, 1 coisa de vó forte por dia e regras no prompt do longo"
+ },
+ {
+  "n": 123,
+  "date": "2026-12-30",
+  "channel": "Geladeira da Vó",
+  "change": "Post de 29/12 21:00 (romã) falhou por cota diária de envios do Metricool; reagendado 30/12 15:00. 1ª \"coisa de vó\" do dia escolhida pela produção: dia 1º (01/01 12:00)"
+ },
+ {
+  "n": 124,
+  "date": "2026-12-30",
+  "channel": "Quem Venceria?",
+  "change": "1º teste de título curto (≤ 55 caracteres, bicho + 1 número) e 1º tema \"Em alta\" do canal: qv25 sucuri x píton-reticulada e qv26 mero, agendados para 02/01"
  }
 ]
