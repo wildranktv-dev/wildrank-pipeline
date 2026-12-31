@@ -162,7 +162,17 @@
     "cam": "close",
     "on": "vo",
     "move": "push"
-   }
+   },
+   "acao": [
+    {
+     "tipo": "voltar",
+     "quem": "neto"
+    },
+    {
+     "tipo": "voltar",
+     "quem": "neta"
+    }
+   ]
   }
  ]
 }
