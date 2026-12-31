@@ -1329,6 +1329,16 @@ com bicho em ação, não com a resposta.
   "Em alta" (píton). O qv25 é "mito ou verdade", o mesmo formato do qv18: se o qv18 fechar 48 h abaixo de 600, o próximo "mito ou verdade" só depois da
   leitura do qv25 (04/01). Comparar qv25/qv26 em 48 h com a mediana de qv15–qv24.
 
+## 2026-12-31 — Quem Venceria? (produção: qv27/qv28 para dom 03/01)
+- Números (hootzip_velocity.csv, 07:20 UTC): qv17 ("qual é o bicho?", orca) 841 aos 40 h; qv18 (mito ou verdade, capivara) 317 aos 34 h, vai fechar 48 h
+  bem abaixo de 600; qv19 (peixe-limpador) 923 aos 16 h, depois de ~900 em 5 h: parou de vez; qv20 (coral, em alta) 252 aos 10 h (saiu 18:02, pegou a
+  noite); longo qvl02 20 views aos 12 h. Fraco (< 100 em 48 h): só o qv14 (pré-histórico, pausado).
+- Leitura: o teto de ~1 mil continua igual em todo formato. O que ainda não testamos é o título de "resposta única escondida" que estoura no nicho.
+- **Decisão:** qv27 é o 1º teste desse título ("O tubarão faminto desiste desse peixe de 26 cm. Por quê?", `exp: resposta-escondida`) e o qv28 usa o
+  tema "Em alta" (onça-parda). Ler os dois em 48 h (05/01) contra a mediana de qv15–qv26. "Mito ou verdade" segue esperando o qv25 (o qv18 confirmou que
+  fica abaixo de 600). Duração: com 98–101 palavras os episódios deram 52–54 s com o cartão final (a meta do Insights era 45–48 s): os próximos roteiros
+  ficam em ~90 palavras.
+
 ## 2026-12-30 — Geladeira da Vó (Insights, 11ª leitura do Studio, 17:00)
 - Números: 332 inscritos (+15 em 24 h, metade do ritmo); 48 h do canal 19.982 (30.408 ontem). Férias parte 5 (garrafa de refri escondida pro Ano Novo)
   5,3 mil em 23 h e **75,4%**, o melhor capítulo desde a parte 1 e ainda subindo. Peru 5,26 mil em 29 h / 72% (3,8 mil já nas primeiras 4,7 h, depois quase

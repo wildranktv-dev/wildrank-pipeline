@@ -95,15 +95,15 @@ ONÇA Fugir (Não É o Maior)", 2 mi, 75x num canal de 10 mil; "Os únicos 3 ani
 ### Aplicar já (produção de 31/12 em diante; dentro das regras atuais)
 1. **(NOVO 30/12) Título e pergunta de "resposta única escondida":** em 1 dos 2 roteiros de amanhã, a pergunta de curiosidade e o título prometem UMA
    resposta que só aparece no fim, com um "e não é o que você pensa" honesto quando for verdade (ex. de forma: "o único bicho que faz <X> mudar de
-   caminho"). Fila "Insights 30/12" em topics-hootzip.md. Só com fato e fonte; nunca repetir premissa do qv13 (queixadas) nem do qv17 (orca).
+   caminho"). Fila "Insights 30/12" em topics-hootzip.md. Só com fato e fonte; nunca repetir premissa do qv13 (queixadas) nem do qv17 (orca). [aplicado em 31/12: qv27, o peixe que faz o tubarão desistir]
    Continua o `exp: titulo-curto` (não precisa ser curto este; o teste de título curto é lido em 04/01 com qv25/qv26).
 2. **(NOVO 30/12) Duração no começo da faixa: 45–48 s nos 2 próximos roteiros** (a regra é 45–55 s; os últimos ficaram em 52–55 s, exceto qv19/qv20
-   com 47–48 s). Objetivo: subir a % vista e o replay do loop. Cortar fala de reação, nunca o fato com fonte. Se sair 44 ou 49 s, não refazer voz.
+   com 47–48 s). Objetivo: subir a % vista e o replay do loop. Cortar fala de reação, nunca o fato com fonte. Se sair 44 ou 49 s, não refazer voz. [aplicado em 31/12: roteiros de 98 e 101 palavras, mas saíram 52,3 s e 54,4 s com o cartão final; não refeito (regra de nunca pagar voz duas vezes); próximos com ~90 palavras]
 3. **(NOVO 30/12) 1 tema "Em alta" por dia** (topics-hootzip.md "## Em alta"): novos de hoje = onça-parda e os mais de 40 nomes (Guinness) e o tubarão
    que foge da tempestade (Journal of Fish Biology 2003); a coral já sai hoje no qv20, então **nenhuma coral nova por 7 dias**. Os de 29/12 (audição,
    tartaruga magnética) ainda valem até 01/01.
 4. **(NOVO 30/12) Pedido ao público que dá curtida sem isca:** na fala final dos episódios SEM fala ao público, nada muda; nos que têm (máx. 1 em 3), a
-   pergunta é uma escolha com motivo ligada ao fato do episódio, como manda o bloco SEM FÓRMULA item 5. Nada de "curte se...".
+   pergunta é uma escolha com motivo ligada ao fato do episódio, como manda o bloco SEM FÓRMULA item 5. Nada de "curte se...". [aplicado em 31/12: qv27, "tamanho, pele ou outra coisa?", respondida no vídeo]
 5. **Continua (29/12):** `exp: titulo-curto` [aplicado em 30/12: qv25/qv26]; fila "Insights 29/12" [mero aplicado em 30/12; a coruja que leva cobra
    ao ninho segue na fila]; "qual é o bicho?" abre com o bicho agindo, pergunta só na 2ª fala (qv17 subiu de 48,4% para 50,4%, ainda abaixo de 55%:
    ler qv20/qv22 em 48 h; se os dois ficarem abaixo de 50%, o formato cai para 1 em 6). "Mito ou verdade" espera a leitura do qv25 (04/01), porque o
