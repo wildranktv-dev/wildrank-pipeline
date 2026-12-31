@@ -29,6 +29,12 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 
 ## Linha do tempo
 
+- **31/12/2026 — Quem Venceria?: a ariranha bate o recorde do 1º segundo e o Brasil chega a 40% do público.** 12ª leitura do Studio: 67 inscritos;
+  Brasil 39,8% das views de 28 dias (32,1% ontem). O qv21 "Ariranha vs jacaré-do-pantanal" teve 65,7% "continuaram a ver" com 5 h (677 views), o maior do
+  canal novo: abre com a própria ariranha gritando "HAH! HAH!". O qv20 (corais) trouxe 8% das views da pesquisa e +4 inscritos. Os longos quase não ganham
+  impressões (qvl02: 445, CTR 2,9%). "Vídeo relacionado" = qvl02 no qv20 e no qv21. Aprendizado: o mesmo tema do nosso qv19 fez 1,3 mi em outro canal com
+  um título de UMA imagem ("tem um DENTISTA dentro da boca"); próximo teste = título de 5–9 palavras com uma cena surpreendente.
+
 - **31/12/2026 — Quem Venceria?: 1º título de "resposta escondida" e a onça-parda em alta.** Agendados para dom 03/01: qv27 "O tubarão faminto desiste desse peixe de 26 cm. Por quê?" (12:02, 52,3 s; duelo; o Zeca deixa quem assiste chutar; a resposta só no fim: o linguado-de-moisés solta um líquido leitoso e amargo com pardaxina, que irrita as brânquias, e o tubarão para e sacode a cabeça, como viu Eugenie Clark) e qv28 "Suçuarana, puma ou leão-baio? É o mesmo gato, e ele não sabe rugir" (18:02, 54,4 s; curiosidade de um bicho só; o Corujão erra, a onça-parda ronrona em vez de rugir e o mapa mostra por que ela tem uns 40 nomes: vive do Canadá à Argentina). Desenhos novos: linguado-de-moisés, tubarão de recife e onça-parda. Números: qv19 parou em ~920, qv17 841 aos 40 h. Aprendizado: ~100 palavras dão 52–54 s com o cartão final; para 45–48 s, ~90 palavras.
 
 - **31/12/2026 — Geladeira da Vó: a Mãe estreia e o dia 1º fica completo.** Agendados: 01/01 18:00 "Silêncio, que a vó dormiu: quem fizer barulho lava a louça | Férias na Casa da Vó, parte 8" (a vó lavou a louça da virada enquanto todos dormiam e fingiu que dormiu, pagando a parte 7), 01/01 21:00 "Arroz queimado no dia 1º? Pra vó, a culpa é da cor da roupa da virada" (a "coisa de vó" do dia com o tema Em alta; a Panela confessa que queimou de propósito pela raspinha) e 02/01 18:00 "O neto se escondeu atrás da vó até a mãe contar tudo | Férias na Casa da Vó, parte 9" (estreia da Mãe, com voz nova). 40, 38 e 36 s; 4 re-renders de plano sem pagar voz. 333 inscritos. Aprendizado: na cozinha com a mesa, os netos "na frente" escondem quem está no fundo; teste local do render2d antes do CI economiza rodadas.

@@ -1,4 +1,14 @@
 ## Em alta (temas do dia, regra do dono de 29/12/2026; o Insights do canal escreve, a produção usa 1 por dia; tema com mais de 3 dias sai)
+- **31/12 — "foz do iguaçu" em alta (Google Trends Brasil 24 h, 5 mil+, +400%; temporada de férias):** "Qual pássaro atravessa uma CACHOEIRA para
+  dormir?" — o andorinhão-de-coleira-falha (Cypseloides senex) faz o ninho e dorme nas pedras atrás das quedas das Cataratas do Iguaçu e passa voando
+  pela cortina de água (ICMBio, guia de aves do Parque Nacional do Iguaçu; Cornell/Macaulay Library). Formato "qual é o bicho?" com silhueta ou curiosidade
+  de um bicho só; bicho brasileiro. Não citar a notícia do dia (a ponte e a fronteira); só o bicho. **Conferir a fonte antes de pagar voz.** Usar até 03/01.
+- **31/12 — Ano Novo / "nova zelândia horário" em alta (Google Trends Brasil 24 h; o 1º país a virar o ano):** "O pássaro que não voa e bota um ovo de
+  ~20% do próprio peso" — o kiwi da Nova Zelândia (Smithsonian's National Zoo, "Kiwi fun facts"; Save the Kiwi). Formato curiosidade de um bicho só ou
+  "Brasil contra o mundo" (rodada de ovos). Sem fogos, sem bicho sofrendo; só citar que é o país que vira o ano primeiro se couber. Usar até 02/01.
+- **31/12 — da Investigação (Shorts que o NOSSO público vê; só a premissa):** "Até as cobras têm medo de formiga" (1,6 mi, 18x) e "O tubarão tem um
+  DENTISTA dentro da boca" (1,3 mi, 67x, mesma premissa do nosso qv19, que fez 936). Para nós: formiga-de-correição que faz bicho grande sair do caminho
+  (fato com fonte; nada gráfico) e títulos de 5–9 palavras com UMA imagem surpreendente.
 - **30/12 — "cobra-coral" em alta AGORA (Google Trends Brasil, 7 dias, categoria Animais: 10 mil+, +1.000%, "ativa", alto interesse em Santa Catarina):**
   o nosso qv20 (coral verdadeira x falsa, "qual é a venenosa?") sai hoje 18:02 e já cobre o tema. **Não fazer outra coral nos próximos 7 dias**
   (repetição). Aproveitar de outro jeito: ler o qv20 em 48 h (01/01) e ver se a parte de "Pesquisa do YouTube" sobe; se subir, o próximo "você sabe
@@ -142,7 +152,7 @@ Formats to test later (one at a time, label `exp:`): object tests ("Strongest Bi
   2 mi de views, 75x num canal de 10 mil inscritos; "OS ÚNICOS 3 ANIMAIS QUE FAZEM AS ORCAS FUGIREM", 265 mil, 29x. É a nossa pergunta de curiosidade
   em forma de título: UMA resposta, escondida até o fim. Para nós, com fato nosso e fonte, sem repetir o qv13 (queixadas) nem o qv17 (orca):
   ex. "o bicho pequeno que faz o jacaré desviar" ou "o peixe que tubarão evita". Achar o fato antes de escrever; se não houver fonte boa, não fazer.
-- [ ] Ler o qv20 (coral, "você sabe diferenciar?") em 48 h: na Investigação, "Cobra-papagaio: uma é inofensiva e a outra é mortal. Você sabe
+- [ ] (31/12, leitura de 23 h: 53,0% continuaram a ver, 8% da pesquisa, +4 inscritos: promissor; fechar em 01/01) Ler o qv20 (coral, "você sabe diferenciar?") em 48 h: na Investigação, "Cobra-papagaio: uma é inofensiva e a outra é mortal. Você sabe
   diferenciar?" passou de 100x (125 mil num canal de 9,6 mil). Se o qv20 for bem, o "você sabe diferenciar?" vira 1 em 5 com pares brasileiros.
 
 ## Insights 29/12 (Investigação do Studio; só a premissa, nunca a piada)

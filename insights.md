@@ -1382,3 +1382,19 @@ com bicho em ação, não com a resposta.
 - Nicho (Investigação): "Mãe Nutella X Mãe Raiz (parte 3)" 555 mil, 33x (formato da nossa "Vó Raiz x Vó Moderna" tem demanda); "Deixando a criança
   na casa da vó" 6,8 mi → premissa nossa da lista de regras da Mãe na porta da geladeira (topics "Em alta").
 - Especial de Ano Novo: teste A/B das 3 miniaturas em execução (16:58); idioma do vídeo e do título = Português (Brasil). Leitura de CTR em 24 h.
+
+## 2026-12-31 17:25 — Quem Venceria?: 12ª leitura do Studio (agente de Insights)
+- Canal: 67 inscritos (+4 em 24 h). 28 dias (03–30/12): 35,7 mil views, 188,8 h, +57. **Brasil = 39,8%** das views (32,1% ontem): a previsão "Brasil > 35% até 05/01" acertou.
+  98,3% visitantes novos; inscritos = 7,7% das horas. Shorts: Feed 93,1%, Pesquisa 4,8% (termo nº 1: "titanoboa", 1,1%).
+- **qv21 ariranha x jacaré: 65,7% "continuaram a ver" com 5 h (677 views)**, o maior do canal novo (meta 55%). Abre com o próprio bicho gritando
+  em ação na 1ª fala ("HAH! HAH! Sai do NOSSO rio!"), duelo brasileiro x brasileiro, Zeca aposta-ganha, sem onça e sem lanche. Leitura de 48 h em 02/01.
+- 48 h: qv17 orca ~860 / 51,5%; qv18 capivara 332 / 49,4% (mito ou verdade fraco). qv19 peixe-limpador 936 aos 29 h / 46,1% (parou). qv20 corais
+  375 aos 23 h / 53,0%, +4 inscritos e **8% da pesquisa** (os outros Shorts novos 2–4%): a previsão do qv20 acertou na leitura antecipada.
+- **Título:** "O tubarão tem um DENTISTA dentro da boca" (outro canal, 1,3 mi, 67x, há 3 semanas) é a MESMA premissa do nosso qv19 (936). O nosso título
+  tinha 2 números e 13 palavras; os que o nosso público vê ("Esse tubarão come PASSARINHO", "O cachalote mergulha 2 KM atrás de lula-gigante") têm
+  1 imagem surpreendente, 5–9 palavras e 1 palavra em maiúsculas. O card "Shorts que o seu público está a ver" apareceu pela 1ª vez.
+- Longos sem alcance: qvl02 (25 h) 445 impressões, CTR 2,9%, duração média 2:21 (26%), 27 views; qvl01 só 48 impressões em 5 dias. Testes A/B "em curso",
+  sem vencedora (impressões de menos).
+- **Decisão (produção de 01/01 em diante):** título de Short com UMA imagem surpreendente em 5–9 palavras (no máximo 1 número, 1 palavra em maiúsculas,
+  só se for verdade); 1ª fala = o bicho fazendo/gritando algo na tela (como o qv21) em todo duelo; repetir duelo brasileiro x brasileiro com Zeca que
+  acerta. "qual é o bicho?" fica (qv20 em 53%). O longo de 06/01 (tarefa de 04/01) usa título de "resposta única" de até 60 caracteres e miniatura com 1 bicho.
