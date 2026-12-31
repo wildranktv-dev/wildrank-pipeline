@@ -32,12 +32,12 @@
    "dx": 0.35
   },
   "neta": {
-   "at": "r",
-   "dx": -0.2
+   "at": "front",
+   "dx": 0.75
   },
   "neto": {
    "at": "front",
-   "dx": 0.75
+   "dx": -0.35
   }
  },
  "characters": {
