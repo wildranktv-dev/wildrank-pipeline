@@ -1,0 +1,129 @@
+{
+ "slug": "qv27-peixe-que-o-tubarao-desiste",
+ "title": "O tubarão faminto desiste desse peixe de 26 cm. Por quê? #shorts",
+ "description_pt": "Peixe que o tubarão evita: por que um tubarão com fome desiste do linguado-de-moisés, um peixe chato de no máximo 26 cm, sem dente nenhum? O Zeca deixa você chutar, e a resposta só aparece no fim.\n\nOs fatos:\n• O linguado-de-moisés (Pardachirus marmoratus) chega a no máximo 26 cm e vive do Mar Vermelho ao oeste do Oceano Índico (FishBase).\n• Ele solta uma substância leitosa e amarga da base das nadadeiras, que afasta predadores, até tubarões (FishBase).\n• A bióloga Eugenie Clark estudou o peixe a partir dos anos 1970: tubarões com fome que o encontram param e sacodem a cabeça (Smithsonian Ocean; Clark e George, Environmental Biology of Fishes, 1979).\n• A principal substância é a pardaxina, que irrita as brânquias dos peixes predadores (Tachibana e Gruber, Toxicon, 1988).\n\nFontes: FishBase, \"Pardachirus marmoratus\"; Smithsonian Ocean, Eugenie Clark e o linguado-de-moisés; Clark e George (1979), Environmental Biology of Fishes 4: 103–123; Tachibana e Gruber (1988), Toxicon 26: 839–853.\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #tubarao #shorts",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "language": "pt",
+ "arc": "duels",
+ "format": "duelo",
+ "ending": "arma-secreta-loop",
+ "zeca": "escolhe-o-publico",
+ "curiosidade": "Por que um tubarão com fome desiste de um peixe chato de 26 cm? (resposta só no fim: um líquido leitoso e amargo das nadadeiras, com pardaxina, que irrita as brânquias)",
+ "opening": "susto",
+ "note": "Quem Venceria? #27 (dom 03/01/2027 12:02). Recomendação 'Aplicar já' 1 de 30/12 (pergunta de resposta única escondida: o peixe que o tubarão evita, fila 'Insights 30/12'), sem repetir qv13/qv17. Formato duelo (qv26 foi curiosidade). Zeca escolhe-o-publico: vira para a câmera e deixa quem assiste chutar (última fala ao público: qv20). Abre com susto: o tubarão parte para cima do peixe chato. Gag nova: os dois olhos do mesmo lado; o tubarão faz 'ECA'. Final: a arma secreta revelada + loop do 'petisco deitado na areia'. Duração alvo 45–48 s (Aplicar já 2). Nada gráfico: o tubarão para antes de morder. Sem onça, sem lanche, sem pré-histórico.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula",
+  "resposta-escondida"
+ ],
+ "sources": [
+  "FishBase, Pardachirus marmoratus: max length 26.0 cm TL; Red Sea to Durban and Sri Lanka; bitter toxic substance from the bases of the dorsal and anal fin rays deters predation, even by sharks",
+  "Smithsonian Ocean (ocean.si.edu), Eugenie Clark: discovered that the Moses sole releases a natural shark repellent; hungry sharks stop and thrash their heads; not effective long enough for products",
+  "Clark E., George A. (1979) Toxic soles, Pardachirus marmoratus from the Red Sea and P. pavoninus from Japan. Environmental Biology of Fishes 4(2):103-123",
+  "Tachibana K., Gruber S.H. (1988) Shark repellent lipophilic constituents in the defense secretion of the Moses sole. Toxicon 26(9):839-853; pardaxin irritates the gills"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "tubarao": {
+   "voice_id": "yoZ06aMxZJJ28mfd3POQ",
+   "speed": 1.04
+  },
+  "linguado": {
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "tubarao",
+   "tone": "hungry, excited",
+   "text": "Achei um petisco deitado na AREIA!",
+   "text_pt": "Achei um petisco deitado na AREIA!"
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers, curious",
+   "text": "Espera. Por que um tubarão com fome desiste desse peixe?",
+   "text_pt": "Espera. Por que um tubarão com fome desiste desse peixe?"
+  },
+  {
+   "who": "zip",
+   "tone": "mischievously, to the camera",
+   "text": "E você? Tamanho, pele... ou OUTRA coisa? Chuta aí!",
+   "text_pt": "E você? Tamanho, pele... ou OUTRA coisa? Chuta aí!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm, explaining",
+   "text": "É o linguado-de-moisés, do Mar Vermelho: no máximo vinte e seis centímetros.",
+   "text_pt": "É o linguado-de-moisés, do Mar Vermelho: no máximo vinte e seis centímetros."
+  },
+  {
+   "who": "linguado",
+   "tone": "smug, proud",
+   "text": "E com os dois olhos do MESMO lado.",
+   "text_pt": "E com os dois olhos do MESMO lado."
+  },
+  {
+   "who": "tubarao",
+   "tone": "shouts, hungry",
+   "text": "Tanto faz. NHAAAC!",
+   "text_pt": "Tanto faz. NHAAAC!"
+  },
+  {
+   "who": "tubarao",
+   "tone": "disgusted, coughing",
+   "text": "ECA! Que gosto é ESSE?!",
+   "text_pt": "ECA! Que gosto é ESSE?!"
+  },
+  {
+   "who": "hoot",
+   "tone": "amazed",
+   "text": "A cientista Eugenie Clark viu isso: o tubarão para e sacode a cabeça.",
+   "text_pt": "A cientista Eugenie Clark viu isso: o tubarão para e sacode a cabeça."
+  },
+  {
+   "who": "zip",
+   "tone": "curious, excited",
+   "text": "Então o peixinho tem uma arma SECRETA?",
+   "text_pt": "Então o peixinho tem uma arma SECRETA?"
+  },
+  {
+   "who": "hoot",
+   "tone": "whispers, dramatically",
+   "text": "Um líquido leitoso e amargo das nadadeiras, com pardaxina, que irrita as brânquias.",
+   "text_pt": "Um líquido leitoso e amargo das nadadeiras, com pardaxina, que irrita as brânquias."
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, to the camera",
+   "text": "Quem chutou outra coisa... ACERTOU!",
+   "text_pt": "Quem chutou outra coisa... ACERTOU!"
+  },
+  {
+   "who": "linguado",
+   "tone": "smug, sing-song",
+   "text": "Petisco deitado na areia? Esse ninguém termina.",
+   "text_pt": "Petisco deitado na areia? Esse ninguém termina."
+  }
+ ],
+ "module": "cartoon/duels/qv27-peixe-que-o-tubarao-desiste.py",
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "tubarao": "TUBARÃO",
+  "linguado": "LINGUADO-DE-MOISÉS"
+ }
+}

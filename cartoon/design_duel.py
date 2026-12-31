@@ -619,9 +619,11 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
     col, bel, blk, ros = (0.93, 0.68, 0.3), (0.99, 0.93, 0.78), (0.13, 0.1, 0.1), (0.3, 0.17, 0.08)
     tig = coat == "tiger"
     chee = coat == "cheetah"
-    leo = coat in ("lion", "lioness")
+    leo = coat in ("lion", "lioness", "puma")
     if leo:  # hz14 (20/12/2026): plain tawny coat, pale belly, dark tail tuft; the male gets a big mane
         col, bel, ros = (0.87, 0.67, 0.38), (0.98, 0.91, 0.76), (0.36, 0.22, 0.12)
+    if coat == "puma":  # qv28 (31/12/2026): onça-parda / suçuarana = plain greyish-tawny coat, cream belly, BLACK tail tip
+        col, bel, ros = (0.76, 0.58, 0.4), (0.97, 0.93, 0.85), (0.14, 0.11, 0.1)
     if tig:  # hz08 (18/12/2026): bright orange, white belly and cheeks, black stripes
         col, bel, ros = (0.97, 0.55, 0.16), (1, 0.98, 0.94), (0.1, 0.08, 0.08)
     yf = yb  # feet line
@@ -724,7 +726,9 @@ def jaguar(c, x, yb, s, expr, seed, t=0.0, walk=False, leap=False, crouch=0.0, n
         for j, w_ in enumerate((52, 40, 28)):
             line(c, smooth([(hx - w_ * s, hy - (78 - 12 * j) * s), (hx, hy - (68 - 12 * j) * s), (hx + w_ * s, hy - (78 - 12 * j) * s)], 3, False), 7 * s, seed + 90 + j, ros)
     elif leo:
-        pass
+        if coat == "puma":  # dark marks on each side of the white muzzle + dark backs of the ears
+            for side in (-1, 1):
+                shape(c, ell(hx + side * 40 * s, hy + 44 * s, 22 * s, 14 * s, 12, side * 0.4), ros, 1.4, seed + 86 + side)
     elif chee:
         for (dx, dy) in ((-22, -70), (0, -62), (22, -70), (-46, -56), (46, -56), (0, -44)):
             c.new_path(); c.set_source_rgb(*ros); c.arc(hx + dx * s, hy + dy * s, 5 * s, 0, 7); c.fill()
@@ -1057,6 +1061,12 @@ def lion(c, x, yb, s, expr, seed, **kw):
     jaguar(c, x, yb, s, expr, seed, coat="lion", **kw)
 
 
+def puma(c, x, yb, s, expr, seed, **kw):
+    """Onça-parda / suçuarana / puma (qv28, 31/12/2026): the jaguar build, plain greyish-tawny coat without spots, cream
+    belly, black tail tip and dark marks beside the white muzzle (San Diego Zoo; the mammal with the most names, Guinness)."""
+    jaguar(c, x, yb, s, expr, seed, coat="puma", **kw)
+
+
 def lioness(c, x, yb, s, expr, seed, **kw):
     """Lioness (hz14): the lion without the mane."""
     jaguar(c, x, yb, s, expr, seed, coat="lioness", **kw)
@@ -1238,12 +1248,14 @@ def orca(c, x, yb, s, expr, seed, t=0.0):
         C.sweat(c, x + 330 * s, yb - 220 * s, s, 3, seed + 20)
 
 
-def shark(c, x, yb, s, expr, seed, t=0.0, kind="white"):
+def shark(c, x, yb, s, expr, seed, t=0.0, kind="white", gape=None):
     """Great white shark, side view facing right: slate-grey back, sharp white belly line, tall triangular dorsal fin,
     crescent tail, five gill slits, pointed snout; big eye with a visible pupil; the jaw opens with the voice.
     kind="thresher" (qv19, 27/12/2026): tubarão-raposa, bronze-violet back and the VERY long upper tail lobe (about half
     the body length) that gives it its name."""
     top, wht = ((0.5, 0.42, 0.52), (0.98, 0.97, 0.95)) if kind == "thresher" else ((0.47, 0.53, 0.6), (0.98, 0.97, 0.95))
+    if kind == "reef":  # qv27 (31/12/2026): a generic grey-brown reef shark with white fin tips (gape 0..1 = the bite)
+        top = (0.52, 0.5, 0.47)
     w = 16 * math.sin(t * 4)
     if kind == "thresher":
         shape(c, smooth([(x - 300 * s, yb - 130 * s), (x - 520 * s, yb - (230 + w) * s), (x - 760 * s, yb - (330 + 1.6 * w) * s), (x - 770 * s, yb - (315 + 1.6 * w) * s),
@@ -1251,6 +1263,8 @@ def shark(c, x, yb, s, expr, seed, t=0.0, kind="white"):
     else:
         shape(c, smooth([(x - 300 * s, yb - 120 * s), (x - 400 * s, yb - (290 + w) * s), (x - 380 * s, yb - 125 * s), (x - 430 * s, yb - (10 - w) * s)], 3), top, LW, seed)
     shape(c, smooth([(x - 80 * s, yb - 190 * s), (x - 60 * s, yb - 300 * s), (x - 40 * s, yb - 390 * s), (x + 30 * s, yb - 280 * s), (x + 70 * s, yb - 195 * s)], 3), top, LW, seed + 1)
+    if kind == "reef":
+        shape(c, smooth([(x - 52 * s, yb - 340 * s), (x - 40 * s, yb - 390 * s), (x - 8 * s, yb - 336 * s)], 3), wht, 1.6, seed + 30)
     body = smooth([(x - 320 * s, yb - 120 * s), (x - 180 * s, yb - 175 * s), (x + 60 * s, yb - 205 * s), (x + 250 * s, yb - 180 * s), (x + 370 * s, yb - 125 * s),
                    (x + 330 * s, yb - 85 * s), (x + 180 * s, yb - 30 * s), (x - 100 * s, yb - 30 * s), (x - 300 * s, yb - 95 * s)], 6)
     shape(c, body, top, LW + 0.6, seed + 2)
@@ -1270,7 +1284,7 @@ def shark(c, x, yb, s, expr, seed, t=0.0, kind="white"):
     lid = {"smug": 0.45, "scared": 0.0, "proud": 0.3, "laugh": 0.4}.get(expr, 0.12)
     shape(c, ell(x + 245 * s, yb - 148 * s, 36 * s, 36 * s, 18), wht, 2.4, seed + 11)
     eye(c, x + 245 * s, yb - 148 * s, 30 * s, (0.5, 0.1) if expr != "scared" else (-0.4, -0.4), lid, -0.25 if expr in ("smug", "proud") else 0, bag=False, skin=top, seed=seed + 12, lw=LW, pupil=0.42)
-    _sea_mouth(c, x + 215 * s, yb - 78 * s, x + 335 * s, yb - 92 * s, _tk(), seed + 13, 6, s)
+    _sea_mouth(c, x + 215 * s, yb - 78 * s, x + 335 * s, yb - 92 * s, _tk() if gape is None else max(_tk(), gape), seed + 13, 6, s)
     if expr == "scared":
         C.sweat(c, x + 330 * s, yb - 230 * s, s, 3, seed + 20)
 
@@ -2374,6 +2388,61 @@ def mero(c, x, yb, s, expr, seed, **kw):
     return grouper(c, x, yb, s, expr, seed, pal=((0.56, 0.5, 0.3), (0.74, 0.68, 0.44), (0.3, 0.27, 0.16)), **kw)
 
 
+def reefshark(c, x, yb, s, expr, seed, **kw):
+    """Tubarão de recife (qv27): the shark rig in grey-brown with a white dorsal tip; gape 0..1 opens the bite."""
+    return shark(c, x, yb, s, expr, seed, kind="reef", **kw)
+
+
+def sole(c, x, yb, s, expr, seed, t=0.0, ooze=0.0, wave=1.0):
+    """Linguado-de-moisés / Moses sole (qv27, 31/12/2026; Pardachirus marmoratus, up to 26 cm, FishBase): a flat oval
+    fish lying on the sand (yb = sand line), seen a little from above so the body shows; brown with cream marbling, a
+    continuous fringe fin all around, BOTH eyes on the same (upper) side near the head, small mouth at the front tip that
+    opens with the voice. ooze 0..1: the milky, bitter defence liquid leaving the fin bases as white clouds (FishBase)."""
+    col, lt, dk, fin = (0.56, 0.44, 0.3), (0.93, 0.87, 0.7), (0.36, 0.27, 0.17), (0.72, 0.6, 0.44)
+    cy = yb - 58 * s
+    if ooze > 0:  # milky cloud BEHIND the fish so the fish stays readable
+        rr = random.Random(seed + 40)
+        for j in range(16):
+            a = rr.uniform(0, 6.28)
+            d = (60 + 260 * ooze * rr.uniform(0.5, 1.0)) * s
+            r_ = (26 + 46 * ooze * rr.uniform(0.4, 1.0)) * s
+            px, py = x + math.cos(a) * (200 * s + d), cy + math.sin(a) * (60 * s + d * 0.55)
+            c.new_path(); c.set_source_rgba(0.99, 0.98, 0.94, 0.55 * (1.15 - ooze * 0.6)); c.arc(px, py, r_, 0, 7); c.fill()
+    w = 8 * s * math.sin(t * 6) * wave
+    ring = []  # the fringe fin: a scalloped ring around the body
+    for k in range(48):
+        a = k * 2 * math.pi / 48
+        r_ = 1.0 + (0.07 if k % 2 else 0.0)
+        ring.append((x + (232 * r_) * s * math.cos(a), cy + (88 * r_) * s * math.sin(a) + w * math.sin(a * 3 + t * 6)))
+    shape(c, smooth(ring, 3), fin, LW, seed)
+    for k in range(0, 48, 2):
+        a = k * 2 * math.pi / 48
+        if math.cos(a) > 0.93:
+            continue
+        line(c, [(x + 198 * s * math.cos(a), cy + 66 * s * math.sin(a)), (x + 236 * s * math.cos(a), cy + 90 * s * math.sin(a))], 1.6, seed + 1 + k, dk)
+    body = ell(x, cy, 200 * s, 66 * s, 30)
+    shape(c, body, col, LW + 0.4, seed + 2)
+    rr = random.Random(seed)
+    for j in range(16):
+        shape(c, ell(x - 160 * s + rr.uniform(0, 300) * s, cy + rr.uniform(-44, 44) * s, rr.uniform(10, 20) * s, rr.uniform(6, 11) * s, 10, rr.uniform(0, 3)), lt, 1.0, seed + 3 + j)
+    for j in range(8):
+        c.new_path(); c.set_source_rgb(*dk); c.arc(x - 150 * s + rr.uniform(0, 290) * s, cy + rr.uniform(-40, 40) * s, rr.uniform(3, 6) * s, 0, 7); c.fill()
+    k = _tk()
+    mx, my = x + 202 * s, cy + 8 * s
+    if k > 0.05:
+        gap = (5 + 20 * k) * s
+        shape(c, ell(mx - 8 * s, my, 14 * s, gap, 12), (0.55, 0.16, 0.2), 2, seed + 30)
+    else:
+        line(c, smooth([(mx, my - 2 * s), (mx - 14 * s, my + 6 * s), (mx - 26 * s, my + 2 * s)], 3, False), 2.6, seed + 30)
+    lid = {"smug": 0.45, "calm": 0.32, "proud": 0.3, "happy": 0.18}.get(expr, 0.05)
+    look = (0.5, 0.0) if expr != "scared" else (-0.4, -0.3)
+    for (ex_, ey_, r_) in ((x + 138 * s, cy - 34 * s, 23), (x + 168 * s, cy - 6 * s, 20)):  # both eyes on the SAME side
+        shape(c, ell(ex_, ey_, r_ * s, r_ * s, 14), (1, 1, 0.98), 2.2, seed + 31)
+        eye(c, ex_, ey_, (r_ - 4) * s, look, lid, -0.2 if expr == "smug" else 0, bag=False, skin=col, seed=seed + 32, lw=LW, pupil=0.5)
+    if expr == "scared":
+        C.sweat(c, x + 170 * s, cy - 90 * s, s, 2, seed + 34)
+
+
 CORAL_RINGS = {"verdadeira": [(0.86, 0.14, 0.12)] * 3 + [(0.08, 0.08, 0.1), (0.97, 0.95, 0.85), (0.08, 0.08, 0.1), (0.97, 0.95, 0.85), (0.08, 0.08, 0.1)],
                "falsa": [(0.86, 0.14, 0.12)] * 3 + [(0.08, 0.08, 0.1), (0.97, 0.93, 0.7), (0.08, 0.08, 0.1), (0.97, 0.93, 0.7), (0.08, 0.08, 0.1)] + [(0.86, 0.14, 0.12)]}
 
@@ -2718,6 +2787,29 @@ def sheet18(out):
         fn(c, px, py, 0.7 if fn is boto else 0.55, e, 60 + 10 * k, **kw)
         B.TALK = None
         label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 150, 16)
+    surf.write_to_png(out)
+
+
+def sheet19(out):
+    """qv27-qv28 (31/12/2026): linguado-de-moisés e tubarão de recife (qv27), onça-parda/suçuarana (qv28)."""
+    W, H = 2400, 1300
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — linguado-de-moisés + tubarão de recife (qv27), onça-parda (qv28)", W / 2, 50, 30, (0.6, 0.14, 0.12))
+    items = [(sole, "calm", {}, None), (sole, "smug", {}, 0.9), (sole, "smug", {"ooze": 0.8}, None), (reefshark, "angry", {"gape": 0.8}, None)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 330 + k * 590, 470
+        B.TALK = tk
+        fn(c, px, py, 0.9 if fn is sole else 0.6, e, 10 + 10 * k, **kw)
+        B.TALK = None
+        label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 60, 16)
+    items = [(puma, "calm", {}, None), (puma, "proud", {}, 0.9), (puma, "smug", {"leap": True}, None), (reefshark, "scared", {}, 0.9)]
+    for k, (fn, e, kw, tk) in enumerate(items):
+        px, py = 300 + k * 590, 1180
+        B.TALK = tk
+        fn(c, px, py, 0.62 if fn is puma else 0.55, e, 60 + 10 * k, **kw)
+        B.TALK = None
+        label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 40, 16)
     surf.write_to_png(out)
 
 

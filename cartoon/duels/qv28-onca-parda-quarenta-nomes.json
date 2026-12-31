@@ -1,0 +1,122 @@
+{
+ "slug": "qv28-onca-parda-quarenta-nomes",
+ "title": "Suçuarana, puma ou leão-baio? É o mesmo gato, e ele não sabe rugir #shorts",
+ "description_pt": "Onça-parda, suçuarana, puma, leão-baio: por que um bicho só tem uns 40 nomes? O Prof. Corujão jura que são bichos diferentes, o Zeca corrige, e o motivo de tanto nome só aparece no fim.\n\nOs fatos:\n• A onça-parda (Puma concolor) é o mamífero com mais nomes do mundo: são mais de 40 só em inglês, como cougar, panther e mountain lion (Guinness World Records).\n• Ela não ruge: ronrona como um gato pequeno, e também chia, rosna e dá um grito agudo (San Diego Zoo Wildlife Alliance).\n• Pula cerca de 5,5 m do chão até uma árvore (San Diego Zoo Wildlife Alliance).\n• Tirando a gente, é o mamífero terrestre com a maior área do continente americano: do Canadá até a Argentina, passando pelo Brasil. Por isso tantos povos deram nomes a ela (San Diego Zoo; Guinness World Records).\n\nFontes: Guinness World Records, \"Mammal with the most names\"; San Diego Zoo Wildlife Alliance, \"Mountain lion (puma, cougar)\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #oncaparda #shorts",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "language": "pt",
+ "arc": "duels",
+ "format": "curiosidade-um-bicho",
+ "ending": "motivo-revelado-loop",
+ "zeca": "erra-o-corujao",
+ "curiosidade": "Por que um bicho só tem uns quarenta nomes? (resposta só no fim: mora do Canadá até a Argentina, a maior área de mamífero terrestre das Américas, e cada povo deu um nome)",
+ "opening": "fato-estranho",
+ "note": "Quem Venceria? #28 (dom 03/01/2027 18:02). Tema 'Em alta' de 30/12 (onça-parda no Google Trends Brasil; não cita a notícia). Formato curiosidade de um bicho só (qv27 foi duelo). Zeca erra-o-corujao: o Corujão jura que puma e suçuarana são bichos diferentes e o Zeca corrige (qv27 escolhe-o-publico). Abre com fato estranho em ação: a onça-parda pula para o galho com os nomes voando em volta e a pergunta grande. Gag nova: o Corujão espera um rugido e ela ronrona. Final: motivo revelado no mapa + loop dos nomes. Onça-parda conta como 'onça' (1 por dia): o qv27 do mesmo dia não tem onça. Sem lanche, sem fala ao público, sem pré-histórico.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula",
+  "em-alta"
+ ],
+ "sources": [
+  "Guinness World Records, Mammal with the most names: the puma (Puma concolor); over 40 names in English (cougar, panther, mountain lion...); wide distribution in North and South America is why",
+  "San Diego Zoo Wildlife Alliance, Mountain lion (puma, cougar): do not roar, purr like smaller cats; also growl, hiss, scream; jump about 18 ft (5.5 m) from the ground into a tree; apart from people, the largest range of any land mammal in the Western Hemisphere, from northern British Columbia to Argentina"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "puma": {
+   "voice_id": "29vD33N1CtxCmqQRPOHJ",
+   "speed": 1.02
+  }
+ },
+ "lines": [
+  {
+   "who": "puma",
+   "tone": "proud, deep",
+   "text": "Puma, suçuarana, leão-baio... e todos são EU.",
+   "text_pt": "Puma, suçuarana, leão-baio... e todos são EU."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, curious",
+   "text": "Um bicho só, com uns quarenta nomes. Por QUÊ?",
+   "text_pt": "Um bicho só, com uns quarenta nomes. Por QUÊ?"
+  },
+  {
+   "who": "hoot",
+   "tone": "stern, confident",
+   "text": "Impossível, Zeca. Puma e suçuarana são bichos diferentes.",
+   "text_pt": "Impossível, Zeca. Puma e suçuarana são bichos diferentes."
+  },
+  {
+   "who": "zip",
+   "tone": "mischievously",
+   "text": "O mesmo bicho! É a onça-parda. Tá até no GUINNESS.",
+   "text_pt": "O mesmo bicho! É a onça-parda. Tá até no GUINNESS."
+  },
+  {
+   "who": "hoot",
+   "tone": "embarrassed, clears throat",
+   "text": "Hum... então ela ruge igual leão?",
+   "text_pt": "Hum... então ela ruge igual leão?"
+  },
+  {
+   "who": "puma",
+   "tone": "trying to roar, then purring",
+   "text": "RRRR... prrrrrr.",
+   "text_pt": "RRRR... prrrrrr."
+  },
+  {
+   "who": "zip",
+   "tone": "laughs",
+   "text": "Ronrona! Igual gato de casa. Onça-parda não ruge.",
+   "text_pt": "Ronrona! Igual gato de casa. Onça-parda não ruge."
+  },
+  {
+   "who": "hoot",
+   "tone": "amazed",
+   "text": "Mas pula! Uns cinco metros e meio, do chão até a árvore.",
+   "text_pt": "Mas pula! Uns cinco metros e meio, do chão até a árvore."
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "E os nomes? Por que TANTOS?",
+   "text_pt": "E os nomes? Por que TANTOS?"
+  },
+  {
+   "who": "hoot",
+   "tone": "realizing, excited",
+   "text": "Ela vive do Canadá até a Argentina: fora a gente, a maior área de mamífero terrestre das Américas.",
+   "text_pt": "Ela vive do Canadá até a Argentina: fora a gente, a maior área de mamífero terrestre das Américas."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Cada povo que encontrou, deu um nome!",
+   "text_pt": "Cada povo que encontrou, deu um nome!"
+  },
+  {
+   "who": "puma",
+   "tone": "smug, deep",
+   "text": "Puma, suçuarana, leão-baio... pode me chamar como QUISER.",
+   "text_pt": "Puma, suçuarana, leão-baio... pode me chamar como QUISER."
+  }
+ ],
+ "module": "cartoon/duels/qv28-onca-parda-quarenta-nomes.py",
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "puma": "ONÇA-PARDA"
+ }
+}
