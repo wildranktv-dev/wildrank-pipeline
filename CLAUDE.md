@@ -5,6 +5,24 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **REVISOR DE REGRAS 31/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Geladeira, "3 episódios por dia" = os 3 PRÓXIMOS horários livres em ordem, sempre** (o item 1 de 30/12 vira regra fixa; o prompt
+> ainda diz "3 episódios para o 1º dia com horário livre": vale ESTE arquivo). Hoje (qui 31/12, 03:13, conferido no Metricool) são **sex 01/01
+> 18:00 (Férias parte 8), sex 01/01 21:00 (último avulso de Ano Novo, fila "Semana do Réveillon") e sáb 02/01 18:00 (Férias parte 9, "a mãe
+> liga pra dar bronca": personagem nova Mãe com desenho v2 + MOODS + voz no cast.json ANTES do render; bronca só falada)**. O sáb 02/01 21:00
+> ("coisa de vó" do dia, Revisor 30/12 item 3) fica para a produção de 01/01. A partir de 02/01 os avulsos voltam ao normal (coisa de vó +
+> "Em alta"); ideia do Réveillon que sobrar não é usada.
+> (2) **Kiki só depois da estreia:** nenhum Short antes do ep82b (sáb 02/01 12:00) usa a Kiki, nem as Férias 8 e 9 nem o 01/01 21:00 (a
+> estreia é a apresentação dela). Com o limite do bloco de 29/12 (1 Short a cada 2–3 dias), o próximo com ela é **no mínimo seg 04/01**.
+> (3) **Post de Ano Novo que falhar por cota:** republicar o MESMO vídeo (regra do 24/12 00:45) no 1º minuto livre, mesmo que caia na manhã
+> seguinte (ex.: o 21:00 de 31/12 vai para 01/01 a partir das 09:00, como no lembrete do Supervisor; o 21:00 de 01/01, se falhar, vai para sáb
+> 02/01 a partir das 09:00, longe de 12:00/12:02). "Não usar o Réveillon depois de 01/01" vale para escrever episódio novo, não para
+> republicar um que já estava agendado. Hoje sobem 7 vídeos pelo Metricool (Geladeira 12:00, 15:00 republicado, 16:00 especial, 18:00 e 21:00;
+> QV 12:02 e 18:02): o Caça-falhas confere o 15:00 e o especial; o lembrete do Supervisor (21:14) confere o 21:00. Mudar o horário fixo das
+> 21:00 é decisão do dono (Supervisor 30/12, "Precisa do dono" nº 4).
+> (4) **Agendador do GitHub, 4º dia irregular** (de 30/12 03:00 a 31/12 03:00: `localize` 4 execuções agendadas, `geladeira-views` 3). Segue o
+> conferir e disparar à mão (Revisor 29/12 item 1); a alternativa (workflow "vigia") espera o "sim" do dono (Supervisor 30/12 nº 1).
+
 > **REVISOR DE REGRAS 30/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Geladeira, quais horários a produção enche:** valem os "próximos horários livres EM ORDEM" (seção da Geladeira, passo 6), mesmo
 > que o prompt diga "3 episódios para o 1º dia com horário livre". Hoje (qua 30/12, 04:37) são **qui 31/12 18:00 (Férias parte 7), qui
