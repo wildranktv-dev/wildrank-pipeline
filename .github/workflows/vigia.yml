@@ -29,7 +29,7 @@ jobs:
           for i in $(seq 1 12); do
             gh workflow run localize.yml -R "$REPO" --ref main && echo "$(date -u +%H:%M) localize disparado" || echo "falha localize"
             gh workflow run geladeira-views.yml -R "$REPO" --ref main && echo "$(date -u +%H:%M) geladeira-views disparado" || echo "falha geladeira-views"
-            [ "$i" -lt 12 ] && sleep 1740
+            if [ "$i" -lt 12 ]; then sleep 1740; fi
           done
       - name: Religar o vigia
         if: always()
