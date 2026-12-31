@@ -31,7 +31,7 @@ Owner's rule: the verdict follows the evidence; if it really depends, say so and
 
 ## Série "Brasil contra o mundo" (teste de 3 semanas, dono 31/12/2026 15:18)
 Segundas às 18:02, dentro dos 2 Shorts do dia; um continente por semana; título sem placar; 45–55 s; fatos com fonte; para se 2 dos 3 < 800 views em 48 h.
-- [ ] seg 04/01 18:02: Brasil x Austrália (ex.: sucuri x píton-reticulada? não: escolher bichos com fonte; ema x emu, ariranha x ornitorrinco, onça x crocodilo-de-água-salgada só como fato, sem luta sangrenta)
+- [ ] seg 04/01 18:02: Brasil x Oceania (bichos e fatos a escolher pela produção, com fonte; nada de luta sangrenta)
 - [ ] seg 11/01 18:02: Brasil x Ásia
 - [ ] seg 18/01 18:02: Brasil x América do Norte (ideia do público: @0Pedr7, 29/12; crédito na tela e na descrição)
 
