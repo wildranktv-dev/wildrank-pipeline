@@ -1371,3 +1371,14 @@ com bicho em ação, não com a resposta.
   numa situação reconhecível (liga pra dar bronca, o neto se esconde atrás da vó), sem Kiki (estreia às 12:00 do mesmo dia).
 - Hipótese para medir em 48 h: o ep87 (coisa de vó com Em alta, às 21:00) passa do índice 1,5 (o nomes da família, 21:00, fez 1,56); se ficar abaixo de 1,0,
   o 21:00 continua sendo o horário fraco mesmo com "coisa de vó".
+
+## 2026-12-31 16:55 — Geladeira da Vó (Insights, 12ª leitura do Studio)
+- Canal 337 inscritos (+5 em 24 h, o dia mais lento); 48 h 14.377 (3º dia de queda: 30,4 mil → 20,0 mil → 14,4 mil). Brasil 91,4% das views de 28 d
+  (89,6–94,5% desde 22/12): a troca de idioma ainda não mudou nada visível.
+- 30/12 inteiro abaixo de 0,7 no índice de 24 h (lentilha 0,67, romã 0,66, Férias 6 0,68): os 3 abriram com uma pessoa explicando regra/crença.
+  Ventilador (Em alta, calor; 53 s; abre com a vó espirrando sozinha): alcance bom (1,3 mil em 5 h) e 43,9% continuaram, o pior começo da semana.
+- **Decisão:** 1ª fala = alguém toma/esconde/disputa um objeto com outra pessoa; regra/crença só como resposta na 2ª–3ª fala; Shorts de 34–42 s até a
+  revisão semanal. Os 3 melhores da semana (Férias 5, peru, áudio) têm 38–40 s e abrem com disputa ou objeto escondido.
+- Nicho (Investigação): "Mãe Nutella X Mãe Raiz (parte 3)" 555 mil, 33x (formato da nossa "Vó Raiz x Vó Moderna" tem demanda); "Deixando a criança
+  na casa da vó" 6,8 mi → premissa nossa da lista de regras da Mãe na porta da geladeira (topics "Em alta").
+- Especial de Ano Novo: teste A/B das 3 miniaturas em execução (16:58); idioma do vídeo e do título = Português (Brasil). Leitura de CTR em 24 h.

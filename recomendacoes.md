@@ -4,57 +4,62 @@ Regra em CLAUDE.md "AGENTES DE INSIGHTS DO CANAL". Cada agente reescreve a seç�
 "Aplicar já": a produção do canal lê e aplica na próxima rodada e marca "aplicado em <data>".
 "Para o dono decidir": só entra em produção depois do "sim" do dono (registrar a resposta aqui).
 
-## Geladeira da Vó — leitura do Studio 30/12/2026, 17:00 (11ª leitura, agente de Insights)
-Números (Studio): **332 inscritos** (317 ontem às 17:00: **+15 em 24 h**, metade do ritmo de antes). 28 dias (02–29/12) = 184,5 mil views, 1,0 mil h,
-**+327 inscritos**; 48 h = **19.982** (30.408 ontem: −34%). Origem (28 dias): vídeos sugeridos 53%, navegação 38%, canal 3%. Público 99% novos;
-mulheres de 35–44; público mensal 78,5 mil. Com +15 a +30 por dia: **500 inscritos ~06–12/01** (antes ~03–06/01).
-| Episódio (Studio, desde a publicação) | Tipo | Idade | Views | Continuaram a ver |
-|---|---|---|---|---|
-| **Férias parte 5 (garrafa de refri guardada pro Ano Novo)** | capítulo 18:00 | 23 h | **5,3 mil** (207 na última hora) | **75,4%** |
-| peru que volta todo almoço | avulso 12:00 | 29 h | 5,26 mil (3,8 mil já nas primeiras 4,7 h) | 72,0% |
-| lentilha em tudo (simpatia) | avulso 12:00 | 5 h | 1,08 mil | 67,3% |
-| semente de romã na carteira (simpatia; saiu 15:00 por erro de cota) | avulso | 2 h | 717 | **56,2%** |
-| áudio de 5 minutos (fecha 48 h) | avulso 12:00 | 53 h | 7,1 mil | 75,5% (ontem) |
-| Férias parte 4 (fecha 48 h) | capítulo 18:00 | 47 h | 1,95 mil | 50,3% (ontem) |
-| camiseta branca (fecha 48 h) | avulso 21:00 | 44 h | 1,27 mil | 67,3% (ontem) |
-**Especial "A Ceia da Vó"** (4 dias): 152 views, 6,4 mil impressões (paradas desde 28/12), **CTR 1,4%**, duração média 0:42; 68% sugeridos.
-Teste de miniaturas ainda sem vencedora.
+## Geladeira da Vó — leitura do Studio 31/12/2026, 16:50 (12ª leitura, agente de Insights)
+Números (Studio): **337 inscritos** (332 ontem às 17:00: **+5 em 24 h**, o dia mais lento desde o começo; 28 dias = +331). 28 dias (03–30/12) =
+190,8 mil views, 1,1 mil h; 48 h = **14.377** (19.982 ontem, 30.408 anteontem: 3º dia seguido de queda). Origem (28 d): sugeridos 58%, navegação 33%,
+canal 3%. Público mensal 81,7 mil; 99,4% novos; **Brasil 91,4%** das views de 28 dias (89,6–94,5% desde 22/12: a troca de idioma ainda não mudou a
+parte do Brasil, que já era alta); TV 47,3% do tempo; 13–17 anos 22,4%, 25–44 anos 52,8%; mulheres 55,9%. Com +5 a +15 por dia: **500 inscritos só
+em ~12–31/01** (ontem ~06–12/01).
+| Episódio (Studio, desde a publicação) | Tipo | Idade | Views | Continuaram a ver | Índice 24 h |
+|---|---|---|---|---|---|
+| peru que volta todo almoço (fecha 48 h) | coisa de vó 12:00 | 48 h | 5.461 | 72,0% (ontem) | 3,49 |
+| Férias parte 5 (garrafa de refri; fecha 48 h) | capítulo 18:00 | 47 h | **6.082** | 75,4% (ontem) | 3,54 |
+| lentilha em tudo (simpatia) | avulso 12:00 | ~29 h | 1,1 mil (48 h: 1.116) | 67,0% | **0,67** |
+| semente de romã na carteira (simpatia; 15:00) | avulso | ~26 h | 1,1 mil | 57,8% | **0,66** |
+| Férias parte 6 (o joelho da vó prevê chuva) | capítulo 18:00 | 23 h | 1,1 mil | 61,9% | **0,68** |
+| vó gripada culpa o ventilador (Em alta: calor) | coisa de vó 12:00 | 4,8 h | 1,3 mil (62 na última hora) | **43,9%** | — |
+| Vó Raiz x Vó Moderna parte 2 (republicada 15:00) | série de quarta | 1,8 h | 930 | 56,2% | — |
+**Especial de Ano Novo** (ISMc4vRCGOo, 16:00): 50 min no ar, 6–10 views, 443 impressões, CTR 0,2%, duração média 0:32 (13%): cedo demais para ler.
+Teste A/B das 3 miniaturas **"Em execução"** desde 16:58. **Especial "A Ceia da Vó"**: CTR 1,4%, sem vencedora no teste.
 
-### Aplicar já (para a produção de 31/12 em diante; dentro das regras atuais)
-1. **(NOVO 30/12) Simpatia de Ano Novo não é "coisa de vó":** lentilha (67,3%, 1,08 mil em 5 h) e romã (56,2%) ficaram bem abaixo do peru
-   (71–72%, 3,8 mil em 4,7 h), do áudio (75,5%) e do pote (76,7%). Simpatia é um ritual de uma noite; a "coisa de vó" é algo que a vó faz o ano
-   todo e todo neto reconhece no 1º segundo. Para o 01/01 21:00 e daqui em diante: a "coisa de vó" do dia é um hábito de vó do ano inteiro
-   (ex. da fila "Coisa de vó"), nunca outra simpatia. O ep84 (12 uvas, 31/12 21:00) já está pronto e fica (não pagar voz duas vezes). [aplicado em 2026-12-31: ep87, a vó culpa a cor da roupa por tudo, a desculpa de vó do ano inteiro]
-2. **(NOVO 30/12) Capítulos das 18:00: a parte 5 confirmou o "meme primeiro".** Garrafa de refri escondida pro Ano Novo (todo neto já viu) =
-   75,4% e 5,3 mil em 23 h, ainda subindo; as partes que abrem com regra do arco ficaram em 50–59%. Para Férias 8 e o resto do arco (até 06/01):
-   1ª fala = um objeto/hábito que toda casa tem, escondido ou disputado; o arco só no fim do título. [ep83 Férias 7 já segue] [aplicado em 2026-12-31: ep86 abre com o cochilo da vó e a casa em silêncio; ep88 com a bronca da mãe ao telefone]
-3. **(NOVO 30/12) O estouro das 12:00 acontece nas primeiras horas e depois para.** O peru fez 72% das views nas primeiras 5 h e quase parou; a
-   parte 5 cresce devagar e continua. Não julgar pelas 3 primeiras horas e não mexer em horário por isso; a leitura que vale continua sendo 24/48 h.
-4. **(NOVO 30/12) Em alta de hoje (topics-geladeira.md "Em alta"):** para 01/01 21:00, a vó que culpa a COR da roupa da virada por tudo que dá
-   errado no dia 1º (não repete a camiseta branca: lá faltava camiseta, aqui a cor vira desculpa); para 02–03/01, a trovoada (a vó cobre os
-   espelhos e tira tudo da tomada), que junta o "alerta de tempestade" de hoje com a tempestade do sol de ontem. [aplicado em 2026-12-31: a cor da roupa no ep87 (01/01 21:00); a trovoada fica para a produção de 01/01, no 02/01 21:00]
-5. **Continua (29/12): Especial de Ano Novo, 1ª hora no ar:** o agente de Insights de 31/12 sobe o teste das 3 miniaturas, põe o idioma pt-BR
-   (vídeo e título/descrição), confere "Em execução" e tenta o "Vídeo relacionado" com ele nos Shorts de 31/12. CTR abaixo de 2% em 24 h vai
-   anotado para o dono (o especial de 07/01 já tem o título "Quando a vó/POV" aprovado).
-6. **Continua: objeto da 1ª fala = "coisa de vó" visível no 1º quadro; capítulo das 18:00 não abre com ordem da vó; título com frase gritada
-   entre aspas no máximo 1 de 3; `"detalhes"` em todo JSON; título não conta o final; teste "quem nunca viu o canal reconhece a própria vó
-   nisso no 1º segundo?".** [aplicado em 2026-12-31: ep86–88]
-7. **Continua: playlist "Férias na casa da vó"**, ep60 na "Coisas que só acontecem na casa da vó" e o especial "A Ceia da Vó" em playlist:
+### Aplicar já (para a produção de 01/01 em diante; dentro das regras atuais)
+1. **(NOVO 31/12) Um dia inteiro abaixo do índice 0,7 (30/12): os 3 abriram com uma pessoa só falando de uma regra ou crença.** Lentilha (a vó
+   explica a simpatia), romã (a vó explica onde guardou) e Férias 6 (a neta conta o que a vó jurou) = 0,66–0,68. O ventilador de hoje abre com a vó
+   espirrando SOZINHA e reclamando: 43,9% continuaram, o pior começo da semana, mesmo com o tema do calor dando alcance (1,3 mil em 5 h). Os campeões
+   abrem com DOIS disputando um objeto na 1ª fala: "dois netos brigam pelo ventilador" (17,9 mil, o maior dos 28 dias), "Esse pote tem meu NOME!"
+   (14,3 mil), Férias 5 (a garrafa escondida, 75%). Para TODO episódio novo: a 1ª fala é alguém tomando, escondendo ou disputando um objeto com
+   outra pessoa, já no 1º quadro; explicação de regra/crença/simpatia nunca na 1ª fala (vai para a 2ª ou 3ª, como resposta). Vale para a trovoada
+   (02/01 21:00): abrir com a vó tirando o celular da mão do neto ("trovoada, DESLIGA!"), não com a vó explicando o espelho.
+2. **(NOVO 31/12) Duração: o ventilador tem 53 s, o mais longo da semana, e o pior "continuaram a ver".** Os 3 melhores da semana têm 38–40 s
+   (Férias 5 0:38, peru 0:39, áudio 0:40). Até a próxima revisão semanal: Shorts novos entre 34 e 42 s (cortar falas, nunca acelerar a voz).
+3. **(NOVO 31/12) Em alta de hoje (topics-geladeira.md "Em alta"):** a trovoada continua para 02/01 21:00; NOVA para 03–05/01: a lista de regras
+   da Mãe presa com ímã na porta da geladeira, que a vó cumpre "do jeito dela" (aproveita a estreia da Mãe em 02/01 e a onda "criança na casa da vó"
+   do nicho, 6,8 mi num Short de outro canal; só a ideia geral). "Mensagem de ano novo" está em alta, mas não cabe (horários cheios até 01/01 e
+   Réveillon não vira episódio novo depois).
+4. **(NOVO 31/12) Série "Vó Raiz x Vó Moderna" tem demanda provada no nicho:** "Mãe Nutella X Mãe Raiz (parte 3)" de outro canal = 555 mil, 33x o
+   normal dele (Investigação). A parte 3 (qua 06/01 21:00) segue o formato, com uma situação de janeiro que toda casa tem (sem Réveillon), e o
+   título com o nome da série no fim, como já é.
+5. **Continua (30/12): "coisa de vó" = hábito do ano inteiro, nunca simpatia; capítulo das 18:00 abre com objeto/hábito escondido ou disputado;
+   o estouro das 12:00 é nas primeiras horas, julgar só em 24/48 h.** [aplicado em 2026-12-31: ep86–88]
+6. **Continua: especial de Ano Novo:** a leitura de 24 h (01/01 16:47) anota CTR e duração; CTR abaixo de 2% vai para o dono como dado para o
+   especial de 07/01 (título "Quando a vó/POV" já aprovado). "Vídeo relacionado" = especial de Ano Novo nos Shorts a partir do 31/12 18:00
+   (nenhum Short tinha saído depois das 16:00 nesta leitura): o agente de 01/01 tenta.
+7. **Continua: playlist "Férias na casa da vó"**, ep60 na "Coisas que só acontecem na casa da vó" e os dois especiais numa playlist de busca:
    PENDENTES (precisa de sessão com Chrome que mexa em playlist; esta tarefa não mexe em playlist).
-8. **"Vídeo relacionado" com o especial de Natal: desistido** (dois dias o seletor abriu vazio e a busca não achou o especial). Recomeça com o
-   especial de Ano Novo a partir de 31/12 16:00.
 #### Pendentes de antes (continuam valendo)
 - Dono, 22/12 13:43: pessoa nas 2 primeiras falas e no 1º quadro; no máximo 4 vozes; capítulo que funciona sozinho; o mesmo detalhe
   nunca em 2 episódios do mesmo dia. Revisor 24/12: o mesmo par de abertura não abre 2 episódios seguidos.
-- `exp: disputa-as-21` FECHADO em 30/12 (1,27 mil em 44 h: não melhora o horário). `exp: posse-gritada` FECHADO em 29/12.
+- Objeto da 1ª fala visível no 1º quadro; título com frase gritada entre aspas no máximo 1 de 3; `"detalhes"` em todo JSON; título não conta o
+  final; teste "quem nunca viu o canal reconhece a própria vó nisso no 1º segundo?".
 - Não usar a premissa novela/TV de novo por enquanto. 1º comentário sem a mesma frase-modelo em 2 seguidos; fala ao público no máximo 1 em 3.
 - Kiki (dono 29/12): no máximo 1 Short com ela a cada 2–3 dias; nunca as frases de exemplo do dono. Estreia sáb 02/01 12:00 (ep82b).
 ### Previsões registradas
-- Fechadas hoje: Férias parte 5 passa de 65% → **acertou** (75,4%). "Áudio de 5 minutos" fecha 48 h acima de 10 mil e de 70% → **errou nas views**
-  (7,1 mil; retenção 75,5% acertou).
-- Abertas: peru passa de 8 mil e fica acima de 68% em 48 h (31/12; com 29 h: 5,26 mil e 72%: as views vão errar). Vó Raiz x Vó Moderna parte 2
-  acima de 60% (01/01). Especial "A Ceia da Vó" CTR ≥ 2,5% depois do teste (03/01; vai errar: 1,4%). Especial de Ano Novo CTR ≥ 2% nas primeiras
-  48 h (02/01). Geladeira passa de 500 inscritos até 06/01 (risco: o ritmo caiu para +15/dia). Nova: lentilha fecha 48 h abaixo de 3 mil (01/01).
+- Fechadas hoje: peru passa de 8 mil e fica acima de 68% em 48 h → **errou nas views** (5.461; parou depois das primeiras 5 h), retenção acertou.
+  Lentilha fecha 48 h abaixo de 3 mil → **acertou** (1.116).
+- Abertas: Vó Raiz x Vó Moderna parte 2 acima de 60% (01/01; começou em 56,2%). Especial "A Ceia da Vó" CTR ≥ 2,5% depois do teste (03/01; vai
+  errar). Especial de Ano Novo CTR ≥ 2% nas primeiras 48 h (02/01). Geladeira passa de 500 inscritos até 06/01 → **vai errar** (+5/dia hoje).
+  Novas: o ventilador fecha 48 h abaixo de 2,5 mil (02/01); o ep87 (cor da roupa, 01/01 21:00, abre com a vó culpando o roxo da neta = disputa)
+  passa de 60% de "continuaram a ver" (03/01).
 ### Para o dono decidir
 (vazio)
 ### Aprovados pelo dono (29/12/2026 20:44, "pode seguir")
