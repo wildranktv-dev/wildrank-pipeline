@@ -23,6 +23,15 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > (4) **Agendador do GitHub, 4º dia irregular** (de 30/12 03:00 a 31/12 03:00: `localize` 4 execuções agendadas, `geladeira-views` 3). Segue o
 > conferir e disparar à mão (Revisor 29/12 item 1); a alternativa (workflow "vigia") espera o "sim" do dono (Supervisor 30/12 nº 1).
 
+> **DECISÃO DO DONO 31/12/2026 15:18 ("pode seguir", resumo de 30/12):** (1) **Vigia do GitHub:** workflow `vigia.yml` dispara o `localize` e
+> o `geladeira-views` a cada ~30 min por ~5h50 e depois dispara a si mesmo (cadeia contínua; cron de reserva a cada 6 h religa se cair). Os crons
+> antigos ficam como reserva. Com o vigia rodando, os agentes NÃO precisam mais disparar à mão: só conferem que o último run do `vigia` está
+> "in_progress" ou terminou há menos de 1 h; se não, disparam `gh api -X POST repos/wildranktv-dev/wildrank-pipeline/actions/workflows/vigia.yml/dispatches -f ref=main`.
+> (2) **Prompts das produções (QV e Geladeira)** ganham o que o dono já decidiu: pré-históricos PAUSADOS até 11/01, 1 tema "Em alta" por dia,
+> horários livres em ordem, "coisa de vó" por dia, limite da Kiki e "o CLAUDE.md vale mais que este prompt". (3) **"Brasil contra o mundo" vira
+> série semanal em teste de 3 semanas: segundas 04, 11 e 18/01/2027 às 18:02** (dentro dos 2 Shorts do dia), um continente diferente por
+> semana, título sem placar, 45–55 s, fatos com fonte; a revisão semanal lê cada um com 48 h e PARA o teste se 2 dos 3 ficarem abaixo de 800 views.
+
 > **REVISOR DE REGRAS 30/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Geladeira, quais horários a produção enche:** valem os "próximos horários livres EM ORDEM" (seção da Geladeira, passo 6), mesmo
 > que o prompt diga "3 episódios para o 1º dia com horário livre". Hoje (qua 30/12, 04:37) são **qui 31/12 18:00 (Férias parte 7), qui

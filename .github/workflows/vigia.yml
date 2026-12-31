@@ -1,0 +1,36 @@
+name: vigia
+
+# Vigia (dono, 31/12/2026 15:18, "pode seguir"): o agendador do GitHub rodou o localize e o geladeira-views só ~4x/dia
+# desde 28/12. Este workflow dispara os dois a cada 30 min por ~5h50 e, no fim, dispara a si mesmo de novo, sem depender
+# do agendador. Os crons antigos ficam como reserva. O token do próprio workflow (GITHUB_TOKEN) pode disparar workflow_dispatch.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"   # reserva: religa o vigia se a cadeia cair
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Disparar localize e geladeira-views a cada 30 min (~5h50)
+        run: |
+          for i in $(seq 1 12); do
+            gh workflow run localize.yml -R "$REPO" --ref main && echo "$(date -u +%H:%M) localize disparado" || echo "falha localize"
+            gh workflow run geladeira-views.yml -R "$REPO" --ref main && echo "$(date -u +%H:%M) geladeira-views disparado" || echo "falha geladeira-views"
+            [ "$i" -lt 12 ] && sleep 1740
+          done
+      - name: Religar o vigia
+        if: always()
+        run: gh workflow run vigia.yml -R "$REPO" --ref main

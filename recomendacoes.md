@@ -123,11 +123,10 @@ ONÇA Fugir (Não É o Maior)", 2 mi, 75x num canal de 10 mil; "Os únicos 3 ani
   Novas: o qv20 (coral, em alta no Trends) tem a maior parte de "Pesquisa do YouTube" dos Shorts do canal novo fora o qv14 (ler 01/01); o qvl02 passa
   de 50 views em 48 h (01/01).
 ### Para o dono decidir
-1. **(30/12) "Brasil contra o mundo" vira série semanal?** Evidência: o qv16 fechou 48 h com 982 views (perto da mediana de ~1 mil dos duelos), mas com
-   a MELHOR retenção do canal (59,0% continuaram a ver) e o público MAIS brasileiro (70% das views do Brasil, contra 32% no canal). **Recomendo: sim, como
-   teste de 3 semanas, toda segunda às 18:02 (04, 11 e 18/01), dentro dos 2 Shorts por dia**, com outro continente a cada vez e o título sem contar o
-   placar (regra SEM FÓRMULA); a revisão semanal lê cada um em 48 h e para o teste se 2 ficarem abaixo de 800 views. Se você não responder, nada fixo:
-   o formato continua só como um dos formatos que se alternam, sem dia certo.
+(vazio)
+### Aprovados pelo dono (31/12/2026 15:18, "pode seguir")
+- "Brasil contra o mundo" série semanal em teste: seg 04, 11 e 18/01 às 18:02 (para se 2 dos 3 < 800 views em 48 h).
+- Vigia do GitHub (localize/geladeira-views a cada 30 min) e prompts das produções atualizados com as decisões já tomadas.
 ### Aprovados pelo dono (29/12/2026 11:20, "pode seguir com as recomendações")
 - Fila de bichos pré-históricos PAUSADA até 11/01/2027 (nenhum pré-histórico novo). O agente de Insights relê o qv14 (Titanoboa) aos 7 dias (03/01): se crescer pela pesquisa, propõe a volta no "Para o dono decidir".
 ### Aprovados pelo dono (25/12/2026 23:41, "pode seguir com as recomendações")

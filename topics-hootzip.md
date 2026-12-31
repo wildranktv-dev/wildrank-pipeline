@@ -28,6 +28,13 @@ Order set on 13/12/2026 from YouTube Studio > Investigação (search "who would 
 demand on comparable channels. Each episode's last card announces the next line. Tick with the publish date.
 Owner's rule: the verdict follows the evidence; if it really depends, say so and make that the joke.
 
+
+## Série "Brasil contra o mundo" (teste de 3 semanas, dono 31/12/2026 15:18)
+Segundas às 18:02, dentro dos 2 Shorts do dia; um continente por semana; título sem placar; 45–55 s; fatos com fonte; para se 2 dos 3 < 800 views em 48 h.
+- [ ] seg 04/01 18:02: Brasil x Austrália (ex.: sucuri x píton-reticulada? não: escolher bichos com fonte; ema x emu, ariranha x ornitorrinco, onça x crocodilo-de-água-salgada só como fato, sem luta sangrenta)
+- [ ] seg 11/01 18:02: Brasil x Ásia
+- [ ] seg 18/01 18:02: Brasil x América do Norte (ideia do público: @0Pedr7, 29/12; crédito na tela e na descrição)
+
 ## Real-Life Powers (owner, 14/12/2026: Avengers: Doomsday week, premiere 18/12; heroes only in words, never drawn)
 OWNER, 16/12/2026 17:08 (decision from the numbers: duels ~2.2 views/h vs Powers median ~0.5/h): the Powers END on
 19/12 with Thor vs Doom (12:00; its video now ends before the "Winter Soldier" promise). 18/12 stays as planned
