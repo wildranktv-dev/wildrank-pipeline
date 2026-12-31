@@ -12,26 +12,32 @@
  ],
  "em_alta": "30/12 Insights: cor da roupa da virada (Studio > Investigação 'vó ano novo'; Trends 'ano-novo')",
  "coisa_de_vo": true,
- "primeiro_quadro": "cozinha à noite: a vó com a colher na mão apontando para a neta, a panela fumegando no fogão entre as duas",
+ "primeiro_quadro": "cozinha à noite: a vó apontando para a neta, a panela fumegando em cima da mesa entre elas, o neto do outro lado",
  "thesis": [
   "NA CASA DA VÓ",
   "A CULPA É DA ROUPA"
  ],
  "callback": "Férias: o almoço do dia 1º e a faxina da manhã; o neto e a neta disputam tudo desde a parte 2",
  "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
   "panela": {
-   "at": "c",
-   "size": 0.5
+   "at": "sobre_mesa",
+   "dx": 0.2,
+   "size": 0.46
   },
   "vo": {
-   "at": "l"
+   "at": "l",
+   "dx": 0.35
   },
   "neta": {
-   "at": "r"
+   "at": "front",
+   "dx": -0.35
   },
   "neto": {
    "at": "front",
-   "dx": 0.6
+   "dx": 0.75
   }
  },
  "characters": {
@@ -105,7 +111,7 @@
    "tone": "whispers, mischievously",
    "text": "Não foi cor nenhuma. Eu queimei de propósito.",
    "shot": {
-    "cam": "close",
+    "cam": "xclose",
     "on": "panela",
     "move": "push"
    }

@@ -18,7 +18,7 @@
  ],
  "callback": "parte 1: a vó ligou pra mãe e segurou os netos até o Dia de Reis; parte 3: a vó roncando no sofá; parte 7: todos dormiram antes da virada e a vó jurou que não",
  "card": {
-  "text": "AMANHÃ: O QUE QUEBROU?"
+  "text": "AMANHÃ: QUEBROU!"
  },
  "cast": {
   "mae": {
@@ -69,8 +69,8 @@
    "text": "Vó, me esconde! Fala que eu saí!",
    "shot": {
     "cam": "two",
-    "on": "neto",
-    "on2": "vo"
+    "on": "vo",
+    "on2": "neto"
    },
    "acao": {
     "tipo": "esconder",
@@ -140,7 +140,9 @@
    "tone": "shouts, betrayed",
    "text": "Ele tá AQUI atrás, filha! Pode BRIGAR!",
    "shot": {
-    "cam": "wide",
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto",
     "fx": [
      "shake"
     ]
