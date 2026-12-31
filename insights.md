@@ -1347,3 +1347,17 @@ com bicho em ação, não com a resposta.
 - **Decisão:** 1 roteiro de amanhã com pergunta/título de "resposta única escondida" (fila "Insights 30/12"); duração 45–48 s nos 2 próximos; temas
   "Em alta" novos (onça-parda e seus 40 nomes; tubarão que foge da tempestade); nenhuma coral nova por 7 dias (o qv20 de hoje já pega o "cobra-coral"
   em alta no Trends). Ao dono: "Brasil contra o mundo" como teste semanal de 3 segundas (recomendado).
+
+## 2026-12-31 04:45 — Geladeira da Vó (produção)
+- Números (geladeira_velocity ~04:40, Metricool YTEV01): **333 inscritos** (327 ontem, +6, o ritmo mais lento da semana: dia de simpatias e de post fora de hora).
+  Fecharam 48 h: Férias 4 1.956 (1,09), camiseta branca 1.268 (0,65). Peru 5.426 em 40 h (índice 24 h 3,49). Férias 5 6.019 em 34 h (3,54 em 24 h, ainda subindo).
+  Ainda sem 24 h: lentilha 1.115 (16 h), romã 1.076 (13 h, saiu 15:00), Férias 6 1.124 (10 h). O 30/12 21:00 (Vó Raiz x Vó Moderna 2) falhou por cota e sai hoje 15:00.
+- Terço de cima (24 h, últimos 14 dias): pote com sorvete (7,9), áudio de 5 min (4,8), presente (4,2), parte 1 (2,8), peru (3,5), parte 5 (3,5): todos são uma coisa de
+  casa que todo neto já viu (pote, áudio, papel de presente, mala escondida, sobra, garrafa escondida), com gente no 1º quadro. Terço de baixo: 21:00 de disputa
+  de netos (camiseta 0,76, tomada 0,89) e capítulos que abrem com regra do arco (parte 3 0,77).
+- **Decisão:** (1) 01/01 21:00 = "coisa de vó" com o tema Em alta: a vó que culpa a COR da roupa da virada por tudo (a desculpa de vó, hábito do ano inteiro;
+  recomendacoes item 1 e 4), com a raspinha do arroz como virada (outra verdade de toda casa). (2) Férias 8 abre com o cochilo da vó depois do almoço ("psiu,
+  a vó dormiu"), verdade de toda casa, e paga a parte 7 (a vó jurou que não dormiu: lavou a louça enquanto todos dormiam). (3) Férias 9 apresenta a Mãe
+  numa situação reconhecível (liga pra dar bronca, o neto se esconde atrás da vó), sem Kiki (estreia às 12:00 do mesmo dia).
+- Hipótese para medir em 48 h: o ep87 (coisa de vó com Em alta, às 21:00) passa do índice 1,5 (o nomes da família, 21:00, fez 1,56); se ficar abaixo de 1,0,
+  o 21:00 continua sendo o horário fraco mesmo com "coisa de vó".

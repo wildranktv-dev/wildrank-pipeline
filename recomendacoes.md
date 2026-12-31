@@ -24,21 +24,21 @@ Teste de miniaturas ainda sem vencedora.
 1. **(NOVO 30/12) Simpatia de Ano Novo não é "coisa de vó":** lentilha (67,3%, 1,08 mil em 5 h) e romã (56,2%) ficaram bem abaixo do peru
    (71–72%, 3,8 mil em 4,7 h), do áudio (75,5%) e do pote (76,7%). Simpatia é um ritual de uma noite; a "coisa de vó" é algo que a vó faz o ano
    todo e todo neto reconhece no 1º segundo. Para o 01/01 21:00 e daqui em diante: a "coisa de vó" do dia é um hábito de vó do ano inteiro
-   (ex. da fila "Coisa de vó"), nunca outra simpatia. O ep84 (12 uvas, 31/12 21:00) já está pronto e fica (não pagar voz duas vezes).
+   (ex. da fila "Coisa de vó"), nunca outra simpatia. O ep84 (12 uvas, 31/12 21:00) já está pronto e fica (não pagar voz duas vezes). [aplicado em 2026-12-31: ep87, a vó culpa a cor da roupa por tudo, a desculpa de vó do ano inteiro]
 2. **(NOVO 30/12) Capítulos das 18:00: a parte 5 confirmou o "meme primeiro".** Garrafa de refri escondida pro Ano Novo (todo neto já viu) =
    75,4% e 5,3 mil em 23 h, ainda subindo; as partes que abrem com regra do arco ficaram em 50–59%. Para Férias 8 e o resto do arco (até 06/01):
-   1ª fala = um objeto/hábito que toda casa tem, escondido ou disputado; o arco só no fim do título. [ep83 Férias 7 já segue]
+   1ª fala = um objeto/hábito que toda casa tem, escondido ou disputado; o arco só no fim do título. [ep83 Férias 7 já segue] [aplicado em 2026-12-31: ep86 abre com o cochilo da vó e a casa em silêncio; ep88 com a bronca da mãe ao telefone]
 3. **(NOVO 30/12) O estouro das 12:00 acontece nas primeiras horas e depois para.** O peru fez 72% das views nas primeiras 5 h e quase parou; a
    parte 5 cresce devagar e continua. Não julgar pelas 3 primeiras horas e não mexer em horário por isso; a leitura que vale continua sendo 24/48 h.
 4. **(NOVO 30/12) Em alta de hoje (topics-geladeira.md "Em alta"):** para 01/01 21:00, a vó que culpa a COR da roupa da virada por tudo que dá
    errado no dia 1º (não repete a camiseta branca: lá faltava camiseta, aqui a cor vira desculpa); para 02–03/01, a trovoada (a vó cobre os
-   espelhos e tira tudo da tomada), que junta o "alerta de tempestade" de hoje com a tempestade do sol de ontem.
+   espelhos e tira tudo da tomada), que junta o "alerta de tempestade" de hoje com a tempestade do sol de ontem. [aplicado em 2026-12-31: a cor da roupa no ep87 (01/01 21:00); a trovoada fica para a produção de 01/01, no 02/01 21:00]
 5. **Continua (29/12): Especial de Ano Novo, 1ª hora no ar:** o agente de Insights de 31/12 sobe o teste das 3 miniaturas, põe o idioma pt-BR
    (vídeo e título/descrição), confere "Em execução" e tenta o "Vídeo relacionado" com ele nos Shorts de 31/12. CTR abaixo de 2% em 24 h vai
    anotado para o dono (o especial de 07/01 já tem o título "Quando a vó/POV" aprovado).
 6. **Continua: objeto da 1ª fala = "coisa de vó" visível no 1º quadro; capítulo das 18:00 não abre com ordem da vó; título com frase gritada
    entre aspas no máximo 1 de 3; `"detalhes"` em todo JSON; título não conta o final; teste "quem nunca viu o canal reconhece a própria vó
-   nisso no 1º segundo?".**
+   nisso no 1º segundo?".** [aplicado em 2026-12-31: ep86–88]
 7. **Continua: playlist "Férias na casa da vó"**, ep60 na "Coisas que só acontecem na casa da vó" e o especial "A Ceia da Vó" em playlist:
    PENDENTES (precisa de sessão com Chrome que mexa em playlist; esta tarefa não mexe em playlist).
 8. **"Vídeo relacionado" com o especial de Natal: desistido** (dois dias o seletor abriu vazio e a busca não achou o especial). Recomeça com o

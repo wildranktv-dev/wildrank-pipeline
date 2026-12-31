@@ -539,3 +539,7 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 ## 2026-12-30 (Geladeira, produção)
 - Busca rápida (animação curta de vó e réveillon, Brasil): de novo só momentos reais de avós e listas genéricas de vídeos de IA de fim de ano; nada novo de microdrama ou objeto falante desde 28/12.
 - Adotar: verdades da virada que toda família vive (a vó que "só tá descansando o olho" antes da meia-noite, as 12 uvas, "o que faz no dia 1º faz o ano todo"), com gente no 1º quadro. Evitar: contagem regressiva (é do nosso especial), fogos com bicho, qualquer marca, copiar quadro de outro canal.
+
+## 2026-12-31 (Geladeira, produção)
+- Busca rápida (microdrama animado de comida/objeto falante): nada novo de formato. Só confirma o que já sabíamos: marcas usaram o Natal para testar microdramas em série (Digiday, eMarketer) e o YouTube empurra Shorts em série desde o Made on YouTube de set/2026 (Tubefilter). Os microdramas de fruta/inseto feitos com IA seguem como o caso de "conteúdo em massa" que a política de jul/2026 mira.
+- Adotar: capítulo com gancho para o próximo (cartão "AMANHÃ: ..."), personagem novo da família apresentado numa situação que todo mundo vive (a mãe que liga pra dar bronca). Evitar: tom de "fruta com novela adulta", qualquer marca, copiar quadro de outro canal.
