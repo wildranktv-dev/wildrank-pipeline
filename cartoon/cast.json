@@ -77,7 +77,9 @@
       "gender": "female",
       "age": "middle_aged",
       "search": "Energetic"
-    }
+    },
+    "voice_name": "BR Carla - Energetic and Confiden",
+    "note": "voz escolhida no ep73-ferias-parte4 (28/12/2026); gravada aqui em 31/12/2026"
   },
   "margarina": {
     "tone": "excited",
@@ -286,5 +288,14 @@
     "speed_min": 1.06,
     "note": "Kiara (Kiki), estreia no ep82 (02/01/2027 12:00, pedido do dono de 29/12)",
     "voice_name": "BR Miranda - Sweet, Bubbly and Fe"
+  },
+  "mae": {
+    "tone": "sarcastic",
+    "speed_min": 1.06,
+    "recast": {
+      "gender": "female",
+      "age": "middle_aged"
+    },
+    "note": "Mãe (filha da vó, mãe do neto e da neta), estreia no ep88-ferias-parte9 (02/01/2027 18:00); desenho aprovado em design_cast.py; voz escolhida pelo voices.py no 1º render"
   }
 }

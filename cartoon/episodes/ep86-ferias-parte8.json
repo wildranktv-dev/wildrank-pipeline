@@ -1,0 +1,166 @@
+{
+ "slug": "ep86-ferias-parte8",
+ "title": "Silêncio, que a vó dormiu: quem fizer barulho lava a louça | Férias na Casa da Vó, parte 8",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 8,
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "liquidificador",
+ "detalhes": [
+  "silêncio pro cochilo da vó",
+  "louça da virada",
+  "vitamina baixinho"
+ ],
+ "primeiro_quadro": "cozinha de tarde: a neta com o dedo na boca apontando para a vó cochilando na cadeira, o neto com a mão na barriga do lado dela",
+ "thesis": [
+  "QUEM FIZER BARULHO",
+  "LAVA A LOUÇA"
+ ],
+ "callback": "parte 7: todo mundo dormiu antes da virada (a vó jurou que não); 12:00 do mesmo dia: a faxina do dia 1º; cartão 'AMANHÃ: SILÊNCIO!'",
+ "card": {
+  "text": "AMANHÃ: A BRONCA!"
+ },
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "liquidificador": {
+   "at": "sobre_mesa",
+   "dx": 0.2,
+   "size": 0.46
+  },
+  "neta": {
+   "at": "front",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": 0.75
+  },
+  "vo": {
+   "at": "l"
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "liquidificador": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "whispers, bossy",
+   "text": "Psiu! A vó dormiu. Quem fizer BARULHO lava a louça da virada!",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, panicked",
+   "text": "A louça INTEIRA? Eu tô com FOME!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Liquidificador... faz uma vitamina baixinho?",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "liquidificador"
+   }
+  },
+  {
+   "who": "liquidificador",
+   "tone": "shouts, offended",
+   "text": "BAIXINHO?! Eu nasci pra fazer VRUUUM!",
+   "shot": {
+    "cam": "xclose",
+    "on": "liquidificador",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "tremer"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sleepy, suspicious",
+   "text": "Que silêncio é esse? Quieto assim é ARTE...",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "nervous, whispers",
+   "text": "Ninguém fez nada, vó! Juro!",
+   "acao": {
+    "tipo": "esconder",
+    "atras": "neta"
+   }
+  },
+  {
+   "who": "liquidificador",
+   "tone": "sarcastic, whispers",
+   "text": "Nem precisava. A louça tá lavada desde ontem.",
+   "shot": {
+    "cam": "close",
+    "on": "liquidificador",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, shocked",
+   "text": "COMO?! Todo mundo DORMIU na virada!",
+   "shot": {
+    "cam": "close",
+    "on": "neta",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "liquidificador",
+   "tone": "whispers, mischievously",
+   "text": "Todo mundo menos a vó. Ela lavou TUDO e fingiu que dormiu.",
+   "shot": {
+    "cam": "close",
+    "on": "liquidificador",
+    "move": "push"
+   }
+  }
+ ]
+}

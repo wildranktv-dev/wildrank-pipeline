@@ -1,0 +1,172 @@
+{
+ "slug": "ep88-ferias-parte9",
+ "title": "O neto se escondeu atrás da vó até a mãe contar tudo | Férias na Casa da Vó, parte 9",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 9,
+ "ending": "virada_interna",
+ "scene": "sala",
+ "star": "mae",
+ "detalhes": [
+  "bronca da mãe por telefone",
+  "vídeo da vó roncando no grupo",
+  "neto escondido atrás da vó"
+ ],
+ "primeiro_quadro": "a Mãe na cozinha da casa dela, de mão na cintura e celular no ouvido; corte para a sala da vó, o neto encolhido atrás da vó",
+ "thesis": [
+  "A MÃE LIGOU",
+  "PRA DAR BRONCA"
+ ],
+ "callback": "parte 1: a vó ligou pra mãe e segurou os netos até o Dia de Reis; parte 3: a vó roncando no sofá; parte 7: todos dormiram antes da virada e a vó jurou que não",
+ "card": {
+  "text": "AMANHÃ: O QUE QUEBROU?"
+ },
+ "cast": {
+  "mae": {
+   "at": "cozinha:c"
+  },
+  "vo": {
+   "at": "sofa_c"
+  },
+  "neto": {
+   "at": "floor_r"
+  }
+ },
+ "characters": {
+  "mae": {
+   "pitch": 1.0,
+   "speed": 1.06,
+   "br": {
+    "gender": "female",
+    "age": "middle_aged"
+   }
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "mae",
+   "tone": "shouts, angry",
+   "text": "MÃE! Cadê o meu filho? Quero falar com ele AGORA!",
+   "shot": {
+    "cam": "medium",
+    "on": "mae",
+    "fx": [
+     "phone"
+    ],
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, whispers",
+   "text": "Vó, me esconde! Fala que eu saí!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "vo"
+   },
+   "acao": {
+    "tipo": "esconder",
+    "atras": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, protective",
+   "text": "Ele tá quietinho, filha. É um ANJO.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "mae",
+   "tone": "sarcastic, angry",
+   "text": "Anjo? Ele mandou um vídeo no grupo da família!",
+   "shot": {
+    "cam": "close",
+    "on": "mae",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, proud",
+   "text": "Que lindo! Vídeo de quê?",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "phone"
+    ]
+   }
+  },
+  {
+   "who": "mae",
+   "tone": "sighs, sarcastic",
+   "text": "Da senhora RONCANDO na virada. Com legenda.",
+   "shot": {
+    "cam": "close",
+    "on": "mae",
+    "fx": [
+     "phone"
+    ],
+    "move": "push"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "nervous, whispers",
+   "text": "Era só pra provar que a senhora dormiu, vó...",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, betrayed",
+   "text": "Ele tá AQUI atrás, filha! Pode BRIGAR!",
+   "shot": {
+    "cam": "wide",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": [
+    {
+     "tipo": "aparecer",
+     "quem": "neto"
+    },
+    {
+     "tipo": "apontar",
+     "alvo": "neto"
+    }
+   ]
+  },
+  {
+   "who": "mae",
+   "tone": "laughs, sarcastic",
+   "text": "Brigo sim. Mas que a senhora roncou... roncou.",
+   "shot": {
+    "cam": "close",
+    "on": "mae",
+    "fx": [
+     "phone"
+    ]
+   }
+  }
+ ]
+}

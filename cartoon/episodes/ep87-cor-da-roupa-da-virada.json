@@ -1,0 +1,161 @@
+{
+ "slug": "ep87-cor-da-roupa-da-virada",
+ "title": "Arroz queimado no dia 1º? Pra vó, a culpa é da cor da roupa da virada",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "cozinha",
+ "star": "vo",
+ "detalhes": [
+  "cor da roupa da virada",
+  "desculpa da vó",
+  "raspa do arroz queimado"
+ ],
+ "em_alta": "30/12 Insights: cor da roupa da virada (Studio > Investigação 'vó ano novo'; Trends 'ano-novo')",
+ "coisa_de_vo": true,
+ "primeiro_quadro": "cozinha à noite: a vó com a colher na mão apontando para a neta, a panela fumegando no fogão entre as duas",
+ "thesis": [
+  "NA CASA DA VÓ",
+  "A CULPA É DA ROUPA"
+ ],
+ "callback": "Férias: o almoço do dia 1º e a faxina da manhã; o neto e a neta disputam tudo desde a parte 2",
+ "cast": {
+  "panela": {
+   "at": "c",
+   "size": 0.5
+  },
+  "vo": {
+   "at": "l"
+  },
+  "neta": {
+   "at": "r"
+  },
+  "neto": {
+   "at": "front",
+   "dx": 0.6
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "panela": {
+   "pitch": 1.0,
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, accusing",
+   "text": "Queimou o ARROZ! Claro: quem veio de ROXO na virada?!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta",
+    "move": "push"
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neta"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "offended, bossy",
+   "text": "Roxo é minha cor FAVORITA, vó!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "dramatically",
+   "text": "E ele veio de VERDE: por isso o feijão não amoleceu!",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "mischievously",
+   "text": "E a senhora veio de branco. Branco queima arroz?",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sighs, offended",
+   "text": "Branco é PAZ. O arroz que tá de mal comigo."
+  },
+  {
+   "who": "panela",
+   "tone": "whispers, mischievously",
+   "text": "Não foi cor nenhuma. Eu queimei de propósito.",
+   "shot": {
+    "cam": "close",
+    "on": "panela",
+    "move": "push"
+   }
+  },
+  {
+   "who": "panela",
+   "tone": "laughs, excited",
+   "text": "Agora tem RASPINHA no fundo!",
+   "shot": {
+    "cam": "xclose",
+    "on": "panela"
+   },
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "shouts, excited",
+   "text": "A RASPINHA é MINHA!",
+   "shot": {
+    "cam": "close",
+    "on": "neto",
+    "fx": [
+     "shake"
+    ]
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "panela"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "shouts, offended",
+   "text": "Eu vi PRIMEIRO!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, sarcastic",
+   "text": "Briga no dia primeiro... tá vendo? É o roxo.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  }
+ ]
+}
