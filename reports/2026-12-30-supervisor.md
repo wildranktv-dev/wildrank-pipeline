@@ -54,3 +54,14 @@
 3. **"Brasil contra o mundo" como série semanal (Insights do QV):** teste de 3 semanas, às segundas 18:02 (04, 11 e 18/01).
    - **Recomendo:** sim. O qv16 teve a melhor retenção do canal (59,0%) e 70% das views vieram do Brasil.
    - **Sem resposta:** segue como um dos formatos que se alternam, sem dia fixo.
+
+## Atualização 21:15: o post das 21:00 falhou de novo (reagendado)
+- **21:14:** o post da Geladeira de 30/12 21:00 ("Virada sem praia: sete ondas no celular e uma cadeira | Vó Raiz x Vó Moderna, parte 2") deu **ERROR** com "Quota exceeded ... Video Uploads per day" (projeto do Metricool no YouTube). É o **2º dia seguido** em que o 21:00 da Geladeira falha.
+- **Corrigido:** reagendei o mesmo post (mesmo vídeo, título, texto, tags e 1º comentário) para **qui 31/12 às 15:00** (Metricool id novo 495245170, uuid -8716903076004673480, PENDING). Esse minuto está livre nos dois canais (Geladeira 12:00/16:00/18:00/21:00, QV 12:02/18:02). O episódio é de Ano Novo, então ainda serve em 31/12. Linha nº 127 em metrics/events.csv.
+- **Risco amanhã:** 31/12 vai ter 5 envios da Geladeira (12:00, 15:00, 16:00 especial, 18:00 e 21:00). Pelo que aconteceu em 29/12 e 30/12, a cota parece acabar no fim do dia (a cota é do projeto do Metricool, que é compartilhado, e não só nossa). O 21:00 de 31/12 (12 uvas, véspera da virada) corre o mesmo risco. Marquei outra conferência às 21:14 de 31/12. Se der ERROR, o post vai para o 1º minuto livre de 01/01 (ex.: 01/01 09:00, ainda dentro da fila do Réveillon).
+- **Caça-falhas e produção de 31/12:** confirmar que o post de 31/12 15:00 saiu PUBLISHED. Não mexer nos horários fixos sem o dono.
+
+## Precisa do dono (acréscimo das 21:15)
+4. **O 21:00 da Geladeira falhou 2 dias seguidos por cota diária do Metricool** (29/12 e 30/12; os dois foram reagendados para as 15:00 do dia seguinte e sobem). O limite é de um projeto do Metricool que outros clientes também usam, então no fim do dia ele pode já ter acabado.
+   - **Recomendo:** enquanto isso se repetir, subir o vídeo das 21:00 mais cedo (ex.: 16:30, no Metricool) como **privado agendado** para ficar público às 21:00 no próprio YouTube. Isso precisa do Chrome do dono ou de token de escrita, e por isso a decisão é sua. A alternativa simples é trocar o 21:00 por 20:00.
+   - **Se você não responder:** o horário segue 21:00 e os agentes conferem às 21:14 e reagendam quando falhar (o vídeo sai, mas fora do horário).
