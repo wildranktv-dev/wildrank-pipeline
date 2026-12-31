@@ -296,6 +296,7 @@
       "gender": "female",
       "age": "middle_aged"
     },
-    "note": "Mãe (filha da vó, mãe do neto e da neta), estreia no ep88-ferias-parte9 (02/01/2027 18:00); desenho aprovado em design_cast.py; voz escolhida pelo voices.py no 1º render"
+    "note": "Mãe (filha da vó, mãe do neto e da neta), estreia no ep88-ferias-parte9 (02/01/2027 18:00); desenho aprovado em design_cast.py (folha PNG conferida em 31/12); voz escolhida pelo voices.py no 1º render",
+    "voice_name": "BR Carla - Clear, Confident and F"
   }
 }

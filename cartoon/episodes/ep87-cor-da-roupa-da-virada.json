@@ -32,8 +32,8 @@
    "dx": 0.35
   },
   "neta": {
-   "at": "front",
-   "dx": -0.35
+   "at": "r",
+   "dx": -0.2
   },
   "neto": {
    "at": "front",
@@ -96,9 +96,10 @@
    "who": "neta",
    "tone": "mischievously",
    "text": "E a senhora veio de branco. Branco queima arroz?",
-   "acao": {
-    "tipo": "ir_ate",
-    "alvo": "vo"
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "vo"
    }
   },
   {

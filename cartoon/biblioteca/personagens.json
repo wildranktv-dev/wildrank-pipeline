@@ -58,11 +58,11 @@
   "desc": "chega cansada e pergunta 'quem deixou isso aqui?'",
   "group": "Família",
   "img": "img/05.webp",
-  "voice": "",
-  "audio": "",
-  "line": "",
-  "ep": "",
-  "onair": false,
+  "voice": "Carla - Clear, Confident and F",
+  "audio": "voz/mae.mp3",
+  "line": "Brigo sim. Mas que a senhora roncou... roncou.",
+  "ep": "ep88-ferias-parte9",
+  "onair": true,
   "approved": ""
  },
  {
