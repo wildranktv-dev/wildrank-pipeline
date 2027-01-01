@@ -1,0 +1,141 @@
+{
+ "slug": "ep91-ferias-parte10",
+ "title": "A xícara de visita da vó apareceu colada e ninguém assume | Férias na Casa da Vó, parte 10 #shorts",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 10,
+ "ending": "revelacao",
+ "scene": "cozinha",
+ "star": "controle",
+ "detalhes": [
+  "xícara de visita colada",
+  "álibi de cada um",
+  "cola velha de 1998"
+ ],
+ "primeiro_quadro": "a vó avançando na neta na cozinha, a pilha de louça de visita com a xícara em cima da mesa",
+ "thesis": [
+  "QUEBROU A XÍCARA",
+  "DE VISITA DA VÓ"
+ ],
+ "callback": "parte 9: o neto levou bronca da Mãe; ep40: o Controle é o detetive da casa e tem fita adesiva",
+ "card": {
+  "text": "AMANHÃ: GREVE!"
+ },
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "louca": {
+   "at": "sobre_mesa",
+   "dx": -0.25,
+   "size": 0.44
+  },
+  "controle": {
+   "at": "sobre_mesa",
+   "dx": 0.42,
+   "size": 0.46
+  },
+  "vo": {
+   "at": "l",
+   "dx": 0.35
+  },
+  "neta": {
+   "at": "front",
+   "dx": 0.75
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.35
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "controle": {
+   "pitch": 0.98,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, furious",
+   "text": "Me dá essa XÍCARA! Quem colou a minha xícara de visita?!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neta"
+   },
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neta"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "gasps, scared",
+   "text": "Eu só ACHEI ela assim, vó! Juro!"
+  },
+  {
+   "who": "neto",
+   "tone": "nervous, fast",
+   "text": "Eu tenho álibi! Tava levando bronca da mãe!"
+  },
+  {
+   "who": "vo",
+   "tone": "sarcastic, suspicious",
+   "text": "Então foi o Controle."
+  },
+  {
+   "who": "controle",
+   "tone": "offended, grumbles",
+   "text": "Eu? Eu sou o DETETIVE dessa casa. Deixa eu ver essa cola."
+  },
+  {
+   "who": "controle",
+   "tone": "whispers, suspicious",
+   "text": "Cola amarela, dura, velhinha... isso tem quase trinta anos."
+  },
+  {
+   "who": "neta",
+   "tone": "curious, gasps",
+   "text": "Trinta anos? A gente nem era NASCIDO!"
+  },
+  {
+   "who": "controle",
+   "tone": "dramatically",
+   "text": "Em 1998 só tinha UMA pessoa nessa cozinha.",
+   "shot": {
+    "cam": "two",
+    "on": "controle",
+    "on2": "vo",
+    "fx": [
+     "rays"
+    ]
+   },
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "laughs, embarrassed",
+   "text": "Eu colei tão bem que nem EU lembrava!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "slug": "ep89-trovoada-da-vo",
+ "title": "Começou a trovejar e a vó tirou até a geladeira da tomada #shorts",
+ "arc": "avulso",
+ "ending": "inversao_papeis",
+ "scene": "sala",
+ "star": "celular",
+ "detalhes": [
+  "espelho coberto na trovoada",
+  "tudo fora da tomada na chuva",
+  "celular desligado na trovoada"
+ ],
+ "primeiro_quadro": "a vó avançando no neto no sofá para tomar o celular, que está no chão da sala com 2% de bateria",
+ "thesis": [
+  "TODA VÓ NA",
+  "TROVOADA:"
+ ],
+ "callback": "Férias na casa da vó: o neto ainda está na casa da vó; o Celular que morre com pouca bateria (parte 6)",
+ "cast": {
+  "neto": {
+   "at": "sofa_c"
+  },
+  "vo": {
+   "at": "floor_r"
+  },
+  "celular": {
+   "at": "floor_c",
+   "size": 0.62
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "vo",
+   "tone": "shouts, urgent",
+   "text": "Trovoada! Larga esse CELULAR, menino! DESLIGA!",
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "neto",
+    "fx": [
+     "light"
+    ]
+   },
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Vó, raio não entra pelo CELULAR!"
+  },
+  {
+   "who": "celular",
+   "tone": "panicking, gasps",
+   "text": "Eu tô com DOIS por cento! Não me desliga no escuro!"
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, mysteriously",
+   "text": "E cobre o espelho. Espelho na trovoada... chama raio."
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, sarcastic",
+   "text": "Isso é LENDA, vó. Ninguém acredita nisso."
+  },
+  {
+   "who": "celular",
+   "tone": "crying, dramatically",
+   "text": "Ela tirou até a GELADEIRA da tomada!"
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, commanding",
+   "text": "TODO MUNDO quieto! Tá trovejando!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "fx": [
+     "light",
+     "shake"
+    ]
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "nervous, whispers",
+   "text": "Vó... me passa o pano. O espelho tá me OLHANDO.",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "vo"
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "sighs, sarcastic",
+   "text": "Pronto. Mais um neto virou vó.",
+   "shot": {
+    "cam": "close",
+    "on": "celular",
+    "move": "push"
+   }
+  }
+ ]
+}

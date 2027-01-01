@@ -1,0 +1,134 @@
+{
+ "slug": "ep90-lista-da-mae",
+ "title": "\"Nada de doce\", diz a lista da mãe. A vó achou uma brecha #shorts",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "cozinha",
+ "star": "pudim",
+ "detalhes": [
+  "lista de regras da mãe",
+  "pudim não é doce, é sobremesa",
+  "recado no verso do papel"
+ ],
+ "primeiro_quadro": "a neta barrando o neto, que estica a mão para o pudim em cima da mesa da cozinha",
+ "thesis": [
+  "A MÃE DEIXOU",
+  "UMA LISTA DE REGRAS"
+ ],
+ "callback": "Férias na casa da vó, parte 9: depois da bronca da Mãe por telefone, ela deixou uma lista de regras",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "pudim": {
+   "at": "sobre_mesa",
+   "dx": 0.2,
+   "size": 0.46
+  },
+  "neto": {
+   "at": "front",
+   "dx": -0.35
+  },
+  "neta": {
+   "at": "front",
+   "dx": 0.75
+  },
+  "vo": {
+   "at": "l",
+   "dx": 0.35
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "pudim": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Larga esse PUDIM! A lista da mãe diz: NADA de doce!",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto"
+   },
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "A mãe tá LONGE! Quem vai contar?"
+  },
+  {
+   "who": "vo",
+   "tone": "sweetly, curious",
+   "text": "Deixa a vó ler essa lista... 'Nada de doce.' Hum.",
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "gasps, offended",
+   "text": "Como assim NADA de doce? Eu sou a estrela da mesa!"
+  },
+  {
+   "who": "vo",
+   "tone": "mischievously, whispers",
+   "text": "Pudim não é doce. É SOBREMESA. Pode comer."
+  },
+  {
+   "who": "neto",
+   "tone": "laughs, excited",
+   "text": "Vó, a senhora é um GÊNIO!",
+   "acao": {
+    "tipo": "pular"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "sarcastic, gasps",
+   "text": "Vó... vira o papel. Tem recado atrás."
+  },
+  {
+   "who": "vo",
+   "tone": "nervous, reading",
+   "text": "'Mãe, a senhora também: NADA de sobremesa escondida.'",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "pudim",
+   "tone": "laughs, dramatically",
+   "text": "Ela te conhece, vó. Ela te CONHECE!",
+   "shot": {
+    "cam": "close",
+    "on": "pudim",
+    "fx": [
+     "shake"
+    ]
+   }
+  }
+ ]
+}
