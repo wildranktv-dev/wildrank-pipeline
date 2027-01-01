@@ -36,15 +36,15 @@
   },
   "vo": {
    "at": "l",
-   "dx": 0.35
+   "dx": -0.55
   },
   "neta": {
    "at": "front",
-   "dx": 0.75
+   "dx": 0.85
   },
   "neto": {
    "at": "front",
-   "dx": -0.35
+   "dx": -0.2
   }
  },
  "characters": {
@@ -83,12 +83,20 @@
   {
    "who": "neta",
    "tone": "gasps, scared",
-   "text": "Eu só ACHEI ela assim, vó! Juro!"
+   "text": "Eu só ACHEI ela assim, vó! Juro!",
+   "acao": {
+    "tipo": "voltar",
+    "quem": "vo"
+   }
   },
   {
    "who": "neto",
    "tone": "nervous, fast",
-   "text": "Eu tenho álibi! Tava levando bronca da mãe!"
+   "text": "Eu tenho álibi! Tava levando bronca da mãe!",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
   },
   {
    "who": "vo",

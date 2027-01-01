@@ -27,15 +27,15 @@
   },
   "neto": {
    "at": "front",
-   "dx": -0.35
+   "dx": -0.2
   },
   "neta": {
    "at": "front",
-   "dx": 0.75
+   "dx": 0.85
   },
   "vo": {
    "at": "l",
-   "dx": 0.35
+   "dx": -0.55
   }
  },
  "characters": {
@@ -83,6 +83,11 @@
    "acao": {
     "tipo": "entrar",
     "de": "esquerda"
+   },
+   "shot": {
+    "cam": "two",
+    "on": "vo",
+    "on2": "pudim"
    }
   },
   {
