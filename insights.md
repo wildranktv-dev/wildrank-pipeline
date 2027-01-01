@@ -1415,3 +1415,14 @@ com bicho em ação, não com a resposta.
 - Terço de cima: dois disputando/escondendo um objeto na 1ª fala, 38–40 s. Terço de baixo: crença/simpatia explicada por uma pessoa, ou episódio mais longo (ventilador gripado 53 s).
 - Decisão de hoje (aplica recomendacoes 31/12 itens 1–3): os 3 episódios abrem com alguém TOMANDO um objeto de outra pessoa no 1º quadro (vó toma o celular; neta barra o neto no pudim; vó toma a xícara da neta); a crença vem na 2ª–4ª fala; 369–384 caracteres (alvo 34–42 s). Em alta usado: trovoada (02/01 21:00) e lista da Mãe (03/01 12:00).
 - Hipóteses para ler em 48 h: ep89 trovoada (coisa de vó + Em alta às 21:00) passa do índice 1,0 — seria o 1º 21:00 acima de 1 desde o pote de 27/12; ep90 (lista da Mãe, 12:00) passa de 2 mil em 48 h.
+
+## 2027-01-01 17:00 — Geladeira da Vó (Insights, 13ª leitura do Studio)
+- Canal 341 inscritos (+4 em 24 h); 48 h 11.357 (4º dia de queda: 30,4 mil → 20,0 → 14,4 → 11,4 mil). Brasil 91,1% (estável). 28 d: sugeridos 65%, navegação 27%.
+- Os 8 Shorts de 30/12 a 01/01 (virada, simpatia, crença) param em 1,0–2,3 mil e 42–62% de "continuaram a ver"; os 2 campeões de 29/12 (peru que volta,
+  garrafa escondida) eram situações do ano inteiro com objeto disputado/escondido (5,7–6,3 mil, 72–75%). Dia 1º (abre com a vó explicando a crença): 50,6%
+  em 4,7 h. Vó Raiz x Vó Moderna parte 2 = maior dos 3 dias (2.331, 59,2%).
+- Especial de Ano Novo (10:15): 25 h, 4,4 mil impressões, CTR 1,1%, 68 views, duração média 1:23 (13%). Nicho: longos animados com título POV de uma situação
+  de casa fazem 330–533 mil.
+- **Decisão:** de 02/01 em diante, "coisa de vó" e avulsos = hábito do ano inteiro com disputa na 1ª fala (nada de simpatia/crença na abertura); título mostra a
+  cena, não a regra; especial de 07/01 com título POV de situação concreta (~60 caracteres), miniatura de rosto + até 3 palavras e gancho com o problema já
+  acontecendo. Em alta: carnê do IPTU no congelador (Trends "imposto").
