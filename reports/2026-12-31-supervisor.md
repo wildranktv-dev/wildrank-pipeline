@@ -36,3 +36,6 @@ Uma coisa ficou para trás: o prompt da **produção da Geladeira** não recebeu
 
 ## Precisa do dono:
 1. **Prompt da produção da Geladeira com as suas decisões (você já aprovou às 15:18, item 2).** O do QV foi atualizado às 15:22; o da Geladeira ficou de fora, e o modo automático não deixou esta tarefa mudar outra tarefa agendada. O que entraria: os próximos 3 horários livres em ordem, a "coisa de vó" por dia, 1 tema "Em alta" por dia, o limite da Kiki (só depois da estreia de 02/01, 1 Short a cada 2–3 dias, sem as suas frases de exemplo), Férias até 06/01, fim do Réveillon em 02/01, o vigia e "o CLAUDE.md vale mais que este prompt". **Recomendo** que a sessão do resumo aplique (ou que você dê o ok aqui para a tarefa do Supervisor mudar prompts de outras tarefas quando você já aprovou a mudança). **Sem resposta:** nada quebra, a produção segue o CLAUDE.md, que já tem tudo isso.
+
+## Atualização 21:14
+- 21:14: 31/12 15:00 (Vó Raiz x Vó Moderna parte 2, reagendado), 16:00 (especial), 18:00 (Férias parte 7) e 21:00 (12 uvas) da Geladeira: todos PUBLISHED no Metricool. Nenhuma falha de cota hoje.
