@@ -29,6 +29,7 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 
 ## Linha do tempo
 
+- **01/01/2027 — Quem Venceria?: abre a série "Brasil contra o mundo" e o Em alta vira pássaro de Foz do Iguaçu.** Renderizados para seg 04/01 e ter 05/01: qv29 "Esse pássaro mora ATRÁS de uma cachoeira" (12:02; "qual é o bicho?" em silhueta: o andorinhão-das-cataratas, ~18 cm, faz o ninho atrás das quedas de ~80 m e o filhote voa pela água), qv30 "Brasil x Oceania com um tatu de garra gigante" (18:02; 1º da série semanal em teste: ovo do kiwi ~15% do peso da mãe, garra do tatu-canastra ~20 cm x casuar ~13 cm, pirarucu 200 kg x bacalhau-de-murray 113,5 kg; 2 x 1 Brasil, o Zeca apostou na Oceania) e qv31 "O tamanduá só come 1 minuto em cada formigueiro" (05/01 12:02; as formigas picam, ele come ~140 e nunca destrói o ninho). 6 desenhos novos (andorinhão, kiwi, casuar, tatu-canastra, pirarucu, formiga). Números: qv19 cresceu 13% depois de 24 h (1.047) e a coral segue subindo pela pesquisa (430 aos 40 h). Aprendizado: o que cresce depois de 24 h tem busca própria; títulos de uma imagem + tema buscado nos 3 de hoje.
 - **01/01/2027 — Geladeira: a 1ª fala agora é alguém tomando um objeto de outra pessoa.** Produção de 01/01: 338 inscritos (+5). O dia 30/12 fechou
   48 h todo abaixo do índice 0,7 (lentilha, romã, Férias 6: uma pessoa explicando uma crença). Os 3 novos abrem com uma disputa no 1º quadro e têm
   36–42 s: trovoada (02/01 21:00, "coisa de vó" + Em alta), a lista de regras da Mãe (03/01 12:00, Em alta) e a xícara colada das Férias parte 10

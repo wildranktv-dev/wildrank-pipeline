@@ -102,12 +102,12 @@ números; o deles: 1 imagem, 8 palavras, 1 palavra em maiúsculas). Os longos qu
 1. **(NOVO 31/12) Título de UMA imagem:** nos 2 roteiros do dia, título com 5–9 palavras que mostra uma cena surpreendente e verdadeira (ex. de forma:
    "<bicho> tem um <coisa inesperada>"), no máximo 1 número e no máximo 1 palavra em MAIÚSCULAS. Continua valendo TÍTULOS E FORMATO (nunca 2 seguidos
    com a mesma estrutura; fórmula "A vs B: quem venceria?" no máximo 1 em 4; o título só promete o que o vídeo entrega). As palavras buscadas vão para a
-   1ª linha da descrição. `exp: titulo-imagem`, lido em 48 h contra a mediana de qv15–qv28.
+   1ª linha da descrição. `exp: titulo-imagem`, lido em 48 h contra a mediana de qv15–qv28. [aplicado em 01/01: qv29, qv30, qv31]
 2. **(NOVO 31/12) Abertura do qv21 em todo duelo:** a 1ª fala é do PRÓPRIO bicho, em ação, com som ou ameaça na tela ("HAH! HAH!"), e a pergunta de
-   curiosidade vem na 2ª fala. Nos outros formatos, o bicho também abre agindo (já é regra); o que muda é o bicho ter a 1ª fala.
+   curiosidade vem na 2ª fala. Nos outros formatos, o bicho também abre agindo (já é regra); o que muda é o bicho ter a 1ª fala. [aplicado em 01/01: qv31 (duelo, a formiga-chefe abre); qv29 e qv30 também abrem com a fala do bicho]
 3. **(NOVO 31/12) Mais duelos brasileiro x brasileiro com o Zeca que acerta ou sabe o fato** (qv21; qv16 "Brasil contra o mundo" 59%): 1 por dia quando
    couber, sem passar de "onça 1 por dia" e sem repetir par já feito. Ideias de par: lontra x piranha, tamanduá-bandeira x onça (só comparação, nunca briga
-   gráfica); sucuri x jacaré (qv11), onça x sucuri (qv03) e onça x jacaré (qv01) já saíram: conferir "Duelos (português)" antes.
+   gráfica); sucuri x jacaré (qv11), onça x sucuri (qv03) e onça x jacaré (qv01) já saíram: conferir "Duelos (português)" antes. [aplicado em 01/01: qv31 tamanduá-bandeira x formigas, Zeca aposta-ganha; 04/01 tem o "Brasil contra o mundo"]
 4. **(NOVO 31/12) "Mito ou verdade" fica de molho:** qv18 fechou 48 h com 332 e 49,4%. Se o qv25 (02/01) também ficar abaixo de 600 em 48 h, o formato
    cai para 1 em cada 8 até a revisão semanal.
 5. **(NOVO 31/12) Longo de 06/01 (tarefa de segunda 04/01):** título de "resposta única escondida" com até 60 caracteres (ex. de forma: "O bicho que
@@ -115,7 +115,7 @@ números; o deles: 1 imagem, 8 palavras, 1 palavra em maiúsculas). Os longos qu
    abaixo das metas (CTR 2,9% x 4%; duração 26% x 35%).
 6. **1 tema "Em alta" por dia** (topics-hootzip.md "## Em alta"): novos de hoje = o pássaro que atravessa a cachoeira em Foz do Iguaçu (andorinhão,
    ICMBio) e o kiwi do ovo de ~20% do peso (Nova Zelândia vira o ano primeiro; Smithsonian). Os de 30/12 (tubarão que foge da tempestade) seguem até 02/01.
-   Nenhuma coral nova até 06/01.
+   Nenhuma coral nova até 06/01. [aplicado em 01/01: andorinhão (qv29) e kiwi (qv30)]
 7. **"qual é o bicho?" continua 1 em cada 3 no máximo:** qv17 51,5% e qv20 53,0%: a regra "se qv20 e qv22 ficarem abaixo de 50%, cai para 1 em 6" não
    disparou pelo qv20; ler o qv22 em 02/01.
 8. **Continuam:** título-mistério no máximo 1 em 3; bicho nas primeiras palavras do título; final que volta ao começo; duração 45–48 s (meta de ~90

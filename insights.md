@@ -1329,6 +1329,16 @@ com bicho em ação, não com a resposta.
   "Em alta" (píton). O qv25 é "mito ou verdade", o mesmo formato do qv18: se o qv18 fechar 48 h abaixo de 600, o próximo "mito ou verdade" só depois da
   leitura do qv25 (04/01). Comparar qv25/qv26 em 48 h com a mediana de qv15–qv24.
 
+## 2027-01-01 — Quem Venceria? (produção: qv29/qv30 para seg 04/01 e qv31 para ter 05/01)
+- Números (hootzip_velocity.csv): qv19 (peixe-limpador) 928 em 24 h e 1.047 agora (+13% depois de 24 h, o maior crescimento pós-24 h desde o qv08);
+  qv20 (coral, em alta) 310 em 24 h e 430 aos 40 h, ainda subindo (8% de pesquisa no Studio); qv21 (ariranha) 793 aos 21,5 h; qv22 (peixe-boi) 186 aos
+  15,6 h (saiu 18:02 de 31/12, noite da virada). Fraco (< 100 em 48 h): só o qv14 (pré-histórico, pausado).
+- Leitura: o que cresce depois de 24 h são os episódios com busca própria (coral em alta, "peixe que limpa tubarão"), não os duelos clássicos; o teto de
+  ~1 mil continua para o feed.
+- **Decisão:** os 3 de hoje juntam as duas coisas: título de UMA imagem (Aplicar já 1, `exp: titulo-imagem`) e tema com busca (Foz do Iguaçu, kiwi,
+  tamanduá). qv30 abre a série "Brasil contra o mundo" (parar se 2 dos 3 < 800 em 48 h). Ler qv29/qv30 na qua 06/01 e qv31 na qui 07/01 contra a mediana
+  de qv15–qv28. Duração: roteiros de 509–529 caracteres (~90–95 palavras) estimados em 50–53 s com o cartão final; a meta de 45–48 s pede ~460 caracteres.
+
 ## 2026-12-31 — Quem Venceria? (produção: qv27/qv28 para dom 03/01)
 - Números (hootzip_velocity.csv, 07:20 UTC): qv17 ("qual é o bicho?", orca) 841 aos 40 h; qv18 (mito ou verdade, capivara) 317 aos 34 h, vai fechar 48 h
   bem abaixo de 600; qv19 (peixe-limpador) 923 aos 16 h, depois de ~900 em 5 h: parou de vez; qv20 (coral, em alta) 252 aos 10 h (saiu 18:02, pegou a
