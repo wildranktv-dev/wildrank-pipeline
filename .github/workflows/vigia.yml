@@ -26,10 +26,13 @@ jobs:
     steps:
       - name: Disparar localize e geladeira-views a cada 30 min (~5h50)
         run: |
-          for i in $(seq 1 12); do
+          # Caça-falhas 01/01/2027: dorme também depois do último disparo (11 x 29 min = ~5h19), assim o vigia seguinte
+          # só dispara ~29 min depois do último disparo deste (antes saíam dois geladeira-views juntos e um falhava no
+          # git pull --rebase) e o passo não termina mais com código 1 (o "failure" falso do `if` da última volta).
+          for i in $(seq 1 11); do
             gh workflow run localize.yml -R "$REPO" --ref main && echo "$(date -u +%H:%M) localize disparado" || echo "falha localize"
             gh workflow run geladeira-views.yml -R "$REPO" --ref main && echo "$(date -u +%H:%M) geladeira-views disparado" || echo "falha geladeira-views"
-            if [ "$i" -lt 12 ]; then sleep 1740; fi
+            sleep 1740
           done
       - name: Religar o vigia
         if: always()
