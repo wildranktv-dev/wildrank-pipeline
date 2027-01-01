@@ -918,5 +918,45 @@
   "views_28d": null,
   "watch_hours_28d": null,
   "notes": "Quem Venceria? produção 31/12: velocity de 07:20 UTC: qv17 841 aos 40 h, qv18 317 aos 34 h, qv19 923 aos 16 h (parou), qv20 252 aos 10 h, qvl02 20 views aos 12 h; qv27/qv28 agendados para 03/01; inscritos não lidos nesta rodada (último: 63 em 30/12, Studio)"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "16:55",
+  "channel": "Geladeira da Vó",
+  "source": "studio",
+  "subscribers": 337,
+  "views_28d": 190800,
+  "watch_hours_28d": 1100,
+  "notes": "Studio Insights Geladeira 31/12 (12a leitura). 28d (03-30/12): 190.8k views, 1.1k h, +331 subs; 48 h 14,377 (19,982 ontem); sugeridos 58%, navegação 33%; Brasil 91.4%; público mensal 81.7k. 30/12: lentilha 0.67, romã 0.66, Férias 6 0.68 (índice 24 h). Ventilador 1.3k em 4.8 h / 43.9%. Especial Ano Novo: 443 impressões, CTR 0.2% em 50 min; teste A/B Em execução; idioma pt-BR no especial e em 3 Shorts."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "17:25",
+  "channel": "hootzip",
+  "source": "studio",
+  "subscribers": 67,
+  "views_28d": 35700,
+  "watch_hours_28d": 188.8,
+  "notes": "Studio Insights QV 31/12 (12a leitura). 28d (03-30/12): 35.7k views, 188.8 h, +57 subs; 48 h 3,062; Brazil 39.8% (32.1% ontem); new 98.3%; subs watch 7.7% of hours; Shorts search 4.8% (top term titanoboa 1.1%). qv21 677 at 5 h / 65.7% continued (record); qv20 375 at 23 h / 53.0%, search 8%, +4 subs; qv19 936 at 29 h / 46.1%; qv17 ~860 at 48 h / 51.5%; qv18 332 at 48 h / 49.4%. qvl02 25 h: 445 impressions, CTR 2.9%, AVD 2:21 (26%), 27 views; qvl01 48 impressions in 5 days. Related video = qvl02 set on qv20 and qv21"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "04:50",
+  "channel": "Geladeira da Vó",
+  "source": "metricool",
+  "subscribers": 338,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Produção 01/01: +5 inscritos em 24 h (YTEV01 333->338); fecharam 48 h lentilha 1.114 (0,67), romã 1.110 (0,66), Férias 6 1.127 (0,68); ep89-91 agendados 02/01 21:00, 03/01 12:00 e 18:00"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "09:55",
+  "channel": "hootzip",
+  "source": "youtube-api",
+  "subscribers": null,
+  "views_28d": null,
+  "watch_hours_28d": null,
+  "notes": "Quem Venceria? produção 01/01: velocity (hootzip_velocity.csv): qv19 928 em 24 h -> 1.047 (+13% depois de 24 h), qv20 310 em 24 h -> 430 aos 40 h (ainda subindo, pesquisa), qv21 793 aos 21,5 h, qv22 186 aos 15,6 h; qv29-qv31 renderizados para 04/01 12:02, 04/01 18:02 (1º Brasil contra o mundo semanal) e 05/01 12:02; inscritos não lidos nesta rodada (último: 67 em 31/12, Studio)"
  }
 ]

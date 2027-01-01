@@ -105,4 +105,4 @@
   - 24 linhas em video_snapshots e 1 em channel_snapshots;
   - evento 134;
   - entrada no JOURNEY.md.
-- **Painel:** não reexportado nesta rodada. As ferramentas de artefato não foram usadas; fica para o próximo agente que tiver a sessão.
+- **Painel:** studio.json e events.json reexportados (96 medições, 140 eventos) e enviados. Os datasets "Medições registradas" e "Mudanças nos canais" apontam para os arquivos novos.
