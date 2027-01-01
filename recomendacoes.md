@@ -29,13 +29,13 @@ Teste A/B das 3 miniaturas **"Em execução"** desde 16:58. **Especial "A Ceia d
    abrem com DOIS disputando um objeto na 1ª fala: "dois netos brigam pelo ventilador" (17,9 mil, o maior dos 28 dias), "Esse pote tem meu NOME!"
    (14,3 mil), Férias 5 (a garrafa escondida, 75%). Para TODO episódio novo: a 1ª fala é alguém tomando, escondendo ou disputando um objeto com
    outra pessoa, já no 1º quadro; explicação de regra/crença/simpatia nunca na 1ª fala (vai para a 2ª ou 3ª, como resposta). Vale para a trovoada
-   (02/01 21:00): abrir com a vó tirando o celular da mão do neto ("trovoada, DESLIGA!"), não com a vó explicando o espelho.
+   (02/01 21:00): abrir com a vó tirando o celular da mão do neto ("trovoada, DESLIGA!"), não com a vó explicando o espelho. [aplicado em 2027-01-01: ep89–91]
 2. **(NOVO 31/12) Duração: o ventilador tem 53 s, o mais longo da semana, e o pior "continuaram a ver".** Os 3 melhores da semana têm 38–40 s
-   (Férias 5 0:38, peru 0:39, áudio 0:40). Até a próxima revisão semanal: Shorts novos entre 34 e 42 s (cortar falas, nunca acelerar a voz).
+   (Férias 5 0:38, peru 0:39, áudio 0:40). Até a próxima revisão semanal: Shorts novos entre 34 e 42 s (cortar falas, nunca acelerar a voz). [aplicado em 2027-01-01: ep89–91]
 3. **(NOVO 31/12) Em alta de hoje (topics-geladeira.md "Em alta"):** a trovoada continua para 02/01 21:00; NOVA para 03–05/01: a lista de regras
    da Mãe presa com ímã na porta da geladeira, que a vó cumpre "do jeito dela" (aproveita a estreia da Mãe em 02/01 e a onda "criança na casa da vó"
    do nicho, 6,8 mi num Short de outro canal; só a ideia geral). "Mensagem de ano novo" está em alta, mas não cabe (horários cheios até 01/01 e
-   Réveillon não vira episódio novo depois).
+   Réveillon não vira episódio novo depois). [aplicado em 2027-01-01: ep89, ep90]
 4. **(NOVO 31/12) Série "Vó Raiz x Vó Moderna" tem demanda provada no nicho:** "Mãe Nutella X Mãe Raiz (parte 3)" de outro canal = 555 mil, 33x o
    normal dele (Investigação). A parte 3 (qua 06/01 21:00) segue o formato, com uma situação de janeiro que toda casa tem (sem Réveillon), e o
    título com o nome da série no fim, como já é.

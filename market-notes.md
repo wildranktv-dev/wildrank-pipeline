@@ -543,3 +543,7 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 ## 2026-12-31 (Geladeira, produção)
 - Busca rápida (microdrama animado de comida/objeto falante): nada novo de formato. Só confirma o que já sabíamos: marcas usaram o Natal para testar microdramas em série (Digiday, eMarketer) e o YouTube empurra Shorts em série desde o Made on YouTube de set/2026 (Tubefilter). Os microdramas de fruta/inseto feitos com IA seguem como o caso de "conteúdo em massa" que a política de jul/2026 mira.
 - Adotar: capítulo com gancho para o próximo (cartão "AMANHÃ: ..."), personagem novo da família apresentado numa situação que todo mundo vive (a mãe que liga pra dar bronca). Evitar: tom de "fruta com novela adulta", qualquer marca, copiar quadro de outro canal.
+
+## 2027-01-01 (Geladeira, produção)
+- Busca rápida (microdrama de objeto/comida falante, início de 2027): nada novo de formato. Continuam em alta os microdramas com frutas e objetos falantes feitos por IA (muitos com traição e choro exagerado, o "AI slop" que a política de jul/2026 mira) e as séries de Shorts com capítulo.
+- Adotar: conflito de família reconhecível no 1º segundo, objeto falante como reação/reviravolta, capítulo com cartão "AMANHÃ". Evitar: drama romântico/traição, choro sem piada, roteiro igual entre episódios (é o que o YouTube chama de conteúdo repetitivo).

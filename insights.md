@@ -1398,3 +1398,10 @@ com bicho em ação, não com a resposta.
 - **Decisão (produção de 01/01 em diante):** título de Short com UMA imagem surpreendente em 5–9 palavras (no máximo 1 número, 1 palavra em maiúsculas,
   só se for verdade); 1ª fala = o bicho fazendo/gritando algo na tela (como o qv21) em todo duelo; repetir duelo brasileiro x brasileiro com Zeca que
   acerta. "qual é o bicho?" fica (qv20 em 53%). O longo de 06/01 (tarefa de 04/01) usa título de "resposta única" de até 60 caracteres e miniatura com 1 bicho.
+
+## Geladeira da Vó — 2027-01-01 (produção; números de geladeira_velocity ~04:40 e Metricool YTEV01)
+- Inscritos (Metricool): 333 -> **338** (+5). Ritmo de +5/dia: 500 inscritos só no fim de janeiro.
+- Fecharam 48 h desde ontem: lentilha 1.114 (índice 0,67), romã 1.110 (0,66), Férias 6 1.127 (0,68) — o dia fraco de 30/12 (abertura com uma pessoa explicando crença). Peru 5.461 (3,04) e Férias 5 6.059 (3,37) ficam no terço de cima com o pote com NOME (8,71), o áudio (4,59) e o papel de presente (4,54).
+- Terço de cima: dois disputando/escondendo um objeto na 1ª fala, 38–40 s. Terço de baixo: crença/simpatia explicada por uma pessoa, ou episódio mais longo (ventilador gripado 53 s).
+- Decisão de hoje (aplica recomendacoes 31/12 itens 1–3): os 3 episódios abrem com alguém TOMANDO um objeto de outra pessoa no 1º quadro (vó toma o celular; neta barra o neto no pudim; vó toma a xícara da neta); a crença vem na 2ª–4ª fala; 369–384 caracteres (alvo 34–42 s). Em alta usado: trovoada (02/01 21:00) e lista da Mãe (03/01 12:00).
+- Hipóteses para ler em 48 h: ep89 trovoada (coisa de vó + Em alta às 21:00) passa do índice 1,0 — seria o 1º 21:00 acima de 1 desde o pote de 27/12; ep90 (lista da Mãe, 12:00) passa de 2 mil em 48 h.

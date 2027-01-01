@@ -29,6 +29,12 @@ Escrito em português (Brasil). Nunca apagar nem reescrever entradas antigas: s�
 
 ## Linha do tempo
 
+- **01/01/2027 — Geladeira: a 1ª fala agora é alguém tomando um objeto de outra pessoa.** Produção de 01/01: 338 inscritos (+5). O dia 30/12 fechou
+  48 h todo abaixo do índice 0,7 (lentilha, romã, Férias 6: uma pessoa explicando uma crença). Os 3 novos abrem com uma disputa no 1º quadro e têm
+  36–42 s: trovoada (02/01 21:00, "coisa de vó" + Em alta), a lista de regras da Mãe (03/01 12:00, Em alta) e a xícara colada das Férias parte 10
+  (03/01 18:00). QA pegou dois enquadramentos (a vó tapando o neto na fala dele) e corrigiu sem pagar voz. Aprendizado: na cozinha, vó e neto não
+  podem ficar na mesma linha de profundidade.
+
 - **31/12/2026 — Quem Venceria?: a ariranha bate o recorde do 1º segundo e o Brasil chega a 40% do público.** 12ª leitura do Studio: 67 inscritos;
   Brasil 39,8% das views de 28 dias (32,1% ontem). O qv21 "Ariranha vs jacaré-do-pantanal" teve 65,7% "continuaram a ver" com 5 h (677 views), o maior do
   canal novo: abre com a própria ariranha gritando "HAH! HAH!". O qv20 (corais) trouxe 8% das views da pesquisa e +4 inscritos. Os longos quase não ganham
