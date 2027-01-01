@@ -1,0 +1,140 @@
+{
+ "slug": "qv30-brasil-contra-oceania",
+ "title": "Brasil x Oceania com um tatu de garra gigante #shorts",
+ "description_pt": "Brasil contra o mundo: Brasil x Oceania em 3 rodadas de bichos. O kiwi chega com um ovo enorme, o casuar mostra a garra, e o Zeca aposta na Oceania antes de ver o placar.\n\nOs fatos:\n• O ovo do kiwi pesa, em média, uns 15% do corpo da fêmea; o da avestruz, uns 2% (Smithsonian's National Zoo).\n• A garra do casuar chega a quase 13 cm; a maior garra do tatu-canastra, a quase 20 cm (National Geographic).\n• O bacalhau-de-murray, o maior peixe de água doce da Austrália, chega a 1,8 m e 113,5 kg (Australian Museum); o pirarucu tem peso máximo publicado de 200 kg (FishBase).\n\nFontes: Smithsonian's National Zoo, \"Kiwi fun facts\"; National Geographic, \"Which animals have the longest claws?\"; Australian Museum, \"Murray Cod\"; FishBase, Arapaima gigas.\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #brasilcontraomundo #shorts",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "language": "pt",
+ "arc": "duels",
+ "format": "brasil-contra-o-mundo",
+ "ending": "placar-rodadas-loop",
+ "zeca": "aposta-perde",
+ "curiosidade": "Brasil ou Oceania, quem leva as três rodadas? (resposta só no fim: 2 x 1 Brasil, com o tatu-canastra e o pirarucu)",
+ "opening": "provocacao-em-acao",
+ "note": "Quem Venceria? #30 (seg 04/01/2027 18:02). 1º episódio da série semanal em teste 'Brasil contra o mundo' (dono 31/12 15:18): Brasil x Oceania; título sem placar; 45-55 s; cada rodada com fonte no cartão. Tema 'Em alta' de 31/12 (kiwi/Nova Zelândia, o 1º país a virar o ano; sem citar fogos) na rodada do ovo. Zeca aposta-perde (aposta na Oceania; o último aposta-perde foi o qv22, 7 episódios atrás; sem lanche). Abre com provocação em ação: o kiwi empurra o ovo gigante e fala primeiro. 3 rodadas (o qv16 teve 5 e terminou empatado; aqui o placar segue a evidência: Oceania no ovo, Brasil na garra e no peixe). Sem onça (qv28 teve a onça-parda), sem fala ao público.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula",
+  "brasil-x-mundo",
+  "em-alta",
+  "titulo-imagem"
+ ],
+ "sources": [
+  "Smithsonian's National Zoo, Kiwi fun facts: egg averages 15 percent of her body weight; ostrich about 2 percent",
+  "National Geographic, Which animals have the longest claws?: giant armadillo largest claw nearly 8 inches (20 cm); cassowary claw nearly 5 inches (about 13 cm)",
+  "Australian Museum, Murray Cod Maccullochella peelii: Australia's largest freshwater fish, can grow to 1.8 m and 113.5 kg",
+  "FishBase, Arapaima gigas: max published weight 200.0 kg"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "kiwi": {
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "speed": 1.08
+  },
+  "ema": {
+   "voice_id": "AZnzlk1XvdvUeBnXmlld",
+   "speed": 1.1
+  },
+  "casuar": {
+   "voice_id": "zrHiDhphv9ZnVXBqCLjz",
+   "speed": 1.06
+  },
+  "tatu": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "speed": 1.06
+  },
+  "pirarucu": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "speed": 1.04
+  }
+ },
+ "lines": [
+  {
+   "who": "kiwi",
+   "tone": "proud, excited",
+   "text": "Oceania chegou! E o meu ovo é GIGANTE.",
+   "text_pt": "Oceania chegou! E o meu ovo é GIGANTE."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, shouts",
+   "text": "Brasil ou Oceania, quem leva? Eu aposto na Oceania!",
+   "text_pt": "Brasil ou Oceania, quem leva? Eu aposto na Oceania!"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Rodada um: ovo. O do kiwi pesa uns quinze por cento do peso da mãe.",
+   "text_pt": "Rodada um: ovo. O do kiwi pesa uns quinze por cento do peso da mãe."
+  },
+  {
+   "who": "ema",
+   "tone": "sighs, embarrassed",
+   "text": "O meu nem chega perto. Ponto deles.",
+   "text_pt": "O meu nem chega perto. Ponto deles."
+  },
+  {
+   "who": "casuar",
+   "tone": "threatening, smug",
+   "text": "Rodada dois: garra! A minha tem uns treze centímetros.",
+   "text_pt": "Rodada dois: garra! A minha tem uns treze centímetros."
+  },
+  {
+   "who": "tatu",
+   "tone": "laughs, proud",
+   "text": "Treze? A do tatu-canastra tem VINTE.",
+   "text_pt": "Treze? A do tatu-canastra tem VINTE."
+  },
+  {
+   "who": "zip",
+   "tone": "nervous",
+   "text": "Um a um! Calma, a Oceania ainda tem peixe grande!",
+   "text_pt": "Um a um! Calma, a Oceania ainda tem peixe grande!"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Rodada três: peixe de rio. Bacalhau-de-murray, até cento e treze quilos.",
+   "text_pt": "Rodada três: peixe de rio. Bacalhau-de-murray, até cento e treze quilos."
+  },
+  {
+   "who": "pirarucu",
+   "tone": "deep, proud",
+   "text": "Pirarucu, da Amazônia. Até DUZENTOS quilos.",
+   "text_pt": "Pirarucu, da Amazônia. Até DUZENTOS quilos."
+  },
+  {
+   "who": "zip",
+   "tone": "whining, shouts",
+   "text": "Dois a um pro Brasil... e eu apostei neles!",
+   "text_pt": "Dois a um pro Brasil... e eu apostei neles!"
+  },
+  {
+   "who": "kiwi",
+   "tone": "smug, cheerfully",
+   "text": "Tudo bem... mas o ovo GIGANTE continua sendo meu.",
+   "text_pt": "Tudo bem... mas o ovo GIGANTE continua sendo meu."
+  }
+ ],
+ "module": "cartoon/duels/qv30-brasil-contra-oceania.py",
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "kiwi": "KIWI",
+  "ema": "EMA",
+  "casuar": "CASUAR",
+  "tatu": "TATU-CANASTRA",
+  "pirarucu": "PIRARUCU"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "qv31-tamandua-um-minuto-no-formigueiro",
+ "title": "O tamanduá só come 1 minuto em cada formigueiro #shorts",
+ "description_pt": "Tamanduá-bandeira vs formigas: por que o tamanduá só come uns 60 segundos em cada formigueiro? O Zeca aposta que o formigueiro continua de pé no final, o Prof. Corujão duvida, e a resposta só aparece no fim.\n\nOs fatos:\n• O tamanduá-bandeira come até 30 mil formigas e cupins por dia, com uma língua de uns 60 cm que entra e sai até 150 vezes por minuto (San Diego Zoo Wildlife Alliance).\n• Em cada formigueiro ele fica só cerca de um minuto, porque as formigas reagem com picadas doloridas (National Geographic; San Diego Zoo).\n• Come umas 140 de cada vez (Smithsonian's National Zoo) e nunca destrói o ninho: prefere voltar outro dia para comer de novo (National Geographic).\n\nFontes: San Diego Zoo Wildlife Alliance, \"Giant anteater\"; National Geographic, \"Giant anteater\"; Smithsonian's National Zoo, \"Giant anteater\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #tamanduabandeira #shorts",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "language": "pt",
+ "arc": "duels",
+ "format": "duelo",
+ "ending": "despensa-revelada-loop",
+ "zeca": "aposta-ganha",
+ "curiosidade": "Por que o tamanduá só come um minuto em cada formigueiro? (resposta só no fim: as formigas picam, ele come umas 140 e vai embora, e nunca destrói o ninho para voltar outro dia)",
+ "opening": "ameaca-som",
+ "note": "Quem Venceria? #31 (ter 05/01/2027 12:02). Duelo brasileiro (Aplicar já 3 de 31/12): tamanduá-bandeira x formigas, par novo (o tamanduá já enfrentou a onça no qv10). Tema da Investigação de 31/12 ('até as cobras têm medo de formiga', só a premissa: formiga que faz bicho grande mudar de plano). Abertura do qv21 (Aplicar já 2): a 1ª fala é do bicho em ação, a formiga-chefe dando o alarme; a pergunta vem na 2ª fala. Zeca aposta-ganha (aposta que o formigueiro fica de pé; o Corujão duvida e se surpreende). Título de uma imagem (Aplicar já 1). Sem onça, sem lanche, sem fala ao público. Nada gráfico: as formigas sobem no focinho e o tamanduá sai sacudindo a cabeça.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula",
+  "titulo-imagem"
+ ],
+ "sources": [
+  "San Diego Zoo Wildlife Alliance, Giant anteater: feeds about a minute at each mound then moves on, is not immune to ant bites; tongue about 2 feet (60 cm), flicks up to 150 times per minute; up to 30,000 ants and termites a day",
+  "National Geographic, Giant anteater: may spend only a minute feasting on each mound because ants fight back with painful stings; never destroy a nest, preferring to return and feed again",
+  "Smithsonian's National Zoo, Giant anteater: only consume about 140 insects from each mound during a single feeding; tongue flicks up to 150 times per minute"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "formiga": {
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "speed": 1.1
+  },
+  "anteater": {
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "formiga",
+   "tone": "shouts, alarmed",
+   "text": "Alerta no formigueiro! O NARIGUDO voltou!",
+   "text_pt": "Alerta no formigueiro! O NARIGUDO voltou!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, curious",
+   "text": "Por que o tamanduá só come UM minuto em cada formigueiro?",
+   "text_pt": "Por que o tamanduá só come UM minuto em cada formigueiro?"
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Fome não falta: até trinta mil formigas e cupins por dia.",
+   "text_pt": "Fome não falta: até trinta mil formigas e cupins por dia."
+  },
+  {
+   "who": "anteater",
+   "tone": "laughs, excited",
+   "text": "Slurp! Cento e cinquenta linguadas por minuto!",
+   "text_pt": "Slurp! Cento e cinquenta linguadas por minuto!"
+  },
+  {
+   "who": "zip",
+   "tone": "mischievously",
+   "text": "Eu aposto: no final, o formigueiro continua de pé.",
+   "text_pt": "Eu aposto: no final, o formigueiro continua de pé."
+  },
+  {
+   "who": "hoot",
+   "tone": "sarcastic",
+   "text": "Duvido! Com essas garras?",
+   "text_pt": "Duvido! Com essas garras?"
+  },
+  {
+   "who": "formiga",
+   "tone": "shouts, commanding",
+   "text": "Tropa, no FOCINHO dele! Agora!",
+   "text_pt": "Tropa, no FOCINHO dele! Agora!"
+  },
+  {
+   "who": "anteater",
+   "tone": "whining, shouts",
+   "text": "Ai! Ai! Tá bom, tá bom, já deu!",
+   "text_pt": "Ai! Ai! Tá bom, tá bom, já deu!"
+  },
+  {
+   "who": "hoot",
+   "tone": "amazed",
+   "text": "Um minuto! Ele come umas cento e quarenta e vai embora.",
+   "text_pt": "Um minuto! Ele come umas cento e quarenta e vai embora."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "E não destrói o ninho: volta outro dia!",
+   "text_pt": "E não destrói o ninho: volta outro dia!"
+  },
+  {
+   "who": "hoot",
+   "tone": "surprised, warmly",
+   "text": "Poupa a própria despensa! Você ganhou, Zeca.",
+   "text_pt": "Poupa a própria despensa! Você ganhou, Zeca."
+  },
+  {
+   "who": "formiga",
+   "tone": "whispers, nervous",
+   "text": "Alerta no formigueiro... o narigudo volta amanhã.",
+   "text_pt": "Alerta no formigueiro... o narigudo volta amanhã."
+  }
+ ],
+ "module": "cartoon/duels/qv31-tamandua-um-minuto-no-formigueiro.py",
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "formiga": "FORMIGA-CHEFE",
+  "anteater": "TAMANDUÁ-BANDEIRA"
+ }
+}

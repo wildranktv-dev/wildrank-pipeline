@@ -2813,6 +2813,299 @@ def sheet19(out):
     surf.write_to_png(out)
 
 
+def swift(c, x, y, s, expr, seed, t=0.0, wing=None, sil=0.0, wet=0.0):
+    """Andorinhão-das-cataratas / great dusky swift (qv29, 01/01/2027; Cypseloides senex, ~18 cm, ICMBio guia de aves do
+    Parque Nacional do Iguaçu; nests and roosts on the wet cliffs BEHIND the falls and flies through the water curtain,
+    BBC Wildlife / Birds of the World). Flying, seen from the side facing right, (x, y) = body centre: sooty brown body,
+    paler greyish head, long scythe-shaped wings, short square tail, tiny beak with a wide gape that opens with the voice
+    (design_b.TALK), big cartoon eye with a visible pupil. wing 0..1 = wing beat phase (None: beats with t). sil 0..1
+    fades it to a black silhouette (the 'qual é o bicho?' mystery). wet > 0: water drops flying off the body."""
+    dk, col, hd = (0.2, 0.17, 0.15), (0.34, 0.28, 0.24), (0.55, 0.5, 0.47)
+    if sil > 0:
+        mix = lambda a: tuple(a[i] * (1 - sil) + 0.06 * sil for i in range(3))  # noqa: E731
+        dk, col, hd = mix(dk), mix(col), mix(hd)
+    ph = (math.sin(t * 14) * 0.5 + 0.5) if wing is None else wing
+    up = (ph - 0.5) * 2  # -1 down .. 1 up
+    # far wing
+    shape(c, smooth([(x - 10 * s, y - 10 * s), (x - 90 * s, y - 60 * s - 120 * up * s), (x - 260 * s, y - 40 * s - 170 * up * s), (x - 120 * s, y - 20 * s - 30 * up * s)], 4), dk, LW, seed)
+    shape(c, [(x - 110 * s, y + 10 * s), (x - 190 * s, y - 14 * s), (x - 200 * s, y + 24 * s), (x - 180 * s, y + 30 * s)], dk, LW, seed + 1)  # square tail
+    body = smooth([(x - 130 * s, y + 10 * s), (x - 60 * s, y - 34 * s), (x + 60 * s, y - 40 * s), (x + 110 * s, y - 14 * s), (x + 100 * s, y + 24 * s), (x + 20 * s, y + 40 * s), (x - 80 * s, y + 30 * s)], 6)
+    shape(c, body, col, LW + 0.4, seed + 2)
+    shape(c, ell(x + 80 * s, y - 8 * s, 46 * s, 38 * s, 18), hd, LW, seed + 3)
+    k = _tk()
+    bx, by = x + 124 * s, y - 2 * s
+    gap = (3 + 26 * k) * s
+    if k > 0.05:
+        shape(c, [(bx - 26 * s, by), (bx + 4 * s, by - 6 * s), (bx + 2 * s, by + gap), (bx - 26 * s, by + 4 * s)], (0.6, 0.18, 0.22), 1.6, seed + 4)
+    shape(c, [(bx - 18 * s, by - 10 * s), (bx + 16 * s, by - 3 * s), (bx - 18 * s, by + 2 * s)], (0.15, 0.13, 0.12), 1.6, seed + 5)
+    shape(c, [(bx - 18 * s, by + 2 * s + gap * 0.6), (bx + 8 * s, by + 4 * s + gap * 0.8), (bx - 18 * s, by + 8 * s + gap * 0.6)], (0.15, 0.13, 0.12), 1.6, seed + 6)
+    lid = {"smug": 0.45, "calm": 0.3, "proud": 0.3, "happy": 0.2}.get(expr, 0.05)
+    shape(c, ell(x + 90 * s, y - 20 * s, 17 * s, 17 * s, 14), (1, 1, 0.98), 2.0, seed + 7)
+    eye(c, x + 90 * s, y - 20 * s, 14 * s, (0.5, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.2 if expr == "smug" else 0, bag=False, skin=hd, seed=seed + 8, lw=LW, pupil=0.5)
+    # near wing (long scythe)
+    shape(c, smooth([(x - 20 * s, y + 2 * s), (x - 60 * s, y - 50 * s - 110 * up * s), (x - 250 * s, y - 10 * s - 190 * up * s), (x - 310 * s, y + 20 * s - 190 * up * s),
+                     (x - 150 * s, y + 20 * s - 40 * up * s)], 4), dk, LW + 0.2, seed + 9)
+    if wet > 0:
+        rr = random.Random(seed + int(t * 8))
+        for j in range(int(10 * wet)):
+            c.new_path(); c.set_source_rgba(0.85, 0.95, 1.0, 0.9); c.arc(x + rr.uniform(-200, 160) * s, y + rr.uniform(-120, 90) * s, rr.uniform(4, 9) * s, 0, 7); c.fill()
+    if expr == "scared":
+        C.sweat(c, x + 110 * s, y - 70 * s, s, 2, seed + 10)
+
+
+def kiwi(c, x, yb, s, expr, seed, t=0.0, walk=False, egg=0.0):
+    """Kiwi (qv30, 01/01/2027; New Zealand, Oceania; side view facing right): a round brown fuzzy body with no visible wings
+    or tail, short strong legs, a small head and a LONG thin curved beak with the nostrils at the tip, whiskers at the base.
+    egg 0..1: the huge egg shown beside it (the egg averages about 15% of the female's body weight, Smithsonian's
+    National Zoo). The beak opens with the voice (design_b.TALK). expr: calm, smug, proud, happy, scared."""
+    col, dk, lt = (0.55, 0.4, 0.26), (0.36, 0.25, 0.15), (0.72, 0.58, 0.42)
+    ph = t * 10
+    bob = 6 * abs(math.sin(ph)) * s if walk else 0
+    Y = yb - bob
+    if egg > 0:  # the egg, almost the size of its body
+        q = min(1.0, egg)
+        shape(c, ell(x - 230 * s, yb - 105 * s * q, 80 * s * q, 105 * s * q, 30), (0.98, 0.97, 0.92), LW + 0.4, seed + 40)
+        C.soft(c, ell(x - 230 * s, yb - 105 * s * q, 80 * s * q, 105 * s * q, 30), (0.2, 0.2, 0.3), 0.12)
+    f = 22 * s * math.sin(ph) if walk else 0
+    for dx, ff in ((-30, -f), (20, f)):
+        lx = x + dx * s
+        line(c, [(lx, Y - 70 * s), (lx + 6 * s + ff, yb - 6 * s)], 14 * s, seed + 1, (0.78, 0.7, 0.55))
+        for a in (-0.5, 0.0, 0.5):
+            line(c, [(lx + 6 * s + ff, yb - 4 * s), (lx + 6 * s + ff + 30 * s * math.cos(a), yb - 4 * s + 6 * s * math.sin(a))], 7 * s, seed + 2, (0.78, 0.7, 0.55))
+    body = smooth([(x - 150 * s, Y - 120 * s), (x - 80 * s, Y - 220 * s), (x + 60 * s, Y - 225 * s), (x + 140 * s, Y - 160 * s), (x + 130 * s, Y - 80 * s), (x + 20 * s, Y - 50 * s), (x - 120 * s, Y - 60 * s)], 6)
+    shape(c, body, col, LW + 0.6, seed + 3)
+    rr = random.Random(seed)
+    for j in range(26):  # shaggy hair-like feathers
+        px, py = x - 130 * s + rr.uniform(0, 250) * s, Y - rr.uniform(70, 210) * s
+        line(c, [(px, py), (px - 14 * s, py + 14 * s)], 2.2, seed + 4 + j, dk)
+    hx, hy = x + 130 * s, Y - 170 * s
+    shape(c, ell(hx, hy, 46 * s, 40 * s, 18), lt, LW, seed + 30)
+    k = _tk()
+    L = 170 * s
+    gap = (2 + 22 * k) * s
+    upper = smooth([(hx + 34 * s, hy - 6 * s), (hx + 34 * s + L * 0.6, hy + 20 * s), (hx + 34 * s + L, hy + 60 * s), (hx + 34 * s + L * 0.6, hy + 30 * s), (hx + 34 * s, hy + 8 * s)], 4)
+    lower = [(a, b2 + gap) for a, b2 in smooth([(hx + 30 * s, hy + 8 * s), (hx + 30 * s + L * 0.55, hy + 30 * s), (hx + 30 * s + L * 0.9, hy + 60 * s), (hx + 30 * s + L * 0.55, hy + 38 * s), (hx + 30 * s, hy + 18 * s)], 4)]
+    if k > 0.05:
+        shape(c, [(hx + 30 * s, hy + 6 * s), (hx + 30 * s + L * 0.5, hy + 26 * s), (hx + 30 * s + L * 0.5, hy + 30 * s + gap), (hx + 30 * s, hy + 18 * s + gap)], (0.6, 0.18, 0.22), 1.5, seed + 31)
+    shape(c, lower, (0.9, 0.84, 0.66), LW, seed + 32)
+    shape(c, upper, (0.9, 0.84, 0.66), LW, seed + 33)
+    for j in range(3):  # whiskers at the beak base
+        line(c, [(hx + 34 * s, hy + j * 6 * s), (hx + 4 * s, hy - 24 * s + j * 16 * s)], 1.6, seed + 34 + j)
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "happy": 0.2}.get(expr, 0.05)
+    shape(c, ell(hx + 8 * s, hy - 10 * s, 15 * s, 15 * s, 14), (1, 1, 0.98), 2.0, seed + 37)
+    eye(c, hx + 8 * s, hy - 10 * s, 12 * s, (0.5, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.2 if expr == "smug" else 0, bag=False, skin=lt, seed=seed + 38, lw=LW, pupil=0.5)
+    if expr == "scared":
+        C.sweat(c, hx + 20 * s, hy - 60 * s, s, 2, seed + 39)
+
+
+def cassowary(c, x, yb, s, expr, seed, t=0.0, walk=False, kick=0.0, claw=0.0):
+    """Casuar / southern cassowary (qv30, 01/01/2027; Australia and New Guinea, Oceania; side view facing right): a big
+    black shaggy body, bright BLUE bare neck with two red wattles, the brown horn-like casque on the head, thick grey legs
+    with the long dagger claw on the inner toe (nearly 13 cm, National Geographic). claw 0..1 lifts the near foot and shows
+    the claw big with a highlight. Beak opens with the voice (design_b.TALK). expr: calm, smug, proud, angry, scared."""
+    blk, blue, red, leg = (0.12, 0.11, 0.12), (0.2, 0.45, 0.85), (0.85, 0.15, 0.15), (0.45, 0.45, 0.48)
+    ph = t * 8
+    bob = 4 * abs(math.sin(ph)) * s if walk else 0
+    Y = yb - bob
+    hipy = Y - 260 * s
+    f1 = 30 * s * math.sin(ph) if walk else 0
+    _bird_leg(c, x - 10 * s, hipy, x - 20 * s - f1, yb, s, leg, 22 * s, seed)
+    body = smooth([(x - 170 * s, hipy + 10 * s), (x - 130 * s, hipy - 110 * s), (x + 20 * s, hipy - 150 * s), (x + 130 * s, hipy - 100 * s),
+                   (x + 130 * s, hipy + 10 * s), (x - 20 * s, hipy + 50 * s), (x - 150 * s, hipy + 40 * s)], 6)
+    shape(c, body, blk, LW + 0.6, seed + 4)
+    for j in range(12):  # hair-like black plumes
+        bx = x - 170 * s + j * 26 * s
+        line(c, smooth([(bx, hipy - 60 * s), (bx - 14 * s, hipy + 10 * s), (bx - 6 * s, hipy + 60 * s)], 3, False), 3, seed + 5 + j, (0.3, 0.28, 0.3))
+    nb, nh = (x + 100 * s, hipy - 90 * s), (x + 140 * s, hipy - 300 * s)
+    shape(c, smooth([(nb[0] - 34 * s, nb[1]), (nh[0] - 20 * s, nh[1] + 20 * s), (nh[0] + 20 * s, nh[1] + 20 * s), (nb[0] + 40 * s, nb[1] + 20 * s)], 4), blue, LW, seed + 20)
+    for j in (0, 1):  # red wattles hanging from the throat
+        shape(c, smooth([(nb[0] + 10 * s + j * 24 * s, nb[1] - 60 * s), (nb[0] + 30 * s + j * 24 * s, nb[1] + 10 * s), (nb[0] + 4 * s + j * 24 * s, nb[1] + 20 * s)], 3), red, 2.4, seed + 21 + j)
+    hx, hy = nh
+    shape(c, ell(hx + 6 * s, hy, 40 * s, 32 * s, 18), blue, LW, seed + 23)
+    shape(c, smooth([(hx - 24 * s, hy - 20 * s), (hx - 4 * s, hy - 100 * s), (hx + 30 * s, hy - 96 * s), (hx + 36 * s, hy - 24 * s)], 4), (0.55, 0.4, 0.25), LW, seed + 24)  # casque
+    k = _tk()
+    _side_beak(c, hx + 36 * s, hy + 6 * s, s, 52, (0.2, 0.18, 0.18), seed + 25, k, hook=0.3, h=1.0)
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "angry": 0.3, "happy": 0.2}.get(expr, 0.0)
+    eye(c, hx + 12 * s, hy - 8 * s, 16 * s, (0.5, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.25 if expr == "angry" else 0, bag=False, skin=blue, seed=seed + 26, lw=LW, pupil=0.45)
+    if expr == "angry":
+        line(c, [(hx - 8 * s, hy - 30 * s), (hx + 34 * s, hy - 20 * s)], 5 * s + 1, seed + 27)
+    if expr == "scared":
+        C.sweat(c, hx + 30 * s, hy - 60 * s, s, 2, seed + 28)
+    kk = max(kick, claw)
+    fx = x + 10 * s + f1 + 150 * s * kk
+    fy = yb - 170 * s * kk
+    _bird_leg(c, x + 20 * s, hipy, fx, yb, s, leg, 24 * s, seed + 30, lift=170 * s * kk)
+    cl = (40 + 50 * claw) * s  # the inner-toe dagger claw
+    shape(c, [(fx + 4 * s, fy - 8 * s), (fx + 14 * s + cl, fy - 20 * s - cl * 0.4), (fx + 10 * s, fy + 8 * s)], (0.2, 0.2, 0.22), 2.4, seed + 34)
+    if claw > 0.3:
+        line(c, [(fx + 14 * s, fy - 8 * s), (fx + 6 * s + cl * 0.9, fy - 16 * s - cl * 0.36)], 2.2, seed + 35, (0.95, 0.95, 0.95))
+
+
+def armadillo(c, x, yb, s, expr, seed, t=0.0, walk=False, dig=0.0, claw=0.0):
+    """Tatu-canastra / giant armadillo (qv30, 01/01/2027; Priodontes maximus, Brazil; side view facing right): a long dark
+    brown banded shell (paler lower rim), small narrow head with a tube snout, small ears, pale pink-grey skin, long
+    tapering armoured tail, and the HUGE sickle claw on the front foot (nearly 20 cm, National Geographic). dig 0..1
+    scratches the front claw down with dirt flying; claw 0..1 raises the front foot to show the claw with a highlight.
+    Mouth at the snout tip opens with the voice (design_b.TALK). expr: calm, smug, proud, angry, scared, happy."""
+    shell, rim, skin, dk = (0.36, 0.28, 0.22), (0.78, 0.7, 0.58), (0.86, 0.74, 0.7), (0.22, 0.17, 0.13)
+    ph = t * 8
+    bob = 4 * abs(math.sin(ph)) * s if walk else 0
+    Y = yb - bob
+    f = 22 * s * math.sin(ph) if walk else 0
+    # tail
+    shape(c, smooth([(x - 190 * s, Y - 70 * s), (x - 330 * s, Y - 40 * s), (x - 400 * s, Y - 14 * s), (x - 320 * s, Y - 24 * s), (x - 190 * s, Y - 40 * s)], 4), shell, LW, seed)
+    for j in range(5):
+        line(c, [(x - 220 * s - j * 36 * s, Y - 62 * s + j * 8 * s), (x - 220 * s - j * 36 * s, Y - 38 * s + j * 4 * s)], 1.6, seed + 1 + j, rim)
+    # far legs
+    for lx in (x - 110 * s - f, x + 90 * s + f):
+        shape(c, smooth([(lx - 20 * s, Y - 60 * s), (lx + 20 * s, Y - 60 * s), (lx + 24 * s, yb), (lx - 24 * s, yb)], 3), (0.7, 0.6, 0.56), LW, seed + 7)
+    body = smooth([(x - 210 * s, Y - 50 * s), (x - 190 * s, Y - 170 * s), (x - 40 * s, Y - 230 * s), (x + 110 * s, Y - 205 * s), (x + 190 * s, Y - 120 * s), (x + 180 * s, Y - 50 * s)], 6)
+    shape(c, body, shell, LW + 0.6, seed + 8)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    for j in range(12):  # the movable bands
+        bx = x - 170 * s + j * 30 * s
+        line(c, smooth([(bx, Y - 240 * s), (bx + 6 * s, Y - 140 * s), (bx, Y - 40 * s)], 3, False), 2.2, seed + 9 + j, dk)
+    shape(c, [(x - 230 * s, Y - 80 * s), (x + 200 * s, Y - 80 * s), (x + 200 * s, Y), (x - 230 * s, Y)], rim, 0.1, seed + 22)
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.6, seed + 8, closed=True)
+    # head
+    hx, hy = x + 210 * s, Y - 110 * s
+    shape(c, smooth([(hx - 40 * s, hy - 40 * s), (hx + 30 * s, hy - 36 * s), (hx + 110 * s, hy - 4 * s), (hx + 112 * s, hy + 14 * s), (hx + 20 * s, hy + 30 * s), (hx - 40 * s, hy + 30 * s)], 4), skin, LW, seed + 23)
+    shape(c, smooth([(hx - 30 * s, hy - 70 * s), (hx - 10 * s, hy - 100 * s), (hx + 6 * s, hy - 46 * s)], 3), skin, 2.4, seed + 24)  # ear
+    k = _tk()
+    if k > 0.05:
+        shape(c, ell(hx + 104 * s, hy + 10 * s, 10 * s, (3 + 12 * k) * s, 10), (0.55, 0.16, 0.2), 1.6, seed + 25)
+    else:
+        line(c, [(hx + 96 * s, hy + 12 * s), (hx + 112 * s, hy + 12 * s)], 2.4, seed + 25)
+    lid = {"smug": 0.45, "calm": 0.32, "proud": 0.3, "happy": 0.2}.get(expr, 0.05)
+    shape(c, ell(hx + 20 * s, hy - 12 * s, 15 * s, 15 * s, 14), (1, 1, 0.98), 2.0, seed + 26)
+    eye(c, hx + 20 * s, hy - 12 * s, 12 * s, (0.5, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.25 if expr == "angry" else 0, bag=False, skin=skin, seed=seed + 27, lw=LW, pupil=0.5)
+    if expr == "angry":
+        line(c, [(hx + 2 * s, hy - 38 * s), (hx + 40 * s, hy - 30 * s)], 4 * s + 1, seed + 28)
+    if expr == "scared":
+        C.sweat(c, hx + 40 * s, hy - 60 * s, s, 2, seed + 29)
+    # near front leg with the giant claw
+    ang = -1.1 * claw + 0.5 * math.sin(t * 16) * dig
+    fx, fy = x + 140 * s, Y - 70 * s
+    c.save(); c.translate(fx, fy); c.rotate(ang)
+    shape(c, smooth([(-24 * s, 0), (24 * s, 0), (28 * s, 64 * s), (-22 * s, 66 * s)], 3), (0.7, 0.6, 0.56), LW, seed + 30)
+    cl = (90 + 70 * claw) * s
+    shape(c, smooth([(0, 60 * s), (cl * 0.6, 62 * s), (cl, 100 * s), (cl * 0.5, 84 * s), (-4 * s, 76 * s)], 3), (0.93, 0.88, 0.75), 2.4, seed + 31)
+    if claw > 0.3:
+        line(c, [(10 * s, 66 * s), (cl * 0.8, 86 * s)], 2.0, seed + 32, (1, 1, 1))
+    c.restore(); c.new_path()
+    shape(c, smooth([(x - 120 * s + f, Y - 60 * s), (x - 80 * s + f, Y - 60 * s), (x - 78 * s + f, yb), (x - 126 * s + f, yb)], 3), (0.7, 0.6, 0.56), LW, seed + 33)
+    if dig > 0:
+        rr = random.Random(seed + int(t * 10))
+        for j in range(int(12 * dig)):
+            c.new_path(); c.set_source_rgba(0.45, 0.32, 0.2, 0.9); c.arc(x + 230 * s + rr.uniform(0, 160) * s, yb - rr.uniform(10, 160) * s, rr.uniform(5, 11) * s, 0, 7); c.fill()
+
+
+def pirarucu(c, x, yb, s, expr, seed, t=0.0, gape=None, jump=0.0):
+    """Pirarucu / arapaima (qv30, 01/01/2027; Arapaima gigas, Amazon; max published weight 200 kg, FishBase; side view facing
+    right, yb = belly line): a LONG torpedo body, olive-grey at the front turning RED on the rear scales and tail (the name
+    means 'red fish' in Tupi), big scales, a flat bony head with an upturned mouth that opens with the voice or gape,
+    small cartoon eye with a visible pupil. jump 0..1 arches the body (it comes up to gulp air)."""
+    fr, rd, dk = (0.45, 0.5, 0.42), (0.82, 0.28, 0.2), (0.28, 0.3, 0.26)
+    w = 14 * math.sin(t * 3) * s
+    arch = 60 * jump * s
+    pts = lambda u, off: (x - 360 * s + 720 * s * u, yb - 80 * s + off * s - arch * math.sin(u * math.pi))  # noqa: E731
+    shape(c, smooth([pts(0.02, -10), (x - 440 * s, yb - 160 * s + w - arch * 0.2), (x - 460 * s, yb - 80 * s), (x - 440 * s, yb + 0 * s - w - arch * 0.2)], 3), rd, LW, seed)
+    top = [pts(u, -70 - 10 * math.sin(u * math.pi)) for u in (0.0, 0.2, 0.45, 0.7, 0.88, 1.0)]
+    bot = [pts(u, 70 + 6 * math.sin(u * math.pi)) for u in (1.0, 0.88, 0.7, 0.45, 0.2, 0.0)]
+    body = smooth(top + bot, 5)
+    shape(c, body, fr, LW + 0.6, seed + 1)
+    c.save(); c.new_path(); c.move_to(*body[0])
+    for q in body[1:]:
+        c.line_to(*q)
+    c.close_path(); c.clip()
+    shape(c, smooth([pts(0.0, -120), pts(0.45, -120), pts(0.55, 120), pts(0.0, 120)], 3), rd, 0.1, seed + 2)
+    for i in range(12):  # big scales
+        for j in range(3):
+            u = 0.05 + i * 0.065
+            px, py = pts(u, -40 + j * 40)
+            line(c, smooth([(px, py - 18 * s), (px + 16 * s, py), (px, py + 18 * s)], 3, False), 1.6, seed + 3 + i * 3 + j, dk)
+    c.restore(); c.new_path()
+    line(c, body, LW + 0.6, seed + 1, closed=True)
+    hx, hy = pts(0.9, 0)
+    shape(c, smooth([pts(0.78, -76), pts(1.0, -50), pts(1.02, 10), pts(0.9, 66), pts(0.78, 70)], 4), (0.5, 0.52, 0.44), LW, seed + 40)
+    k = _tk() if gape is None else max(_tk(), gape)
+    mx, my = pts(1.02, -20)
+    if k > 0.05:
+        shape(c, ell(mx - 14 * s, my + 10 * s, 26 * s, (6 + 30 * k) * s, 14), (0.45, 0.12, 0.16), LW, seed + 41)
+    else:
+        line(c, smooth([(mx + 4 * s, my), (mx - 30 * s, my + 14 * s), (mx - 60 * s, my + 8 * s)], 3, False), LW, seed + 41)
+    lid = {"smug": 0.45, "calm": 0.35, "proud": 0.3, "happy": 0.2}.get(expr, 0.08)
+    ex_, ey_ = pts(0.92, -30)
+    shape(c, ell(ex_, ey_, 18 * s, 18 * s, 14), (1, 1, 0.98), 2.0, seed + 42)
+    eye(c, ex_, ey_, 15 * s, (0.5, 0.0) if expr != "scared" else (-0.3, -0.3), lid, 0, bag=False, skin=fr, seed=seed + 43, lw=LW, pupil=0.5)
+    if expr == "scared":
+        C.sweat(c, ex_ + 20 * s, ey_ - 60 * s, s, 2, seed + 44)
+
+
+def murraycod(c, x, yb, s, expr, seed, **kw):
+    """Bacalhau-de-murray / Murray cod (qv30, 01/01/2027; Maccullochella peelii, Australia's largest freshwater fish, up to
+    1.8 m and 113.5 kg, Australian Museum): the grouper rig in green-yellow with dark green mottling."""
+    return grouper(c, x, yb, s, expr, seed, pal=((0.5, 0.56, 0.3), (0.3, 0.38, 0.18), (0.24, 0.3, 0.14)), **kw)
+
+
+def ant(c, x, yb, s, expr, seed, t=0.0, walk=False, bite=0.0, helmet=False):
+    """Formiga (qv31, 01/01/2027; side view facing right): the three-part body (head, thorax, big abdomen) in reddish brown,
+    six thin bent legs, elbowed antennae, big cartoon eye with a visible pupil, mandibles at the front that open with the
+    voice (design_b.TALK) or bite 0..1. helmet=True: the troop leader with a leaf helmet. expr: calm, angry, proud, scared."""
+    col, dk = (0.62, 0.24, 0.14), (0.38, 0.12, 0.07)
+    ph = t * 18
+    f = 10 * s * math.sin(ph) if walk else 0
+    for j, lx in enumerate((x - 30 * s, x, x + 30 * s)):  # legs
+        d = f if j % 2 else -f
+        line(c, [(lx, yb - 60 * s), (lx - 20 * s + d, yb - 86 * s), (lx - 30 * s + d, yb)], 4, seed + j, dk)
+        line(c, [(lx + 4 * s, yb - 60 * s), (lx + 24 * s - d, yb - 84 * s), (lx + 34 * s - d, yb)], 4, seed + 3 + j, dk)
+    shape(c, ell(x - 80 * s, yb - 70 * s, 58 * s, 42 * s, 20), col, LW, seed + 10)  # abdomen
+    shape(c, ell(x, yb - 66 * s, 36 * s, 22 * s, 16), col, LW, seed + 11)  # thorax
+    hx, hy = x + 66 * s, yb - 82 * s
+    shape(c, ell(hx, hy, 36 * s, 32 * s, 18), col, LW, seed + 12)
+    for a in (-0.3, 0.2):  # elbowed antennae
+        line(c, [(hx + 10 * s, hy - 26 * s), (hx + 20 * s + 20 * a * s, hy - 70 * s), (hx + 60 * s, hy - 80 * s + 30 * a * s)], 3.2, seed + 13, dk)
+    if helmet:
+        shape(c, smooth([(hx - 40 * s, hy - 14 * s), (hx - 10 * s, hy - 52 * s), (hx + 34 * s, hy - 40 * s), (hx + 44 * s, hy - 16 * s)], 4), (0.3, 0.62, 0.28), 2.4, seed + 14)
+    k = max(_tk(), bite)
+    mx, my = hx + 32 * s, hy + 10 * s
+    for sgn in (-1, 1):  # mandibles
+        a = sgn * (0.15 + 0.6 * k)
+        line(c, [(mx, my), (mx + 30 * s * math.cos(a), my + 30 * s * math.sin(a)), (mx + 20 * s * math.cos(a * 2), my + 36 * s * math.sin(a * 1.6) * sgn * sgn)], 4, seed + 15, dk)
+    if k > 0.05:
+        shape(c, ell(mx - 2 * s, my, 8 * s, (3 + 9 * k) * s, 10), (0.5, 0.12, 0.14), 1.4, seed + 16)
+    lid = {"calm": 0.3, "proud": 0.3, "angry": 0.3}.get(expr, 0.05)
+    shape(c, ell(hx + 8 * s, hy - 6 * s, 14 * s, 14 * s, 14), (1, 1, 0.98), 2.0, seed + 17)
+    eye(c, hx + 8 * s, hy - 6 * s, 11 * s, (0.5, 0.0) if expr != "scared" else (-0.3, -0.3), lid, -0.3 if expr == "angry" else 0, bag=False, skin=col, seed=seed + 18, lw=LW, pupil=0.5)
+    if expr == "angry":
+        line(c, [(hx - 8 * s, hy - 26 * s), (hx + 24 * s, hy - 16 * s)], 3 * s + 1, seed + 19)
+    if expr == "scared":
+        C.sweat(c, hx + 20 * s, hy - 50 * s, s, 2, seed + 20)
+
+
+def sheet20(out):
+    """qv29-qv31 (01/01/2027): andorinhão-das-cataratas, kiwi, casuar, tatu-canastra, pirarucu, bacalhau-de-murray, formiga."""
+    W, H = 2400, 1900
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — qv29 andorinhão, qv30 Brasil x Oceania, qv31 formigas", W / 2, 50, 30, (0.6, 0.14, 0.12))
+    rows = [[(swift, "calm", {"wing": 0.9}, None, 0.9, 300), (swift, "smug", {"wing": 0.1, "wet": 1.0}, 0.9, 0.9, 300), (swift, "calm", {"sil": 1.0}, None, 0.9, 300), (kiwi, "proud", {"egg": 1.0}, 0.9, 0.9, 500)],
+            [(cassowary, "angry", {"claw": 1.0}, 0.9, 0.7, 1100), (armadillo, "proud", {"claw": 1.0}, 0.9, 0.7, 1050), (armadillo, "calm", {"dig": 1.0, "t": 0.3}, None, 0.7, 1050), (kiwi, "scared", {}, None, 0.9, 1050)],
+            [(pirarucu, "proud", {"jump": 0.6}, 0.9, 0.55, 1650), (murraycod, "smug", {}, 0.9, 0.5, 1650), (ant, "angry", {"helmet": True}, 0.9, 1.6, 1650), (ant, "calm", {"walk": True, "t": 0.1}, None, 1.6, 1650)]]
+    for r, row in enumerate(rows):
+        for k, (fn, e, kw, tk, sc, py) in enumerate(row):
+            px = 330 + k * 590
+            B.TALK = tk
+            fn(c, px, py, sc, e, 10 + 10 * k + 100 * r, **kw)
+            B.TALK = None
+            label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 50, 16)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -2831,4 +3124,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet18 if sys.argv[2:] == ["18"] else sheet17 if sys.argv[2:] == ["17"] else sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet20 if sys.argv[2:] == ["20"] else sheet18 if sys.argv[2:] == ["18"] else sheet17 if sys.argv[2:] == ["17"] else sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
