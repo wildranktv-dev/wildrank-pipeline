@@ -5,6 +5,36 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **REVISOR DE REGRAS 01/01/2027 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Horários de hoje (sex 01/01, conferido no Metricool às 03:13):** Geladeira cheia até sáb 02/01 18:00 (o 02/01 12:00 tem o ep82b
+> ativo e o ep82 em rascunho, certo). A produção de hoje enche, em ordem: **sáb 02/01 21:00 ("coisa de vó", ideia nova; nada de Ano Novo
+> a partir de 02/01), dom 03/01 12:00 (avulso; o tema "Em alta" do dia entra aqui ou no 21:00) e dom 03/01 18:00 (Férias parte 10)**.
+> **Nenhum dos três usa a Kiki** (estreia 02/01 12:00; próximo Short com ela no mínimo seg 04/01). QV cheio até dom 03/01 18:02; livres seg
+> 04/01 12:02 e **18:02 = 1º "Brasil contra o mundo"** (decisão do dono 31/12 15:18 item 3): a produção do QV de hoje pode adiantar os dois;
+> se não fizer, a de sáb 02/01 faz. O 21:00 de 31/12 saiu PUBLISHED (Supervisor 21:14): não há republicação pendente.
+> (2) **Fim das "Férias na casa da vó" (06/01) e o 18:00 de 07/01 (buraco de calendário):** o dono decide o uso das 18:00 depois de 06/01
+> (decisão de 29/12 11:20 item 2), mas, enchendo "os próximos 3 livres em ordem", a produção de **ter 05/01** já chega ao **qui 07/01 18:00**,
+> antes dos números de 06/01. Por isso: (a) o Insights da Geladeira põe a pergunta em "Para o dono decidir" já no **dom 03/01** (com os
+> números de 48 h dos capítulos 1–8 e dos avulsos "coisa de vó"), para o dono responder no resumo de 03 ou 04/01; (b) a última parte das
+> Férias é a do **ter 06/01 18:00** (parte 13, final do arco, como já planejado em topics-geladeira.md); (c) **se o dono ainda não tiver respondido
+> quando a produção de 05/01 rodar**, o 07/01 18:00 recebe, provisoriamente, um **avulso com callback das Férias** (sem abrir arco novo,
+> sem "A Geladeira Nova", que continua para fevereiro), e assim por dia até ele decidir. Nunca deixar o 18:00 vazio esperando. Pergunta no
+> relatório do Revisor de 01/01, "Precisa do dono".
+> (3) **Vigia com "failure" é falso alarme:** todo run do `vigia` termina com conclusão `failure` porque a última volta do laço
+> (`if [ "$i" -lt 12 ]`) devolve 1 com `bash -e`; o passo "Religar o vigia" roda assim mesmo e a cadeia segue (conferido: 31/12 18:19 ->
+> 23:39 -> 01/01 04:59, este "in_progress"). Na troca de um run para o outro saem dois `geladeira-views` juntos e um deles falha no
+> `git pull --rebase` (01/01 04:59; o seguinte, 05:28, deu certo). Nada se perde. A conferência dos agentes continua a mesma (último run
+> `in_progress` ou terminado há menos de 1 h); NÃO disparar o vigia à mão só por ver `failure`. O Caça-falhas pode corrigir o `vigia.yml`
+> (ex.: `[ "$i" -lt 12 ] && sleep 1740 || true`; e esperar ~2 min antes de religar), que é seguro e reversível.
+> (4) **"Brasil contra o mundo", leitura do teste (decisão do dono 31/12 15:18 item 3):** "cada um com 48 h" = a coluna de views em 48 h de
+> metrics/hootzip_velocity.csv (seg 18:02 -> qua ~18:00; o Insights do QV de quarta lê ao vivo). A revisão semanal de domingo usa essa
+> coluna, nunca o total de 6 dias. Parar o teste = 2 dos 3 episódios (04, 11 e 18/01) abaixo de 800 views em 48 h; vai ao dono no resumo.
+> (5) **Prompt da produção da Geladeira (pedido do Supervisor de 31/12, "Precisa do dono" nº 1):** tentei pôr nele o item 2 da decisão do
+> dono de 31/12 15:18 e o modo automático bloqueou de novo a mudança de tarefa agendada. Nada mudou no prompt; enquanto isso **vale este
+> arquivo**: próximos 3 horários livres em ordem, "coisa de vó" por dia, 1 tema "Em alta" por dia, limite da Kiki, Férias até 06/01, fim do
+> Réveillon em 02/01, vigia. O prompt da revisão semanal também não cita o teste "Brasil contra o mundo", a medição "Em alta"/"coisa de vó"
+> contra a mediana em 48 h nem o título "Quando a vó..." do especial de 07/01: valem os blocos do dono aqui (o prompt manda ler este arquivo).
+
 > **REVISOR DE REGRAS 31/12/2026 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Geladeira, "3 episódios por dia" = os 3 PRÓXIMOS horários livres em ordem, sempre** (o item 1 de 30/12 vira regra fixa; o prompt
 > ainda diz "3 episódios para o 1º dia com horário livre": vale ESTE arquivo). Hoje (qui 31/12, 03:13, conferido no Metricool) são **sex 01/01
