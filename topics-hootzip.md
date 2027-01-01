@@ -1,4 +1,15 @@
 ## Em alta (temas do dia, regra do dono de 29/12/2026; o Insights do canal escreve, a produção usa 1 por dia; tema com mais de 3 dias sai)
+- **01/01 — "onça-parda" em alta de novo (Google Trends Brasil 24 h, 10 mil+, +1.000%; notícia do Estado de Minas: onça-parda flagrada nadando no
+  Rio São Francisco):** "Gato odeia água? Esse atravessa rio NADANDO" — a onça-pintada é ótima nadadora e caça dentro d'água no Pantanal (Smithsonian's
+  National Zoo, "Jaguar"; WWF) e o gato-pescador da Ásia tem membrana entre os dedos da frente e mergulha atrás de peixe (Smithsonian's National Zoo,
+  "Fishing cat"). Formato "quem você escolheria?" ou duelo de nado (nunca se encontram). **Não usar a onça-parda** (qv28 sai 03/01) e não citar a
+  notícia; nada de caça mostrada. Onça 1 por dia: só a partir de 04/01. **Conferir a fonte antes de pagar voz.** Usar até 04/01.
+- **01/01 — férias na praia (Google Trends Brasil 7 dias: "previsão do tempo" de Balneário Camboriú, Matinhos, Guaratuba, Praia Grande, Florianópolis):**
+  "Parece água-viva, mas NÃO é" — a caravela-portuguesa é uma colônia de bichinhos grudados (sifonóforo), não uma água-viva, e cada parte tem uma função
+  (NOAA Ocean Service, "Is a Portuguese man o' war a jellyfish?"); aparece nas praias do Brasil no verão. Formato curiosidade de um bicho só ou "qual é
+  o bicho?". Mensagem de cuidado honesta: "viu na areia, não encosta, chama o salva-vidas". Nada de ferimento na tela. Usar até 04/01.
+- **01/01 — renovado: "ciclone extratropical brasil" (10 mil+, +600%) e "alerta extremo de tempestade" (50 mil+) seguem no Trends de 7 dias:** vale a
+  ideia de 30/12 do tubarão-galha-preta que sai do berçário antes da tempestade (abaixo). Usar até 04/01.
 - **[usado em 01/01: qv29, 04/01 12:02, "qual é o bicho?" em silhueta; fonte conferida: BBC Wildlife + ICMBio; nome "andorinhão-das-cataratas" do guia do ICMBio]** **31/12 — "foz do iguaçu" em alta (Google Trends Brasil 24 h, 5 mil+, +400%; temporada de férias):** "Qual pássaro atravessa uma CACHOEIRA para
   dormir?" — o andorinhão-de-coleira-falha (Cypseloides senex) faz o ninho e dorme nas pedras atrás das quedas das Cataratas do Iguaçu e passa voando
   pela cortina de água (ICMBio, guia de aves do Parque Nacional do Iguaçu; Cornell/Macaulay Library). Formato "qual é o bicho?" com silhueta ou curiosidade
@@ -21,17 +32,6 @@
   chegar" — tubarões-galha-preta jovens saíram do berçário horas antes de uma tempestade tropical, sentindo a queda de pressão da água (Heupel, Simpfendorfer
   e Hueter, Journal of Fish Biology 2003). Formato "qual é o bicho?" (quem percebe a tempestade primeiro?) ou mito ou verdade. Sem citar o alerta nem
   estragos; só o fato do bicho. **Conferir a fonte antes de pagar voz.**
-- **29/12 — Réveillon e fogos (assunto do dia no Brasil, 31/12):** "Qual bicho tem o ouvido mais fino do mundo?" — a mariposa-da-cera ouve até
-  ~300 kHz; a gente ouve até ~20 kHz (Moir et al., Biology Letters 2013); cão até ~45 kHz (Heffner, Behavioral Neuroscience 1983). Formato curiosidade
-  de um bicho só ou "qual é o bicho?" (silhueta). Só audição: nada de bicho sofrendo com fogos na tela. Fonte do tema: data do calendário.
-- **[usado em 30/12: qv25, 02/01 12:02, como "mito ou verdade"]** **29/12 — "píton" em alta (Google Trends Brasil, 7 dias, categoria Animais, notícia de G1; píton de 4 m capturada em área residencial na véspera de
-  Natal):** "Píton-reticulada x sucuri-verde: a mais comprida contra a mais pesada" — a reticulada é a cobra mais longa (Smithsonian's National Zoo),
-  a sucuri-verde a mais pesada (Smithsonian's National Zoo); números só como faixa com fonte. Duelo de comparação (nunca se encontram: Ásia x
-  América do Sul). Não citar a notícia nem a captura; só o tema. Desenho novo (reticulada; a píton-africana do qv16 não serve).
-- **29/12 — "tempestade geomagnética" em alta (Google Trends Brasil 24 h, 20 mil+):** "A tartaruga que tem um GPS de ímã na cabeça" — a
-  tartaruga-cabeçuda aprende a "assinatura magnética" de lugares e volta para a praia onde nasceu (Goforth et al., Nature 2025); desova no litoral
-  do Brasil (Projeto Tamar). Fato honesto: a tempestade não "desliga" a tartaruga; dizer só o que o estudo mostra. Usar até 01/01.
-
 # Hoot & Zip — matchup queue (one per day, top first)
 
 Order set on 13/12/2026 from YouTube Studio > Investigação (search "who would win animal"): matchups with proven

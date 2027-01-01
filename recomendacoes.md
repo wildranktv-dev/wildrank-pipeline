@@ -80,59 +80,60 @@ sugeridos. Teste A/B das 3 miniaturas "Em curso", sem vencedora. ("A Ceia da Vó
   Moderna" (quarta 21:00), longo semanal (hoje quinta 16:00), ponte Shorts -> longo, miniatura em teste.
 
 
-## Quem Venceria? — leitura do Studio 31/12/2026, 17:25 (12ª leitura, agente de Insights)
-Canal: **67 inscritos** (63 ontem). 28 dias (03–30/12): 35,7 mil views, 188,8 h, +57 inscritos; 48 h 3.062 views; público mensal 13,4 mil.
-**Brasil = 39,8%** das views de 28 dias (32,1% ontem); 98,3% visitantes novos; os inscritos fazem 7,7% das horas. Shorts: Feed 93,1%, Pesquisa 4,8%
-(termo nº 1 "titanoboa", 1,1%; depois "harpy eagle", "sucuri", "tasmanian devil", "leao").
-| Episódio | Formato / Zeca | Idade | Views | Continuaram a ver | Brasil | Inscritos | Leitura |
+## Quem Venceria? — leitura do Studio 01/01/2027, 17:25 (13ª leitura, agente de Insights)
+Canal: **69 inscritos** (67 ontem). 28 dias (04–31/12): 35,4 mil views, 186,9 h, +58 inscritos; 48 h 2.068 views; público mensal 13,1 mil.
+**Brasil = 43,4%** das views de 28 dias (39,8% ontem); 99,3% visitantes novos. Shorts: Feed 93,2%, Pesquisa 4,8% (termos: "titanoboa" 1,2%, "sucuri" 0,8%,
+"tasmanian devil" 0,8%, "leao" 0,7%, "cobra coral" 0,5%). Canal em 28 dias: 42,3% "continuaram a ver".
+| Episódio | Formato / Zeca / 1ª fala | Idade | Views | Continuaram a ver | Brasil | Inscritos | Leitura |
 |---|---|---|---|---|---|---|---|
-| qv17 Quem faz a orca largar a foca? | "qual é o bicho?" / sabe-o-fato | **48 h fechado** | ~860 | 51,5% | 89% | +3 | na média do teto |
-| qv18 Capivara 5 min sem respirar | mito ou verdade | **48 h fechado** | 332 | 49,4% | 72% | +2 | fraco (2º "mito ou verdade" fraco) |
-| qv19 Peixinho que limpa tubarão | curiosidade de um bicho só | 29 h | 936 | 46,1% | 89% | +3 | parou nas primeiras 5 h |
-| qv20 Corais: qual é a venenosa? | "qual é o bicho?" / escolhe-o-publico | 23 h | 375 | 53,0% | 64% | **+4** | **8% da pesquisa** (o maior dos novos); bom em inscritos |
-| qv21 Ariranha vs jacaré | duelo / aposta-ganha | 5 h | 677 | **65,7%** (recorde) | — | +1 | abre com o bicho gritando em ação |
-| Longo qvl02 Torneio (9:03) | especial novo | 25 h | 27 | — | — | 0 | 445 impressões, CTR 2,9%, 2:21 (26%) |
-| Longo qvl01 onça foge | lista (antigo) | 5 dias | 10 | — | — | — | só 48 impressões |
-**Leitura:** o 1º segundo melhorou muito no qv21 (65,7%) com uma abertura que já é o bicho fazendo barulho e ameaçando, num duelo brasileiro x brasileiro
-em que o Zeca acerta. A 2ª onda (passar de ~1 mil) segue sem acontecer. Na Investigação, o card "Shorts que o seu público está a ver" apareceu pela 1ª vez:
-"O tubarão tem um DENTISTA dentro da boca" (1,3 mi, 67x) é a MESMA premissa do nosso qv19 (936); a diferença está no título (o nosso: 13 palavras e 2
-números; o deles: 1 imagem, 8 palavras, 1 palavra em maiúsculas). Os longos quase não recebem impressões (qvl02 445 em 25 h; qvl01 48 em 5 dias).
-### Aplicar já (produção de 01/01 em diante; dentro das regras atuais)
-1. **(NOVO 31/12) Título de UMA imagem:** nos 2 roteiros do dia, título com 5–9 palavras que mostra uma cena surpreendente e verdadeira (ex. de forma:
-   "<bicho> tem um <coisa inesperada>"), no máximo 1 número e no máximo 1 palavra em MAIÚSCULAS. Continua valendo TÍTULOS E FORMATO (nunca 2 seguidos
-   com a mesma estrutura; fórmula "A vs B: quem venceria?" no máximo 1 em 4; o título só promete o que o vídeo entrega). As palavras buscadas vão para a
-   1ª linha da descrição. `exp: titulo-imagem`, lido em 48 h contra a mediana de qv15–qv28. [aplicado em 01/01: qv29, qv30, qv31]
-2. **(NOVO 31/12) Abertura do qv21 em todo duelo:** a 1ª fala é do PRÓPRIO bicho, em ação, com som ou ameaça na tela ("HAH! HAH!"), e a pergunta de
-   curiosidade vem na 2ª fala. Nos outros formatos, o bicho também abre agindo (já é regra); o que muda é o bicho ter a 1ª fala. [aplicado em 01/01: qv31 (duelo, a formiga-chefe abre); qv29 e qv30 também abrem com a fala do bicho]
-3. **(NOVO 31/12) Mais duelos brasileiro x brasileiro com o Zeca que acerta ou sabe o fato** (qv21; qv16 "Brasil contra o mundo" 59%): 1 por dia quando
-   couber, sem passar de "onça 1 por dia" e sem repetir par já feito. Ideias de par: lontra x piranha, tamanduá-bandeira x onça (só comparação, nunca briga
-   gráfica); sucuri x jacaré (qv11), onça x sucuri (qv03) e onça x jacaré (qv01) já saíram: conferir "Duelos (português)" antes. [aplicado em 01/01: qv31 tamanduá-bandeira x formigas, Zeca aposta-ganha; 04/01 tem o "Brasil contra o mundo"]
-4. **(NOVO 31/12) "Mito ou verdade" fica de molho:** qv18 fechou 48 h com 332 e 49,4%. Se o qv25 (02/01) também ficar abaixo de 600 em 48 h, o formato
-   cai para 1 em cada 8 até a revisão semanal.
-5. **(NOVO 31/12) Longo de 06/01 (tarefa de segunda 04/01):** título de "resposta única escondida" com até 60 caracteres (ex. de forma: "O bicho que
-   ninguém do Pantanal quer acordar") e as 3 miniaturas com 1 bicho grande + até 4 palavras; o texto da miniatura não repete o título. Os longos estão
-   abaixo das metas (CTR 2,9% x 4%; duração 26% x 35%).
-6. **1 tema "Em alta" por dia** (topics-hootzip.md "## Em alta"): novos de hoje = o pássaro que atravessa a cachoeira em Foz do Iguaçu (andorinhão,
-   ICMBio) e o kiwi do ovo de ~20% do peso (Nova Zelândia vira o ano primeiro; Smithsonian). Os de 30/12 (tubarão que foge da tempestade) seguem até 02/01.
-   Nenhuma coral nova até 06/01. [aplicado em 01/01: andorinhão (qv29) e kiwi (qv30)]
-7. **"qual é o bicho?" continua 1 em cada 3 no máximo:** qv17 51,5% e qv20 53,0%: a regra "se qv20 e qv22 ficarem abaixo de 50%, cai para 1 em 6" não
-   disparou pelo qv20; ler o qv22 em 02/01.
-8. **Continuam:** título-mistério no máximo 1 em 3; bicho nas primeiras palavras do título; final que volta ao começo; duração 45–48 s (meta de ~90
-   palavras); pedido ao público com escolha real; horários 12:02 e 18:02 sem mexer. Itens 1–4 de 30/12 [aplicados em 31/12: qv27/qv28].
+| qv19 Peixinho que limpa tubarão | curiosidade / — | **48 h fechado** | 1.047 | 46,8% | — | +5 | cresceu depois de 24 h (pesquisa) |
+| qv20 Corais: qual é a venenosa? | "qual é o bicho?" / escolhe-o-publico | **48 h fechado** | 475 | 55,5% | 64% | +4 | 9% da pesquisa; bom em inscritos, fraco em views |
+| qv21 Ariranha vs jacaré | duelo BR x BR / aposta-ganha / bicho GRITA em ação | 29 h | 877 | **64,7%** | 76% | +2 | o 1º segundo se manteve (65,7% aos 5 h) |
+| qv22 Peixe-boi meses sem comer | "qual é o bicho?" / aposta-perde / bicho CALMO comendo | 23 h | 237 | 47,6% | — | 0 | fraco (noite da virada) |
+| qv23 Gorila forte sem academia | curiosidade / erra-o-corujao / bicho se GABANDO, parado | 5 h | 95 (típico 285) | **31,3%** | — | 0 | pior 1º segundo do canal |
+| Longo qvl02 Torneio (9:03) | especial novo | 48 h | 29 | — | — | 0 | 472 impressões, CTR 2,8%, 2:31 |
+**Leitura:** a diferença entre 65% e 31% no 1º segundo está na 1ª fala. Ariranha: grito e ameaça em ação ("HAH! HAH! Sai do NOSSO rio!"). Peixe-boi
+(47,6%): mastigando calmo. Gorila (31,3%): fala de pé, se gabando ("Academia? Eu NUNCA pisei numa."), bicho estrangeiro e título de 14 palavras. Na
+Investigação, o que explode no nicho confirma 2 caminhos nossos: "O Único Animal Que Faz a ONÇA Fugir (Não É o Maior)" (2 mi, 75x; é o tema do nosso qvl01,
+que fez 10 views com um título de lista) e "ANIMAIS DO BRASIL X ANIMAIS DOS ESTADOS UNIDOS - PARTE 2" (Short, 99 mil em 2 dias), o mesmo formato do
+"Brasil contra o mundo" que estreia seg 04/01.
+### Aplicar já (produção de 02/01 em diante; dentro das regras atuais)
+1. **(NOVO 01/01) A 1ª fala tem som + ameaça + movimento, nunca o bicho parado falando de si.** O item 2 de 31/12 ("o bicho tem a 1ª fala") não basta:
+   o qv23 cumpriu e fez 31,3%. Na 1ª fala o bicho está FAZENDO algo com barulho (grito, rosnado, bote, mergulho, ataque de aviso), de preferência contra
+   outro bicho na tela, com 1 palavra em MAIÚSCULAS. Nada de "eu sou / eu nunca / olha eu" parado, e nada de mastigar calmo. Vale para todos os formatos
+   ("qual é o bicho?" abre com a silhueta agindo e fazendo som). Conferir no teste local o 1º quadro: 2 bichos ou 1 bicho em movimento grande.
+2. **(NOVO 01/01) Duelo brasileiro x brasileiro de novo no 12:02 ou 18:02 de cada dia quando couber** (qv21 64,7%, qv31 já na fila). Pares ainda não
+   feitos para escolher (conferir "Duelos (português)"): lontra/ariranha x piranha, quati x cobra, tatu x tamanduá (comparação de garras), harpia x
+   macaco-prego (só ameaça, nada gráfico), queixada x sucuri. Onça 1 por dia continua.
+3. **(NOVO 01/01) Título do "Brasil contra o mundo":** o do qv30 já está agendado e fica. Para os de 11 e 18/01, pôr "Brasil x <lugar>" nas primeiras
+   palavras (é o que o público busca, como "animais do Brasil x ...") e 1 imagem surpreendente depois, sem placar.
+4. **(NOVO 01/01) Bicho estrangeiro em formato de curiosidade só com um fato que mexe com o Brasil** (comparação com um bicho nosso ou "o Brasil tem um
+   parecido"): qv23 gorila sozinho foi o pior 1º segundo; gorila continua dentro de "1 par terrestre estrangeiro em 4".
+5. **Longo de 06/01 (tarefa de segunda 04/01), reforçado:** título de resposta única no formato "O único <bicho> que <faz algo> (não é o que você pensa)"
+   só se o vídeo entregar exatamente isso; até 60 caracteres; 3 miniaturas com 1 bicho grande + até 4 palavras. Evidência nova: "O Único Animal Que Faz a
+   ONÇA Fugir (Não É o Maior)" 2 mi x o nosso qvl01 "Os 5 animais que fazem a onça-pintada fugir" 10 views (mesmo tema, título de lista). O qvl02 fechou
+   48 h com 29 views e CTR 2,8%. Nunca copiar o vídeo deles: só a forma do título.
+6. **1 tema "Em alta" por dia** (topics-hootzip.md "## Em alta"): novos de hoje = gato que nada (onça-parda flagrada nadando no São Francisco; o nosso
+   episódio usa a onça-pintada ou o gato-pescador, não a parda, que já sai em 03/01), caravela-portuguesa nas praias de férias (não é água-viva; NOAA) e
+   o tubarão que foge da tempestade (renovado: ciclone extratropical e alerta de tempestade seguem no Trends).
+7. **"Mito ou verdade" de molho** (qv18 332 em 48 h): se o qv25 (02/01) ficar abaixo de 600 em 48 h, cai para 1 em 8 até a revisão semanal.
+8. **"qual é o bicho?" 1 em cada 3 no máximo:** qv20 55,5% e qv22 47,6%, a regra de corte (os dois abaixo de 50%) não disparou. qv29 (04/01) é o próximo.
+9. **Continuam:** título de uma imagem com 5–9 palavras (`exp: titulo-imagem`, lido em 48 h a partir de 06/01); bicho nas primeiras palavras; final que
+   volta ao começo; 45–48 s (~520–560 caracteres); pedido ao público com escolha real; 12:02 e 18:02 sem mexer. Itens 1–3 e 6 de 31/12 [aplicados em 01/01].
 #### Continuam valendo (de 22–25/12)
 - Abertura por bicho em ação em todos os episódios; susto em 1 de cada 2, alternado. Prioridade a bicho brasileiro e ao mar com a orca.
 - Gorila liberado, dentro de 1 par terrestre estrangeiro em 4. Duelo de 45–55 s (a duração manda).
 - Onça no máximo 1 por dia e nunca em 2 seguidos; nunca onça x pitbull/cachorro. Fala ao público (inclui "escolhe-o-publico") no máximo 1 em 3.
   Fórmula "A vs B: quem venceria?" no máximo 1 em 4. Pré-histórico parado até 11/01 (decisão do dono).
-### Passo 3b (31/12)
-- "Vídeo relacionado" = qvl02 (Torneio) posto no qv20 (corais) e no qv21 (ariranha), "Alterações guardadas". O qv22 (18:02 de hoje) e os seguintes ficam
-  para o Insights de 01/01. Testes A/B das miniaturas do qvl01 e do qvl02: "Em curso", sem vencedora.
+### Passo 3b (01/01)
+- "Vídeo relacionado" = qvl02 (Torneio) posto no qv22 (peixe-boi) e no qv23 (gorila): as duas páginas mostraram "Alterações guardadas". O qv24 (18:02 de
+  hoje) fica para o Insights de 02/01. Testes A/B das miniaturas do qvl01 e do qvl02: "Em curso", sem vencedora.
 ### Previsões registradas
-- Fechadas hoje: Brasil > 35% até 05/01 → **acertou** (39,8%). qv17 ou qv18 passa de 1,25 mil e de 55% → **errou** (~860 / 51,5%; 332 / 49,4%).
-  qv20 com a maior parte de pesquisa entre os Shorts novos fora o qv14 → **acertou** (8% aos 23 h; fechar em 01/01).
-- A caminho de errar: qvl02 passa de 50 views em 48 h (01/01): 27 aos 25 h. CTR ≥ 4% no qvl02 (02/01): 2,9%.
-- Abertas: `exp: titulo-curto` (qv25/qv26) passa da mediana de qv15–qv24 em 48 h (04/01).
-  Novas: o qv21 fecha 48 h acima de 55% "continuaram a ver" (02/01); o qv21 passa de 1 mil em 48 h (02/01).
+- Fechadas hoje: qvl02 passa de 50 views em 48 h → **errou** (29). qv20 com a maior parte de pesquisa entre os Shorts novos → **acertou** (9% em 48 h).
+- A caminho: qv21 fecha 48 h acima de 55% (64,7% aos 29 h, provável acerto); qv21 passa de 1 mil em 48 h (877 aos 29 h, no limite). CTR ≥ 4% no qvl02
+  (02/01): 2,8%, provável erro.
+- Abertas: `exp: titulo-curto` (qv25/qv26) passa da mediana de qv15–qv24 em 48 h (04/01). Novas: o qv24 (boto x piranhas, duelo BR x BR) passa de 55% no
+  1º segundo (03/01); o 1º "Brasil contra o mundo" semanal (qv30) passa de 800 views em 48 h (06/01).
 ### Para o dono decidir
 (vazio)
 ### Aprovados pelo dono (31/12/2026 15:18, "pode seguir")

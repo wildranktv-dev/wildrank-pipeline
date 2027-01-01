@@ -1426,3 +1426,12 @@ com bicho em ação, não com a resposta.
 - **Decisão:** de 02/01 em diante, "coisa de vó" e avulsos = hábito do ano inteiro com disputa na 1ª fala (nada de simpatia/crença na abertura); título mostra a
   cena, não a regra; especial de 07/01 com título POV de situação concreta (~60 caracteres), miniatura de rosto + até 3 palavras e gancho com o problema já
   acontecendo. Em alta: carnê do IPTU no congelador (Trends "imposto").
+
+## 2027-01-01 17:25 — Quem Venceria?: 13ª leitura do Studio (agente de Insights)
+- Canal 69 inscritos (+2); 28 d 35,4 mil views, +58; Brasil 43,4% (39,8% ontem); 99,3% novos; pesquisa 4,8%.
+- 1º segundo: qv21 ariranha 64,7% aos 29 h (abre gritando e ameaçando), qv22 peixe-boi 47,6% (abre mastigando calmo), qv23 gorila 31,3% aos 5 h (abre parado
+  se gabando; estrangeiro; título de 14 palavras). qv19 fechou 48 h em 1.047 (46,8%), qv20 em 475 (55,5%, 9% pesquisa, +4 inscritos).
+- qvl02 fechou 48 h: 29 views, 472 impressões, CTR 2,8%. Nicho: "O Único Animal Que Faz a ONÇA Fugir (Não É o Maior)" 2 mi (tema do nosso qvl01, 10 views)
+  e "ANIMAIS DO BRASIL X ANIMAIS DOS ESTADOS UNIDOS - PARTE 2" 99 mil em 2 dias (formato do nosso "Brasil contra o mundo").
+- **Decisão:** a 1ª fala passa a ser bicho fazendo barulho + ameaça + movimento (nunca parado falando de si nem mastigando); duelo BR x BR todo dia quando
+  couber; longo de 06/01 com título de resposta única ("O único ... (não é ...)") só se o vídeo entregar isso. Em alta: gato que nada, caravela-portuguesa.
