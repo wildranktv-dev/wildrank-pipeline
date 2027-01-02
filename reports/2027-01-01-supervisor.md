@@ -41,3 +41,6 @@ Nada precisou de correção nos posts nem nos workflows.
 - **Republicado** o MESMO post (updateScheduledPost, tudo igual; novo id 498612974, uuid 1636484611257353947) para **sáb 02/01 09:00**, como manda o Revisor 31/12 item 3 (1º minuto livre a partir das 09:00, longe de 12:00/12:02; nenhum outro post dos dois canais às 09:00). Republicar agora de novo à noite cairia na mesma cota diária.
 - Lembrete às 09:15 de 02/01 confere se saiu. Se falhar de novo, não repete e avisa o dono.
 - **Para os agentes de 02/01 (Caça-falhas e produção):** o sáb 02/01 fica com 4 envios da Geladeira (09:00, 12:00, 18:00, 21:00) + 2 do QV. Se o 09:00 der ERROR por cota diária, há risco também para a estreia da Kiki (12:00). Conferir cedo e registrar; mudar horário fixo ou reduzir envios é decisão do dono.
+
+## Atualização 09:15 (02/01)
+- O post republicado ("Arroz queimado no dia 1º?...", uuid 1636484611257353947) saiu **PUBLISHED** às 09:00 de 02/01: https://www.youtube.com/shorts/EpilyzjLnZk. A cota diária voltou; nada mais pendente deste post. O Caça-falhas de hoje confere os envios de 12:00 (estreia da Kiki) e 12:02.
