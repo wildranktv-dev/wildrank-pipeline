@@ -1435,3 +1435,8 @@ com bicho em ação, não com a resposta.
   e "ANIMAIS DO BRASIL X ANIMAIS DOS ESTADOS UNIDOS - PARTE 2" 99 mil em 2 dias (formato do nosso "Brasil contra o mundo").
 - **Decisão:** a 1ª fala passa a ser bicho fazendo barulho + ameaça + movimento (nunca parado falando de si nem mastigando); duelo BR x BR todo dia quando
   couber; longo de 06/01 com título de resposta única ("O único ... (não é ...)") só se o vídeo entregar isso. Em alta: gato que nada, caravela-portuguesa.
+
+## Geladeira da Vó — 2027-01-02 (produção; geladeira_velocity ~07:30 UTC)
+- 48 h fechados desde ontem: gripada/ventilador 1.752 em 24 h e parado (índice 1,27), Vó Raiz x Vó Moderna 2 2.291 em 24 h (1,41), Férias 7 1.779 (1,01), 12 uvas 1.267 (0,72). Férias 8 (silêncio, abre com dois netos e uma ameaça) já tem 1.815 em 10 h, o melhor começo desde a Férias 5.
+- Terço de cima continua: objeto disputado/escondido por duas pessoas na 1ª fala, situação do ano inteiro (pote com nome 8,71; áudio 4,59; Férias 5 3,37; peru 3,04). Terço de baixo: simpatia/crença de data explicada na abertura (lentilha 0,57, romã 0,61, Férias 6 0,62).
+- **Decisão:** nos 3 de hoje, 1ª fala = alguém pegando/disputando um objeto (o pacote de alumínio, o pão fresquinho, o ventilador), 35–42 s, nada de data. Hipóteses para 48 h: ep92 (carnê no congelador, Em alta) passa de índice 1,0; ep93 (pão) fica acima de 60% de "continuaram a ver".

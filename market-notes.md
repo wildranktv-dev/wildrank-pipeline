@@ -547,3 +547,7 @@ tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas; mediapost.c
 ## 2027-01-01 (Geladeira, produção)
 - Busca rápida (microdrama de objeto/comida falante, início de 2027): nada novo de formato. Continuam em alta os microdramas com frutas e objetos falantes feitos por IA (muitos com traição e choro exagerado, o "AI slop" que a política de jul/2026 mira) e as séries de Shorts com capítulo.
 - Adotar: conflito de família reconhecível no 1º segundo, objeto falante como reação/reviravolta, capítulo com cartão "AMANHÃ". Evitar: drama romântico/traição, choro sem piada, roteiro igual entre episódios (é o que o YouTube chama de conteúdo repetitivo).
+
+## 2027-01-02 (Geladeira, produção)
+- Busca rápida (objetos/alimentos falantes no Brasil): a onda de vídeos de IA com comida e objetos falantes continua; a imprensa e checadores (Aos Fatos, SBT News) criticam os que dão "dicas" falsas de uso/conservação e as "novelas de frutas" com violência disfarçadas de infantis.
+- Adotar: o objeto falante como reação e piada dentro de uma situação de família; nenhuma "dica" de casa dita como verdade (a lógica da vó é a piada, nunca conselho). Evitar: dica doméstica/saúde/alimento apresentada como fato, violência, tom de conteúdo infantil.
