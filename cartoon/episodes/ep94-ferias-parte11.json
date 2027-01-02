@@ -1,0 +1,135 @@
+{
+ "slug": "ep94-ferias-parte11",
+ "title": "O ventilador e o celular da vó entraram em greve | Férias na Casa da Vó, parte 11 #shorts",
+ "arc": "ferias-na-casa-da-vo",
+ "part": 11,
+ "ending": "inversao_papeis",
+ "scene": "sala",
+ "star": "ventilador",
+ "detalhes": [
+  "greve dos aparelhos",
+  "férias das férias",
+  "neto abanando o ventilador"
+ ],
+ "primeiro_quadro": "o neto correndo até o ventilador na sala, a vó no sofá e o celular no chão",
+ "thesis": [
+  "A CASA DA VÓ",
+  "ENTROU EM GREVE"
+ ],
+ "callback": "parte 10: o cartão 'AMANHÃ: GREVE!'; ep89: a vó tirou tudo da tomada na trovoada; ep81: o ventilador levou a culpa da gripe",
+ "card": {
+  "text": "AMANHÃ: A MALA!"
+ },
+ "cast": {
+  "vo": {
+   "at": "sofa_l"
+  },
+  "neto": {
+   "at": "floor_l"
+  },
+  "ventilador": {
+   "at": "floor_c",
+   "size": 0.68,
+   "dz": -0.5
+  },
+  "celular": {
+   "at": "floor_r",
+   "size": 0.62
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "ventilador": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "celular": {
+   "pitch": 1.0,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Sai da frente, vó! Hoje o ventilador é MEU!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "vo"
+   },
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "ventilador"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "sarcastic, laughs",
+   "text": "Pode ficar. Ele é que não quer mais te ver."
+  },
+  {
+   "who": "ventilador",
+   "tone": "shouts, offended",
+   "text": "GREVE! Eu quero férias... das FÉRIAS!",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "fx": [
+     "rays"
+    ]
+   }
+  },
+  {
+   "who": "celular",
+   "tone": "nervous, whining",
+   "text": "Eu também! Tô sem tomada desde a TROVOADA!"
+  },
+  {
+   "who": "neto",
+   "tone": "gasps, panicking",
+   "text": "Greve?! Vocês são APARELHO!"
+  },
+  {
+   "who": "ventilador",
+   "tone": "grumbles, dramatically",
+   "text": "Onze dias girando no três pra um menino que nunca me DESLIGA!"
+  },
+  {
+   "who": "vo",
+   "tone": "mischievously",
+   "text": "Greve aceita. Neto, pega o leque e abana o coitado.",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "crying, dramatically",
+   "text": "Eu vou ABANAR o ventilador?!",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "ventilador"
+   }
+  },
+  {
+   "who": "ventilador",
+   "tone": "sighs, relieved",
+   "text": "Mais pra esquerda... isso. PERFEITO.",
+   "shot": {
+    "cam": "two",
+    "on": "ventilador",
+    "on2": "neto",
+    "move": "push"
+   }
+  }
+ ]
+}

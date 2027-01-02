@@ -1,0 +1,142 @@
+{
+ "slug": "ep92-carne-no-congelador",
+ "title": "A vó embrulhou o carnê do IPTU no alumínio e guardou no congelador #shorts",
+ "arc": "avulso",
+ "ending": "confissao",
+ "scene": "cozinha",
+ "star": "pote",
+ "detalhes": [
+  "carnê no congelador",
+  "papel-alumínio",
+  "controle guardado no congelador"
+ ],
+ "em_alta": "01/01 Insights, Google Trends Brasil 7 dias: 'imposto' (carnês de janeiro)",
+ "coisa_de_vo": true,
+ "primeiro_quadro": "o neto com o pacote na mão e a vó avançando nele na cozinha, a geladeira atrás e o pote de sorvete na mesa",
+ "thesis": [
+  "A VÓ ESCONDEU",
+  "O CARNÊ NO GELO"
+ ],
+ "callback": "o pote de sorvete que é feijão (ep69/ep80): agora tem um papel que finge ser bife",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "pote": {
+   "at": "sobre_mesa",
+   "dx": -0.2,
+   "size": 0.5
+  },
+  "controle": {
+   "at": "sobre_mesa",
+   "dx": 0.45,
+   "size": 0.46
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.55
+  },
+  "neto": {
+   "at": "front",
+   "dx": 0.75
+  }
+ },
+ "characters": {
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "pote": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "controle": {
+   "pitch": 0.98,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  {
+   "who": "neto",
+   "tone": "excited, shouts",
+   "text": "Achei o BIFE do almoço no congelador! É meu!",
+   "shot": {
+    "cam": "two",
+    "on": "neto",
+    "on2": "vo"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "shouts, alarmed",
+   "text": "SOLTA esse pacote! Isso NÃO é bife!",
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "whispers, proud",
+   "text": "É o carnê do IPTU. Ladrão não procura no congelador.",
+   "acao": {
+    "tipo": "voltar",
+    "quem": "vo"
+   }
+  },
+  {
+   "who": "pote",
+   "tone": "laughs, excited",
+   "text": "Papel fingindo que é comida? Enfim alguém igual a MIM!"
+  },
+  {
+   "who": "neto",
+   "tone": "sarcastic",
+   "text": "Vó, vai pagar o carnê CONGELADO?",
+   "shot": {
+    "cam": "close",
+    "on": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "curious, suspicious",
+   "text": "E esse OUTRO pacote de alumínio aqui?",
+   "acao": {
+    "tipo": "apontar",
+    "alvo": "controle"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "embarrassed, whispers",
+   "text": "Confesso... é o controle. Longe da TV, a conta de luz baixa.",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "controle",
+   "tone": "crying, dramatically",
+   "text": "Me TIRA daqui! Tô no gelo desde o NATAL!",
+   "shot": {
+    "cam": "two",
+    "on": "controle",
+    "on2": "vo",
+    "fx": [
+     "rays"
+    ]
+   },
+   "acao": {
+    "tipo": "entrar",
+    "de": "direita"
+   }
+  }
+ ]
+}

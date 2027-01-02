@@ -1,0 +1,137 @@
+{
+ "slug": "ep93-gaveta-de-pao-velho",
+ "title": "Um pão fresquinho, dois netos e uma gaveta de pão velho da vó #shorts",
+ "arc": "avulso",
+ "ending": "plano_falha",
+ "scene": "cozinha",
+ "star": "pao",
+ "detalhes": [
+  "gaveta de pão velho",
+  "pão velho pra fazer farinha",
+  "pão fresco escondido no meio dos velhos"
+ ],
+ "coisa_de_vo": true,
+ "primeiro_quadro": "a neta puxando o pão fresco do neto na cozinha, o Pão duro em cima da mesa",
+ "thesis": [
+  "PÃO VELHO",
+  "NA CASA DA VÓ NÃO SE JOGA FORA"
+ ],
+ "callback": "ep50: o Pão de ontem já virou rabanada na ceia",
+ "cast": {
+  "mesa": {
+   "at": "mesa"
+  },
+  "pao": {
+   "at": "sobre_mesa",
+   "dx": 0.1,
+   "size": 0.5
+  },
+  "neta": {
+   "at": "front",
+   "dx": -0.35
+  },
+  "neto": {
+   "at": "front",
+   "dx": 0.85
+  },
+  "vo": {
+   "at": "l",
+   "dx": -0.75
+  }
+ },
+ "characters": {
+  "neta": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "neto": {
+   "pitch": 1.0,
+   "speed": 1.08
+  },
+  "pao": {
+   "pitch": 1.0,
+   "speed": 1.05
+  },
+  "vo": {
+   "pitch": 1.0,
+   "speed": 1.05
+  }
+ },
+ "lines": [
+  {
+   "who": "neta",
+   "tone": "shouts, bossy",
+   "text": "Esse pão FRESQUINHO é meu! Solta!",
+   "shot": {
+    "cam": "two",
+    "on": "neta",
+    "on2": "neto"
+   },
+   "acao": {
+    "tipo": "ameacar",
+    "alvo": "neto"
+   }
+  },
+  {
+   "who": "neto",
+   "tone": "whining, shouts",
+   "text": "Eu vi primeiro! O resto da gaveta é tudo pão DURO!",
+   "acao": {
+    "tipo": "voltar",
+    "quem": "neta"
+   }
+  },
+  {
+   "who": "pao",
+   "tone": "offended, grumbles",
+   "text": "Duro não. EXPERIENTE. Já fui rabanada de ceia."
+  },
+  {
+   "who": "vo",
+   "tone": "sweet, then commanding",
+   "text": "Ninguém joga pão fora! Pão velho vira FARINHA.",
+   "acao": {
+    "tipo": "entrar",
+    "de": "esquerda"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "sarcastic",
+   "text": "Vó, é uma gaveta INTEIRA de pão pra farinha."
+  },
+  {
+   "who": "neto",
+   "tone": "whispers, mischievously",
+   "text": "Psiu... mistura o fresquinho no meio dos velhos.",
+   "acao": {
+    "tipo": "ir_ate",
+    "alvo": "pao"
+   }
+  },
+  {
+   "who": "vo",
+   "tone": "cheerfully",
+   "text": "Que netos bons! Juntaram tudo pra farinha, até esse macio!",
+   "shot": {
+    "cam": "close",
+    "on": "vo",
+    "move": "push"
+   }
+  },
+  {
+   "who": "neta",
+   "tone": "crying, dramatically",
+   "text": "Nosso pão FRESQUINHOOO!",
+   "shot": {
+    "cam": "close",
+    "on": "neta"
+   }
+  },
+  {
+   "who": "pao",
+   "tone": "laughs, sarcastic",
+   "text": "Bem-vindo à gaveta, novato. Amanhã é farinha."
+  }
+ ]
+}
