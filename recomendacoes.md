@@ -29,12 +29,12 @@ sugeridos. Teste A/B das 3 miniaturas "Em curso", sem vencedora. ("A Ceia da Vó
    todo almoço, a garrafa escondida da Férias 5) eram situações de qualquer mês, com um objeto disputado/escondido, e tiveram 72–75%. O de hoje (dia 1º) abre
    com a vó explicando a crença "o que faz hoje, faz o ano todo": 50,6%, o 2º pior começo da semana (confirma o item 1 de 31/12). Para 02/01 em diante:
    "coisa de vó" e avulsos = hábito de casa do ano inteiro (comida, controle, pote, luz, visita, janela, sofá), com dois disputando/escondendo o objeto na 1ª
-   fala; explicação de regra/crença só na 2ª–3ª fala.
+   fala; explicação de regra/crença só na 2ª–3ª fala. [aplicado em 2027-01-02: ep92–94]
 2. **(NOVO 01/01) Título: a situação, não a regra.** Os 3 títulos de hoje que mais seguraram ("sete ondas no celular e uma cadeira" 2,3 mil; "a vó jura que
    só tá descansando o olho" 62,1%) mostram a cena; os que contam a regra ("o que faz hoje, faz o ano todo", "lentilha... a virada") ficam embaixo. O título
-   diz o que a pessoa VÊ acontecendo (quem pega o quê, o que some), sem contar o final.
+   diz o que a pessoa VÊ acontecendo (quem pega o quê, o que some), sem contar o final. [aplicado em 2027-01-02: ep92–94]
 3. **(NOVO 01/01) Em alta (topics-geladeira.md "Em alta"):** o carnê do IPTU escondido no congelador embrulhado como bife (Trends 7 d, "imposto" 5 mi+),
-   para 03–05/01 num avulso das 12:00 ou 21:00, abrindo com a neta e a vó puxando o pacote. Sem valor, governo ou político.
+   para 03–05/01 num avulso das 12:00 ou 21:00, abrindo com a neta e a vó puxando o pacote. Sem valor, governo ou político. [aplicado em 2027-01-02: ep92, 03/01 21:00, abrindo com neto+vó porque o ep91 abre com vó+neta]
 4. **(NOVO 01/01) Especial de qui 07/01 (tarefa de ter 05/01): o CTR de 1,1% (Ano Novo) e 1,4% (Ceia) confirma a troca para o título "POV: ..." / "Quando a
    vó ..." já aprovada.** Na Investigação, os longos animados que sobem no nicho (533 mil, 407 mil, 330 mil) prometem no título UMA situação de casa concreta
    em POV; e a duração média do nosso (1:23 de 10:15) mostra que o começo não segura. Para o especial: título até ~60 caracteres com a situação (ideia nossa:
