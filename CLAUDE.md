@@ -5,6 +5,40 @@ Revisão completa: 21/12/2026 (dono: "faça uma revisão completa em nossas regr
 (4) cartoon/STORY_BIBLE.md e cartoon/SHOTS.md para a Geladeira. A seção "HISTÓRICO" no fim NÃO vale mais: fica só como
 registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela substitui vai para o HISTÓRICO no mesmo commit.
 
+> **REVISOR DE REGRAS 02/01/2027 (esclarecimentos; nenhuma decisão do dono mudou):**
+> (1) **Horários de hoje (sáb 02/01, conferido no Metricool às 03:13):** Geladeira cheia até dom 03/01 18:00; hoje ela sobe 4 vídeos
+> (09:00 = o "Arroz queimado no dia 1º?" que falhou ontem às 21:00, republicado pelo Supervisor; 12:00 = ep82b, estreia da Kiki, com o
+> ep82 em rascunho; 18:00 = Férias parte 9; 21:00 = ep89 trovoada). Republicar no dia 02/01 um episódio de Ano Novo que já estava
+> agendado é permitido (Revisor 31/12 item 3). A produção de hoje enche, em ordem: **dom 03/01 21:00, seg 04/01 12:00 e seg 04/01 18:00
+> (Férias parte 11, "a casa em greve")**. A Kiki pode entrar em no máximo 1 dos dois de 04/01 (nunca no 03/01 21:00: 1 Short a cada 2–3
+> dias depois da estreia). QV cheio até ter 05/01 12:02 (seg 04/01 18:02 = qv30 Brasil x Oceania, já agendado); a produção do QV de hoje
+> enche **ter 05/01 18:02, qua 06/01 12:02 e qua 06/01 18:02** (quarta 16:00 é do longo: nunca Short ali).
+> (2) **Cota DIÁRIA de envios do Metricool ("Quota exceeded ... 'Video Uploads per day'"), regra geral:** o 21:00 da Geladeira falhou
+> por essa cota em 29/12, 30/12 e 01/01 (3 das últimas 4 noites); nenhum post das 09:00 às 18:02 falhou. A cota é do projeto do Metricool
+> no YouTube (dividida com outros clientes) e as cotas diárias da API do YouTube zeram à meia-noite do horário do Pacífico = **05:00 de
+> Brasília** (em janeiro). Por isso: (a) post com ERROR de cota DIÁRIA nunca é republicado na mesma noite nem "alguns minutos depois"
+> (antes das 05:00 é a mesma cota esgotada): republica-se o MESMO post (updateScheduledPost, tudo igual) no 1º minuto livre **a partir
+> das 09:00 do dia seguinte**, a 2 minutos ou mais de qualquer outro post e longe de 12:00/12:02; vale para qualquer episódio, não só
+> de Ano Novo (generaliza o Revisor 31/12 item 3). Onde o prompt do Supervisor ou do Caça-falhas diz "date a few minutes ahead", isso
+> vale só para a cota POR MINUTO (23/12). (b) O Supervisor continua criando, todo dia, a conferência das 21:14 (foi ela que pegou as 3
+> falhas). (c) Se o post republicado falhar de novo, não repetir: anotar e avisar o dono (falha CRÍTICA se o canal ficar sem post no
+> dia). (d) Mudar o horário das 21:00 ou subir o vídeo mais cedo é decisão do dono: pergunta reaberta no relatório do Revisor de 02/01,
+> "Precisa do dono" (a do Supervisor de 30/12 nº 4 ficou sem resposta).
+> (3) **Vigia (substitui o item 3 do Revisor 01/01):** com o `vigia.yml` corrigido pelo Caça-falhas em 01/01 (11 voltas, dorme depois do
+> último disparo), o run termina com **`success`** (53198677560: success às 02:17 UTC de 02/01, religou o 53234779385, in_progress) e sai
+> um só `geladeira-views` por volta (14 seguidos com success desde 00:21 UTC). Agora "failure" no `vigia` ou no `geladeira-views` é
+> **sinal real**: ler o log e descrever no relatório. A conferência continua a mesma (último run do `vigia` "in_progress" ou terminado há
+> menos de 1 h; se não, disparar o `vigia.yml`, decisão do dono de 31/12 15:18 item 1).
+> (4) **500 inscritos da Geladeira (substitui a data do Revisor 29/12 item 2):** o Insights de 01/01 leu 341 inscritos com ritmo de +4 a
+> +10 por dia e prevê **~17/01 a 09/02/2027**. O aviso no resumo continua valendo no dia em que passar, seja quando for.
+> (5) **"Vó Raiz x Vó Moderna" parte 3 (qua 06/01 21:00, pela ordem dos horários livres, feita pela produção de ter 05/01):**
+> a fila de topics-geladeira.md diz "a geladeira (pote de sorvete com feijão x tudo etiquetado)". O pote de sorvete com feijão pode
+> aparecer como a geladeira da Vó Raiz, mas a revelação "abre o sorvete e é feijão" já foi o ep69 e NÃO volta como premissa nem como
+> virada (Revisor 30/12 item 3, conteúdo repetitivo): o conflito, a piada e o final da parte 3 são novos, e os `"detalhes"` não repetem os 2
+> episódios anteriores. Nessa quarta a "coisa de vó" vai às 12:00.
+> (6) **Prompts das tarefas:** tentei pôr o item 2 no prompt do Caça-falhas e o modo automático bloqueou de novo (uma tarefa agendada não
+> muda outra sem o dono). Nada mudou em prompt nenhum; vale este arquivo, que todos os prompts mandam ler.
+
 > **REVISOR DE REGRAS 01/01/2027 (esclarecimentos; nenhuma decisão do dono mudou):**
 > (1) **Horários de hoje (sex 01/01, conferido no Metricool às 03:13):** Geladeira cheia até sáb 02/01 18:00 (o 02/01 12:00 tem o ep82b
 > ativo e o ep82 em rascunho, certo). A produção de hoje enche, em ordem: **sáb 02/01 21:00 ("coisa de vó", ideia nova; nada de Ano Novo
@@ -20,12 +54,9 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > quando a produção de 05/01 rodar**, o 07/01 18:00 recebe, provisoriamente, um **avulso com callback das Férias** (sem abrir arco novo,
 > sem "A Geladeira Nova", que continua para fevereiro), e assim por dia até ele decidir. Nunca deixar o 18:00 vazio esperando. Pergunta no
 > relatório do Revisor de 01/01, "Precisa do dono".
-> (3) **Vigia com "failure" é falso alarme:** todo run do `vigia` termina com conclusão `failure` porque a última volta do laço
-> (`if [ "$i" -lt 12 ]`) devolve 1 com `bash -e`; o passo "Religar o vigia" roda assim mesmo e a cadeia segue (conferido: 31/12 18:19 ->
-> 23:39 -> 01/01 04:59, este "in_progress"). Na troca de um run para o outro saem dois `geladeira-views` juntos e um deles falha no
-> `git pull --rebase` (01/01 04:59; o seguinte, 05:28, deu certo). Nada se perde. A conferência dos agentes continua a mesma (último run
-> `in_progress` ou terminado há menos de 1 h); NÃO disparar o vigia à mão só por ver `failure`. O Caça-falhas pode corrigir o `vigia.yml`
-> (ex.: `[ "$i" -lt 12 ] && sleep 1740 || true`; e esperar ~2 min antes de religar), que é seguro e reversível.
+> (3) ~~Vigia com "failure" é falso alarme~~ [trocado pelo Revisor de regras em 02/01/2027: desde a correção do Caça-falhas de 01/01
+> (commit f07caea) o `vigia` termina com `success` e "failure" volta a ser sinal real; ver bloco "REVISOR DE REGRAS 02/01/2027" item 3;
+> texto antigo no HISTÓRICO].
 > (4) **"Brasil contra o mundo", leitura do teste (decisão do dono 31/12 15:18 item 3):** "cada um com 48 h" = a coluna de views em 48 h de
 > metrics/hootzip_velocity.csv (seg 18:02 -> qua ~18:00; o Insights do QV de quarta lê ao vivo). A revisão semanal de domingo usa essa
 > coluna, nunca o total de 6 dias. Parar o teste = 2 dos 3 episódios (04, 11 e 18/01) abaixo de 800 views em 48 h; vai ao dono no resumo.
@@ -138,7 +169,7 @@ registro. Regra nova do dono entra no topo, datada, e a regra antiga que ela sub
 > -f ref=main` e confirmam no log "idioma pt-BR: 200" e a playlist. É seguro (o localize age uma vez por vídeo). Igual para o
 > `geladeira-views` antes de ler as planilhas. Se seguir assim até 30/12, o Supervisor descreve ao dono uma alternativa em "Precisa do dono".
 > (2) **Aviso dos 500 inscritos (bloco do dono de 27/12 17:46):** a data "~09–15/01" era só estimativa; a leitura do Insights de 28/12
-> (289 inscritos, +35–50/dia) prevê a Geladeira em **~03–06/01/2027**. O aviso sai no resumo do dia em que passar, seja quando for.
+> (289 inscritos, +35–50/dia) previa a Geladeira em ~03–06/01/2027 [atualizado pelo Revisor 02/01/2027, item 4: **~17/01 a 09/02/2027**]. O aviso sai no resumo do dia em que passar, seja quando for.
 > (3) **Especial de Ano Novo da Geladeira (tarefa de hoje, ter 29/12 10:13):** qui 31/12 16:00 está livre nas duas marcas (conferido
 > 03:13); valem o bloco "GELADEIRA NO CLIMA DE ANO NOVO", o Revisor 27/12 item 2 (nenhuma premissa dos Shorts da semana; "relógio /
 > hora certa" é a ideia de partida dele; escrever os `"detalhes"` usados em topics-geladeira.md "Vídeo longo semanal" no mesmo commit)
@@ -818,6 +849,15 @@ rules, jobs/setup/*, topics-setup.md and the Amazon affiliate tag are retired.
 
 
 # HISTÓRICO — regras antigas que NÃO valem mais (só registro; não seguir)
+
+## Trocado pelo Revisor de regras em 02/01/2027 (vigia corrigido pelo Caça-falhas em 01/01; 500 inscritos)
+> (3) **Vigia com "failure" é falso alarme:** todo run do `vigia` termina com conclusão `failure` porque a última volta do laço
+> (`if [ "$i" -lt 12 ]`) devolve 1 com `bash -e`; o passo "Religar o vigia" roda assim mesmo e a cadeia segue (conferido: 31/12 18:19 ->
+> 23:39 -> 01/01 04:59, este "in_progress"). Na troca de um run para o outro saem dois `geladeira-views` juntos e um deles falha no
+> `git pull --rebase` (01/01 04:59; o seguinte, 05:28, deu certo). Nada se perde. A conferência dos agentes continua a mesma (último run
+> `in_progress` ou terminado há menos de 1 h); NÃO disparar o vigia à mão só por ver `failure`. O Caça-falhas pode corrigir o `vigia.yml`
+> (ex.: `[ "$i" -lt 12 ] && sleep 1740 || true`; e esperar ~2 min antes de religar), que é seguro e reversível.
+> Revisor 29/12 item 2 (antes): "prevê a Geladeira em **~03–06/01/2027**" (leitura de 28/12). Agora ~17/01 a 09/02/2027 (Insights 01/01).
 
 ## Trocado pela decisão do dono de 26/12/2026 18:34 (dia dos vídeos longos; movido pelo Revisor de regras em 27/12/2026)
 > Seção Quem Venceria? (antes): "VÍDEO LONGO SEMANAL (sáb 16:00, 1920x1080; ...". Bloco 24/12 00:45 (antes): "os vídeos longos de
