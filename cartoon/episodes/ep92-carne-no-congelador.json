@@ -126,9 +126,8 @@
    "tone": "crying, dramatically",
    "text": "Me TIRA daqui! Tô no gelo desde o NATAL!",
    "shot": {
-    "cam": "two",
+    "cam": "close",
     "on": "controle",
-    "on2": "vo",
     "fx": [
      "rays"
     ]

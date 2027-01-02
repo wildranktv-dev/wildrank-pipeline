@@ -14,7 +14,7 @@
  "primeiro_quadro": "a neta puxando o pão fresco do neto na cozinha, o Pão duro em cima da mesa",
  "thesis": [
   "PÃO VELHO",
-  "NA CASA DA VÓ NÃO SE JOGA FORA"
+  "NÃO VAI PRO LIXO"
  ],
  "callback": "ep50: o Pão de ontem já virou rabanada na ceia",
  "cast": {
@@ -131,7 +131,12 @@
   {
    "who": "pao",
    "tone": "laughs, sarcastic",
-   "text": "Bem-vindo à gaveta, novato. Amanhã é farinha."
+   "text": "Bem-vindo à gaveta, novato. Amanhã é farinha.",
+   "shot": {
+    "cam": "close",
+    "on": "pao",
+    "move": "push"
+   }
   }
  ]
 }

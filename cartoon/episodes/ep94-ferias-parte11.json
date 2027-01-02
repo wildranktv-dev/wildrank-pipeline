@@ -82,6 +82,7 @@
    "shot": {
     "cam": "close",
     "on": "ventilador",
+    "zoom": 0.45,
     "fx": [
      "rays"
     ]
@@ -100,7 +101,12 @@
   {
    "who": "ventilador",
    "tone": "grumbles, dramatically",
-   "text": "Onze dias girando no três pra um menino que nunca me DESLIGA!"
+   "text": "Onze dias girando no três pra um menino que nunca me DESLIGA!",
+   "shot": {
+    "cam": "close",
+    "on": "ventilador",
+    "zoom": 0.5
+   }
   },
   {
    "who": "vo",
