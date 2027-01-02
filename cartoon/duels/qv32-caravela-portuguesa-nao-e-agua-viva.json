@@ -1,0 +1,130 @@
+{
+ "slug": "qv32-caravela-portuguesa-nao-e-agua-viva",
+ "title": "A caravela-portuguesa não é água-viva. Então o que é? #shorts",
+ "description_pt": "Caravela-portuguesa é água-viva? Parece, mas não é. O Prof. Corujão jura que ela nada atrás dos peixes, o Zeca corrige, e o que ela é de verdade só aparece no fim.\n\nOs fatos:\n• A caravela-portuguesa (Physalia physalis) não é uma água-viva: é um sifonóforo, uma colônia de clones que trabalham juntos, com quatro tipos de partes, cada uma com um trabalho: flutuar, pegar comida, comer e reproduzir (NOAA Ocean Service).\n• Ela não nada: vai aonde o vento e a corrente levam. Os tentáculos têm em média uns 10 m e podem chegar a uns 30 m (NOAA Ocean Service).\n• O peixe-pastor (Nomeus gronovii), de até 39 cm, vive no meio dos tentáculos e ainda come pedacinhos deles (FishBase).\n• Mesmo morta na areia, ela ainda pode queimar por semanas (NOAA Ocean Service). Viu uma na praia? Não encoste e avise o salva-vidas (Corpo de Bombeiros do Paraná).\n\nFontes: NOAA Ocean Service, \"Is a Portuguese man o' war a jellyfish?\"; FishBase, \"Nomeus gronovii\"; Florida Museum, \"Five facts: Portuguese man-of-war\"; Agência Estadual de Notícias do Paraná, orientação do Corpo de Bombeiros sobre águas-vivas e caravelas.\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #caravelaportuguesa #shorts",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "language": "pt",
+ "arc": "duels",
+ "format": "curiosidade",
+ "ending": "time-revelado-loop",
+ "zeca": "erra-o-corujao",
+ "curiosidade": "Se a caravela-portuguesa não é água-viva, o que ela é? (resposta só no fim: uma colônia de clones grudados, cada parte com um trabalho: flutuar, pescar, comer e fazer filhote)",
+ "opening": "ameaca-som",
+ "note": "Quem Venceria? #32 (ter 05/01/2027 18:02). Tema 'Em alta' de 01/01 (férias na praia; caravela-portuguesa, NOAA). Curiosidade de um bicho só; Zeca erra-o-corujao (o Corujão diz que ela nada atrás dos peixes; o Zeca corrige). 1ª fala do bicho em ação com som e movimento (a caravela vem velejando com o vento contra o cardume: Aplicar já 1 de 01/01). Gancho brasileiro: aparece nas praias do Brasil no verão, com a mensagem de cuidado (Aplicar já 4). Nada de ferimento na tela. Sem onça, sem lanche, sem fala ao público.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula",
+  "titulo-imagem",
+  "em-alta"
+ ],
+ "sources": [
+  "NOAA Ocean Service, Is a Portuguese man o' war a jellyfish?: not a jellyfish but a siphonophore, a colony of genetically identical zooids; four specialized parts (float, capturing prey, feeding, reproduction); tentacles average about 10 m (30 ft), may extend up to 30 m (100 ft); propelled only by winds and currents; may still sting weeks after washing ashore",
+  "FishBase, Nomeus gronovii: up to 39 cm; associated with Physalia; feeds on its tentacles and gonads",
+  "Florida Museum of Natural History, Five facts: Portuguese man-of-war: siphonophores, colonies of zooids; beached tentacles can still sting",
+  "AEN Paraná, Bombeiros orientam sobre prevenção e cuidados com queimaduras por águas-vivas e caravelas"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "caravela": {
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "speed": 1.06
+  },
+  "nomeus": {
+   "voice_id": "AZnzlk1XvdvUeBnXmlld",
+   "speed": 1.1
+  }
+ },
+ "lines": [
+  {
+   "who": "caravela",
+   "tone": "shouts, mischievously",
+   "text": "Vento a FAVOR! Abram caminho, peixinhos!",
+   "text_pt": "Vento a FAVOR! Abram caminho, peixinhos!"
+  },
+  {
+   "who": "zip",
+   "tone": "curious, whispers",
+   "text": "Parece água-viva... mas NÃO é. Então o que é isso?",
+   "text_pt": "Parece água-viva... mas NÃO é. Então o que é isso?"
+  },
+  {
+   "who": "hoot",
+   "tone": "confident",
+   "text": "Fácil: um caçador que nada atrás dos peixes.",
+   "text_pt": "Fácil: um caçador que nada atrás dos peixes."
+  },
+  {
+   "who": "caravela",
+   "tone": "laughs, sarcastic",
+   "text": "Nadar? Eu NEM sei! Vou aonde o vento manda.",
+   "text_pt": "Nadar? Eu NEM sei! Vou aonde o vento manda."
+  },
+  {
+   "who": "zip",
+   "tone": "excited",
+   "text": "Tentáculos de uns dez metros. Às vezes, TRINTA!",
+   "text_pt": "Tentáculos de uns dez metros. Às vezes, TRINTA!"
+  },
+  {
+   "who": "hoot",
+   "tone": "gasps, nervous",
+   "text": "Trinta?! Quem chega perto disso?",
+   "text_pt": "Trinta?! Quem chega perto disso?"
+  },
+  {
+   "who": "nomeus",
+   "tone": "cheerfully",
+   "text": "EU! Moro aqui no meio e ainda belisco os tentáculos.",
+   "text_pt": "EU! Moro aqui no meio e ainda belisco os tentáculos."
+  },
+  {
+   "who": "hoot",
+   "tone": "surprised",
+   "text": "O peixe-pastor! Mora no meio deles!",
+   "text_pt": "O peixe-pastor! Mora no meio deles!"
+  },
+  {
+   "who": "zip",
+   "tone": "serious",
+   "text": "E na areia, mesmo morta, ela ainda queima por semanas.",
+   "text_pt": "E na areia, mesmo morta, ela ainda queima por semanas."
+  },
+  {
+   "who": "hoot",
+   "tone": "warmly, serious",
+   "text": "Viu uma na praia? Não encosta. Chama o salva-vidas.",
+   "text_pt": "Viu uma na praia? Não encosta. Chama o salva-vidas."
+  },
+  {
+   "who": "zip",
+   "tone": "dramatically, excited",
+   "text": "A resposta: não é UM bicho. É um time de clones grudados!",
+   "text_pt": "A resposta: não é UM bicho. É um time de clones grudados!"
+  },
+  {
+   "who": "caravela",
+   "tone": "proud, shouts",
+   "text": "Um flutua, um pesca, um come, um faz filhote. Vento a FAVOR!",
+   "text_pt": "Um flutua, um pesca, um come, um faz filhote. Vento a FAVOR!"
+  }
+ ],
+ "module": "cartoon/duels/qv32-caravela-portuguesa-nao-e-agua-viva.py",
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "caravela": "CARAVELA-PORTUGUESA",
+  "nomeus": "PEIXE-PASTOR"
+ }
+}

@@ -101,21 +101,21 @@ que fez 10 views com um título de lista) e "ANIMAIS DO BRASIL X ANIMAIS DOS EST
 1. **(NOVO 01/01) A 1ª fala tem som + ameaça + movimento, nunca o bicho parado falando de si.** O item 2 de 31/12 ("o bicho tem a 1ª fala") não basta:
    o qv23 cumpriu e fez 31,3%. Na 1ª fala o bicho está FAZENDO algo com barulho (grito, rosnado, bote, mergulho, ataque de aviso), de preferência contra
    outro bicho na tela, com 1 palavra em MAIÚSCULAS. Nada de "eu sou / eu nunca / olha eu" parado, e nada de mastigar calmo. Vale para todos os formatos
-   ("qual é o bicho?" abre com a silhueta agindo e fazendo som). Conferir no teste local o 1º quadro: 2 bichos ou 1 bicho em movimento grande.
+   ("qual é o bicho?" abre com a silhueta agindo e fazendo som). Conferir no teste local o 1º quadro: 2 bichos ou 1 bicho em movimento grande. [aplicado em 02/01: qv32 caravela velejando com o vento e o cardume fugindo, qv33 jacaré com o bote NHAC! ao lado da capivara, qv34 onça pulando no rio SPLASH!]
 2. **(NOVO 01/01) Duelo brasileiro x brasileiro de novo no 12:02 ou 18:02 de cada dia quando couber** (qv21 64,7%, qv31 já na fila). Pares ainda não
    feitos para escolher (conferir "Duelos (português)"): lontra/ariranha x piranha, quati x cobra, tatu x tamanduá (comparação de garras), harpia x
-   macaco-prego (só ameaça, nada gráfico), queixada x sucuri. Onça 1 por dia continua.
+   macaco-prego (só ameaça, nada gráfico), queixada x sucuri. Onça 1 por dia continua. [aplicado em 02/01: qv33 capivara x jacaré, qua 06/01 12:02]
 3. **(NOVO 01/01) Título do "Brasil contra o mundo":** o do qv30 já está agendado e fica. Para os de 11 e 18/01, pôr "Brasil x <lugar>" nas primeiras
    palavras (é o que o público busca, como "animais do Brasil x ...") e 1 imagem surpreendente depois, sem placar.
 4. **(NOVO 01/01) Bicho estrangeiro em formato de curiosidade só com um fato que mexe com o Brasil** (comparação com um bicho nosso ou "o Brasil tem um
-   parecido"): qv23 gorila sozinho foi o pior 1º segundo; gorila continua dentro de "1 par terrestre estrangeiro em 4".
+   parecido"): qv23 gorila sozinho foi o pior 1º segundo; gorila continua dentro de "1 par terrestre estrangeiro em 4". [aplicado em 02/01: qv32 caravela com as praias do Brasil e a mensagem dos Bombeiros; qv34 com a onça do Pantanal abrindo]
 5. **Longo de 06/01 (tarefa de segunda 04/01), reforçado:** título de resposta única no formato "O único <bicho> que <faz algo> (não é o que você pensa)"
    só se o vídeo entregar exatamente isso; até 60 caracteres; 3 miniaturas com 1 bicho grande + até 4 palavras. Evidência nova: "O Único Animal Que Faz a
    ONÇA Fugir (Não É o Maior)" 2 mi x o nosso qvl01 "Os 5 animais que fazem a onça-pintada fugir" 10 views (mesmo tema, título de lista). O qvl02 fechou
    48 h com 29 views e CTR 2,8%. Nunca copiar o vídeo deles: só a forma do título.
 6. **1 tema "Em alta" por dia** (topics-hootzip.md "## Em alta"): novos de hoje = gato que nada (onça-parda flagrada nadando no São Francisco; o nosso
    episódio usa a onça-pintada ou o gato-pescador, não a parda, que já sai em 03/01), caravela-portuguesa nas praias de férias (não é água-viva; NOAA) e
-   o tubarão que foge da tempestade (renovado: ciclone extratropical e alerta de tempestade seguem no Trends).
+   o tubarão que foge da tempestade (renovado: ciclone extratropical e alerta de tempestade seguem no Trends). [aplicado em 02/01: caravela (qv32) e gato que nada (qv34)]
 7. **"Mito ou verdade" de molho** (qv18 332 em 48 h): se o qv25 (02/01) ficar abaixo de 600 em 48 h, cai para 1 em 8 até a revisão semanal.
 8. **"qual é o bicho?" 1 em cada 3 no máximo:** qv20 55,5% e qv22 47,6%, a regra de corte (os dois abaixo de 50%) não disparou. qv29 (04/01) é o próximo.
 9. **Continuam:** título de uma imagem com 5–9 palavras (`exp: titulo-imagem`, lido em 48 h a partir de 06/01); bicho nas primeiras palavras; final que

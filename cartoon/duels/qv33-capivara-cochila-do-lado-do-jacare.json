@@ -1,0 +1,127 @@
+{
+ "slug": "qv33-capivara-cochila-do-lado-do-jacare",
+ "title": "A capivara cochila do lado do jacaré e volta inteira #shorts",
+ "description_pt": "Jacaré come capivara? No Pantanal, a capivara cochila do lado do jacaré e volta inteira. O Zeca chuta medo, amizade e preguiça, e o Prof. Corujão mostra o que 196 jacarés tinham comido.\n\nOs fatos:\n• A capivara é o maior roedor do mundo: de 27 a 79 kg (San Diego Zoo Wildlife Alliance).\n• Pesquisadores olharam o conteúdo do estômago de 196 jacarés do Pantanal: eles comiam principalmente insetos e peixes (Santos e colegas, Herpetological Journal, 1996).\n• A capivara nada muito bem e consegue ficar até 5 minutos debaixo d'água para se esconder (San Diego Zoo Wildlife Alliance).\n\nFontes: Santos, S. A. e colegas (1996), \"Diets of Caiman crocodilus yacare from different habitats in the Brazilian Pantanal\", Herpetological Journal 6; San Diego Zoo Wildlife Alliance, \"Capybara\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #capivara #shorts",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "language": "pt",
+ "arc": "duels",
+ "format": "duelo",
+ "ending": "cardapio-revelado-loop",
+ "zeca": "sem-aposta",
+ "curiosidade": "Por que o jacaré não come a capivara que cochila do lado dele? (resposta no fim: o jacaré do Pantanal come principalmente inseto e peixe, e a capivara é grande, pesada e nada muito bem)",
+ "opening": "ameaca-som",
+ "note": "Quem Venceria? #33 (qua 06/01/2027 12:02). Duelo brasileiro x brasileiro (Aplicar já 2 de 01/01), par novo (a capivara só apareceu no qv18; o jacaré no qv01, qv11 e qv21). 1ª fala do jacaré em ação com som e ameaça (NHAC!) do lado da capivara (Aplicar já 1). Zeca sem-aposta: chuta medo, amizade e preguiça e descobre o cardápio. Fato que ninguém espera: nos estômagos de 196 jacarés, o que mais tinha era inseto e peixe. Nada gráfico, nenhum ataque. Sem onça (a onça do dia é o qv34 das 18:02), sem lanche, sem fala ao público. Quarta 16:00 é do longo; este sai às 12:02.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula",
+  "titulo-imagem"
+ ],
+ "sources": [
+  "Santos, S. A., Stoll Nogueira, M., Pinheiro, M. S., Campos, Z., Magnusson, W. E., Mourão, G. M. (1996). Diets of Caiman crocodilus yacare from different habitats in the Brazilian Pantanal. Herpetological Journal 6: stomach contents of 196 animals; caimans ate mostly insects and fish",
+  "San Diego Zoo Wildlife Alliance, Capybara: 27-79 kg; largest rodent; feet slightly webbed, good swimmer; can stay underwater up to five minutes to hide from predators"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "caiman": {
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "speed": 1.1
+  },
+  "capybara": {
+   "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "caiman",
+   "tone": "shouts, menacing",
+   "text": "NHAC! Quem deixou essa capivara no MEU rio?",
+   "text_pt": "NHAC! Quem deixou essa capivara no MEU rio?"
+  },
+  {
+   "who": "zip",
+   "tone": "curious, whispers",
+   "text": "Por que o jacaré não come a capivara do lado dele?",
+   "text_pt": "Por que o jacaré não come a capivara do lado dele?"
+  },
+  {
+   "who": "capybara",
+   "tone": "sighs, bored",
+   "text": "Ai, ai... ele sempre diz isso. E nunca faz NADA.",
+   "text_pt": "Ai, ai... ele sempre diz isso. E nunca faz NADA."
+  },
+  {
+   "who": "hoot",
+   "tone": "calm",
+   "text": "Maior roedor do mundo: até setenta e nove quilos.",
+   "text_pt": "Maior roedor do mundo: até setenta e nove quilos."
+  },
+  {
+   "who": "caiman",
+   "tone": "sarcastic",
+   "text": "E eu tenho uma boca grande, professor. Grande MESMO.",
+   "text_pt": "E eu tenho uma boca grande, professor. Grande MESMO."
+  },
+  {
+   "who": "zip",
+   "tone": "excited, curious",
+   "text": "Então é medo? Amizade? Preguiça?",
+   "text_pt": "Então é medo? Amizade? Preguiça?"
+  },
+  {
+   "who": "hoot",
+   "tone": "curious",
+   "text": "Olharam o que cento e noventa e seis jacarés do Pantanal comeram.",
+   "text_pt": "Olharam o que cento e noventa e seis jacarés do Pantanal comeram."
+  },
+  {
+   "who": "zip",
+   "tone": "gasps",
+   "text": "E o que mais tinha na barriga deles?",
+   "text_pt": "E o que mais tinha na barriga deles?"
+  },
+  {
+   "who": "hoot",
+   "tone": "surprised",
+   "text": "Inseto e peixe! Bicho pequeno, fácil de pegar.",
+   "text_pt": "Inseto e peixe! Bicho pequeno, fácil de pegar."
+  },
+  {
+   "who": "capybara",
+   "tone": "mischievously",
+   "text": "Sou grande, pesada e nado muito bem. Dá trabalho demais!",
+   "text_pt": "Sou grande, pesada e nado muito bem. Dá trabalho demais!"
+  },
+  {
+   "who": "zip",
+   "tone": "laughs, excited",
+   "text": "Então é isso: grande demais pro cardápio dele!",
+   "text_pt": "Então é isso: grande demais pro cardápio dele!"
+  },
+  {
+   "who": "caiman",
+   "tone": "sighs, whining",
+   "text": "NHAC... hoje é peixinho de novo.",
+   "text_pt": "NHAC... hoje é peixinho de novo."
+  }
+ ],
+ "module": "cartoon/duels/qv33-capivara-cochila-do-lado-do-jacare.py",
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "caiman": "JACARÉ-DO-PANTANAL",
+  "capybara": "CAPIVARA"
+ }
+}

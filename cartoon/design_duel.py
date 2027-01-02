@@ -3106,6 +3106,112 @@ def sheet20(out):
     surf.write_to_png(out)
 
 
+def caravela(c, x, y, s, expr, seed, t=0.0, tent=1.0, sail=0.0, beach=False):
+    """Caravela-portuguesa / Portuguese man o' war (qv32, 02/01/2027; Physalia physalis): NOT a jellyfish but a colony of
+    clones (siphonophore) with four kinds of specialised parts (NOAA Ocean Service). (x, y) = waterline under the float:
+    a translucent blue-violet gas float with a pink crest (the 'sail', tilts with the wind), cartoon eyes with visible pupils
+    and a mouth on the float that opens with the voice (design_b.TALK), clusters of polyps under it and long blue tentacles
+    curling down (tent 0..1 = length shown; the real ones average ~10 m and reach ~30 m). sail 0..1 leans the crest into the
+    wind. beach=True: lying on the sand, tentacles spread sideways (it still stings for weeks, NOAA). expr: smug, proud,
+    happy, calm, scared, angry."""
+    fl, dk, crest, ten = (0.62, 0.74, 0.98), (0.35, 0.42, 0.82), (0.95, 0.5, 0.75), (0.3, 0.38, 0.9)
+    bob = 0 if beach else 6 * s * math.sin(t * 3)
+    Y = y + bob
+    if not beach and tent > 0:
+        for k in range(7):  # tentacles curling down
+            x0 = x - 90 * s + k * 30 * s
+            L = (260 + 60 * (k % 3)) * s * tent
+            pts = []
+            for j in range(9):
+                f = j / 8
+                pts.append((x0 + 26 * s * math.sin(t * 2.2 + k + f * 5) * f, Y + 20 * s + L * f))
+            line(c, smooth(pts, 3, False), 5 * s + 1.5, seed + k, ten)
+            for j in range(1, 6):
+                px, py = pts[min(8, j * 1 + 2)]
+                c.new_path(); c.set_source_rgb(*dk); c.arc(px, py, 4 * s + 1, 0, 7); c.fill()
+    elif beach:
+        for k in range(6):
+            sg = -1 if k % 2 else 1
+            pts = [(x + sg * (40 + 20 * k) * s, Y + 8 * s), (x + sg * (120 + 40 * k) * s, Y + 18 * s + 10 * math.sin(k) * s), (x + sg * (200 + 50 * k) * s, Y + 10 * s)]
+            line(c, smooth(pts, 3, False), 4 * s + 1, seed + k, ten)
+    for k in range(5):  # polyp clusters under the float
+        shape(c, ell(x - 70 * s + k * 35 * s, Y + 14 * s, 18 * s, 14 * s, 12), (0.55, 0.45, 0.9) if k % 2 else (0.8, 0.5, 0.85), 2, seed + 20 + k)
+    lean = (0.35 * sail + 0.06 * math.sin(t * 2)) if not beach else -0.5
+    # crest (the sail) drawn behind the float top
+    c.save(); c.translate(x, Y - 90 * s); c.rotate(lean)
+    shape(c, smooth([(-110 * s, 10 * s), (-70 * s, -70 * s), (-10 * s, -95 * s), (60 * s, -80 * s), (110 * s, 5 * s)], 5), crest, LW, seed + 30)
+    for k in range(6):
+        line(c, [(-80 * s + k * 32 * s, 0), (-70 * s + k * 30 * s, -55 * s - 20 * math.sin(k) * s)], 2, seed + 31 + k, (0.8, 0.3, 0.55))
+    c.restore(); c.new_path()
+    flt = smooth([(x - 150 * s, Y), (x - 160 * s, Y - 60 * s), (x - 90 * s, Y - 110 * s), (x + 60 * s, Y - 115 * s), (x + 165 * s, Y - 70 * s), (x + 170 * s, Y - 10 * s), (x + 60 * s, Y + 10 * s), (x - 80 * s, Y + 10 * s)], 6)
+    c.save(); c.new_path(); c.move_to(*flt[0])
+    for q in flt[1:]:
+        c.line_to(*q)
+    c.close_path(); c.set_source_rgba(fl[0], fl[1], fl[2], 0.9); c.fill(); c.restore()
+    line(c, flt, LW + 0.4, seed + 40, closed=True)
+    shape(c, ell(x - 40 * s, Y - 80 * s, 60 * s, 14 * s, 14), (0.9, 0.95, 1.0), 0.1, seed + 41)  # shine
+    lid = {"smug": 0.42, "calm": 0.3, "proud": 0.3, "happy": 0.18, "angry": 0.3}.get(expr, 0.0)
+    for ex in (x + 20 * s, x + 90 * s):
+        shape(c, ell(ex, Y - 58 * s, 22 * s, 24 * s, 16), (1, 1, 0.98), 2.2, seed + 42)
+        eye(c, ex, Y - 58 * s, 18 * s, (0.4, 0.1) if expr != "scared" else (-0.3, -0.3), lid, -0.3 if expr == "angry" else 0, bag=False, skin=fl, seed=seed + 43, lw=LW, pupil=0.5)
+    k = _tk()
+    mx, my = x + 60 * s, Y - 22 * s
+    if k > 0.05:
+        shape(c, ell(mx, my, 26 * s, (5 + 16 * k) * s, 16), (0.5, 0.14, 0.24), 2.2, seed + 44)
+    elif expr in ("happy", "smug", "proud"):
+        line(c, smooth([(mx - 26 * s, my - 4 * s), (mx, my + 8 * s), (mx + 26 * s, my - 4 * s)], 3, False), 3, seed + 44)
+    else:
+        line(c, [(mx - 20 * s, my), (mx + 20 * s, my)], 3, seed + 44)
+    if expr == "scared":
+        C.sweat(c, x + 140 * s, Y - 120 * s, s, 2, seed + 45)
+
+
+def nomeus(c, x, yb, s, expr, seed, t=0.0, swim=True):
+    """Peixe-pastor / man-of-war fish (qv32, 02/01/2027; Nomeus gronovii, up to ~39 cm, lives among the tentacles of the
+    caravela-portuguesa and nibbles its tentacles and gonads, FishBase). Side view facing right, yb = belly line: silvery
+    body with dark blue blotches, forked tail, big cartoon eye with a visible pupil, mouth that opens with the voice."""
+    wig = 10 * math.sin(t * 10) * s if swim else 0
+    silv, blue = (0.86, 0.9, 0.95), (0.14, 0.24, 0.55)
+    shape(c, smooth([(x - 120 * s, yb - 50 * s), (x - 180 * s, yb - 100 * s + wig), (x - 160 * s, yb - 50 * s), (x - 180 * s, yb - 5 * s + wig)], 3), blue, LW, seed)
+    shape(c, smooth([(x - 70 * s, yb - 85 * s), (x - 10 * s, yb - 118 * s), (x + 40 * s, yb - 92 * s)], 3), blue, 2.2, seed + 1)
+    body = smooth([(x - 130 * s, yb - 50 * s), (x - 60 * s, yb - 92 * s), (x + 50 * s, yb - 96 * s), (x + 125 * s, yb - 62 * s), (x + 135 * s, yb - 45 * s),
+                   (x + 100 * s, yb - 20 * s), (x, yb - 8 * s), (x - 90 * s, yb - 20 * s)], 6)
+    shape(c, body, silv, LW + 0.4, seed + 2)
+    for k, (bx, by, r) in enumerate(((-70, -60, 22), (-20, -70, 26), (30, -55, 20), (-40, -30, 16), (10, -28, 14))):
+        shape(c, ell(x + bx * s, yb + by * s, r * s, r * 0.8 * s, 12), blue, 0.1, seed + 3 + k)
+    line(c, body, LW + 0.4, seed + 2, closed=True)
+    k = _tk()
+    if k > 0.05:
+        gap = (6 + 20 * k) * s
+        shape(c, smooth([(x + 136 * s, yb - 47 * s), (x + 108 * s, yb - 44 * s), (x + 112 * s, yb - 44 * s + gap), (x + 133 * s, yb - 46 * s + gap * 0.8)], 3), (0.55, 0.16, 0.2), 2, seed + 9)
+    else:
+        line(c, [(x + 136 * s, yb - 46 * s), (x + 110 * s, yb - 42 * s)], 2.4, seed + 9)
+    lid = {"smug": 0.42, "calm": 0.3, "proud": 0.32, "happy": 0.18}.get(expr, 0.0)
+    shape(c, ell(x + 85 * s, yb - 66 * s, 22 * s, 22 * s, 16), (1, 1, 0.98), 2.2, seed + 10)
+    eye(c, x + 85 * s, yb - 66 * s, 18 * s, (0.5, 0.0) if expr != "scared" else (-0.4, -0.3), lid, 0, bag=False, skin=silv, seed=seed + 11, lw=LW, pupil=0.48)
+    if expr == "scared":
+        C.sweat(c, x + 100 * s, yb - 120 * s, s, 2, seed + 12)
+
+
+def sheet21(out):
+    """qv32-qv34 (02/01/2027): caravela-portuguesa, peixe-pastor, capivara, jacaré, onça nadando, tigre e leão."""
+    W, H = 2400, 1900
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
+    paper(c, W, H)
+    label(c, "QUEM VENCERIA? — qv32 caravela, qv33 capivara x jacaré, qv34 gatos que nadam", W / 2, 50, 30, (0.6, 0.14, 0.12))
+    rows = [[(caravela, "smug", {"sail": 1.0}, None, 1.0, 300), (caravela, "happy", {}, 0.9, 1.0, 300), (caravela, "scared", {"beach": True}, None, 1.0, 420), (nomeus, "happy", {}, 0.9, 1.2, 420)],
+            [(capybara, "calm", {}, None, 0.8, 1050), (capybara, "smug", {}, 0.9, 0.8, 1050), (caiman, "angry", {}, 0.9, 0.7, 1050), (caiman, "calm", {"swim": True}, None, 0.7, 1000)],
+            [(jaguar, "proud", {"swim": True}, 0.9, 0.6, 1550), (tiger, "smug", {"swim": True}, 0.9, 0.6, 1550), (lion, "angry", {"swim": True}, 0.9, 0.6, 1550), (lion, "proud", {}, None, 0.6, 1750)]]
+    for r, row in enumerate(rows):
+        for k, (fn, e, kw, tk, sc, py) in enumerate(row):
+            px = 330 + k * 590
+            B.TALK = tk
+            fn(c, px, py, sc, e, 10 + 10 * k + 100 * r, **kw)
+            B.TALK = None
+            label(c, f"{fn.__name__} {e} {kw} talk={tk}", px, py + 60, 16)
+    surf.write_to_png(out)
+
+
 def sheet(out):
     W, H = 2000, 1100
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(surf)
@@ -3124,4 +3230,4 @@ def sheet(out):
 
 
 if __name__ == "__main__":
-    (sheet20 if sys.argv[2:] == ["20"] else sheet18 if sys.argv[2:] == ["18"] else sheet17 if sys.argv[2:] == ["17"] else sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")
+    (sheet21 if sys.argv[2:] == ["21"] else sheet20 if sys.argv[2:] == ["20"] else sheet18 if sys.argv[2:] == ["18"] else sheet17 if sys.argv[2:] == ["17"] else sheet16 if sys.argv[2:] == ["16"] else sheet15 if sys.argv[2:] == ["15"] else sheet14 if sys.argv[2:] == ["14"] else sheet13 if sys.argv[2:] == ["13"] else sheet12 if sys.argv[2:] == ["12"] else sheet11 if sys.argv[2:] == ["11"] else sheet10 if sys.argv[2:] == ["10"] else sheet8 if sys.argv[2:] == ["8"] else sheet7 if sys.argv[2:] == ["7"] else sheet6 if sys.argv[2:] == ["6"] else sheet5 if sys.argv[2:] == ["5"] else sheet4 if sys.argv[2:] == ["4"] else sheet3 if sys.argv[2:] == ["3"] else sheet2 if len(sys.argv) > 2 else sheet)(sys.argv[1] if len(sys.argv) > 1 else "/tmp/duel.png")

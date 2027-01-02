@@ -1,0 +1,137 @@
+{
+ "slug": "qv34-gato-odeia-agua-um-nadou-um-quilometro",
+ "title": "Gato odeia água? Um deles nadou 1,5 km no escuro #shorts",
+ "description_pt": "Onça nada? Tigre nada? E o leão? Gato odeia água, mas um gato grande atravessou um canal de 1,5 km à noite. O Prof. Corujão chuta a onça, o Zeca deixa você escolher o seu companheiro de travessia, e o nadador do recorde só aparece no fim.\n\nOs fatos:\n• A onça-pintada nada muito bem e, no Pantanal, já foi vista mergulhando para caçar jacaré por baixo d'água (Jaguar Identification Project, na BBC Wildlife; Panthera).\n• O tigre é um nadador excelente, com relatos de caça dentro d'água (Smithsonian's National Zoo).\n• Os nados de leão registrados antes iam de uns 10 m a algumas centenas de metros (Braczkowski e colegas, Ecology and Evolution, 2024).\n• Em fevereiro de 2024, dois irmãos leões atravessaram à noite o canal Kazinga, em Uganda: cerca de 1,5 km cada um, filmados por drone com câmera térmica (Guinness World Records; Ecology and Evolution, 2024).\n\nFontes: Braczkowski, A. e colegas (2024), Ecology and Evolution, \"Long-distance swimming by African lions in Uganda\"; Guinness World Records, \"Longest swim by a lion\"; Smithsonian's National Zoo, \"Just how big are tigers? And more tiger facts\"; BBC Wildlife (Discover Wildlife), \"Jaguars swimming\"; Panthera, \"Wild cats 101: why jaguars hunt caimans\".\n\nPersonagens e animação originais; vozes geradas por IA.\n\n#quemvenceria #onçapintada #shorts",
+ "handle": "@QuemVenceriaTV",
+ "sign_text": [
+  "QUEM VENCERIA?",
+  "com Prof. Corujão e Zeca"
+ ],
+ "language": "pt",
+ "arc": "duels",
+ "format": "quem-voce-escolheria",
+ "ending": "recorde-revelado-pergunta-loop",
+ "zeca": "escolhe-o-publico",
+ "curiosidade": "Gato odeia água? Qual gato grande nadou um quilômetro e meio no escuro? (resposta no fim: o leão, dois irmãos em Uganda, 2024, filmados por drone)",
+ "opening": "ameaca-som",
+ "note": "Quem Venceria? #34 (qua 06/01/2027 18:02). Tema 'Em alta' de 01/01 ('onça-parda' nadando no São Francisco): só a ideia 'gato que nada', com a onça-pintada; sem a onça-parda e sem citar a notícia. Formato 'Quem você escolheria?' (o último foi o qv15): onça, tigre ou leão para atravessar o rio. Zeca escolhe-o-publico (fala ao público: a anterior foi no qv27). 1ª fala da onça em ação com som (SPLASH) pulando no rio (Aplicar já 1). Fato que ninguém espera: o leão, o 'que foge da água', tem o nado de 1,5 km. Onça do dia (o qv33 não tem onça). Nada gráfico: caça só dita, nunca mostrada; sem jacaré atacado. Sem lanche.",
+ "exp": [
+  "abertura-bicho",
+  "duelo-curto",
+  "sem-formula",
+  "titulo-imagem",
+  "em-alta",
+  "formato-extra"
+ ],
+ "sources": [
+  "Braczkowski, A. et al. (2024). Long-distance swimming by African lions in Uganda. Ecology and Evolution (10 Jul 2024): 1 km straight-line night crossing of the Kazinga Channel filmed with heat-detecting drones; previous reported lion swims ranged from 10 to a couple of hundred metres (ScienceDaily release)",
+  "Guinness World Records, Longest swim by a lion: about 1.5 km each (straight line about 1.1 km), Tibu and Jacob, Kazinga Channel, Queen Elizabeth National Park, Uganda, 1 February 2024",
+  "Smithsonian's National Zoo, Just how big are tigers: tigers are excellent swimmers; reports of tigers hunting in the water in the wild",
+  "BBC Wildlife (Discover Wildlife), Jaguars swimming: extremely powerful swimmers; a jaguar seen diving under water stealth-hunting caiman from below (Jaguar Identification Project, Pantanal)",
+  "Panthera (Hoogesteijn 2023), Wild cats 101: jaguars are willing and strong swimmers"
+ ],
+ "characters": {
+  "zip": {
+   "voice_id": "IKne3meq5aSn9XLyUdCD",
+   "speed": 1.1
+  },
+  "hoot": {
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "speed": 1.08
+  },
+  "jaguar": {
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "speed": 1.06
+  },
+  "tiger": {
+   "voice_id": "2EiwWnXFnvU5JabPnv8n",
+   "speed": 1.08
+  },
+  "lion": {
+   "voice_id": "29vD33N1CtxCmqQRPOHJ",
+   "speed": 1.04
+  }
+ },
+ "lines": [
+  {
+   "who": "jaguar",
+   "tone": "shouts, excited",
+   "text": "SPLASH! Sai da frente, que eu vou NADANDO!",
+   "text_pt": "SPLASH! Sai da frente, que eu vou NADANDO!"
+  },
+  {
+   "who": "zip",
+   "tone": "curious",
+   "text": "Gato odeia água? Qual gato grande nadou um quilômetro e meio no escuro?",
+   "text_pt": "Gato odeia água? Qual gato grande nadou um quilômetro e meio no escuro?"
+  },
+  {
+   "who": "hoot",
+   "tone": "confident",
+   "text": "A onça, claro. Ela mergulha atrás de jacaré.",
+   "text_pt": "A onça, claro. Ela mergulha atrás de jacaré."
+  },
+  {
+   "who": "jaguar",
+   "tone": "proud",
+   "text": "No Pantanal, o rio é minha despensa!",
+   "text_pt": "No Pantanal, o rio é minha despensa!"
+  },
+  {
+   "who": "tiger",
+   "tone": "laughs, sarcastic",
+   "text": "Ha! Tigre é nadador EXCELENTE. Caça até na água.",
+   "text_pt": "Ha! Tigre é nadador EXCELENTE. Caça até na água."
+  },
+  {
+   "who": "zip",
+   "tone": "mischievously",
+   "text": "E o leão? Dizem que leão foge de água.",
+   "text_pt": "E o leão? Dizem que leão foge de água."
+  },
+  {
+   "who": "lion",
+   "tone": "grumbles, offended",
+   "text": "Fujo nada. Só nado quando PRECISO.",
+   "text_pt": "Fujo nada. Só nado quando PRECISO."
+  },
+  {
+   "who": "hoot",
+   "tone": "surprised",
+   "text": "Nado de leão registrado ia de dez metros a poucas centenas.",
+   "text_pt": "Nado de leão registrado ia de dez metros a poucas centenas."
+  },
+  {
+   "who": "zip",
+   "tone": "dramatically",
+   "text": "Até que dois leões irmãos cruzaram um canal em Uganda, à noite!",
+   "text_pt": "Até que dois leões irmãos cruzaram um canal em Uganda, à noite!"
+  },
+  {
+   "who": "hoot",
+   "tone": "amazed, shouts",
+   "text": "Um quilômetro e meio, filmado por drone! Foi o LEÃO!",
+   "text_pt": "Um quilômetro e meio, filmado por drone! Foi o LEÃO!"
+  },
+  {
+   "who": "zip",
+   "tone": "excited, to the camera",
+   "text": "E você: chamava a onça, o tigre ou o leão pra atravessar? Por quê?",
+   "text_pt": "E você: chamava a onça, o tigre ou o leão pra atravessar? Por quê?"
+  },
+  {
+   "who": "jaguar",
+   "tone": "shouts, laughs",
+   "text": "SPLASH! Eu chego primeiro, hein!",
+   "text_pt": "SPLASH! Eu chego primeiro, hein!"
+  }
+ ],
+ "module": "cartoon/duels/qv34-gato-odeia-agua-um-nadou-um-quilometro.py",
+ "names_pt": {
+  "hoot": "PROF. CORUJÃO",
+  "zip": "ZECA",
+  "jaguar": "ONÇA-PINTADA",
+  "tiger": "TIGRE",
+  "lion": "LEÃO"
+ }
+}
